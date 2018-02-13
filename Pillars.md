@@ -106,25 +106,26 @@ _Fusion_ / Fusional pillar ![](https://forums.terraria.org/index.php?attachments
 "You feel sick and feverish..."
 Ordinary stars operate by fusing hydrogen atoms into helium. When a large enough star has run out of hydrogen at its core, it starts fusing hydrogen in a thick shell around the core, which is now helium. This makes the core larger and larger, until it reaches a point where it begins to heat and shrink, while the outer layers expand and cool making the star look red and absolutely enormous (even for a star). The star is now going a few steps further than it used to, fusing helium into carbon and oxygen, carbon into neon, and lastly, neon into iron. Stars cannot produce enough energy to fuse iron, not even these behemoths. After using up all their neon, they collapse in on themselves, now that the force of their produced energy is no longer there to counteract the force of their own gravity. After reaching a very small size, the collapse violently rebounds in an explosion called a supernova.
 
-Map_Icon_Pulsar_Pillar.png Pulsar Pillar
-Teal and silver color scheme.
-The background has a silver white dwarf star with rotating teal energy beams at its poles.
-The sentry-themed Celestial Tower
-Slow, mostly immobile minions that mostly attack with projectile attacks.
-Pulsar Fragment (ex low res).png Drops Pulsar Fragments. 
-Attacks the player directly by deploying Pulsar Airmines. Pulsar Airmine (static).png
-Pulsar Airmines are deployed in a spread by the pillar.
-Deal large amounts of contact damage, inflicting the "Magnetized" debuff.
-Magnetized is a combination of "Electrified" and "Slow"
-Tooltip: "The iron is being pulled from your blood."
-Icon: Magnetized.png
-Science connection (warning: blood). Magnetar pulsars are much, much stronger than the magnets used in the video.
+![](https://forums.terraria.org/index.php?attachments/map_icon_pulsar_pillar-png.193694/) Pulsar Pillar
+* Teal and silver color scheme.
+* * The background has a silver white dwarf star with rotating teal energy beams at its poles.
+* The sentry-themed Celestial Tower
+* * Slow, mostly immobile minions that mostly attack with projectile attacks.
+* ![](https://forums.terraria.org/index.php?attachments/pulsar-fragment-ex-low-res-png.193697/) Drops Pulsar Fragments. 
+* Attacks the player directly by deploying Pulsar Airmines. ![](https://forums.terraria.org/index.php?attachments/pulsar-airmine-static-png.193701/)
+* * Pulsar Airmines are deployed in a spread by the pillar.
+* * Deal large amounts of contact damage, inflicting the "Magnetized" debuff.
+* * * Magnetized is a combination of "Electrified" and "Slow"
+* * * Tooltip: "The iron is being pulled from your blood."
+* * * Icon: ![](https://forums.terraria.org/index.php?attachments/magnetized-png.193705/)
+* * * [Science connection](https://youtu.be/IVsWTkD2M6Q?t=5m23s) (warning: blood). Magnetar pulsars are much, much stronger than the magnets used in the video.
 
-Constructor (1).png Constructor
-Fighter AI
-Sometimes deploys Pulsar Constructions
-Unintentionally slightly resembles a monkey.
-Pulsar Construction.png Pulsar Construction
-Rises out of the ground, then floats a few blocks above the ground.
-Fires Pulsar Pearls at the player. Pulsar Pearl.png
-Pulsar Pearls home in on the player, but can't go through blocks.
+![](https://forums.terraria.org/index.php?attachments/constructor-1-png.193688/) Constructor
+* Fighter AI
+* Sometimes deploys Pulsar Constructions
+* Unintentionally slightly resembles a monkey.
+
+![](https://forums.terraria.org/index.php?attachments/pulsar-construction-png.193691/) Pulsar Construction
+* Rises out of the ground, then floats a few blocks above the ground.
+* Fires Pulsar Pearls at the player. Pulsar Pearl.png
+* Pulsar Pearls home in on the player, but can't go through blocks.
