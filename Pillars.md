@@ -127,5 +127,5 @@ Ordinary stars operate by fusing hydrogen atoms into helium. When a large enough
 
 ![](https://forums.terraria.org/index.php?attachments/pulsar-construction-png.193691/) Pulsar Construction
 * Rises out of the ground, then floats a few blocks above the ground.
-* Fires Pulsar Pearls at the player. Pulsar Pearl.png
+* Fires Pulsar Pearls at the player. ![](https://forums.terraria.org/index.php?attachments/pulsar-pearl-png.193692/)
 * Pulsar Pearls home in on the player, but can't go through blocks.
