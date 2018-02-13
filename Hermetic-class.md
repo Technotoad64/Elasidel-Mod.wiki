@@ -29,6 +29,17 @@ Laudanum: bane of the eldritch (post-vanilla enemies) [luminite, daybloom]
 
 
 Boss name [partial weakness]{full weakness}
-[] {}
-[] {}
-[] {}
+
+King Slime [distilled water] {fast-acting desiccant}
+Eye of Cthulhu [ultraviolet light] {osmium}
+Eater of Worlds [ultraviolet light] {concentrated alicin}
+Brain of Cthulhu [purified silver] {ferrous sulfate}
+Queen Bee [osmium] {diatomaceous earth}
+Skeletron [purified silver] {cadmium}
+Wall of Flesh [liquid air] {cold-wrought iron}
+Mechanical Trio [cold-wrought iron] {infrared radiation}
+Plantera [liquid air] {enriched uranium}
+Golem [infrared radiation] {hydrochloric acid}
+Duke Fishron [hydrochloric acid] {fast-acting desiccant}
+Lunatic Cultist [hydrochloric acid] {himalayan salts}
+Moon Lord [himalayan salts] {laudanum}
