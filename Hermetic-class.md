@@ -21,9 +21,14 @@ Cadmium: bane of bones (skeletons) [meteorite, wire bulb]
 Liquid air: bane of heat (underworld and lava layer enemies) [hellstone, ice torches]
 Cold-wrought iron: bane of the fair folk (hallow enemies) [cobalt/palladium, iron/lead]
 Infrared radiation: bane of machines (martians) [hallowed bar, logic gate lamp]
-Enriched uranium: bane of life (jungle enemies) []
-: bane of () []
-: bane of () []
-: bane of () []
-: bane of () []
-: bane of () []
+Enriched uranium: bane of life (jungle enemies) [chlorophyte, cursed flames/ichor]
+Hydrochloric acid: bane of ancients (Lihzahrd temple enemies) [beetle husk, cursed flames/ichor]
+Himalayan salts: bane of the otherworldly (celestial pillar enemies) [chlorophyte, fusion fragment]
+Laudanum: bane of the eldritch (post-vanilla enemies) [luminite, daybloom]
+
+
+
+Boss name [partial weakness]{full weakness}
+[] {}
+[] {}
+[] {}
