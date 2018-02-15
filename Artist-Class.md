@@ -10,6 +10,9 @@ The Artist class has two main types of weapons: Scribblers and Painters. All wea
 
 Hat: beret
 
+![](https://i.imgur.com/kFYyEr2.png) ![](https://i.imgur.com/MlW8T9W.png)
+![](https://i.imgur.com/wQaDqj6.png) ![](https://i.imgur.com/IDiEJXj.png)
+![](https://i.imgur.com/Gu6VLrc.png) ![](https://i.imgur.com/1ZcxTty.png)
 
 Skeletron Primer
 * Sprayer
@@ -23,11 +26,11 @@ Whiteout
 * Applies Blinding Blizzard to enemies
 * Blinding Blizzard is a combination of Chilled and Frostburn
 
-Paradise Brush
+Paradise Brush ![](https://i.imgur.com/CJFCJdC.png)
 * Looks like the brush Bowser Jr uses in Super Mario Sunshine
 * Found in Dungeon Chests
 
-Watercolor Bolt
+Watercolor Bolt ![](https://i.imgur.com/rSMMn9d.png)
 * Crafted with a Paradise Brush and a Water Bolt
 * Projectile doesn’t slow down in liquids
 
