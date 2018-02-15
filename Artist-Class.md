@@ -4,4 +4,30 @@ The Artist class has two main types of weapons: Scribblers and Painters. All wea
 
 * Painters are things like sponges or paint brushes. Painters function similarly to a combination of the Rainbow Gun and Magic Missle; a medium-sized projectile follows the cursor and leaves a damaging trail that persists for a few seconds. The duration of the trail, size of the projectile (and by extension, the trail's width), and the projectile's maximum speed are variable. The idea is that player is "painting" on their screen.
 
+* Sprayers create a lingering cloud of spray that coats enemies to do damage and inflict debuffs. The cloud of spray starts at the player's location, extending towards the cursor. The individual projectiles in the cloud dissipate after a certain number of enemies are hit, instead of over time.
+
 * Buffs for the artist class are named after art techniques. For example, a "pointillism" buff greatly reduces stroke length but increases damage and critical strike chance, and makes every artistic weapon autofire, or a "contour drawing" buff increases stroke length for scribblers.
+
+
+
+
+Skeletron Primer
+* Sprayer
+* Dropped by Skeletron Prime
+* Applies Primer to enemies
+* Primer makes enemies take 15% increased damage from Artist weapons
+
+Whiteout
+* Sprayer
+* Dropped by enemies during a Blizzard
+* Applies Blinding Blizzard to enemies
+* Blinding Blizzard is a combination of Chilled and Frostburn
+
+Paradise Brush
+* Looks like the brush Bowser Jr uses in Super Mario Sunshine
+* Found in Dungeon Chests
+
+Watercolor Bolt
+* Crafted with a Paradise Brush and a Water Bolt
+* Projectile doesn’t slow down in liquids
+
