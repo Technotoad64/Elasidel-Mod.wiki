@@ -9,7 +9,7 @@ The biome would be called the Lunar Colony, as a sort of deconstruction.
 A lot of works of fiction feature human colonies located on the moon, and this would be a reverse situation, because Terraria's moon is already inhabited.
 It would be a lunar colony located on terra firma.
 
-The biome would spread (but would stop spreading after a boss is defeated), and Luminite would grow in it similarly to how Chlorophyte grows in the underground jungle.
+The biome would spread (but would stop spreading after a specific boss is defeated), and Luminite would grow in it similarly to how Chlorophyte grows in the underground jungle.
 
 The biome would slowly spread, because the Vortexians are terraforming (or in this case, lunaforming) the area to be more like home.
 It would spread (like other spreading biomes) the most quickly in deserts, because sand converts easily to moon dust, and the low humidity makes it easier to thin the atmosphere.
