@@ -8,7 +8,7 @@ The Artist class has two main types of weapons: Scribblers and Painters. All wea
 
 * Buffs for the artist class are named after art techniques. For example, a "pointillism" buff greatly reduces stroke length but increases damage and critical strike chance, and makes every artistic weapon autofire, or a "contour drawing" buff increases stroke length for scribblers.
 
-
+Hat: beret
 
 
 Skeletron Primer
