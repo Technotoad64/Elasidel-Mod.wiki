@@ -10,7 +10,7 @@ The Illusionist class has two main types of weapons: Fields and Barriers. The fi
 * * Auditory barriers can be placed from a medium distance and last for the longest, and you can have a very large number of them active at a time, but are placed somewhat slowly. They deal medium damage and medium knockback. Auditory barriers do not block or damage projectiles, and act as platforms for purposes of player or enemy movement. Their main function is to control an area, and attack targets that are large and stay in (or repeatedly pass through) a specific area (like most bosses). 
 * * Tactile barriers can be placed at and dissipate at a medium speed, and a good number of them can be placed at once, but not as many as auditory barriers. They deal medium damage and high knockback. Tactile barriers damage and block projectiles, and also block player and enemy movement. Their main function is to stop enemies from going into a certain area, box small groups of enemies in (damaging them very quickly since they're constantly in contact with the blocks this way), and to be used as mundane transportation (such as resetting wing flight time).
 
-
+Hat: top hat
 
 
 Business Attire
