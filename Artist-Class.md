@@ -31,6 +31,6 @@ Paradise Brush ![](https://i.imgur.com/CJFCJdC.png)
 * Found in Dungeon Chests
 
 Watercolor Bolt ![](https://i.imgur.com/rSMMn9d.png)
-* Crafted with a Paradise Brush and a Water Bolt
+* Crafted with a Skyware Brush and a Water Bolt
 * Projectile doesn’t slow down in liquids
 
