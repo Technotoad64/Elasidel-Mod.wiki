@@ -13,6 +13,7 @@ Hat: beret
 ![](https://i.imgur.com/kFYyEr2.png) ![](https://i.imgur.com/MlW8T9W.png)
 ![](https://i.imgur.com/wQaDqj6.png) ![](https://i.imgur.com/IDiEJXj.png)
 ![](https://i.imgur.com/Gu6VLrc.png) ![](https://i.imgur.com/1ZcxTty.png)
+
 Topaz, Amethyst, Emerald, Sapphire, Ruby, and Diamond paintbrushes, respectively.
 
 Skeletron Primer
@@ -28,11 +29,13 @@ Whiteout
 * Blinding Blizzard is a combination of Chilled and Frostburn
 
 ![](https://i.imgur.com/CJFCJdC.png)
+
 Paradise Brush 
 * Looks like the brush Bowser Jr uses in Super Mario Sunshine
 * Found in Dungeon Chests
 
 ![](https://i.imgur.com/rSMMn9d.png)
+
 Watercolor Bolt 
 * Crafted with a Skyware Brush and a Water Bolt
 * Projectile doesn’t slow down in liquids
