@@ -15,6 +15,7 @@ The Artist class has two main types of weapons: Scribblers and Painters. All wea
 ## **Sprayers**
 
 **Skeletron Primer**
+![](https://i.imgur.com/CdNGHCQ.png)
 * Sprayer
 * Dropped by Skeletron Prime
 * Applies Primer to enemies
