@@ -38,7 +38,6 @@ The Artist class has two main types of weapons: Scribblers and Painters. All wea
 
 ![](https://i.imgur.com/CJFCJdC.png)
 
-* Looks like the brush Bowser Jr uses in Super Mario Sunshine
 * Found in Dungeon Chests
 
 **Watercolor Bolt**:
