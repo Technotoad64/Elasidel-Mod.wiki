@@ -22,8 +22,8 @@ For reference, [HERE](https://d1u5p3l4wpay3k.cloudfront.net/terraria_gamepedia/t
 
 ## Armor
 
-**Business Attire**
+#### **Business Attire**
+* _"Corruption isn't always purple"_
 * Made with Shadow Scales, Silk, and Purple Thread
-* Boosts Illusory damage and crit chance, slows dissipation and decay speed.
+* Boosts Illusory damage and crit chance, slows dissipation and decay speed
 * Auditory barriers are placed more quickly
-* "Corruption isn't always purple."
