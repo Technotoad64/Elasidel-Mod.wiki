@@ -2,19 +2,17 @@ This is a list of all bosses present in the mod.
 
 ## Van Ghost
 
-_Post Plantera Dungeon Boss_
+> _Post Plantera Dungeon Boss_
 
-**Damage**: 100
+> **Damage**: 100
 
-**Max Life**: 40000/_TBA_
+> **Max Life**: 40000/_TBA_
 
-**Defense**: 24
+> **Defense**: 24
 
-**KB Resist**: 100%
+> **KB Resist**: 100%
 
-**Immune to**: Shadowflame, Cursed, Cursed Flames, On Fire!, Broken Armor, Weak, Ichor, Betsy's Curse
-
-***
+> **Immune to**: Shadowflame, Cursed, Cursed Flames, On Fire!, Broken Armor, Weak, Ichor, Betsy's Curse
 
 **Spawn**: Summoned with a Cursed Painting in the Dungeon (if removed from the Dungeon he will despawn).
 
