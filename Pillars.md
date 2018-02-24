@@ -9,7 +9,6 @@ The pillars are listed as follows:
 
 > Description of the celestial body the pillar is based on (or at least, my interpretation).
 
-> Gameplay description
 
 ***
 
