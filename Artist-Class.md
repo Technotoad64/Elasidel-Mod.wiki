@@ -14,13 +14,13 @@ The Artist class has two main types of weapons: Scribblers and Painters. All wea
 
 ## **Sprayers**
 
-**Skeletron Primer**
+### **Skeletron Primer**
 * Sprayer
 * Dropped by Skeletron Prime
 * Applies Primer to enemies
 * Primer makes enemies take 15% increased damage from Artist weapons
 
-**Whiteout**
+### **Whiteout**
 * Sprayer
 * Dropped by enemies during a Blizzard
 * Applies Blinding Blizzard to enemies
@@ -28,19 +28,19 @@ The Artist class has two main types of weapons: Scribblers and Painters. All wea
 
 ## **Painters**
 
-**Topaz**, **Amethyst**, **Emerald**, **Sapphire**, **Ruby**, and **Diamond** paintbrushes, respectively:
+### **Topaz**, **Amethyst**, **Emerald**, **Sapphire**, **Ruby**, and **Diamond** paintbrushes, respectively:
 
 ![](https://i.imgur.com/kFYyEr2.png) ![](https://i.imgur.com/MlW8T9W.png)
 ![](https://i.imgur.com/wQaDqj6.png) ![](https://i.imgur.com/IDiEJXj.png)
 ![](https://i.imgur.com/Gu6VLrc.png) ![](https://i.imgur.com/1ZcxTty.png)
 
-**Paradise Brush**:
+### **Paradise Brush**:
 
 ![](https://i.imgur.com/CJFCJdC.png)
 
 * Found in Dungeon Chests
 
-**Watercolor Bolt**:
+### **Watercolor Bolt**:
 
 ![](https://i.imgur.com/rSMMn9d.png)
 
