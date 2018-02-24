@@ -1,5 +1,3 @@
-# **Artist Class**
-
 The Artist class has two main types of weapons: Scribblers and Painters. All weapons have a stat called "stroke length", functionally similar to yoyo duration. Stroke length is how far the weapon's main projectile can travel before the weapon has to be fired again. The projectile spawns where the cursor is when the use/attack button starts being held down, but most weapons require line of sight with the area where the projectile will spawn. All weapons deal "artistic" damage.
 
 * **Scribblers** are things like pencils or pens. Scribblers function similarly to Thorium's Kinetic Knife; a small projectile follows the cursor and deals damage when "slashed" across a target. Damage dealt is increased by moving the cursor more quickly, and by hitting a target (can be multiple enemies or the same enemy) multiple times in one stroke; this is to encourage the user the make "scribbling" motions with the cursor instead of just keeping it in place.
