@@ -10,39 +10,53 @@ The Artist class has two main types of weapons: Scribblers and Painters. All wea
 
 **Hat**: Beret
 
-## **Sprayers**
+## Sprayers
 
-#### **Skeletron Primer**
-![](https://i.imgur.com/vTITYj9.png)
-* Sprayer
-* Dropped by Skeletron Prime
-* Applies Primer to enemies
-* Primer makes enemies take 15% increased damage from Artist weapons
+<details>
 
-#### **Whiteout**
-* Sprayer
-* Dropped by enemies during a Blizzard
-* Applies Blinding Blizzard to enemies
-* Blinding Blizzard is a combination of Chilled and Frostburn
+| Image  | Name | Obtaining | Applies |
+| :---: | :---: | --- | :---: |
+| TBA  | **Whiteout**  | Dropped by enemies during a Blizzard | [Blinding Blizzard](https://github.com/Technotoad64/Jon-gedel-Nu-telkoltak-Mod/wiki/Buffs-and-Debuffs#debuffs) |
+| ![](https://i.imgur.com/vTITYj9.png) | **Skeletron Primer**  | Dropped by Skeletron Prime | [Primer](https://github.com/Technotoad64/Jon-gedel-Nu-telkoltak-Mod/wiki/Buffs-and-Debuffs#debuffs) |
 
-## **Painters**
+</details>
 
-#### **Topaz**, **Amethyst**, **Emerald**, **Sapphire**, **Ruby**, and **Diamond** paintbrushes, respectively
+## Scribblers
 
-![](https://i.imgur.com/kFYyEr2.png) ![](https://i.imgur.com/MlW8T9W.png)
-![](https://i.imgur.com/wQaDqj6.png) ![](https://i.imgur.com/IDiEJXj.png)
-![](https://i.imgur.com/Gu6VLrc.png) ![](https://i.imgur.com/1ZcxTty.png)
+<details>
 
-#### **Paradise Brush**
+| Image  | Name | Obtaining |
+| :---: | :---: | --- |
+| ![](https://i.imgur.com/W5YuRJ8.png) | **Wood Pencil**  | Crafted with Wood and Iron/Lead Bars |
+| ![](https://i.imgur.com/zHEPFH0.png) | **Palm Pencil**  | Crafted with Palm Wood and Iron/Lead Bars |
+| ![](https://i.imgur.com/UEOEgrQ.png) | **Golden Pen**  | TBA |
 
-![](https://i.imgur.com/CJFCJdC.png)
+</details>
 
-* Found in Dungeon Chests
+## Painters
 
-#### **Watercolor Bolt**
+<details>
 
-![](https://i.imgur.com/rSMMn9d.png)
+| Image  | Name | Obtaining | Other |
+| :---: | :---: | --- | --- |
+| ![](https://i.imgur.com/kFYyEr2.png) | **Topaz Brush**  | Crafted with Topazes and Tin Bars | |
+| ![](https://i.imgur.com/MlW8T9W.png) | **Amethyst Brush**  | Crafted with Amethysts and Copper Bars | |
+| ![](https://i.imgur.com/wQaDqj6.png) | **Emerald Brush**  | Crafted with Emeralds and Tungsten Bars | |
+| ![](https://i.imgur.com/IDiEJXj.png) | **Sapphire Brush**  | Crafted with Sapphires and Silver Bars | |
+| ![](https://i.imgur.com/Gu6VLrc.png) | **Ruby Brush**  | Crafted with Rubies and Gold Bars | |
+| ![](https://i.imgur.com/1ZcxTty.png) | **Diamond Brush**  | Crafted with Diamonds and Platinum Bars | |
+| ![](https://i.imgur.com/VmKbMxD.png) | **Demonite Brush**  | Crafted with Demonite Bars | |
+| ![](https://i.imgur.com/w5NtfkD.png) | **Crimtane Brush**  | Crafted with Crimtane Bars | |
+| ![](https://i.imgur.com/AFktbVq.png) | **Skyware Brush** | TBA | |
+| ![](https://i.imgur.com/rSMMn9d.png) | **Watercolor Brush**  | Crafted with a Skyware Brush and a Water Bolt | Projectile doesn't slow on water|
+| ![](https://i.imgur.com/wxqZ9Jv.png) | **Jungle Brush** | TBA | |
+| ![](https://i.imgur.com/CJFCJdC.png) | **Paradise Brush**  | Found in dungeon chests | |
+| ![](https://i.imgur.com/grh5TFM.png) | **Great Flamebrush** | TBA | |
+| ![](https://i.imgur.com/HvTbujk.png) | **Night's Shade** | TBA | |
+| ![](https://i.imgur.com/sMpVXFr.png) | **True Night's Shade** | TBA | |
+| ![](https://i.imgur.com/Qqsadsd.png) | **Excalibrush** | TBA | |
+| ![](https://i.imgur.com/hMWAKEO.png) | **True Excalibrush** | TBA | |
+| ![](https://i.imgur.com/oPQfI5q.png) | **Fonte Gaia**  | TBA | |
+| ![](https://i.imgur.com/ADkaHL6.png) | **Van Ghost's Roundbrush**  | TBA | Projectile passes through blocks |
 
-* Crafted with a Skyware Brush and a Water Bolt
-* Projectile doesn’t slow down in liquids
-
+</details>
