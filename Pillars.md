@@ -68,8 +68,6 @@ _"Your thoughts seem like they are not yours..."_
 <details>
 A pulsar is a white dwarf or neutron star that emits beams of radiation from its poles and spins incredibly fast. They are so dense that an entire ton of the matter that one of these is made of would be the size of a thimble. They're called pulsars because, when observed from Earth, they seem to "pulse", becoming seemingly brighter when their rapid rotation has either end of the beam pointed towards us, like a lighthouse. There is a special type of pulsar called a magnetar that has a magnetic field so strong that it could suck the iron out of your blood. When first discovered, the pulsing phenomenon was nicknamed LGM, "little green men", because it seemed as though extraterrestrials were trying to communicate.
 
-# Pillar
-
 * **Map icon**: ![](https://forums.terraria.org/index.php?attachments/map_icon_pulsar_pillar-png.193694/)
 * **Fragment**: ![](https://forums.terraria.org/index.php?attachments/pulsar-fragment-ex-low-res-png.193697/)
 * **Color scheme**: Teal and Silver
@@ -77,20 +75,12 @@ A pulsar is a white dwarf or neutron star that emits beams of radiation from its
 * Is sentry-themed (Slow, mostly immobile minions that mostly attack with projectile attacks.)
 * Attacks the player directly by deploying **Pulsar Airmines** in a spread.
 
-## Magnetized (Debuff)
-
-![](https://forums.terraria.org/index.php?attachments/magnetized-png.193705/)
-* DEBUFF PAGE NEEDED!
-* _Iron is being pulled from your blood_
-* Is a combination of **Electrified** and **Slow**.
-* [Science connection](https://youtu.be/IVsWTkD2M6Q?t=5m23s) [**WARNING**: **BLOOD**]  (Magnetar pulsars are much, much stronger than the magnets used in the video).
-
 ## Enemies
 
 #### **Pulsar Airmine**
 ![](https://forums.terraria.org/index.php?attachments/pulsar-airmine-static-png.193701/)
 * **AI**: Pulsar Airmine AI
-* Inflicts the **Magnetized** debuff on contact
+* Inflicts the [Magnetized](https://github.com/Technotoad64/Jon-gedel-Nu-telkoltak-Mod/wiki/Buffs-and-Debuffs#debuffs) debuff on contact
 
 #### **Constructor**
 ![](https://forums.terraria.org/index.php?attachments/constructor-1-png.193688/)
