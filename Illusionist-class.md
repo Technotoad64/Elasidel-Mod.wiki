@@ -10,7 +10,7 @@ For reference, [HERE](https://d1u5p3l4wpay3k.cloudfront.net/terraria_gamepedia/t
 
 * **Optical fields** are large in size (between 1 and 1.5 times the size of an Inferno Potion) and decay slowly, but do not apply knockback and are generally low-damage for their tier. Their main purpose is to apply debuffs.
 * **Auditory fields** are medium in size (between .5 and .75 times the size of an Inferno Potion) and do high damage and medium knockback, but decrease in size very quickly. Their main purpose is to be used as an "active" field. 
-* **Tactile illusions** are very small (between .25 and .5 times the size of an Inferno Potion) and decay at a medium rate, and do medium damage and very high knockback. Their main purpose is to keep smaller, faster enemies off of your back, or reward you for taking risks and getting in close (similar to Battle Rods's fishing knives).
+* **Tactile fields** are very small (between .25 and .5 times the size of an Inferno Potion) and decay at a medium rate, and do medium damage and very high knockback. Their main purpose is to keep smaller, faster enemies off of your back, or reward you for taking risks and getting in close (similar to Battle Rods's fishing knives).
 
 ## Barriers
 
