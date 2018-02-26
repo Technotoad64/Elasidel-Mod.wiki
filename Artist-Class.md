@@ -56,7 +56,7 @@ The Artist class has two main types of weapons: Scribblers and Painters. All wea
 | ![](https://i.imgur.com/sMpVXFr.png) | **True Night's Shade** | TBA | |
 | ![](https://i.imgur.com/Qqsadsd.png) | **Excalibrush** | TBA | |
 | ![](https://i.imgur.com/hMWAKEO.png) | **True Excalibrush** | TBA | |
-| ![](https://i.imgur.com/oPQfI5q.png) | **Fonte Gaia**  | TBA | |
-| ![](https://i.imgur.com/ADkaHL6.png) | **Van Ghost's Roundbrush**  | TBA | Projectile passes through blocks |
+| ![](https://i.imgur.com/oPQfI5q.png) | **Fonte Gaia**  | Crafted with a True Excalibrush and a True Night's Shade | |
+| ![](https://i.imgur.com/ADkaHL6.png) | **Van Ghost's Roundbrush**  | Dropped by [Van Ghost](https://github.com/Technotoad64/Jon-gedel-Nu-telkoltak-Mod/wiki/Bosses#van-ghost) | Projectile passes through blocks |
 
 </details>
