@@ -8,46 +8,53 @@ The Hermetic class's main progression is through a chain of "banes", materials u
 
 ## Banes
 
-These banes are listed as follows:
-> _Name: Debuff name (type of enemy affected) [crafting ingredients]_
+<details>
 
 | Image  | Name | Debuff | Type of enemy affected | Crafting Ingredients
 | :---: | :---: | --- | --- | --- |
 | ![](https://i.imgur.com/t0nNPK1.png) | **Distilled Water**  | Bane of the Dry | Desert enemies | Tin/Copper Bars, and Bottled Water |
 | ![](https://i.imgur.com/R6ypoT9.png) | **Fast-acting Desiccant**  | Bane of Moisture | Slimes and ocean enemies | Tin/Copper Bars, and Silt |
 | ![](https://i.imgur.com/pYTrofb.png) | **Thermite**  | Bane of Cold | Ice enemies | Tin/Copper Bars, and Gel |
+| TBA | **Ultraviolet Light** | Bane of Darkness | Underground enemies | Amethysts |
+| TBA | **Purified Silver** | Bane of the Undead | Undead enemies | Silver/Tungsten Bars, and Purification Powder |
+| TBA | **Electrum** | Bane of Greed | Greedy enemies¹ | Gold/Platinum Bars, and Spiky Balls |
+| TBA | **Osmium** | Bane of the airbone | Flying enemies | Demonite/Crimtane bars |
+| TBA | **Concentrated Allicin** | Bane of Disease | Corruption enemies | Shadow Scales, and Rotten Chunks |
+| TBA | **Ferrous Sulfate** | Bane of Blood | Crimson enemies | Tissue Samples, and Vertebraes |
+| TBA | **Diatomaceous earth** | Bane of Arthropods | Arthropod enemies² | Sturdy Fossils |
+| TBA | **Cadmium** | Bane of Bones | Skeleton enemies | Meteorite Bars, and Wire Bulb |
+| TBA | **Liquid Air** | Bane of Heat | Underworld and lava layer enemies | Hellstone Bars, and Ice Torches |
+| TBA | **Cold-Wrought Iron** | Bane of the Fair Folk | Hallow enemies | Cobalt/Palladium Bars, and Iron/Lead Bars |
+| TBA | **Infrared Radiation** | Bane of Machines | Machine-related enemies | Hallowed Bars, and a Logic Gate Lamp |
+| TBA | **Enriched Uranium** | Bane of Life | Jungle Enemies | Chlorophyte Bars, and Cursed Flames/Ichor |
+| TBA | **Hydrochloric Acid** | Bane of Ancients | Lihzahrd temple enemies | Beetle Husks, and Cursed Flames/Ichor |
+| TBA | **Himalayan Salts** | Bane of the Otherworldly | Lunar pillar enemies | Chlorophyte Bars, and Fusion Fragments |
+| TBA | **Laudanum** | Bane of the Eldritch | Post-Moon Lord enemies | Luminite Bars, and a Daybloom |
 
-* **Ultraviolet Light**: Bane of Darkness (underground enemies) [Amethyst]
-* **Purified Silver**: Bane of the Endead (most surface night and some eclipse enemies) [Silver/Tungsten, Purification Powder]
-* **Electrum**: Bane of Greed (goblins, pirates, and Old One's army) [Gold/Platinum, Spiky Balls]
-* **Osmium**: Bane of the Airborne (flying and space enemies) [Demonite/Crimtane]
-* **Concentrated Allicin**: Bane of Disease (corruption enemies) [Shadow Scale, Rotten Chunk]
-* **Ferrous Sulfate**: Bane of Blood (crimson enemies) [Tissue Sample, Vertebrae]
-* **Diatomaceous earth**: Bane of Arthropods (insects, arachnids, and crustaceans) [Sturdy Fossil]
-* **Cadmium**: Bane of Bones (skeletons) [Meteorite, Wire Bulb]
-* **Liquid Air**: Bane of Heat (underworld and lava layer enemies) [Hellstone, Ice torches]
-* **Cold-Wrought Iron**: Bane of the Fair Folk (hallow enemies) [Cobalt/Palladium, Iron/Lead]
-* **Infrared Radiation**: Bane of Machines (martians) [Hallowed Bar, Logic Gate Lamp]
-* **Enriched Uranium**: Bane of Life (jungle enemies) [Chlorophyte, Cursed Flames/Ichor]
-* **Hydrochloric Acid**: Bane of Ancients (Lihzahrd temple enemies) [Beetle Husk, Cursed Flames/Ichor]
-* **Himalayan Salts**: Bane of the Otherworldly (celestial pillar enemies) [Chlorophyte, Fusion Fragment]
-* **Laudanum**: Bane of the Eldritch (post-vanilla enemies) [Luminite, Daybloom]
+_¹Goblins, pirates, and enemies from the Old One's Army event._
 
-### Boss Weaknesses
+_²Insects, arachnids, and crustaceans._
+</details>
 
-Their weaknesses are listed as follows:
-> _Boss name: (partial weakness) [full weakness]_
+## Boss Weaknesses
 
-* **King Slime**: (Distilled Water) [Fast-Acting Desiccant]
-* **Eye of Cthulhu**: (Ultraviolet Light) [Osmium]
-* **Eater of Worlds**: (Ultraviolet Light) [Concentrated Alicin]
-* **Brain of Cthulhu**: (Purified Silver) [Ferrous Sulfate]
-* **Queen Bee**: (Osmium) [Diatomaceous Earth]
-* **Skeletron**: (Purified Silver) [Cadmium]
-* **Wall of Flesh**: (Liquid Air) [Cold-Wrought Iron]
-* **Mechanical Bosses**: (Cold-Wrought Iron) [Infrared Radiation]
-* **Plantera**: (Liquid Air) [Enriched Uranium]
-* **Golem**: (Infrared Radiation) [Hydrochloric Acid]
-* **Duke Fishron**: (Hydrochloric Acid) [Fast-Acting Desiccant]
-* **Lunatic Cultist**: (Hydrochloric Acid) [Himalayan Salts]
-* **Moon Lord**: (Himalayan Salts) [Laudanum]
+<details>
+
+| Boss  | Partial Weakness | Full Weakness |
+| :---: | :---: | :---: |
+| **King Slime** | Distilled Water | Fast-Acting Desiccant |
+| **Eye of Cthulhu** | Ultraviolet Light | Osmium |
+| **Eater of Worlds** | Ultraviolet Light | Concentrated Alicin  |
+| **Brain of Cthulhu** | Purified Silver | Ferrous Sulfate |
+| **Queen Bee** | Osmium | Diatomaceous Earth |
+| **Skeletron** | Purified Silver | Cadmium |
+| **Wall of Flesh** | Liquid Air | Cold-Wrought Iron |
+| **The Mechanical Bosses**¹ | Cold-Wrought Iron | Infrared Radiation |
+| **Plantera** | Liquid Air | Enriched Uranium |
+| **Golem** | Infrared Radiation | Hydrochloric Acid |
+| **Duke Fishron** | Hydrochloric Acid | Fast-Acting Desiccant |
+| **Lunatic Cultist** | Hydrochloric Acid | Himalayan Salts |
+| **Moon Lord** | Himalayan Salts | Laudanum |
+
+_¹The Destroyer, The Twins, and Skeletron Prime._
+</details>
