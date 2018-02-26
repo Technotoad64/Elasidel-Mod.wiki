@@ -11,9 +11,26 @@ The Hermetic class's main progression is through a chain of "banes", materials u
 These banes are listed as follows:
 > _Name: Debuff name (type of enemy affected) [crafting ingredients]_
 
-* **Distilled Water**: Bane of the Dry (desert enemies) [Tin/Copper, Bottled Water]
-* **Fast-Acting Desiccant**: Bane of Moisture (slimes and ocean enemies) [Tin/Copper, Silt]
-* **Thermite**: Bane of Cold (ice enemies) [Tin/Copper, Gel]
+| Image  | Name | Debuff | Type of enemy affected | Crafting Ingredients
+| :---: | :---: | --- | --- | --- |
+| ![](https://i.imgur.com/t0nNPK1.png) | **Distilled Water**  | Bane of the Dry | Desert enemies | Tin/Copper Bars, and Bottled Water |
+| ![](https://i.imgur.com/R6ypoT9.png) | **Fast-acting Desiccant**  | Bane of Moisture | Slimes and ocean enemies | Tin/Copper Bars, and Silt |
+| ![](https://i.imgur.com/pYTrofb.png) | **Thermite**  | Bane of Cold | Ice enemies | Tin/Copper Bars, and Gel |
+| ![](https://i.imgur.com/pYTrofb.png) | **Thermite**  | Bane of Cold | Ice enemies | Tin/Copper Bars, and Gel |
+| ![](https://i.imgur.com/pYTrofb.png) | **Thermite**  | Bane of Cold | Ice enemies | Tin/Copper Bars, and Gel |
+| ![](https://i.imgur.com/pYTrofb.png) | **Thermite**  | Bane of Cold | Ice enemies | Tin/Copper Bars, and Gel |
+| ![](https://i.imgur.com/pYTrofb.png) | **Thermite**  | Bane of Cold | Ice enemies | Tin/Copper Bars, and Gel |
+| ![](https://i.imgur.com/pYTrofb.png) | **Thermite**  | Bane of Cold | Ice enemies | Tin/Copper Bars, and Gel |
+| ![](https://i.imgur.com/pYTrofb.png) | **Thermite**  | Bane of Cold | Ice enemies | Tin/Copper Bars, and Gel |
+| ![](https://i.imgur.com/pYTrofb.png) | **Thermite**  | Bane of Cold | Ice enemies | Tin/Copper Bars, and Gel |
+| ![](https://i.imgur.com/pYTrofb.png) | **Thermite**  | Bane of Cold | Ice enemies | Tin/Copper Bars, and Gel |
+| ![](https://i.imgur.com/pYTrofb.png) | **Thermite**  | Bane of Cold | Ice enemies | Tin/Copper Bars, and Gel |
+| ![](https://i.imgur.com/pYTrofb.png) | **Thermite**  | Bane of Cold | Ice enemies | Tin/Copper Bars, and Gel |
+| ![](https://i.imgur.com/pYTrofb.png) | **Thermite**  | Bane of Cold | Ice enemies | Tin/Copper Bars, and Gel |
+| ![](https://i.imgur.com/pYTrofb.png) | **Thermite**  | Bane of Cold | Ice enemies | Tin/Copper Bars, and Gel |
+| ![](https://i.imgur.com/pYTrofb.png) | **Thermite**  | Bane of Cold | Ice enemies | Tin/Copper Bars, and Gel |
+| ![](https://i.imgur.com/pYTrofb.png) | **Thermite**  | Bane of Cold | Ice enemies | Tin/Copper Bars, and Gel |
+
 * **Ultraviolet Light**: Bane of Darkness (underground enemies) [Amethyst]
 * **Purified Silver**: Bane of the Endead (most surface night and some eclipse enemies) [Silver/Tungsten, Purification Powder]
 * **Electrum**: Bane of Greed (goblins, pirates, and Old One's army) [Gold/Platinum, Spiky Balls]
