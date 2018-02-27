@@ -14,11 +14,11 @@ For reference, [HERE](https://d1u5p3l4wpay3k.cloudfront.net/terraria_gamepedia/t
 
 <details>
 
-| Image | Name | Type | Damage | Knockback | Size | Decay Speed |
-| :---: | :--: | :--: | :----: | :-------: | :--: | :---------: |
-| | | | | | | |
-| | | | | | | |
-| | | | | | | |
+| Type | Damage | Knockback | Size | Decay Speed |
+| :--: | :----: | :-------: | :--: | :---------: |
+| **Optical** | Low | None | Large | Slow |
+| **Auditory** | High | Medium | Medium | Fast |
+| **Tactile** | Medium | Very High | Small | Medium |
 
 </details>
 
@@ -32,11 +32,11 @@ For reference, [HERE](https://d1u5p3l4wpay3k.cloudfront.net/terraria_gamepedia/t
 
 <details>
 
-| Image | Name | Type | Damage | Knockback | Interaction| Placement Range | Placement Speed | Placement Limit | Decay Speed |
-| :---: | :--: | :--: | :----: | :-------: | ------------------- | :-------------: | :-------------: | :-------------: | :---------: |
-| | | | | | | | | | |
-| | | | | | | | | | |
-| | | | | | | | | | |
+| Type | Damage | Knockback | Interaction| Placement Range | Placement Speed | Placement Limit | Decay Speed |
+| :--: | :----: | :-------: | ---------- | :-------------: | :-------------: | :-------------: | :---------: |
+| **Optical** | Low | None | None | High | Very Fast | Low | Fast |
+| **Auditory** | High | Medium | As if platform | Medium | Very Slow | Very High | Very Slow |
+| **Tactile** | Medium | Very High | As if block | Low | Medium | Medium | Medium |
 
 </details>
 
