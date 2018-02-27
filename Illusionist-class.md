@@ -32,7 +32,7 @@ For reference, [HERE](https://d1u5p3l4wpay3k.cloudfront.net/terraria_gamepedia/t
 
 <details>
 
-| Image | Name | Type | Damage | Knockback | Movement Interaction| Placement Range | Placement Speed | Placement Limit | Decay Speed |
+| Image | Name | Type | Damage | Knockback | Interaction| Placement Range | Placement Speed | Placement Limit | Decay Speed |
 | :---: | :--: | :--: | :----: | :-------: | ------------------- | :-------------: | :-------------: | :-------------: | :---------: |
 | | | | | | | | | | |
 | | | | | | | | | | |
