@@ -12,6 +12,16 @@ For reference, [HERE](https://d1u5p3l4wpay3k.cloudfront.net/terraria_gamepedia/t
 * **Auditory fields** are medium in size (between .5 and .75 times the size of an Inferno Potion) and do high damage and medium knockback, but decrease in size very quickly. Their main purpose is to be used as an "active" field. 
 * **Tactile fields** are very small (between .25 and .5 times the size of an Inferno Potion) and decay at a medium rate, and do medium damage and very high knockback. Their main purpose is to keep smaller, faster enemies off of your back, or reward you for taking risks and getting in close (similar to Battle Rods's fishing knives).
 
+<details>
+
+| Image | Name | Type | Damage | Knockback | Size | Decay Speed |
+| :---: | :--: | :--: | :----: | :-------: | :--: | :---------: |
+| | | | | | | |
+| | | | | | | |
+| | | | | | | |
+
+</details>
+
 ## Barriers
 
 **Barriers** appear as blocks that are placed, but "dissipate" (break) after a short delay, similar to the blocks placed by the Ice Rod. Unlike the Ice Rod, which damages by launching projectiles, the blocks themselves are what deal damage. Barriers deal damage repeatedly to enemies that are touching them. All barrier types have a limit to how many can be placed at once, similar to a sentry or minion limit. When the limit is reached, placing a barrier will destroy the first one placed.
@@ -19,6 +29,16 @@ For reference, [HERE](https://d1u5p3l4wpay3k.cloudfront.net/terraria_gamepedia/t
 * **Optical barriers** dissipate very quickly and relatively few blocks can be active at once, but they can be placed virtually anywhere on screen, and can be placed very quickly. They deal medium damage and no knockback. Optical barriers can damage projectiles, and block projectiles that don't go through blocks, but do not interact with enemy or player movement. Their main function is to build small shields to block projectiles, and attack targets that are immune to knockback and pass through walls (such as most bosses).
 * **Auditory barriers** can be placed from a medium distance and last for the longest, and you can have a very large number of them active at a time, but are placed somewhat slowly. They deal medium damage and medium knockback. Auditory barriers do not block or damage projectiles, and act as platforms for purposes of player or enemy movement. Their main function is to control an area, and attack targets that are large and stay in (or repeatedly pass through) a specific area (like most bosses). 
 * **Tactile barriers** can be placed at and dissipate at a medium speed, and a good number of them can be placed at once, but not as many as auditory barriers. They deal medium damage and high knockback. Tactile barriers damage and block projectiles, and also block player and enemy movement. Their main function is to stop enemies from going into a certain area, box small groups of enemies in (damaging them very quickly since they're constantly in contact with the blocks this way), and to be used as mundane transportation (such as resetting wing flight time).
+
+<details>
+
+| Image | Name | Type | Damage | Knockback | Movement Interaction| Placement Range | Placement Speed | Placement Limit | Decay Speed |
+| :---: | :--: | :--: | :----: | :-------: | ------------------- | :-------------: | :-------------: | :-------------: | :---------: |
+| | | | | | | | | | |
+| | | | | | | | | | |
+| | | | | | | | | | |
+
+</details>
 
 ## Armor
 
