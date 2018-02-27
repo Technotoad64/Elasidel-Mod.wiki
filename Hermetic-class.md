@@ -18,7 +18,7 @@ The Hermetic class's main progression is through a chain of "banes", materials u
 | ![](https://i.imgur.com/R6ypoT9.png) | **Fast-acting Desiccant**  | Bane of Moisture | Slimes and ocean enemies | Tin/Copper Bars, and Silt |
 | ![](https://i.imgur.com/pYTrofb.png) | **Thermite**  | Bane of Cold | Ice enemies | Tin/Copper Bars, and Gel |
 | ![](https://i.imgur.com/UxI9eEs.png) | **Ultraviolet Light** | Bane of Darkness | Underground enemies | Amethysts |
-| TBA | **Purified Silver** | Bane of the Undead | Undead enemies | Silver/Tungsten Bars, and Purification Powder |
+| ![](https://i.imgur.com/ynSN3w4.png) | **Purified Silver** | Bane of the Undead | Undead enemies | Silver/Tungsten Bars, and Purification Powder |
 | TBA | **Electrum** | Bane of Greed | Greedy enemies¹ | Gold/Platinum Bars, and Spiky Balls |
 | TBA | **Osmium** | Bane of the airbone | Flying enemies | Demonite/Crimtane bars |
 | TBA | **Concentrated Allicin** | Bane of Disease | Corruption enemies | Shadow Scales, and Rotten Chunks |
