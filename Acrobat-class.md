@@ -7,9 +7,9 @@ The main types of yoyo used in the acrobat class are **sleepers** (vanilla yoyos
 
 <details>
 
-| Image  | Name | Obtaining
+| Image  | Name | Obtaining |
 | :---: | :---: | --- |
-| ![](https://i.imgur.com/yhrLUO9.png)  | **Greed**  | Electrum and a Valor
+| Insert Here | **Chasm**  | Crafted from a Malaise/Artery, Amazon, Valor, and Cascade at a Demon/Crimson Altar |
 
 </details>
 
@@ -19,6 +19,20 @@ The main types of yoyo used in the acrobat class are **sleepers** (vanilla yoyos
 
 | Image  | Name | Obtaining |
 | :---: | :---: | --- |
-| ![](https://i.imgur.com/W5YuRJ8.png) | **Wood Pencil**  | Crafted with Wood and Iron/Lead Bars |
+| Insert Here | **Shadow Orbit**  | Crafted from a Ball O' Hurt at an Axle Inserter |
+| Insert Here | **Duolunic**  | Crafted from a Blue Moon at an Axle Inserter |
+| ![](https://i.imgur.com/yhrLUO9.png)  | **Greed**  | Crafted from Electrum and a Valor
+
+</details>
+
+## Freehands
+
+<details>
+
+| Image  | Name | Obtaining |
+| :---: | :---: | --- |
+| Insert Here | **Amnesia**  | TBA |
+| Insert Here | **Mercurial**  | Crafted from Mercurial Fragments at an Ancient Manipulator |
+| ![](https://i.imgur.com/yhrLUO9.png)  | **Greed**  | Crafted from Electrum and a Valor at an Electroplater
 
 </details>
