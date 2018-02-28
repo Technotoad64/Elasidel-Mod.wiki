@@ -12,26 +12,26 @@ The Hermetic class's main progression is through a chain of "banes", materials u
 
 <details>
 
-| Image  | Name | Debuff | Type of enemy affected | Crafting Ingredients
-| :---: | :---: | --- | --- | --- |
-| ![](https://i.imgur.com/t0nNPK1.png) | **Distilled Water**  | Bane of the Dry | Desert enemies | Tin/Copper Bars, and Bottled Water |
-| ![](https://i.imgur.com/R6ypoT9.png) | **Fast-acting Desiccant**  | Bane of Moisture | Slimes and ocean enemies | Tin/Copper Bars, and Silt |
-| ![](https://i.imgur.com/pYTrofb.png) | **Thermite**  | Bane of Cold | Ice enemies | Tin/Copper Bars, and Gel |
-| ![](https://i.imgur.com/UxI9eEs.png) | **Ultraviolet Light** | Bane of Darkness | Underground enemies | Amethysts |
-| ![](https://i.imgur.com/ynSN3w4.png) | **Purified Silver** | Bane of the Undead | Undead enemies | Silver/Tungsten Bars, and Purification Powder |
-| TBA | **Electrum** | Bane of Greed | Greedy enemies¹ | Gold/Platinum Bars, and Spiky Balls |
-| TBA | **Osmium** | Bane of the airbone | Flying enemies | Demonite/Crimtane bars |
-| TBA | **Concentrated Allicin** | Bane of Disease | Corruption enemies | Shadow Scales, and Rotten Chunks |
-| TBA | **Ferrous Sulfate** | Bane of Blood | Crimson enemies | Tissue Samples, and Vertebraes |
-| TBA | **Diatomaceous earth** | Bane of Arthropods | Arthropod enemies² | Sturdy Fossils |
-| TBA | **Cadmium** | Bane of Bones | Skeleton enemies | Meteorite Bars, and Wire Bulb |
-| TBA | **Liquid Air** | Bane of Heat | Underworld and lava layer enemies | Hellstone Bars, and Ice Torches |
-| TBA | **Cold-Wrought Iron** | Bane of the Fair Folk | Hallow enemies | Cobalt/Palladium Bars, and Iron/Lead Bars |
-| TBA | **Infrared Radiation** | Bane of Machines | Machine-related enemies | Hallowed Bars, and a Logic Gate Lamp |
-| TBA | **Enriched Uranium** | Bane of Life | Jungle Enemies | Chlorophyte Bars, and Cursed Flames/Ichor |
-| TBA | **Hydrochloric Acid** | Bane of Ancients | Lihzahrd temple enemies | Beetle Husks, and Cursed Flames/Ichor |
-| TBA | **Himalayan Salts** | Bane of the Otherworldly | Lunar pillar enemies | Chlorophyte Bars, and Fusion Fragments |
-| TBA | **Laudanum** | Bane of the Eldritch | Post-Moon Lord enemies | Luminite Bars, and a Daybloom |
+| Image  | Name | Debuff | Type of enemy affected | Crafting Ingredients | Tooltip
+| :---: | :---: | --- | --- | --- | --- |
+| ![](https://i.imgur.com/t0nNPK1.png) | **Distilled Water**  | Bane of the Dry | Desert enemies | Tin/Copper Bars, and Bottled Water | Completely free of dissolved minerals. Tastes terrible, like the opposite of spit.
+| ![](https://i.imgur.com/R6ypoT9.png) | **Fast-acting Desiccant**  | Bane of Moisture | Slimes and ocean enemies | Tin/Copper Bars, and Silt | Your hands feel dry just from holding it. You should probably wear gloves.
+| ![](https://i.imgur.com/pYTrofb.png) | **Thermite**  | Bane of Cold | Ice enemies | Tin/Copper Bars, and Gel | You can make this at home-- all you need is rust and <REDACTED>
+| ![](https://i.imgur.com/UxI9eEs.png) | **Ultraviolet Light** | Bane of Darkness | Underground enemies | Amethysts | Technically a UV light "filter", meaning you still need a light source.
+| ![](https://i.imgur.com/ynSN3w4.png) | **Purified Silver** | Bane of the Undead | Undead enemies | Silver/Tungsten Bars, and Purification Powder | Free of all impurities, but unfortunately not as lustrous.
+| TBA | **Electrum** | Bane of Greed | Greedy enemies¹ | Gold/Platinum Bars, and Spiky Balls | "They chase anything that glitters..."
+| TBA | **Osmium** | Bane of the airborne | Flying enemies | Demonite/Crimtane bars | The densest naturally occurring element. This thing hits like a brick.
+| TBA | **Concentrated Allicin** | Bane of Disease | Corruption enemies | Shadow Scales, and Rotten Chunks | Known for its anti-fungal properties. Has a pungent aroma.
+| TBA | **Ferrous Sulfate** | Bane of Blood | Crimson enemies | Tissue Samples, and Vertebraes | Commonly used as an iron supplement for the anemic. Has a sour aroma.
+| TBA | **Diatomaceous earth** | Bane of Arthropods | Arthropod enemies² | Sturdy Fossils | Warning: extremely sharp particles. It'll make you do a lot worse than just sneeze.
+| TBA | **Cadmium** | Bane of Bones | Skeleton enemies | Meteorite Bars, and Wire Bulb | Exposure often leads to osteoporosis and/or bone cancer. Oof, ouch, owie.
+| TBA | **Liquid Air** | Bane of Heat | Underworld and lava layer enemies | Hellstone Bars, and Ice Torches | "What's cooler than being cool?" -195°C!
+| TBA | **Cold-Wrought Iron** | Bane of the Fair Folk | Hallow enemies | Cobalt/Palladium Bars, and Iron/Lead Bars | Very strong, despite the lack of smelting. Good thing you're not a sorcerer, or you'd be allergic.
+| TBA | **Infrared Radiation** | Bane of Machines | Machine-related enemies | Hallowed Bars, and a Logic Gate Lamp | Interrupts broadcasted information and instructions, whether its a football game or a guided missile.
+| TBA | **Enriched Uranium** | Bane of Life | Jungle Enemies | Chlorophyte Bars, and Cursed Flames/Ichor | Mainly used by nuclear power plants as fuel, and highly radioactive. Just standing near this is a bad idea.
+| TBA | **Hydrochloric Acid** | Bane of Ancients | Lihzahrd temple enemies | Beetle Husks, and Cursed Flames/Ichor | Extremely corrosive. When used as drain cleaner, it can fix a clog if you can fix a leak.
+| TBA | **Himalayan Salts** | Bane of the Otherworldly | Lunar pillar enemies | Fusion Fragments and Crystal Shards | Gotta get all those negative vibes out the air, man. You feelin' me?
+| TBA | **Laudanum** | Bane of the Eldritch | Post-Moon Lord enemies | Luminite and Daybloom | A highly addicting alcoholic tincture of opium, said to soothe pain and calm the mind.
 
 _¹Goblins, pirates, and enemies from the Old One's Army event._
 
