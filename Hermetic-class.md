@@ -19,7 +19,7 @@ The Hermetic class's main progression is through a chain of "banes", materials u
 | ![](https://i.imgur.com/pYTrofb.png) | **Thermite**  | Bane of Cold | Ice enemies | Tin/Copper Bars, and Gel | <details>You can make this at home-- all you need is rust and <REDACTED></details>
 | ![](https://i.imgur.com/UxI9eEs.png) | **Ultraviolet Light** | Bane of Darkness | Underground enemies | Amethysts | <details>Technically a UV light "filter", meaning you still need a light source.</details>
 | ![](https://i.imgur.com/ynSN3w4.png) | **Purified Silver** | Bane of the Undead | Undead enemies | Silver/Tungsten Bars, and Purification Powder | <details>Free of all impurities, but unfortunately not as lustrous.</details>
-| TBA | **Electrum** | Bane of Greed | Greedy enemies¹ | Gold/Platinum Bars, and Spiky Balls | <details>"They chase anything that glitters..."</details>
+| ![](https://i.imgur.com/k8mpAr7.png) | **Electrum** | Bane of Greed | Greedy enemies¹ | Gold/Platinum Bars, and Spiky Balls | <details>"They chase anything that glitters..."</details>
 | TBA | **Osmium** | Bane of the airborne | Flying enemies | Demonite/Crimtane bars | <details>The densest naturally occurring element. This thing hits like a brick.</details>
 | TBA | **Concentrated Allicin** | Bane of Disease | Corruption enemies | Shadow Scales, and Rotten Chunks | <details>Known for its anti-fungal properties. Has a pungent aroma.</details>
 | TBA | **Ferrous Sulfate** | Bane of Blood | Crimson enemies | Tissue Samples, and Vertebraes | <details>Commonly used as an iron supplement for the anemic. Has a sour aroma.</details>
