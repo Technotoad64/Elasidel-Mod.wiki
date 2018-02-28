@@ -9,6 +9,6 @@ The main types of yoyo used in the acrobat class are **sleepers** (vanilla yoyos
 
 | Image  | Name | Obtaining
 | :---: | :---: | --- |
-| ![](i.imgur.com/yhrLUO9.png)  | **Greed**  | Electrum and a Valor
+| ![](https://i.imgur.com/yhrLUO9.png)  | **Greed**  | Electrum and a Valor
 
 </details>
