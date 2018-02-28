@@ -12,3 +12,13 @@ The main types of yoyo used in the acrobat class are **sleepers** (vanilla yoyos
 | ![](https://i.imgur.com/yhrLUO9.png)  | **Greed**  | Electrum and a Valor
 
 </details>
+
+## Loopers
+
+<details>
+
+| Image  | Name | Obtaining |
+| :---: | :---: | --- |
+| ![](https://i.imgur.com/W5YuRJ8.png) | **Wood Pencil**  | Crafted with Wood and Iron/Lead Bars |
+
+</details>
