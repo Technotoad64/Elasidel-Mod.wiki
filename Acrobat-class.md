@@ -21,7 +21,7 @@ The main types of yoyo used in the acrobat class are **sleepers** (vanilla yoyos
 | :---: | :---: | --- |
 | Insert Here | **Shadow Orbit**  | Crafted from a Ball O' Hurt at an Axle Inserter |
 | Insert Here | **Duolunic**  | Crafted from a Blue Moon at an Axle Inserter |
-| ![](https://i.imgur.com/yhrLUO9.png)  | **Greed**  | Crafted from Electrum and a Valor
+| ![](https://i.imgur.com/yhrLUO9.png)  | **Greed**  | Crafted from Electrum and a Valor at an Electroplater
 
 </details>
 
@@ -33,6 +33,5 @@ The main types of yoyo used in the acrobat class are **sleepers** (vanilla yoyos
 | :---: | :---: | --- |
 | Insert Here | **Amnesia**  | TBA |
 | Insert Here | **Mercurial**  | Crafted from Mercurial Fragments at an Ancient Manipulator |
-| ![](https://i.imgur.com/yhrLUO9.png)  | **Greed**  | Crafted from Electrum and a Valor at an Electroplater
 
 </details>
