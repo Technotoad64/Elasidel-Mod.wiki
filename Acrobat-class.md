@@ -21,6 +21,7 @@ The main types of yoyo used in the acrobat class are **sleepers** (vanilla yoyos
 | :---: | :---: | --- |
 | ![](https://i.imgur.com/aSQmxnL.png) | **Shadow Orbit**  | Crafted from a [Ball O' Hurt](https://terraria.gamepedia.com/Ball_O%27_Hurt) at an Axle Inserter |
 | ![](https://i.imgur.com/6gkGXh5.png) | **Duolunic**  | Crafted from a [Blue Moon](https://terraria.gamepedia.com/Blue_Moon) at an Axle Inserter |
+| ![](https://i.imgur.com/6gkGXh5.png) | **Heliorage**  | Crafted from a [Sunfury](https://terraria.gamepedia.com/Sunfury) at an Axle Inserter |
 | ![](https://i.imgur.com/yhrLUO9.png)  | **Greed**  | Crafted from Electrum and a Steel Yoyo at an Electroplater
 
 </details>
