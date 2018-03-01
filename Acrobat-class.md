@@ -9,7 +9,7 @@ The main types of yoyo used in the acrobat class are **sleepers** (vanilla yoyos
 
 | Image  | Name | Obtaining |
 | :---: | :---: | --- |
-| ![](https://i.imgur.com/p3GXbrs.png) | **Chasm**  | Crafted from a Malaise/Artery, Amazon, Valor, and Cascade at a Demon/Crimson Altar |
+| ![](https://i.imgur.com/p3GXbrs.png) | **Chasm**  | Crafted from a [Malaise](https://terraria.gamepedia.com/Malaise)/[Artery](https://terraria.gamepedia.com/Artery), [Amazon](https://terraria.gamepedia.com/Amazon), [Valor](https://terraria.gamepedia.com/Valor), and [Cascade](https://terraria.gamepedia.com/Cascade) at a [Demon](https://terraria.gamepedia.com/Altar)/[Crimson](https://terraria.gamepedia.com/Altar) Altar |
 
 </details>
 
@@ -19,8 +19,8 @@ The main types of yoyo used in the acrobat class are **sleepers** (vanilla yoyos
 
 | Image  | Name | Obtaining |
 | :---: | :---: | --- |
-| ![](https://i.imgur.com/aSQmxnL.png) | **Shadow Orbit**  | Crafted from a Ball O' Hurt at an Axle Inserter |
-| ![](https://i.imgur.com/6gkGXh5.png) | **Duolunic**  | Crafted from a Blue Moon at an Axle Inserter |
+| ![](https://i.imgur.com/aSQmxnL.png) | **Shadow Orbit**  | Crafted from a [Ball O' Hurt](https://terraria.gamepedia.com/Ball_O%27_Hurt) at an Axle Inserter |
+| ![](https://i.imgur.com/6gkGXh5.png) | **Duolunic**  | Crafted from a [Blue Moon](https://terraria.gamepedia.com/Blue_Moon) at an Axle Inserter |
 | ![](https://i.imgur.com/yhrLUO9.png)  | **Greed**  | Crafted from Electrum and a Steel Yoyo at an Electroplater
 
 </details>
@@ -32,7 +32,7 @@ The main types of yoyo used in the acrobat class are **sleepers** (vanilla yoyos
 | Image  | Name | Obtaining |
 | :---: | :---: | --- |
 | ![](https://i.imgur.com/Hj4WrLt.png) | **Amnesia**  | TBA |
-| ![](https://i.imgur.com/TqrIsFD.png) | **True Chasm**  | Crafted from a Broken Hero Sword and a Chasm at a Mythril/Orichalcum Anvil |
-| ![](https://i.imgur.com/yTYYwnI.png) | **Mercurial**  | Crafted from Mercurial Fragments at an Ancient Manipulator |
+| ![](https://i.imgur.com/TqrIsFD.png) | **True Chasm**  | Crafted from a [Broken Hero Sword](https://terraria.gamepedia.com/Broken_Hero_Sword) and a Chasm at a [Mythril](https://terraria.gamepedia.com/Hardmode_Anvils)/[Orichalcum](https://terraria.gamepedia.com/Hardmode_Anvils) Anvil |
+| ![](https://i.imgur.com/yTYYwnI.png) | **Mercurial**  | Crafted from Mercurial Fragments at an [Ancient Manipulator](https://terraria.gamepedia.com/Ancient_Manipulator) |
 
 </details>
