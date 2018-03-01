@@ -2,7 +2,7 @@ The Artist class has two main types of weapons: Scribblers and Painters. All wea
 
 * **Scribblers** are things like pencils or pens. Scribblers function similarly to Thorium's Kinetic Knife; a small projectile follows the cursor and deals damage when "slashed" across a target. Damage dealt is increased by moving the cursor more quickly, and by hitting a target (can be multiple enemies or the same enemy) multiple times in one stroke; this is to encourage the user the make "scribbling" motions with the cursor instead of just keeping it in place.
 
-* **Painters** are things like sponges or paint brushes. Painters function similarly to a combination of the [Rainbow Gun](https://terraria.gamepedia.com/Rainbow_Gun) and <a href="https://terraria.gamepedia.com/Magic_Missile" target="_blank">Magic Missile</a>; a medium-sized projectile follows the cursor and leaves a damaging trail that persists for a few seconds. The duration of the trail, size of the projectile (and by extension, the trail's width), and the projectile's maximum speed are variable. The idea is that player is "painting" on their screen.
+* **Painters** are things like sponges or paint brushes. Painters function similarly to a combination of the [Rainbow Gun](https://terraria.gamepedia.com/Rainbow_Gun) and [Magic Missile](https://terraria.gamepedia.com/Magic_Missile); a medium-sized projectile follows the cursor and leaves a damaging trail that persists for a few seconds. The duration of the trail, size of the projectile (and by extension, the trail's width), and the projectile's maximum speed are variable. The idea is that player is "painting" on their screen.
 
 * **Sprayers** create a lingering cloud of spray that coats enemies to do damage and inflict debuffs. The cloud of spray starts at the player's location, extending towards the cursor. The individual projectiles in the cloud dissipate after a certain number of enemies are hit, instead of over time.
 
@@ -27,8 +27,8 @@ The Artist class has two main types of weapons: Scribblers and Painters. All wea
 
 | Image  | Name | Obtaining |
 | :---: | :---: | --- |
-| ![](https://i.imgur.com/W5YuRJ8.png) | **Wood Pencil**  | Crafted with Wood and Iron/Lead Bars |
-| ![](https://i.imgur.com/zHEPFH0.png) | **Palm Pencil**  | Crafted with Palm Wood and Iron/Lead Bars |
+| ![](https://i.imgur.com/W5YuRJ8.png) | **Wood Pencil**  | Crafted with [Wood](https://terraria.gamepedia.com/Wood) and [Iron](https://terraria.gamepedia.com/Iron_Bar)/[Lead](https://terraria.gamepedia.com/Lead_Bar) Bars |
+| ![](https://i.imgur.com/zHEPFH0.png) | **Palm Pencil**  | Crafted with [Palm Wood](https://terraria.gamepedia.com/Palm_Wood) and [Iron](https://terraria.gamepedia.com/Iron_Bar)/[Lead](https://terraria.gamepedia.com/Lead_Bar) Bars |
 | ![](https://i.imgur.com/UEOEgrQ.png) | **Golden Pen**  | TBA |
 
 </details>
@@ -39,18 +39,18 @@ The Artist class has two main types of weapons: Scribblers and Painters. All wea
 
 | Image  | Name | Obtaining | Other |
 | :---: | :---: | --- | --- |
-| ![](https://i.imgur.com/kFYyEr2.png) | **Topaz Brush**  | Crafted with Topazes and Tin Bars | |
-| ![](https://i.imgur.com/MlW8T9W.png) | **Amethyst Brush**  | Crafted with Amethysts and Copper Bars | |
-| ![](https://i.imgur.com/wQaDqj6.png) | **Emerald Brush**  | Crafted with Emeralds and Tungsten Bars | |
-| ![](https://i.imgur.com/IDiEJXj.png) | **Sapphire Brush**  | Crafted with Sapphires and Silver Bars | |
-| ![](https://i.imgur.com/Gu6VLrc.png) | **Ruby Brush**  | Crafted with Rubies and Gold Bars | |
-| ![](https://i.imgur.com/1ZcxTty.png) | **Diamond Brush**  | Crafted with Diamonds and Platinum Bars | |
-| ![](https://i.imgur.com/VmKbMxD.png) | **Demonite Brush**  | Crafted with Demonite Bars | |
-| ![](https://i.imgur.com/w5NtfkD.png) | **Crimtane Brush**  | Crafted with Crimtane Bars | |
+| ![](https://i.imgur.com/kFYyEr2.png) | **Topaz Brush**  | Crafted with [Topazes](https://terraria.gamepedia.com/Topaz) and [Tin Bars](https://terraria.gamepedia.com/Tin_Bar) | |
+| ![](https://i.imgur.com/MlW8T9W.png) | **Amethyst Brush**  | Crafted with [Amethysts](https://terraria.gamepedia.com/Amethyst) and [Copper Bars](https://terraria.gamepedia.com/Copper_Bar) | |
+| ![](https://i.imgur.com/wQaDqj6.png) | **Emerald Brush**  | Crafted with [Emeralds](https://terraria.gamepedia.com/Emerald) and [Tungster Bars](https://terraria.gamepedia.com/Tungsten_Bar) | |
+| ![](https://i.imgur.com/IDiEJXj.png) | **Sapphire Brush**  | Crafted with [Sapphires](https://terraria.gamepedia.com/Sapphire) and [Silver Bars](https://terraria.gamepedia.com/Silver_Bar) | |
+| ![](https://i.imgur.com/Gu6VLrc.png) | **Ruby Brush**  | Crafted with [Rubies](https://terraria.gamepedia.com/Ruby) and [Gold Bars](https://terraria.gamepedia.com/Gold_bar) | |
+| ![](https://i.imgur.com/1ZcxTty.png) | **Diamond Brush**  | Crafted with [Diamonds](https://terraria.gamepedia.com/Diamond) and [Platinum Bars](https://terraria.gamepedia.com/Platinum_Bar) | |
+| ![](https://i.imgur.com/VmKbMxD.png) | **Demonite Brush**  | Crafted with [Demonite Bars](https://terraria.gamepedia.com/Demonite_Bar) | |
+| ![](https://i.imgur.com/w5NtfkD.png) | **Crimtane Brush**  | Crafted with [Crimtane Bars](https://terraria.gamepedia.com/Crimtane_Bar) | |
 | ![](https://i.imgur.com/AFktbVq.png) | **Skyware Brush** | TBA | |
-| ![](https://i.imgur.com/rSMMn9d.png) | **Watercolor Brush**  | Crafted with a Skyware Brush and a Water Bolt | Projectile doesn't slow on water|
+| ![](https://i.imgur.com/rSMMn9d.png) | **Watercolor Brush**  | Crafted with a Skyware Brush and a [Water Bolt](https://terraria.gamepedia.com/Water_Bolt) | Projectile doesn't slow on water|
 | ![](https://i.imgur.com/wxqZ9Jv.png) | **Jungle Brush** | TBA | |
-| ![](https://i.imgur.com/CJFCJdC.png) | **Paradise Brush**  | Found in dungeon chests | |
+| ![](https://i.imgur.com/CJFCJdC.png) | **Paradise Brush**  | Found in [dungeon](https://terraria.gamepedia.com/Dungeon) chests | |
 | ![](https://i.imgur.com/grh5TFM.png) | **Great Flamebrush** | TBA | |
 | ![](https://i.imgur.com/HvTbujk.png) | **Night's Shade** | TBA | |
 | ![](https://i.imgur.com/sMpVXFr.png) | **True Night's Shade** | TBA | |
