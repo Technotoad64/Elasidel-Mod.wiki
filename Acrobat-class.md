@@ -32,6 +32,7 @@ The main types of yoyo used in the acrobat class are **sleepers** (vanilla yoyos
 | Image  | Name | Obtaining |
 | :---: | :---: | --- |
 | ![](https://i.imgur.com/Hj4WrLt.png) | **Amnesia**  | TBA |
+| ![](https://i.imgur.com/TqrIsFD.png) | **True Chasm**  | Crafted from a Broken Hero Sword and a Chasm at a Mythril/Orichalcum Anvil |
 | ![](https://i.imgur.com/yTYYwnI.png) | **Mercurial**  | Crafted from Mercurial Fragments at an Ancient Manipulator |
 
 </details>
