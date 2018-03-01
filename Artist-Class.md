@@ -2,7 +2,7 @@ The Artist class has two main types of weapons: Scribblers and Painters. All wea
 
 * **Scribblers** are things like pencils or pens. Scribblers function similarly to Thorium's Kinetic Knife; a small projectile follows the cursor and deals damage when "slashed" across a target. Damage dealt is increased by moving the cursor more quickly, and by hitting a target (can be multiple enemies or the same enemy) multiple times in one stroke; this is to encourage the user the make "scribbling" motions with the cursor instead of just keeping it in place.
 
-* **Painters** are things like sponges or paint brushes. Painters function similarly to a combination of the Rainbow Gun and Magic Missle; a medium-sized projectile follows the cursor and leaves a damaging trail that persists for a few seconds. The duration of the trail, size of the projectile (and by extension, the trail's width), and the projectile's maximum speed are variable. The idea is that player is "painting" on their screen.
+* **Painters** are things like sponges or paint brushes. Painters function similarly to a combination of the [Rainbow Gun](https://terraria.gamepedia.com/Rainbow_Gun) and [Magic Missile](https://terraria.gamepedia.com/Magic_Missile); a medium-sized projectile follows the cursor and leaves a damaging trail that persists for a few seconds. The duration of the trail, size of the projectile (and by extension, the trail's width), and the projectile's maximum speed are variable. The idea is that player is "painting" on their screen.
 
 * **Sprayers** create a lingering cloud of spray that coats enemies to do damage and inflict debuffs. The cloud of spray starts at the player's location, extending towards the cursor. The individual projectiles in the cloud dissipate after a certain number of enemies are hit, instead of over time.
 
@@ -16,8 +16,8 @@ The Artist class has two main types of weapons: Scribblers and Painters. All wea
 
 | Image  | Name | Obtaining | Applies |
 | :---: | :---: | --- | :---: |
-| TBA  | **Whiteout**  | Dropped by enemies during a Blizzard | [Blinding Blizzard](https://github.com/Technotoad64/Jon-gedel-Nu-telkoltak-Mod/wiki/Buffs-and-Debuffs#debuffs) |
-| ![](https://i.imgur.com/vTITYj9.png) | **Skeletron Primer**  | Dropped by Skeletron Prime | [Primer](https://github.com/Technotoad64/Jon-gedel-Nu-telkoltak-Mod/wiki/Buffs-and-Debuffs#debuffs) |
+| TBA  | **Whiteout**  | Dropped by enemies during a [Blizzard](https://terraria.gamepedia.com/Rain) | [Blinding Blizzard](https://github.com/Technotoad64/Jon-gedel-Nu-telkoltak-Mod/wiki/Buffs-and-Debuffs#debuffs) |
+| ![](https://i.imgur.com/vTITYj9.png) | **Skeletron Primer**  | Dropped by [Skeletron Prime](https://terraria.gamepedia.com/Skeletron_Prime) | [Primer](https://github.com/Technotoad64/Jon-gedel-Nu-telkoltak-Mod/wiki/Buffs-and-Debuffs#debuffs) |
 
 </details>
 
