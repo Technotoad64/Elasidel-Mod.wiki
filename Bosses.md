@@ -2,6 +2,8 @@ This is a list of all bosses present in the mod.
 
 ## Van Ghost
 
+<details>
+
 > _Post-[Plantera](https://terraria.gamepedia.com/Plantera) [Dungeon](https://terraria.gamepedia.com/Dungeon) Boss_
 
 > **Damage**: 100
@@ -21,3 +23,4 @@ This is a list of all bosses present in the mod.
 **Attack(s)**: Slashes at the player with two massive spectral paintbrushes, the trails left behind stay there and do 50% of the original damage. Paints orbs near it that fly towards the player. Makes slashes of paint not directed at the player that stay there and are difficult to get around as obstacles. _Also flips the player upside down when below 50% health and randomly changes their position back._
 
 **Lore**: Vincent Van Ghost was once a respected painter in the world, painting many impressive works that were featured in many galleries. However one day he painted an unflattering picture of the [King Slime](https://terraria.gamepedia.com/King_Slime), sending him into an outrage. The king banished the artist into the Dungeon under [Skeletron](https://terraria.gamepedia.com/Skeletron)’s curse, never to be seen again, all of his works of art being sent with him. Instead of becoming a skeleton however, the unfettering will of the artist allowed him to absorb souls of the destroyed bones, becoming a Dungeon Apparition bent on vengeance. He only needs one more soul, a human soul, to escape...
+</details>
