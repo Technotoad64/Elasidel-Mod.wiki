@@ -29,6 +29,17 @@ The main types of yoyo used in the acrobat class are **sleepers** (vanilla yoyos
 
 </details>
 
+## Off-strings
+
+<details>
+
+| Image  | Name | Obtaining |
+| :---: | :---: | --- |
+| ![](imgHere) | **Nutty**  | Crafted from a [Fruitcake Chakram](https://terraria.gamepedia.com/Fruitcake_Chakram) at an Axle Inserter |
+
+</details>
+
+
 ## Freehands
 
 <details>
