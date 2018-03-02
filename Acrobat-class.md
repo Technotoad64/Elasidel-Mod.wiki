@@ -9,6 +9,8 @@ The main types of yoyo used in the acrobat class are **sleepers** (vanilla yoyos
 
 | Image  | Name | Obtaining |
 | :---: | :---: | --- |
+| ![](https://i.imgur.com/GoSEPXH.png)  | **Hybrid °1**  | Crafted from a [Wooden Yoyo](https://terraria.gamepedia.com/Wooden_Yoyo) and Iron/Lead bars at an Electroplater
+| ![](https://i.imgur.com/yhrLUO9.png)  | **Greed**  | Crafted from Electrum and a Hybrid °1 at an Electroplater
 | ![](https://i.imgur.com/p3GXbrs.png) | **Chasm**  | Crafted from a [Malaise](https://terraria.gamepedia.com/Malaise)/[Artery](https://terraria.gamepedia.com/Artery), [Amazon](https://terraria.gamepedia.com/Amazon), [Valor](https://terraria.gamepedia.com/Valor), and [Cascade](https://terraria.gamepedia.com/Cascade) at a [Demon](https://terraria.gamepedia.com/Altar)/[Crimson](https://terraria.gamepedia.com/Altar) Altar |
 
 </details>
@@ -24,7 +26,6 @@ The main types of yoyo used in the acrobat class are **sleepers** (vanilla yoyos
 | ![](https://i.imgur.com/6gkGXh5.png) | **Duolunic**  | Crafted from a [Blue Moon](https://terraria.gamepedia.com/Blue_Moon) at an Axle Inserter |
 | ![](https://i.imgur.com/Kx565i0.png) | **Heliorage**  | Crafted from a [Sunfury](https://terraria.gamepedia.com/Sunfury) at an Axle Inserter |
 | ![](https://i.imgur.com/5Lx66ZG.png) | **Floral**  | Crafted from a [Flower Pow](https://terraria.gamepedia.com/Flower_Pow) at an Axle Inserter |
-| ![](https://i.imgur.com/yhrLUO9.png)  | **Greed**  | Crafted from Electrum and a Steel Yoyo at an Electroplater
 
 </details>
 
