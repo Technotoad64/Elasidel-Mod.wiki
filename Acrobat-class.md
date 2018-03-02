@@ -10,7 +10,7 @@ The main types of yoyo used in the acrobat class are **sleepers** (vanilla yoyos
 | Image  | Name | Obtaining |
 | :---: | :---: | --- |
 | ![](https://i.imgur.com/GoSEPXH.png)  | **Hybrid °0**  | Crafted from a [Wooden Yoyo](https://terraria.gamepedia.com/Wooden_Yoyo) and Iron/Lead bars at an Electroplater
-| ![](https://i.imgur.com/yhrLUO9.png)  | **Hybrid °E**  | Crafted from Electrum and a Hybrid °1 at an Electroplater
+| ![](https://i.imgur.com/yhrLUO9.png)  | **Hybrid °E**  | Crafted from Electrum and a Hybrid °0 at an Electroplater
 | ![](https://i.imgur.com/p3GXbrs.png) | **Chasm**  | Crafted from a [Malaise](https://terraria.gamepedia.com/Malaise)/[Artery](https://terraria.gamepedia.com/Artery), [Amazon](https://terraria.gamepedia.com/Amazon), [Valor](https://terraria.gamepedia.com/Valor), and [Cascade](https://terraria.gamepedia.com/Cascade) at a [Demon](https://terraria.gamepedia.com/Altar)/[Crimson](https://terraria.gamepedia.com/Altar) Altar |
 
 </details>
