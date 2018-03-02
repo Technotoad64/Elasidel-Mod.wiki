@@ -47,9 +47,9 @@ The Artist class has two main types of weapons: Scribblers and Painters. All wea
 | ![](https://i.imgur.com/1ZcxTty.png) | **Diamond Brush**  | Crafted with [Diamonds](https://terraria.gamepedia.com/Diamond) and [Platinum Bars](https://terraria.gamepedia.com/Platinum_Bar) | |
 | ![](https://i.imgur.com/VmKbMxD.png) | **Demonite Brush**  | Crafted with [Demonite Bars](https://terraria.gamepedia.com/Demonite_Bar) | |
 | ![](https://i.imgur.com/w5NtfkD.png) | **Crimtane Brush**  | Crafted with [Crimtane Bars](https://terraria.gamepedia.com/Crimtane_Bar) | |
-| ![](https://i.imgur.com/AFktbVq.png) | **Skyware Brush** | TBA | |
+| ![](https://i.imgur.com/AFktbVq.png) | **Skyware Brush** | Crafted with [Clouds](https://terraria.gamepedia.com/Cloud) and [Fallen Stars](https://terraria.gamepedia.com/Fallen_Star)| |
 | ![](https://i.imgur.com/rSMMn9d.png) | **Watercolor Brush**  | Crafted with a Skyware Brush and a [Water Bolt](https://terraria.gamepedia.com/Water_Bolt) | Projectile doesn't slow on water|
-| ![](https://i.imgur.com/wxqZ9Jv.png) | **Jungle Brush** | TBA | |
+| ![](https://i.imgur.com/wxqZ9Jv.png) | **Jungle Brush** | Crafted with [Jungle Spores](https://terraria.gamepedia.com/Jungle_Spores) and [Vines](https://terraria.gamepedia.com/Vine)| |
 | ![](https://i.imgur.com/CJFCJdC.png) | **Paradise Brush**  | Found in [dungeon](https://terraria.gamepedia.com/Dungeon) chests | |
 | ![](https://i.imgur.com/grh5TFM.png) | **Great Flamebrush** | TBA | |
 | ![](https://i.imgur.com/HvTbujk.png) | **Night's Shade** | TBA | |
