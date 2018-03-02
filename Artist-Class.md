@@ -17,7 +17,7 @@ The Artist class has two main types of weapons: Scribblers and Painters. All wea
 | Image  | Name | Obtaining | Applies |
 | :---: | :---: | --- | :---: |
 | TBA  | **Whiteout**  | Dropped by enemies during a [Blizzard](https://terraria.gamepedia.com/Rain) | [Blinding Blizzard](https://github.com/Technotoad64/Jon-gedel-Nu-telkoltak-Mod/wiki/Buffs-and-Debuffs#debuffs) |
-| ![](https://i.imgur.com/vTITYj9.png) | **Skeletron Primer**  | Dropped by [Skeletron Prime](https://terraria.gamepedia.com/Skeletron_Prime) | [Primer](https://github.com/Technotoad64/Jon-gedel-Nu-telkoltak-Mod/wiki/Buffs-and-Debuffs#debuffs) |
+| ![](https://i.imgur.com/vTITYj9.png) | **Skeletron Primer**  | Dropped by [Skeletron Prime](https://terraria.gamepedia.com/Skeletron_Prime) | <a href="../https://github.com/Technotoad64/Jon-gedel-Nu-telkoltak-Mod/wiki/Buffs-and-Debuffs/#Primer">Primer</a> |
 
 </details>
 
