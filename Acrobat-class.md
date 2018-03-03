@@ -12,7 +12,7 @@ The main types of yoyo used in the acrobat class are **sleepers** (vanilla yoyos
 | ![](https://i.imgur.com/GoSEPXH.png)  | **Hybrid °0**  | Crafted from a [Wooden Yoyo](https://terraria.gamepedia.com/Wooden_Yoyo) and Iron/Lead bars at an Electroplater
 | ![](https://i.imgur.com/yhrLUO9.png)  | **Hybrid °E**  | Crafted from Electrum and a Hybrid °0 at an Electroplater
 | ![](https://i.imgur.com/p3GXbrs.png) | **Chasm**  | Crafted from a [Malaise](https://terraria.gamepedia.com/Malaise)/[Artery](https://terraria.gamepedia.com/Artery), [Amazon](https://terraria.gamepedia.com/Amazon), [Valor](https://terraria.gamepedia.com/Valor), and [Cascade](https://terraria.gamepedia.com/Cascade) at a [Demon](https://terraria.gamepedia.com/Altar)/[Crimson](https://terraria.gamepedia.com/Altar) Altar |
-| ![](https://i.imgur.com/GoSEPXH.png)  | **Pearlwood Yoyo**  | Crafted from [Pearlwood](https://terraria.gamepedia.com/Pearlwood) and [Cobweb](https://terraria.gamepedia.com/Cobweb) at a [Work Bench](https://terraria.gamepedia.com/Work_Bench)
+| ![](https://i.imgur.com/sSbUB2Y.png)  | **Pearlwood Yoyo**  | Crafted from [Pearlwood](https://terraria.gamepedia.com/Pearlwood) and [Cobweb](https://terraria.gamepedia.com/Cobweb) at a [Work Bench](https://terraria.gamepedia.com/Work_Bench)
 | ![](https://i.imgur.com/gGVl9hG.png) | **Hybrid °1a**  | Crafted from a Pearlwood Yoyo and [Mythril Bar](https://terraria.gamepedia.com/Mythril_Bar)s at an Electroplater
 | ![](https://i.imgur.com/3jBIVNn.png) | **Hybrid °1b**  | Crafted from a Pearlwood Yoyo and [Orichalcum Bars](https://terraria.gamepedia.com/Orichalcum_Bar) at an Electroplater
 
