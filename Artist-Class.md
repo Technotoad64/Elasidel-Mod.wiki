@@ -29,6 +29,7 @@ The Artist class has two main types of weapons: Scribblers and Painters. All wea
 | :---: | :---: | --- |
 | ![](https://i.imgur.com/W5YuRJ8.png) | **Wood Pencil**  | Crafted with [Wood](https://terraria.gamepedia.com/Wood) and [Iron](https://terraria.gamepedia.com/Iron_Bar)/[Lead](https://terraria.gamepedia.com/Lead_Bar) Bars |
 | ![](https://i.imgur.com/zHEPFH0.png) | **Palm Pencil**  | Crafted with [Palm Wood](https://terraria.gamepedia.com/Palm_Wood) and [Iron](https://terraria.gamepedia.com/Iron_Bar)/[Lead](https://terraria.gamepedia.com/Lead_Bar) Bars |
+| ![](https://i.imgur.com/dYLckwu.png) | **Rich Mahogany Pencil**  | Crafted with [Rich Mahogany](https://terraria.gamepedia.com/Rich_Mahogany) and [Iron](https://terraria.gamepedia.com/Iron_Bar)/[Lead](https://terraria.gamepedia.com/Lead_Bar) Bar  |
 | ![](https://i.imgur.com/UEOEgrQ.png) | **Golden Pen**  | TBA |
 
 </details>
