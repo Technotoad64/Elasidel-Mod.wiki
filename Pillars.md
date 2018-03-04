@@ -210,3 +210,4 @@ Ordinary stars operate by fusing hydrogen atoms into helium. When a large enough
 
 ***
 
+Credit to Sacred Tools for Quasar, Tremor for Nova, Thorium for Celestial and Shooting Star, Expanded Sentries for Sentry, and Battle Rods for Fishing.
