@@ -12,8 +12,9 @@ The main types of yoyo used in the acrobat class are **sleepers** (vanilla yoyos
 | ![](https://i.imgur.com/GoSEPXH.png)  | **Hybrid °0**  | Crafted from a [Wooden Yoyo](https://terraria.gamepedia.com/Wooden_Yoyo) and Iron/Lead bars at an Electroplater
 | ![](https://i.imgur.com/qj7YizK.png)  | **Hybrid °0Ds**  | Crafted from Fast-acting Desiccant and a Hybrid °0 at an Electroplater
 | ![](https://i.imgur.com/j8jROUM.png)  | **Hybrid °0Th**  | Crafted from Thermite and a Hybrid °0 at an Electroplater
+| ![]()  | **Hybrid °0Sl**  | Crafted from Purified Silver and a Hybrid °0 at an Electroplater
 | ![](https://i.imgur.com/KWTEJVO.png)  | **Hybrid °0El**  | Crafted from Electrum and a Hybrid °0 at an Electroplater
-| ![](https://i.imgur.com/HpzHSOK.png)  | **Hybrid °0Di**  | Crafted from Thermite and a Hybrid °0 at an Electroplater
+| ![](https://i.imgur.com/HpzHSOK.png)  | **Hybrid °0Di**  | Crafted from Diatomaceous Earth and a Hybrid °0 at an Electroplater
 | ![](https://i.imgur.com/p3GXbrs.png) | **Chasm**  | Crafted from a [Malaise](https://terraria.gamepedia.com/Malaise)/[Artery](https://terraria.gamepedia.com/Artery), [Amazon](https://terraria.gamepedia.com/Amazon), [Valor](https://terraria.gamepedia.com/Valor), and [Cascade](https://terraria.gamepedia.com/Cascade) at a [Demon](https://terraria.gamepedia.com/Altar)/[Crimson](https://terraria.gamepedia.com/Altar) Altar |
 | ![](https://i.imgur.com/sSbUB2Y.png)  | **Pearlwood Yoyo**  | Crafted from [Pearlwood](https://terraria.gamepedia.com/Pearlwood) and [Cobwebs](https://terraria.gamepedia.com/Cobweb) at a [Work Bench](https://terraria.gamepedia.com/Work_Bench)
 | ![](https://i.imgur.com/gGVl9hG.png) | **Hybrid °1a**  | Crafted from a Pearlwood Yoyo and [Mythril Bar](https://terraria.gamepedia.com/Mythril_Bar)s at an Electroplater
