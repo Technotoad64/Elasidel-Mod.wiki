@@ -1,1 +1,1 @@
-Credit to Sacred Tools for Quasar, Tremor for Nova, Thorium for Celestial and Shooting Star, Expanded Sentries for Sentry, Battle Rods for Fishing, and Greenteacake for Hermetic and Acrobatic.
+.
