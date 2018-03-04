@@ -1,7 +1,10 @@
+This is a list of every celestial pillar included in the mod. Keep in mind that the vanilla ones are also listed, plus the ones added by the dependencies (Expanded Sentries, Thorium, Battle Rods, and Tremor, and keep in mind that some of those don't add pillars, but rather classes), and whether or not the latter three mods will allow cross-mod support is uncertain at this point.
+
 With this mod enabled, there is a total of **14 pillars**, but always **four at once**, chosen randomly when the Lunatic Cultist is killed. The recipe for any fragment is three of any other fragment, instead of one of each. The dropped amount of fragments from one pillar is set to **36**/_**54**_, allowing you to make both of your pillar's weapons after just one pillar, but you'd have to beat at least one other pillar (unless you're in expert mode) before you can make Super Healing Potions.
 
 The pillars are listed as follows:
 > Fragment + Noun / Adjective (original _italicized_) + pillar
+> * Class origin
 > * Name of class
 > * Damage type
 
@@ -13,6 +16,7 @@ The pillars are listed as follows:
 ***
 
 ![](https://forums.terraria.org/index.php?attachments/solar_fragment-png.193423/) **Sun / _Solar_ pillar**
+* Vanilla
 * Warrior
 * Melee
 
@@ -24,7 +28,8 @@ Our sun is a white, average-sized, middle-aged star that is unique only because 
 ***
 
 ![](https://forums.terraria.org/index.php?attachments/mercurial-fragment-ex-low-res-png.193444/) **Mercury / _Mercurial_ pillar**
-* Acrobat
+* Class Content Expanded
+* [Acrobat](https://github.com/Technotoad64/Jon-gedel-Nu-telkoltak-Mod/wiki/Acrobat-Class)
 * Acrobatic
 
 _"Your muscles ache with exhaustion..."_
@@ -36,6 +41,7 @@ Mercury is a sterile place, with the almost complete lack of an atmosphere causi
 ***
 
 ![](https://forums.terraria.org/index.php?attachments/gas-giant-fragment-png.193445/) **_Gas Giant_ / Gaseous pillar**
+* Battle Rods
 * Fisherman
 * Fishing
 
@@ -48,6 +54,7 @@ A gas giant is a huge planet made of gas, like Neptune or Jupiter. This pillar i
 ***
 
 ![](https://forums.terraria.org/index.php?attachments/stardust_fragment-png.193424/) **_Stardust_ / Magellanic pillar**
+* Vanilla
 * Summoner
 * Summon
 
@@ -60,6 +67,7 @@ When a star of an extremely large size finally collapses, it creates an incredib
 ***
 
 ![](https://forums.terraria.org/index.php?attachments/pulsar-fragment-ex-low-res-1-png.193434/) **_Pulsar_ / Pulsating pillar**
+* Expanded Sentries
 * Defender
 * Sentry
 
@@ -103,6 +111,7 @@ A pulsar is a white dwarf or neutron star that emits beams of radiation from its
 ***
 
 ![](https://forums.terraria.org/index.php?attachments/quasar_fragment-png.193425/) **_Quasar_ / Quasaric pillar**
+* Sacred Tools
 * Ninja
 * Throwing
 
@@ -115,6 +124,7 @@ A quasar is an active galactic nucleus that is overwhelmingly bright. It consist
 ***
 
 ![](https://forums.terraria.org/index.php?attachments/nova_fragment-png.193438/) **_Nova_ / Explosive pillar**
+* Tremor
 * Alchemist
 * Alchemic
 
@@ -127,6 +137,7 @@ A nova (commonly confused with a supernova) is an interaction between two stars 
 ***
 
 ![](https://forums.terraria.org/index.php?attachments/vortex_fragment-png.193422/) **_Vortex_ / Vortical pillar**
+* Vanilla
 * Ranger
 * Ranged
 
@@ -139,7 +150,8 @@ Terraria is kind of vague on what exactly this is supposed to be but it features
 ***
 
 ![](https://forums.terraria.org/index.php?attachments/tesseract-fragment-png.193460/) **_Tesseract_ / Extradimensional pillar**
-* Illusionist
+* Class Content Expanded
+* [Illusionist](https://github.com/Technotoad64/Jon-gedel-Nu-telkoltak-Mod/wiki/Illusionist-Class)
 * Illusory
 
 _"You can't quite tell where anything is..."_
@@ -151,6 +163,7 @@ A tesseract is to a cube as a cube is to a square. Since we occupy a three-dimen
 ***
 
 ![](https://forums.terraria.org/index.php?attachments/shooting_star_fragment-png.193421/) **_Shooting Star_ / Hypersonic pillar**
+* Thorium
 * Bard
 * Symphonic
 
@@ -163,6 +176,7 @@ _"A strange melody is repeating in your head..."_
 ***
 
 ![](https://forums.terraria.org/index.php?attachments/nebula_fragment-png.193420/) **_Nebula_ / Nebulous pillar**
+* Vanilla
 * Sorcerer
 * Magic
 
@@ -175,7 +189,8 @@ A nebula is a cloud of gas and dust in space. In relatively young galaxies, the 
 ***
 
 ![](https://forums.terraria.org/index.php?attachments/comet-fragment-png.193462/) **_Comet_ / Cometary pillar**
-* Artist
+* Class Content Expanded
+* [Artist](https://github.com/Technotoad64/Jon-gedel-Nu-telkoltak-Mod/wiki/Artist-Class)
 * Artistic
 
 _"There are spots lingering in your vision..."_
@@ -187,6 +202,7 @@ A comet is a type of asteroid that originates from the far reaches of the solar 
 ***
 
 ![](https://forums.terraria.org/index.php?attachments/celestial_fragment-png.193419/) **Heaven / _Celestial_ pillar**
+* Thorium
 * Healer
 * Radiant
 
@@ -199,7 +215,8 @@ This is another vague one. My interpretation of it is that it's a cluster of sta
 ***
 
 ![](https://forums.terraria.org/index.php?attachments/fusion-fragment-ex-low-res-1-png.193437/) **_Fusion_ / Fusional pillar**
-* Hermeticist
+* Class Content Expanded
+* [Hermeticist](https://github.com/Technotoad64/Jon-gedel-Nu-telkoltak-Mod/wiki/Hermetic-Class)
 * Hermetic
 
 _"You feel sick and feverish..."_
@@ -209,5 +226,3 @@ Ordinary stars operate by fusing hydrogen atoms into helium. When a large enough
 </details>
 
 ***
-
-Credit to Sacred Tools for Quasar, Tremor for Nova, Thorium for Celestial and Shooting Star, Expanded Sentries for Sentry, and Battle Rods for Fishing.
