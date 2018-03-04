@@ -23,7 +23,7 @@ The Hermetic class's main progression is through a chain of "banes", materials u
 | ![](https://i.imgur.com/GXyGKQU.png) | **Osmium** | Bane of the airborne | Flying enemies | Demonite/Crimtane bars | <details>The densest naturally occurring element. Makes anything hit like a brick.</details>
 | ![](https://i.imgur.com/5q7QBZr.png) | **Concentrated Allicin** | Bane of Disease | Corruption enemies | Shadow Scales, and Rotten Chunks | <details>Known for its anti-fungal properties. The pungent aroma makes your eyes water.</details>
 | ![](https://i.imgur.com/PEOBOtg.png) | **Ferrous Sulfate** | Bane of Blood | Crimson enemies | Tissue Samples, and Vertebraes | <details>Commonly used as an iron supplement for the anemic. Has a sour aroma.</details>
-| TBA | **Diatomaceous earth** | Bane of Arthropods | Arthropod enemies² | Sturdy Fossils | <details>Warning: extremely sharp particles. It'll make you do a lot worse than just sneeze.</details>
+| ![](https://i.imgur.com/iR9ZNr9.png) | **Diatomaceous earth** | Bane of Arthropods | Arthropod enemies² | Sturdy Fossils | <details>Warning: extremely sharp particles. It'll make you do a lot worse than just sneeze.</details>
 | TBA | **Cadmium** | Bane of Bones | Skeleton enemies | Meteorite Bars, and Wire Bulb | <details>Exposure often leads to osteoporosis and/or bone cancer. Oof, ouch, owie.</details>
 | TBA | **Liquid Air** | Bane of Heat | Underworld and lava layer enemies | Hellstone Bars, and Ice Torches | <details>"What's cooler than being cool?" -195°C!</details>
 | TBA | **Cold-Wrought Iron** | Bane of the Fair Folk | Hallow enemies | Cobalt/Palladium Bars, and Iron/Lead Bars | <details>Very strong, despite the lack of smelting. Good thing you're not a sorcerer, or you'd be allergic.</details>
