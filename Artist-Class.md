@@ -6,7 +6,6 @@ The Artist class has two main types of weapons: Scribblers and Painters. All wea
 
 * **Sprayers** create a lingering cloud of spray that coats enemies to do damage and inflict debuffs. The cloud of spray starts at the player's location, extending towards the cursor. The individual projectiles in the cloud dissipate after a certain number of enemies are hit, instead of over time.
 
-* **Buffs** for the artist class are named after art techniques. For example, a "pointillism" buff greatly reduces stroke length but increases damage and critical strike chance, and makes every artistic weapon autofire, or a "contour drawing" buff increases stroke length for scribblers.
 
 **Hat**: Beret
 
@@ -16,7 +15,7 @@ The Artist class has two main types of weapons: Scribblers and Painters. All wea
 
 | Image  | Name | Obtaining | Applies |
 | :---: | :---: | --- | :---: |
-| TBA  | **Whiteout**  | Dropped by enemies during a [Blizzard](https://terraria.gamepedia.com/Rain) | [Blinding Blizzard](https://github.com/Technotoad64/Jon-gedel-Nu-telkoltak-Mod/wiki/Buffs-and-Debuffs#debuffs) |
+| TBA  | **Whiteout**  | Crafted using two [Frost Core](https://terraria.gamepedia.com/Frost_Core)s and five [Adamantite](https://terraria.gamepedia.com/Adamantite_Bar)/[Titanium](https://terraria.gamepedia.com/Titanium_Bar) bars | [Blinding Blizzard](https://github.com/Technotoad64/Jon-gedel-Nu-telkoltak-Mod/wiki/Buffs-and-Debuffs#debuffs) |
 | ![](https://i.imgur.com/vTITYj9.png) | **Skeletron Primer**  | Dropped by [Skeletron Prime](https://terraria.gamepedia.com/Skeletron_Prime) | [Primer](https://github.com/Technotoad64/Jon-gedel-Nu-telkoltak-Mod/wiki/Buffs-and-Debuffs#debuffs) |
 
 </details>
