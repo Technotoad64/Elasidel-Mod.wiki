@@ -8,7 +8,7 @@ This is a list of all bosses present in the mod.
 
 > **Damage**: 100
 
-> **Max Life**: 40000/_TBA_
+> **Max Life**: 40000/65000
 
 > **Defense**: 24
 
