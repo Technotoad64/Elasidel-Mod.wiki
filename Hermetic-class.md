@@ -30,7 +30,7 @@ The Hermetic class's main progression is through a chain of "banes", materials u
 | TBA | **Infrared Radiation** | Bane of Machines | Machine-related enemies | [Hallowed Bars](https://terraria.gamepedia.com/Hallowed_Bar), and a [Logic Gate Lamp](https://terraria.gamepedia.com/Logic_Gate_Lamp) | <details>Interrupts broadcasted information and instructions, whether its a football game or a guided missile.</details>
 | TBA | **Enriched Uranium** | Bane of Life | [Jungle](https://terraria.gamepedia.com/Jungle) Enemies | [Chlorophyte Bars](https://terraria.gamepedia.com/The_Jungle), and [Cursed Flame](https://terraria.gamepedia.com/Cursed_Flame)/[Ichor](https://terraria.gamepedia.com/Ichor_(Material)) | <details>Mainly used by nuclear power plants as fuel, and highly radioactive. Just standing near this is a bad idea.</details>
 | TBA | **Hydrochloric Acid** | Bane of Ancients | [Lihzahrd temple](https://terraria.gamepedia.com/Jungle_Temple) enemies | [Beetle Husks](https://terraria.gamepedia.com/Beetle_Husk), and [Cursed Flame](https://terraria.gamepedia.com/Cursed_Flame)/[Ichor](https://terraria.gamepedia.com/Ichor_(Material)) | <details>Extremely corrosive. When used as drain cleaner, it can fix a clog if you can fix a leak.</details>
-| TBA | **Himalayan Salts** | Bane of the Otherworldly | [Lunar pillar](https://terraria.gamepedia.com/Celestial_Pillar) enemies | Fusion Fragments and [Crystal Shards](https://terraria.gamepedia.com/Crystal_Shard) | <details>Gotta get all those negative vibes out the air, man. You feelin' me?</details>
+| TBA | **Himalayan Salts** | Bane of the Otherworldly | [Lunar pillar](https://terraria.gamepedia.com/Celestial_Pillar) enemies | [Fusion Fragments](https://github.com/Technotoad64/Jon-gedel-Nu-telkoltak-Mod/wiki/Pillars#-fusion--fusional-pillar) and [Crystal Shards](https://terraria.gamepedia.com/Crystal_Shard) | <details>Gotta get all those negative vibes out the air, man. You feelin' me?</details>
 | TBA | **Laudanum** | Bane of the Eldritch | Post-[Moon Lord](https://terraria.gamepedia.com/Moon_Lord) enemies | [Luminite](https://terraria.gamepedia.com/Luminite_Bar) and [Daybloom](https://terraria.gamepedia.com/Daybloom) | <details>A highly addicting alcoholic tincture of opium, said to soothe pain and calm the mind.</details>
 
 _¹[Goblins](https://terraria.gamepedia.com/Goblin_Army), [pirates](https://terraria.gamepedia.com/Pirate_Invasion), and enemies from the [Old One's Army](https://terraria.gamepedia.com/Old_One's_Army) event._
@@ -44,19 +44,18 @@ _²Insects, arachnids, and crustaceans._
 
 | Boss  | Partial Weakness | Full Weakness |
 | :---: | :---: | :---: |
-| **King Slime** | Distilled Water | Fast-Acting Desiccant |
-| **Eye of Cthulhu** | Ultraviolet Light | Osmium |
-| **Eater of Worlds** | Ultraviolet Light | Concentrated Alicin  |
-| **Brain of Cthulhu** | Purified Silver | Ferrous Sulfate |
-| **Queen Bee** | Osmium | Diatomaceous Earth |
-| **Skeletron** | Purified Silver | Cadmium |
-| **Wall of Flesh** | Liquid Air | Cold-Wrought Iron |
-| **The Mechanical Bosses**¹ | Cold-Wrought Iron | Infrared Radiation |
-| **Plantera** | Liquid Air | Enriched Uranium |
-| **Golem** | Infrared Radiation | Hydrochloric Acid |
-| **Duke Fishron** | Hydrochloric Acid | Fast-Acting Desiccant |
-| **Lunatic Cultist** | Hydrochloric Acid | Himalayan Salts |
-| **Moon Lord** | Himalayan Salts | Laudanum |
+| [**King Slime**](https://terraria.gamepedia.com/King_Slime) | Distilled Water | Fast-Acting Desiccant |
+| [**Eye of Cthulhu**](https://terraria.gamepedia.com/Eye_of_Cthulhu) | Ultraviolet Light | Osmium |
+| [**Eater of Worlds**](https://terraria.gamepedia.com/Eater_of_Worlds) | Ultraviolet Light | Concentrated Alicin  |
+| [**Brain of Cthulhu**](https://terraria.gamepedia.com/Brain_of_Cthulhu) | Purified Silver | Ferrous Sulfate |
+| [**Queen Bee**](https://terraria.gamepedia.com/Queen_Bee) | Osmium | Diatomaceous Earth |
+| [**Skeletron**](https://terraria.gamepedia.com/Skeletron) | Purified Silver | Cadmium |
+| [**Wall of Flesh**](https://terraria.gamepedia.com/Wall_of_Flesh) | Liquid Air | Cold-Wrought Iron |
+| [**The Mechanical Bosses**](https://terraria.gamepedia.com/Mechanical_Bosses) | Cold-Wrought Iron | Infrared Radiation |
+| [**Plantera**](https://terraria.gamepedia.com/Plantera) | Liquid Air | Enriched Uranium |
+| [**Golem**](https://terraria.gamepedia.com/Golem) | Infrared Radiation | Hydrochloric Acid |
+| [**Duke Fishron**](https://terraria.gamepedia.com/Duke_Fishron) | Hydrochloric Acid | Fast-Acting Desiccant |
+| [**Lunatic Cultist**](https://terraria.gamepedia.com/Lunatic_Cultist) | Hydrochloric Acid | Himalayan Salts |
+| [**Moon Lord**](https://terraria.gamepedia.com/Moon_Lord) | Himalayan Salts | Laudanum |
 
-_¹The Destroyer, The Twins, and Skeletron Prime._
 </details>
