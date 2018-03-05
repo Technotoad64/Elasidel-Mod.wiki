@@ -15,7 +15,7 @@ The pillars are listed as follows:
 
 ***
 
-![](https://forums.terraria.org/index.php?attachments/solar_fragment-png.193423/) **Sun / _Solar_ pillar**
+#### ![](https://forums.terraria.org/index.php?attachments/solar_fragment-png.193423/) **Sun / _Solar_ pillar**
 * Vanilla
 * Warrior
 * Melee
@@ -27,7 +27,7 @@ Our sun is a white, average-sized, middle-aged star that is unique only because 
 
 ***
 
-![](https://forums.terraria.org/index.php?attachments/mercurial-fragment-ex-low-res-png.193444/) **Mercury / _Mercurial_ pillar**
+#### ![](https://forums.terraria.org/index.php?attachments/mercurial-fragment-ex-low-res-png.193444/) **Mercury / _Mercurial_ pillar**
 * Class Content Expanded
 * [Acrobat](https://github.com/Technotoad64/Jon-gedel-Nu-telkoltak-Mod/wiki/Acrobat-Class)
 * Acrobatic
@@ -40,7 +40,7 @@ Mercury is a sterile place, with the almost complete lack of an atmosphere causi
 
 ***
 
-![](https://forums.terraria.org/index.php?attachments/gas-giant-fragment-png.193445/) **_Gas Giant_ / Gaseous pillar**
+#### ![](https://forums.terraria.org/index.php?attachments/gas-giant-fragment-png.193445/) **_Gas Giant_ / Gaseous pillar**
 * Battle Rods
 * Fisherman
 * Fishing
@@ -53,7 +53,7 @@ A gas giant is a huge planet made of gas, like Neptune or Jupiter. This pillar i
 
 ***
 
-![](https://forums.terraria.org/index.php?attachments/stardust_fragment-png.193424/) **_Stardust_ / Magellanic pillar**
+#### ![](https://forums.terraria.org/index.php?attachments/stardust_fragment-png.193424/) **_Stardust_ / Magellanic pillar**
 * Vanilla
 * Summoner
 * Summon
@@ -66,7 +66,7 @@ When a star of an extremely large size finally collapses, it creates an incredib
 
 ***
 
-![](https://forums.terraria.org/index.php?attachments/pulsar-fragment-ex-low-res-1-png.193434/) **_Pulsar_ / Pulsating pillar**
+#### ![](https://forums.terraria.org/index.php?attachments/pulsar-fragment-ex-low-res-1-png.193434/) **_Pulsar_ / Pulsating pillar**
 * Expanded Sentries
 * Defender
 * Sentry
@@ -110,7 +110,7 @@ A pulsar is a white dwarf or neutron star that emits beams of radiation from its
 
 ***
 
-![](https://forums.terraria.org/index.php?attachments/quasar_fragment-png.193425/) **_Quasar_ / Quasaric pillar**
+#### ![](https://forums.terraria.org/index.php?attachments/quasar_fragment-png.193425/) **_Quasar_ / Quasaric pillar**
 * Sacred Tools
 * Ninja
 * Throwing
@@ -123,7 +123,7 @@ A quasar is an active galactic nucleus that is overwhelmingly bright. It consist
 
 ***
 
-![](https://forums.terraria.org/index.php?attachments/nova_fragment-png.193438/) **_Nova_ / Explosive pillar**
+#### ![](https://forums.terraria.org/index.php?attachments/nova_fragment-png.193438/) **_Nova_ / Explosive pillar**
 * Tremor
 * Alchemist
 * Alchemic
@@ -136,7 +136,7 @@ A nova (commonly confused with a supernova) is an interaction between two stars 
 
 ***
 
-![](https://forums.terraria.org/index.php?attachments/vortex_fragment-png.193422/) **_Vortex_ / Vortical pillar**
+#### ![](https://forums.terraria.org/index.php?attachments/vortex_fragment-png.193422/) **_Vortex_ / Vortical pillar**
 * Vanilla
 * Ranger
 * Ranged
@@ -149,7 +149,7 @@ Terraria is kind of vague on what exactly this is supposed to be but it features
 
 ***
 
-![](https://forums.terraria.org/index.php?attachments/tesseract-fragment-png.193460/) **_Tesseract_ / Extradimensional pillar**
+#### ![](https://forums.terraria.org/index.php?attachments/tesseract-fragment-png.193460/) **_Tesseract_ / Extradimensional pillar**
 * Class Content Expanded
 * [Illusionist](https://github.com/Technotoad64/Jon-gedel-Nu-telkoltak-Mod/wiki/Illusionist-Class)
 * Illusory
@@ -162,7 +162,7 @@ A tesseract is to a cube as a cube is to a square. Since we occupy a three-dimen
 
 ***
 
-![](https://forums.terraria.org/index.php?attachments/shooting_star_fragment-png.193421/) **_Shooting Star_ / Hypersonic pillar**
+#### ![](https://forums.terraria.org/index.php?attachments/shooting_star_fragment-png.193421/) **_Shooting Star_ / Hypersonic pillar**
 * Thorium
 * Bard
 * Symphonic
@@ -175,7 +175,7 @@ _"A strange melody is repeating in your head..."_
 
 ***
 
-![](https://forums.terraria.org/index.php?attachments/nebula_fragment-png.193420/) **_Nebula_ / Nebulous pillar**
+#### ![](https://forums.terraria.org/index.php?attachments/nebula_fragment-png.193420/) **_Nebula_ / Nebulous pillar**
 * Vanilla
 * Sorcerer
 * Magic
@@ -188,7 +188,7 @@ A nebula is a cloud of gas and dust in space. In relatively young galaxies, the 
 
 ***
 
-![](https://forums.terraria.org/index.php?attachments/comet-fragment-png.193462/) **_Comet_ / Cometary pillar**
+#### ![](https://forums.terraria.org/index.php?attachments/comet-fragment-png.193462/) **_Comet_ / Cometary pillar**
 * Class Content Expanded
 * [Artist](https://github.com/Technotoad64/Jon-gedel-Nu-telkoltak-Mod/wiki/Artist-Class)
 * Artistic
@@ -201,7 +201,7 @@ A comet is a type of asteroid that originates from the far reaches of the solar 
 
 ***
 
-![](https://forums.terraria.org/index.php?attachments/celestial_fragment-png.193419/) **Heaven / _Celestial_ pillar**
+#### ![](https://forums.terraria.org/index.php?attachments/celestial_fragment-png.193419/) **Heaven / _Celestial_ pillar**
 * Thorium
 * Healer
 * Radiant
@@ -214,7 +214,7 @@ This is another vague one. My interpretation of it is that it's a cluster of sta
 
 ***
 
-![](https://forums.terraria.org/index.php?attachments/fusion-fragment-ex-low-res-1-png.193437/) **_Fusion_ / Fusional pillar**
+#### ![](https://forums.terraria.org/index.php?attachments/fusion-fragment-ex-low-res-1-png.193437/) **_Fusion_ / Fusional pillar**
 * Class Content Expanded
 * [Hermeticist](https://github.com/Technotoad64/Jon-gedel-Nu-telkoltak-Mod/wiki/Hermetic-Class)
 * Hermetic
