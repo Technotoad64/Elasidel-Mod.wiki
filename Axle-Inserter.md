@@ -7,13 +7,13 @@ The **Axle Inserter** is a crafting station used to craft certain flails and boo
 Crafted from 10 [**Wood**](Terraria.gamepedia.com/Wood) (any), and 2 [**Iron**](Terraria.gamepedia.com/Iron_Bar)/[**Lead**](Terraria.gamepedia.com/Lead_Bar) Bars
 
 Used to craft:
-Shadow Orbit
-Die Schnitzel
-Duolunic
-Heliorage
-Floral
-Nativitatis
-Timor Tredecim
-Cantata
-Opes Ex Glacies
-Vivi Ex Luto
+* Shadow Orbit
+* Die Schnitzel
+* Duolunic
+* Heliorage
+* Floral
+* Nativitatis
+* Timor Tredecim
+* Cantata
+* Opes Ex Glacies
+* Vivi Ex Luto
