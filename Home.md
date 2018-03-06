@@ -1,1 +1,1 @@
-This is the wiki for the WIP Terraria Jon-ge'del Nu-telkol'tak Mod, Jon'gel Mod for short.
+This is the wiki for the WIP Terraria Elasidel Mod, also known as Class Content Expanded.
