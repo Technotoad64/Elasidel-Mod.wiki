@@ -1,5 +1,7 @@
 [**Home**](https://github.com/Technotoad64/Jon-gedel-Nu-telkoltak-Mod/wiki)
 
+[**Axle Inserter**](https://github.com/Technotoad64/Jon-gedel-Nu-telkoltak-Mod/wiki/Axle-Inserter)
+
 [**Bosses**](https://github.com/Technotoad64/Jon-gedel-Nu-telkoltak-Mod/wiki/Bosses)
 
 [**Buffs-and-Debuffs**](https://github.com/Technotoad64/Jon-gedel-Nu-telkoltak-Mod/wiki/Buffs-and-Debuffs)
