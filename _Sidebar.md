@@ -9,7 +9,7 @@
 **Classes:**
 * [**Acrobat**](https://github.com/Technotoad64/Jon-gedel-Nu-telkoltak-Mod/wiki/Acrobat-Class)
 * [**Artist**](https://github.com/Technotoad64/Jon-gedel-Nu-telkoltak-Mod/wiki/Artist-Class)
-* [**Hermetic**](https://github.com/Technotoad64/Jon-gedel-Nu-telkoltak-Mod/wiki/Hermetic-Class)
+* [**Hermeticist**](https://github.com/Technotoad64/Jon-gedel-Nu-telkoltak-Mod/wiki/Hermetic-Class)
 * [**Illusionist**](https://github.com/Technotoad64/Jon-gedel-Nu-telkoltak-Mod/wiki/Illusionist-Class)
 
 [**Lunar Colony**](https://github.com/Technotoad64/Jon-gedel-Nu-telkoltak-Mod/wiki/Lunar-Colony)
