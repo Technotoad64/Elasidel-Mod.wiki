@@ -10,7 +10,7 @@ The pillars are listed as follows:
 
 > "Message when the pillar is defeated"
 
-> Description of the celestial body the pillar is based on (or at least, my interpretation).
+> Details
 
 
 ***
