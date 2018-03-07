@@ -1,4 +1,4 @@
-## Traveling Hermeticist ![](https://i.imgur.com/FNxHsPj.png)
+## ![](https://i.imgur.com/FNxHsPj.png) Traveling Hermeticist
 
 <details>
 
