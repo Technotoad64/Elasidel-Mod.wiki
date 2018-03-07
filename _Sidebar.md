@@ -12,6 +12,8 @@
 
 [**Crafting Stations**](https://github.com/Technotoad64/Elasidel-Mod/wiki/Crafting-Stations)
 
+[**Cursed Painting**](https://github.com/Technotoad64/Elasidel-Mod/wiki/Cursed-Painting)
+
 [**Lunar Colony**](https://github.com/Technotoad64/Jon-gedel-Nu-telkoltak-Mod/wiki/Lunar-Colony)
 
 [**Pillars**](https://github.com/Technotoad64/Jon-gedel-Nu-telkoltak-Mod/wiki/Pillars)
