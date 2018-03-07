@@ -19,7 +19,7 @@ Main Progression
 Baneful Progression
 
 | Image  | Name | Obtaining |
-| :---: | :----: | --- |
+| :---: | :------: | --- |
 | ![](https://i.imgur.com/GoSEPXH.png) | **Hybrid °0** | Crafted from a [Wooden Yoyo](https://terraria.gamepedia.com/Wooden_Yoyo) and Iron/Lead bars at an Electroplater
 | ![](https://i.imgur.com/qj7YizK.png) | **Hybrid °0Ds** | Crafted from Fast-acting Desiccant and a Hybrid °0 at an Electroplater
 | ![](https://i.imgur.com/j8jROUM.png) | **Hybrid °0Th** | Crafted from Thermite and a Hybrid °0 at an Electroplater
