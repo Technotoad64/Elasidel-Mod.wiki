@@ -1,4 +1,4 @@
-This is the list of all buffs and debuffs added in this mod.
+Below is the list of all buffs and debuffs added in the Elasidel mod.
 
 ## Debuffs
 <details>
