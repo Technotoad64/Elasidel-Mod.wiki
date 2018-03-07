@@ -3,6 +3,8 @@ The acrobat class takes the yoyos out of melee and expands on them, similarly to
 The main types of yoyo used in the acrobat class are **sleepers** (vanilla yoyos), **loopers** (which revolve around the player), **off-string** (which behave like chakram, except they are affected by gravity), and **freehands** (which revolve around a counterweight).
 
 
+
+
 ## Sleepers
 
 <details>
