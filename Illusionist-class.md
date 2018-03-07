@@ -44,4 +44,4 @@ For reference, [HERE](https://d1u5p3l4wpay3k.cloudfront.net/terraria_gamepedia/t
 
 | Image | Name | Defense | Obtaining | Set Bonus | Tooltip |
 | :---: | :--: | :-----: | --------- | --------- | ------- |
-| TBA |**Business Attire** | TBA | Crafted with [Shadow Scales](https://terraria.gamepedia.com/Shadow_Scale), [Silk](https://terraria.gamepedia.com/Silk), and [Purple Thread](https://terraria.gamepedia.com/Purple_Thread) | Boosts Illusory damage and crit chance, slows dissipation and decay speed, and auditory barriers are placed more quickly | _"Corruption isn't always purple"_ |
+| TBA |**Business Attire** | TBA | Crafted with [Shadow Scales](https://terraria.gamepedia.com/Shadow_Scale), [Silk](https://terraria.gamepedia.com/Silk), and [Purple Thread](https://terraria.gamepedia.com/Purple_Thread) | Boosts Illusory damage, and slows dissipation and decay speed. Set Bonus: auditory barriers are placed more quickly | _"Corruption isn't always purple"_ |
