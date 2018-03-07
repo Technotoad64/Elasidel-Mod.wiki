@@ -6,6 +6,7 @@ The main types of yoyo used in the acrobat class are **sleepers** (vanilla yoyos
 ## Sleepers
 
 <details>
+
 Main Progression
 
 | Image  | Name | Obtaining |
@@ -13,6 +14,7 @@ Main Progression
 | ![](https://i.imgur.com/2T2JrnQ.png) | **Yomega Brain of Cthulhu** | Dropped by [Brain of Cthulhu](https://terraria.gamepedia.com/Brain_of_Cthulhu) |
 | ![](https://i.imgur.com/p3GXbrs.png) | **Chasm** | Crafted from a [Malaise](https://terraria.gamepedia.com/Malaise)/[Artery](https://terraria.gamepedia.com/Artery), [Amazon](https://terraria.gamepedia.com/Amazon), [Valor](https://terraria.gamepedia.com/Valor), and [Cascade](https://terraria.gamepedia.com/Cascade) at a [Demon](https://terraria.gamepedia.com/Altar)/[Crimson](https://terraria.gamepedia.com/Altar) Altar |
 | ![](https://i.imgur.com/sSbUB2Y.png) | **Pearlwood Yoyo** | Crafted from [Pearlwood](https://terraria.gamepedia.com/Pearlwood) and [Cobwebs](https://terraria.gamepedia.com/Cobweb) at a [Work Bench](https://terraria.gamepedia.com/Work_Bench)
+
 
 Baneful Progression
 
