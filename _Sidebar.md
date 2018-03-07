@@ -4,7 +4,7 @@
 
 [**Bosses**](https://github.com/Technotoad64/Jon-gedel-Nu-telkoltak-Mod/wiki/Bosses)
 
-[**Buffs-and-Debuffs**](https://github.com/Technotoad64/Jon-gedel-Nu-telkoltak-Mod/wiki/Buffs-and-Debuffs)
+[**Buffs and Debuffs**](https://github.com/Technotoad64/Jon-gedel-Nu-telkoltak-Mod/wiki/Buffs-and-Debuffs)
 
 **Classes:**
 * [**Acrobat**](https://github.com/Technotoad64/Jon-gedel-Nu-telkoltak-Mod/wiki/Acrobat-Class)
