@@ -6,7 +6,7 @@ Below is a lit of all bosses added in the Elasidel mod.
 
 > _Post-[Plantera](https://terraria.gamepedia.com/Plantera) [Dungeon](https://terraria.gamepedia.com/Dungeon) Boss_
 
-> **Damage**: 100
+> **Damage**: 100/<u>_135_</u>
 
 > **Max Life**: 40000/<u>_65000_</u>
 
