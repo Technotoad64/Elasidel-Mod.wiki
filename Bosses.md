@@ -10,7 +10,7 @@ Below is a lit of all bosses added in the Elasidel mod.
 
 > **Max Life**: 40000/<u>_65000_</u>
 
-> **Defense**: 24
+> **Defense**: 24/<u>_33_</u>
 
 > **KB Resist**: 100%
 
