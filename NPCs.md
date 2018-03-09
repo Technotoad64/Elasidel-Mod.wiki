@@ -28,4 +28,5 @@ The **Traveling Artist** is an NPC that randomly spawns on the Overworld.
 
 | Image  | Name | Cost | Availability |
 | :---: | :---: | :---: | --- |
-| ![](https://d1u5p3l4wpay3k.cloudfront.net/terraria_gamepedia/9/99/Daylight.png) | **TBA** | TBA | TBA |
+| ![](https://d1u5p3l4wpay3k.cloudfront.net/terraria_gamepedia/9/99/Daylight.png) | **Daylight** | 1 Gold | When no other [painting](https://terraria.gamepedia.com/Paintings) is being sold |
+| ![](https://d1u5p3l4wpay3k.cloudfront.net/terraria_gamepedia/a/a5/Deadland_Comes_Alive.png) | **Deadland Comes Alive** | 1 Gold | While in the [Crimson] |
