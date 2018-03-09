@@ -57,4 +57,12 @@ Crafted from 15 [**Wood**](Terraria.gamepedia.com/Wood) (any), 15 [**Wire**](htt
 | ![](https://i.imgur.com/FJ6MLvY.png) | **Hybrid °0Cd** |
 | ![](https://i.imgur.com/gGVl9hG.png) | **Hybrid °1a** |
 | ![](https://i.imgur.com/3jBIVNn.png) | **Hybrid °1b** |
+| ![](https://i.imgur.com/SzEuSHG.png) | **Steel-Tipped  Arrows** |
+| ![](https://i.imgur.com/LsIMANM.png) | **Desiccant-Tipped  Arrows** |
+| ![](https://i.imgur.com/ZLcNmU6.png) | **Thermite-Tipped Arrows** |
+| ![](https://i.imgur.com/qkIBfpK.png) | **Allicin-Tipped Arrows** |
+| ![](https://i.imgur.com/ue4WSXT.png) | **Ferrous Sulfate-Tipped Arrows** |
+| ![](https://i.imgur.com/h10LhoG.png) | **Diatomite-Tipped Arrows** |
+| TBA![]() | **Liquid Air-Tipped Arrows** |
+| TBA![]() | **Acid-Tipped Arrows** |
 </details>
