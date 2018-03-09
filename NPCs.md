@@ -16,9 +16,9 @@ The **Traveling Hermeticist** is an NPC that randomly spawns on the Overworld.
 | ![](https://i.imgur.com/h10LhoG.png) | **Diatomite-Tipped Arrows** | TBA | While in the [Jungle](https://terraria.gamepedia.com/Jungle) after [Queen Bee](https://terraria.gamepedia.com/Queen_Bee) has been defeated |
 | TBA![]() | **Liquid Air-Tipped Arrows** | TBA | During a [Blood Moon](https://terraria.gamepedia.com/Blood_Moon) |
 | TBA![]() | **Acid-Tipped Arrows** | TBA | While in the [Jungle](https://terraria.gamepedia.com/Jungle) after [Golem](https://terraria.gamepedia.com/Golem) has been defeated |
+</details>
 
-
-## ![](https://i.imgur.com/sHQB635.png) Traveling Artist
+## ![](https://i.imgur.com/KHyNZXu.png) Traveling Artist
 
 <details>
 
@@ -28,4 +28,4 @@ The **Traveling Artist** is an NPC that randomly spawns on the Overworld.
 
 | Image  | Name | Cost | Availability |
 | :---: | :---: | :---: | --- |
-| TBA![]() | **TBA** | TBA | TBA |
+| ![](https://d1u5p3l4wpay3k.cloudfront.net/terraria_gamepedia/9/99/Daylight.png) | **TBA** | TBA | TBA |
