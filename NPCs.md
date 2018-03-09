@@ -14,7 +14,7 @@ The **Traveling Hermeticist** is an NPC that randomly spawns on the Overworld.
 | ![](https://i.imgur.com/qkIBfpK.png) | **Allicin-Tipped Arrows** | TBA | While in the [Corruption](https://terraria.gamepedia.com/The_Corruption) after the [Eater of Worlds](https://terraria.gamepedia.com/Eater_of_Worlds) has been defeated |
 | ![](https://i.imgur.com/ue4WSXT.png) | **Ferrous Sulfate-Tipped Arrows** | TBA | While in the [Crimson](https://terraria.gamepedia.com/The_Crimson) after the [Brain of Cthulhu](https://terraria.gamepedia.com/Brain_of_Cthulhu) has been defeated |
 | ![](https://i.imgur.com/h10LhoG.png) | **Diatomite-Tipped Arrows** | TBA | While in the [Jungle](https://terraria.gamepedia.com/Jungle) after [Queen Bee](https://terraria.gamepedia.com/Queen_Bee) has been defeated |
-| TBA![]() | **Liquid Air-Tipped Arrows** | TBA | During a [Blood Moon](https://terraria.gamepedia.com/Blood_Moon) |
+| ![](https://i.imgur.com/fMdjf6y.png) | **Liquid Air-Tipped Arrows** | TBA | During a [Blood Moon](https://terraria.gamepedia.com/Blood_Moon) |
 | TBA![]() | **Acid-Tipped Arrows** | TBA | While in the [Jungle](https://terraria.gamepedia.com/Jungle) after [Golem](https://terraria.gamepedia.com/Golem) has been defeated |
 </details>
 
