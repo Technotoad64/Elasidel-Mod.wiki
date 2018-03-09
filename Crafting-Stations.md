@@ -41,7 +41,7 @@ Crafted from 10 [**Wood**](Terraria.gamepedia.com/Wood) (any), and 2 [**Iron**](
 
 The **Electroplater** is a crafting station used to craft various weapons that incorporate the banes.
 
-Crafted from 15 [**Wood**](Terraria.gamepedia.com/Wood) (any), 15 [Wire](https://terraria.gamepedia.com/Wire) and 3 [**Iron**](Terraria.gamepedia.com/Iron_Bar)/[**Lead**](Terraria.gamepedia.com/Lead_Bar) Bars.
+Crafted from 15 [**Wood**](Terraria.gamepedia.com/Wood) (any), 15 [**Wire**](https://terraria.gamepedia.com/Wire) and 3 [**Iron**](Terraria.gamepedia.com/Iron_Bar)/[**Lead**](Terraria.gamepedia.com/Lead_Bar) Bars.
 
 ### Used to craft
 
