@@ -38,4 +38,23 @@ Crafted from 10 [**Wood**](Terraria.gamepedia.com/Wood) (any), and 2 [**Iron**](
 | :----------: | :------------: | :--: | :--: | :--------: | :------: | ------- |
 | TBA | TBA | Electroplater | Furniture - Crafting Station | TBA | 14 (Very Fast) | TBA|
 
-</details
+
+The **Electroplater** is a crafting station used to craft various weapons that incorporate the banes.
+
+Crafted from 15 [**Wood**](Terraria.gamepedia.com/Wood) (any), 15 [Wire](https://terraria.gamepedia.com/Wire) and 3 [**Iron**](Terraria.gamepedia.com/Iron_Bar)/[**Lead**](Terraria.gamepedia.com/Lead_Bar) Bars.
+
+### Used to craft
+
+| Image | Name |
+| :---: | :--: |
+| ![](https://i.imgur.com/GoSEPXH.png) | **Hybrid °0** |
+| ![](https://i.imgur.com/qj7YizK.png) | **Hybrid °0Ds** |
+| ![](https://i.imgur.com/j8jROUM.png) | **Hybrid °0Th** |
+| ![](https://i.imgur.com/9dYi7ZH.png) | **Hybrid °0Ag** |
+| ![](https://i.imgur.com/KWTEJVO.png) | **Hybrid °0El** |
+| ![](https://i.imgur.com/cGPFbIW.png) | **Hybrid °0Os** |
+| ![](https://i.imgur.com/HpzHSOK.png) | **Hybrid °0Di** |
+| ![](https://i.imgur.com/FJ6MLvY.png) | **Hybrid °0Cd** |
+| ![](https://i.imgur.com/gGVl9hG.png) | **Hybrid °1a** |
+| ![](https://i.imgur.com/3jBIVNn.png) | **Hybrid °1b** |
+</details>
