@@ -44,4 +44,6 @@ For reference, [HERE](https://d1u5p3l4wpay3k.cloudfront.net/terraria_gamepedia/t
 
 | Image | Name | Defense | Obtaining | Set Bonus | Tooltip |
 | :---: | :--: | :-----: | --------- | --------- | ------- |
-| TBA |**Business Attire** | TBA | Crafted with [Shadow Scales](https://terraria.gamepedia.com/Shadow_Scale), [Silk](https://terraria.gamepedia.com/Silk), and [Purple Thread](https://terraria.gamepedia.com/Purple_Thread) | Boosts Illusory damage, and slows dissipation and decay speed. Set Bonus: auditory barriers are placed more quickly | _"Corruption isn't always purple"_ |
+| TBA |**Business Armor** | 18 | Crafted with [Shadow Scales](https://terraria.gamepedia.com/Shadow_Scale), [Silk](https://terraria.gamepedia.com/Silk), and [Purple Thread](https://terraria.gamepedia.com/Purple_Thread) | Boosts Illusory damage, and slows dissipation and decay speed. Set Bonus: auditory barriers are placed more quickly | _"Corruption isn't always purple"_ |
+
+| TBA |**Karmazyni Armor** | 18 | Crafted with [Tissue Samples](https://terraria.gamepedia.com/Tissue_Sample), [Silk](https://terraria.gamepedia.com/Silk), and Red Thread | Boosts Illusory damage, and slows dissipation and decay speed. Set Bonus: auditory barriers are placed more quickly | _"Reduced to the feuds, fortunes, and the follies of a few."_ |
