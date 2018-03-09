@@ -34,7 +34,7 @@ The **Traveling Artist** is an NPC that randomly spawns on the Overworld.
 | ![](https://d1u5p3l4wpay3k.cloudfront.net/terraria_gamepedia/d/dc/Do_Not_Step_on_the_Grass.png) | **Do Not Step on the Grass** | 1 Gold | While in Jungle |
 | ![](https://d1u5p3l4wpay3k.cloudfront.net/terraria_gamepedia/a/a5/Deadland_Comes_Alive.png) | **Deadland Comes Alive** | 1 Gold | While in Crimson |
 | ![](https://d1u5p3l4wpay3k.cloudfront.net/terraria_gamepedia/f/f1/Lightless_Chasms.png) | **Lightless Chasms** | 1 Gold | While in Corruption |
-| ![](https://d1u5p3l4wpay3k.cloudfront.net/terraria_gamepedia/3/37/Place_Above_the_Clouds.png) | **Place Above the Clouds ** | 1 Gold | While in Space |
+| ![](https://d1u5p3l4wpay3k.cloudfront.net/terraria_gamepedia/3/37/Place_Above_the_Clouds.png) | **Place Above the Clouds** | 1 Gold | While in Space |
 | ![](https://d1u5p3l4wpay3k.cloudfront.net/terraria_gamepedia/9/9b/Evil_Presence.png) | **Evil Presence** | 1 Gold | During a Blood Moon |
 | ![](https://d1u5p3l4wpay3k.cloudfront.net/terraria_gamepedia/0/08/The_Land_of_Deceiving_Looks.png) | **The Land of Deceiving Looks** | 1 Gold | While in Hallow |
 | ![](https://d1u5p3l4wpay3k.cloudfront.net/terraria_gamepedia/b/b9/Sky_Guardian.png) | **Sky Guardian** | 1 Gold | While in Space during Hardmode |
