@@ -34,9 +34,9 @@ For reference, [HERE](https://d1u5p3l4wpay3k.cloudfront.net/terraria_gamepedia/t
 
 | Type | Damage | Knockback | Interaction| Placement Range | Placement Speed | Placement Limit | Decay Speed |
 | :--: | :----: | :-------: | ---------- | :-------------: | :-------------: | :-------------: | :---------: |
-| **Optical** | Low | None | None | High | Very Fast | Low | Fast |
-| **Auditory** | High | Medium | As if platform | Medium | Very Slow | Very High | Very Slow |
-| **Tactile** | Medium | Very High | As if block | Low | Medium | Medium | Medium |
+| **Optical** | Medium | Low | None | High | Very Fast | Low | Fast |
+| **Auditory** | Medium | Medium | As if platform | Medium | Very Slow | Very High | Very Slow |
+| **Tactile** | Medium | High | As if block | Low | Medium | Medium | Medium |
 
 </details>
 
