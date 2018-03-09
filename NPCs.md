@@ -8,6 +8,7 @@ The **Traveling Hermeticist** is an NPC that randomly spawns on the Overworld.
 
 | Image  | Name | Cost | Availability |
 | :---: | :---: | :---: | --- |
+| TBA![]() | **Steel-Tipped  Arrows** | TBA | While no other arrow is being sold. |
 | TBA![]() | **Desiccant-Tipped  Arrows** | TBA | While in the [Ocean](https://terraria.gamepedia.com/Ocean) |
 | TBA![]() | **Thermite-Tipped Arrows** | TBA | While in the [Snow Biome](https://terraria.gamepedia.com/Snow_biome) |
 | TBA![]() | **Allicin-Tipped Arrows** | TBA | While in the [Corruption](https://terraria.gamepedia.com/The_Corruption) after the [Eater of Worlds](https://terraria.gamepedia.com/Eater_of_Worlds) has been defeated |
