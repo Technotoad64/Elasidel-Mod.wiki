@@ -2,7 +2,7 @@ Besides each class's main progression, there is also a chain of "banes", materia
 
 Each bane is either classified as liquid, solid, powder, or metal. The Hermeticist class has full access to the banes, while other classes have access to two or three types of bane.
 
-## Bane Accessibility
+## Bane Availability
 
 <details>
 
