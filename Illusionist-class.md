@@ -22,6 +22,14 @@ For reference, [HERE](https://d1u5p3l4wpay3k.cloudfront.net/terraria_gamepedia/t
 
 </details>
 
+<details>
+
+| Image | Name | Type | Obtaining |
+| :---: | :--: | :--: | --------- |
+| ![](https://i.imgur.com/ismmdfb.png) | **White Glove** | Field - Tactile | TBA |
+
+</details>
+
 ## Barriers
 
 **Barriers** appear as blocks that are placed, but "dissipate" (break) after a short delay, similar to the blocks placed by the Ice Rod. Unlike the Ice Rod, which damages by launching projectiles, the blocks themselves are what deal damage. Barriers deal damage repeatedly to enemies that are touching them. All barrier types have a limit to how many can be placed at once, similar to a sentry or minion limit. When the limit is reached, placing a barrier will destroy the first one placed.
@@ -42,7 +50,11 @@ For reference, [HERE](https://d1u5p3l4wpay3k.cloudfront.net/terraria_gamepedia/t
 
 ## Armor sets
 
+<details>
+
 | Image | Name | Defense | Obtaining | Set Bonus | Tooltip |
 | :---: | :--: | :-----: | --------- | --------- | ------- |
 | TBA |**Business Armor** | 18 | Crafted with [Shadow Scales](https://terraria.gamepedia.com/Shadow_Scale), [Silk](https://terraria.gamepedia.com/Silk), and Magenta Thread | Boosts Illusory damage, and slows dissipation and decay speed. Set Bonus: auditory barriers are placed more quickly | _"Corruption isn't always purple"_ |
 | TBA |**Karmazyni Armor** | 18 | Crafted with [Tissue Samples](https://terraria.gamepedia.com/Tissue_Sample), [Silk](https://terraria.gamepedia.com/Silk), and Scarlet Thread | Boosts Illusory damage, and slows dissipation and decay speed. Set Bonus: auditory fields last longer | _"Reduced to the feuds, fortunes, and the follies of a few."_ |
+
+</details>
