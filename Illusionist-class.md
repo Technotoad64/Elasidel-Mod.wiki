@@ -32,6 +32,7 @@ For reference, [HERE](https://d1u5p3l4wpay3k.cloudfront.net/terraria_gamepedia/t
 | ![](https://i.imgur.com/nokZQko.png) | **Black Glove** | Field - Tactile | TBA |
 | ![](https://i.imgur.com/uGwq4ti.png) | **Pink Glove** | Field - Tactile | TBA |
 | ![](https://i.imgur.com/ismmdfb.png) | **White Glove** | Field - Tactile | TBA |
+| ![](https://i.imgur.com/T4nb5en.png) | **Molten Glove** | Field - Tactile | TBA |
 | ![](https://i.imgur.com/MHi19CT.png) | **Blue Glove** | Field - Tactile | TBA |
 | ![](https://i.imgur.com/KMUkdjr.png) | **Ancient Glove** | Field - Tactile | TBA |
 
