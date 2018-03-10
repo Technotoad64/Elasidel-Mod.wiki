@@ -1,6 +1,6 @@
 [**Home**](https://github.com/Technotoad64/Elasidel-Mod/wiki/)
 
-[**Banes**](https://github.com/Technotoad64/Elasidel-Mod/wiki/Bosses)
+[**Banes**](https://github.com/Technotoad64/Elasidel-Mod/wiki/Banes)
 
 [**Bosses**](https://github.com/Technotoad64/Elasidel-Mod/wiki/Bosses)
 
