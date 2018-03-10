@@ -23,4 +23,16 @@ Below is a lit of all bosses added in the Elasidel mod.
 **Attack(s)**: Slashes at the player with two massive spectral paintbrushes, the trails left behind stay there and do 50% of the original damage. Paints orbs near it that fly towards the player. Makes slashes of paint not directed at the player that stay there and are difficult to get around as obstacles. <u>_Also flips the player upside down when below 50% health and randomly changes their position back._</u>
 
 **Lore**: Vincent Van Ghost was once a respected painter in the world, painting many impressive works that were featured in many galleries. However one day he painted an unflattering picture of the [King Slime](https://terraria.gamepedia.com/King_Slime), sending him into an outrage. The king banished the artist into the Dungeon under [Skeletron](https://terraria.gamepedia.com/Skeletron)’s curse, never to be seen again, all of his works of art being sent with him. Instead of becoming a skeleton however, the unfettering will of the artist allowed him to absorb souls of the destroyed bones, becoming a Dungeon Apparition bent on vengeance. He only needs one more soul, a human soul, to escape...
+
+### Drops
+
+<details>
+
+| Image | Name | Quantity | Rate |
+| :---: | :--: | :------: | :--: |
+| ![](https://i.imgur.com/feiGgAd.png) | **Cursed Cloth** | TBA | TBA |
+| ![](https://i.imgur.com/HdZ8pPd.png) | **Spectoplasm** | TBA | TBA |
+
+</details
+
 </details>
