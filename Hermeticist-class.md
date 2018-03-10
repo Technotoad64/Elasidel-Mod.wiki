@@ -6,23 +6,27 @@
 
 **Hat**: Circlet
 
-| Image  | Name | Crafting Ingredients | Tooltip
-| :---: | :---: | --- | --- |
-| TBA | **Aqueous Payload** | [Tin](https://terraria.gamepedia.com/Tin_Bar)/[Copper](https://terraria.gamepedia.com/Copper_Bar) Bars, and [Bottled Water](https://terraria.gamepedia.com/Bottled_Water) | <details>Completely free of dissolved minerals. Tastes terrible, like the opposite of spit.</details>
-| TBA | **Desiccant Payload** | [Tin](https://terraria.gamepedia.com/Tin_Bar)/[Copper](https://terraria.gamepedia.com/Copper_Bar) Bars, and [Silt Blocks](https://terraria.gamepedia.com/Silt_Blocks) | <details>Your hands feel dry just from holding it. You should probably wear gloves.</details>
-| TBA | **Thermite Payload** | [Tin](https://terraria.gamepedia.com/Tin_Bar)/[Copper](https://terraria.gamepedia.com/Copper_Bar) Bars, and [Gel](https://terraria.gamepedia.com/Gel) | <details>You can make this at home-- all you need is rust and {REDACTED}</details>
-| TBA | **Ultraviolet Payload** | [Amethysts](https://terraria.gamepedia.com/Amethyst) | <details>Technically a UV light "filter", meaning you still need a light source.</details>
-| TBA | **Silver Payload** | [Silver](https://terraria.gamepedia.com/Silver_Bar)/[Tungsten Bars](https://terraria.gamepedia.com/Tungsten_Bar), and [Purification Powder](https://terraria.gamepedia.com/Purification_Powder) | <details>Free of all impurities, but unfortunately not as lustrous.</details>
-| TBA | **Electrum Payload** | [Gold](https://terraria.gamepedia.com/Gold_Bar)/[Platinum Bars](https://terraria.gamepedia.com/Platinum_Bar), and [Spiky Balls](https://terraria.gamepedia.com/Spiky_Ball) | <details>"They chase anything that glitters-- beginners"</details>
-| TBA | **Osmium Payload** | [Demonite](https://terraria.gamepedia.com/Demonite_Bar)/[Crimtane bars](https://terraria.gamepedia.com/Crimtane_Bar) | <details>The densest naturally occurring element. Makes anything hit like a brick.</details>
-| TBA | **Allicin Payload** | [Shadow Scales](https://terraria.gamepedia.com/Shadow_Scale), and [Rotten Chunks](https://terraria.gamepedia.com/Rotten_Chunk) | <details>Known for its anti-fungal properties. The pungent aroma makes your eyes water.</details>
-| TBA | **Ferrous Payload** | [Tissue Samples](https://terraria.gamepedia.com/Tissue_Sample), and [Vertebraes](https://terraria.gamepedia.com/Vertebrae) | <details>Commonly used as an iron supplement for the anemic. Has a sour aroma.</details>
-| TBA | **Diatomaceous Payload** | [Sturdy Fossils](https://terraria.gamepedia.com/Sturdy_Fossil) | <details>Warning: extremely sharp particles. It'll make you do a lot worse than just sneeze.</details>
-| TBA | **Cadmium Payload** | [Meteorite Bars](https://terraria.gamepedia.com/Meteorite_Bar), and [Wire Bulb](https://terraria.gamepedia.com/Wire_Bulb) | <details>Exposure often leads to osteoporosis and/or bone cancer. Oof, ouch, owie.</details>
-| TBA | **Subzero Payload** | [Hellstone Bars](https://terraria.gamepedia.com/Hellstone_Bar), and [Ice Torches](https://terraria.gamepedia.com/Ice_Torch) | <details>"What's cooler than being cool?" -195°C!</details>
-| TBA | **Cold-Wrought Payload** | [Cobalt](https://terraria.gamepedia.com/Cobalt_Bar)/[Palladium](https://terraria.gamepedia.com/Palladium_Bar) Bars, and [Iron](https://terraria.gamepedia.com/Iron_Bar)/[Lead](https://terraria.gamepedia.com/Lead_Bar) Bars | <details>Very strong, despite the lack of smelting. Good thing you're not a sorcerer, or you'd be allergic.</details>
-| TBA | **Infrared Payload** | [Hallowed Bars](https://terraria.gamepedia.com/Hallowed_Bar), and a [Logic Gate Lamp](https://terraria.gamepedia.com/Logic_Gate_Lamp) | <details>Interrupts broadcasted information and instructions, whether its a football game or a guided missile.</details>
-| TBA | **Uranium Payload** | [Chlorophyte Bars](https://terraria.gamepedia.com/The_Jungle), and [Cursed Flame](https://terraria.gamepedia.com/Cursed_Flame)/[Ichor](https://terraria.gamepedia.com/Ichor_(Material)) | <details>Mainly used by nuclear power plants as fuel, and highly radioactive. Just standing near this is a bad idea.</details>
-| TBA | **Hydrochloric Payload** | [Beetle Husks](https://terraria.gamepedia.com/Beetle_Husk), and [Cursed Flame](https://terraria.gamepedia.com/Cursed_Flame)/[Ichor](https://terraria.gamepedia.com/Ichor_(Material)) | <details>Extremely corrosive. When used as drain cleaner, it can fix a clog if you can fix a leak.</details>
-| TBA | **Himalayan Payload** | [Fusion Fragments](https://github.com/Technotoad64/Jon-gedel-Nu-telkoltak-Mod/wiki/Pillars#-fusion--fusional-pillar) and [Crystal Shards](https://terraria.gamepedia.com/Crystal_Shard) | <details>Gotta get all those negative vibes out the air, man. You feelin' me?</details>
-| TBA | **Somniferum Payload** | [Luminite](https://terraria.gamepedia.com/Luminite) and [Daybloom](https://terraria.gamepedia.com/Daybloom) | <details>A highly addicting alcoholic tincture of opium, said to soothe pain and calm the mind.</details>
+<details>
+
+| Image  | Name | Crafting Ingredients |
+| :---: | :---: | --- |
+| TBA | **Aqueous Payload** | 15 Distilled Waters |
+| TBA | **Desiccant Payload** | 15 Fast-Acting Desiccants |
+| TBA | **Thermite Payload** | 15 Thermites |
+| TBA | **Ultraviolet Payload** | 15 Ultraviolet Lights |
+| TBA | **Silver Payload** | 15 Purified Silvers |
+| TBA | **Electrum Payload** | 15 Electrums |
+| TBA | **Osmium Payload** | 15 Osmiums |
+| TBA | **Allicin Payload** | 15 Concentrated Allicins |
+| TBA | **Ferrous Payload** | 15 Ferrous Sulfates |
+| TBA | **Diatomaceous Payload** | 15 Diatomaceous earths |
+| TBA | **Cadmium Payload** | 15 Cadmiums |
+| TBA | **Subzero Payload** | 15 Liquid Airs |
+| TBA | **Cold-Wrought Payload** | 15 Cold-Wrought Irons |
+| TBA | **Infrared Payload** | 15 Infrared Radiations |
+| TBA | **Uranium Payload** | 15 Enriched Uranium |
+| TBA | **Hydrochloric Payload** | 15 Hydrochloric Acids |
+| TBA | **Himalayan Payload** | 15 Himalayan Salts |
+| TBA | **Somniferum Payload** | 15 Incenses of Somniferum |
+
+</details>
