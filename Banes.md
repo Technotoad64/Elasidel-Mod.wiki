@@ -49,7 +49,8 @@ _¹[Goblins](https://terraria.gamepedia.com/Goblin_Army), [pirates](https://terr
 
 _²Insects, arachnids, and crustaceans._
 
-Not banes, but treated as such:
+
+Not banes, but treated as such for crafting purposes:
 
 | Image  | Name | Debuff | Crafting Ingredients | Type
 | :---: | :---: | --- | --- | --- |
