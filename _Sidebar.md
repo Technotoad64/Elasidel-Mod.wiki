@@ -1,5 +1,7 @@
 [**Home**](https://github.com/Technotoad64/Elasidel-Mod/wiki/)
 
+[**Banes**](https://github.com/Technotoad64/Elasidel-Mod/wiki/Bosses)
+
 [**Bosses**](https://github.com/Technotoad64/Elasidel-Mod/wiki/Bosses)
 
 [**Buffs and Debuffs**](https://github.com/Technotoad64/Elasidel-Mod/wiki/Buffs-and-Debuffs)
