@@ -9,7 +9,7 @@
 **Classes:**
 * [**Acrobat**](https://github.com/Technotoad64/Elasidel-Mod/wiki/Acrobat-Class)
 * [**Artist**](https://github.com/Technotoad64/Elasidel-Mod/wiki/Artist-Class)
-* [**Hermeticist**](https://github.com/Technotoad64/Elasidel-Mod/wiki/Hermetic-Class)
+* [**Hermeticist**](https://github.com/Technotoad64/Elasidel-Mod/wiki/Hermeticist-class)
 * [**Illusionist**](https://github.com/Technotoad64/Elasidel-Mod/wiki/Illusionist-Class)
 
 [**Crafting Stations**](https://github.com/Technotoad64/Elasidel-Mod/wiki/Crafting-Stations)
