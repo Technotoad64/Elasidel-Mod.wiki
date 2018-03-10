@@ -27,6 +27,9 @@ For reference, [HERE](https://d1u5p3l4wpay3k.cloudfront.net/terraria_gamepedia/t
 | Image | Name | Type | Obtaining |
 | :---: | :--: | :--: | --------- |
 | ![](https://i.imgur.com/ismmdfb.png) | **White Glove** | Field - Tactile | TBA |
+| ![](https://i.imgur.com/nokZQko.png) | **Black Glove** | Field - Tactile | TBA |
+| ![](https://i.imgur.com/nokZQko.png) | **Black Glove** | Field - Tactile | TBA |
+| ![](https://i.imgur.com/nokZQko.png) | **Black Glove** | Field - Tactile | TBA |
 
 </details>
 
