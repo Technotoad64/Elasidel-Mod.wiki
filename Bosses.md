@@ -16,7 +16,7 @@ Below is a lit of all bosses added in the Elasidel mod.
 
 > **Immune to**: [![](https://i.imgur.com/unruQEL.png)](https://terraria.gamepedia.com/Betsy%27s_Curse) [![](https://d1u5p3l4wpay3k.cloudfront.net/terraria_gamepedia/d/d5/Broken_Armor.png?version=34cdbfe403173830e4e57330f26b5970)](https://terraria.gamepedia.com/Broken_Armor) [![](https://d1u5p3l4wpay3k.cloudfront.net/terraria_gamepedia/f/f0/Cursed.png?version=c88d37448482f9a7f58c9399b25f0aef)](https://terraria.gamepedia.com/Cursed) [![](https://d1u5p3l4wpay3k.cloudfront.net/terraria_gamepedia/a/a0/Cursed_Inferno.png?version=5b9dd12f51e254ecd3616a7fcad6b06b)](https://terraria.gamepedia.com/Cursed_Inferno) [![](https://d1u5p3l4wpay3k.cloudfront.net/terraria_gamepedia/7/70/Ichor_%28debuff%29.png?version=c57185b06b5eb4ecbdd5ef5dae55d5b3)](https://terraria.gamepedia.com/Ichor_(debuff)) [![](https://d1u5p3l4wpay3k.cloudfront.net/terraria_gamepedia/4/4f/On_Fire%21.png?version=880cd1eca19b9b022f26b3c34524f8a3)](https://terraria.gamepedia.com/On_Fire!) [![](https://d1u5p3l4wpay3k.cloudfront.net/terraria_gamepedia/e/e8/Shadowflame.png?version=1dccfe8106774e5a00d4d7500c663eb0)](https://terraria.gamepedia.com/Shadowflame) [![](https://d1u5p3l4wpay3k.cloudfront.net/terraria_gamepedia/e/e9/Weak.png?version=f0cbec9decc1df2fa4123d13f2662932)](https://terraria.gamepedia.com/Weak)
 
-**Spawn**: Summoned with a Cursed Painting in the Dungeon (if removed from the Dungeon he will despawn).
+**Spawn**: Summoned with a Cursed Painting in the Dungeon when right clicked on with a Cursed Cloth in the inventory (if broken or he is removed from the Dungeon he will despawn).
 
 **Description**: He looks like a giant special wraith in a cloak, he is facing the screen and shares colors with [spectre items](https://terraria.gamepedia.com/Spectre). All that can be seen under the hood are glowing eyes and a spectral mustache. He holds two large spectral paintbrushes (although contact damage is only applied to the body).
 
@@ -30,7 +30,6 @@ Below is a lit of all bosses added in the Elasidel mod.
 
 | Image | Name | Quantity | Rate |
 | :---: | :--: | :------: | :--: |
-| ![](https://i.imgur.com/feiGgAd.png) | **Cursed Cloth** | TBA | TBA |
 | ![](https://i.imgur.com/HdZ8pPd.png) | **Spectoplasm** | TBA | TBA |
 
 </details
