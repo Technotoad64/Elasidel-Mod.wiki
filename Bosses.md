@@ -30,7 +30,7 @@ Below is a lit of all bosses added in the Elasidel mod.
 
 | Image | Name | Quantity | Rate |
 | :---: | :--: | :------: | :--: |
-| ![](https://i.imgur.com/HdZ8pPd.png) | **Spectoplasm** | TBA | TBA |
+| ![](https://i.imgur.com/HdZ8pPd.png) | **Spectoplasm** | 15-25 | 100% |
 
 </details
 
