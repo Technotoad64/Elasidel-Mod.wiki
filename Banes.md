@@ -52,15 +52,15 @@ _²Insects, arachnids, and crustaceans._
 
 Not banes, but treated as such for crafting purposes:
 
-| Image  | Name | Debuff | Crafting Ingredients | Type
+| Image  | Name | Effect | Crafting Ingredients | Type
 | :---: | :---: | --- | --- | --- |
 | ![](https://d1u5p3l4wpay3k.cloudfront.net/terraria_gamepedia/7/72/Confetti.png) | **[Confetti](https://terraria.gamepedia.com/Confetti)** | Aesthetic Particles | Purchased from [Party Girl](https://terraria.gamepedia.com/Party_Girl) | Powder
-| ![](https://d1u5p3l4wpay3k.cloudfront.net/terraria_gamepedia/a/a8/Nanites.png) | **[Nanites](https://terraria.gamepedia.com/Nanites)** | [Confused](https://terraria.gamepedia.com/Confused) | Purchased from [Cyborg](https://terraria.gamepedia.com/Cyborg) | Powder
-| ![](https://d1u5p3l4wpay3k.cloudfront.net/terraria_gamepedia/1/19/Cursed_Flame.png) | **[Cursed Flame](https://terraria.gamepedia.com/Cursed_Flame)** | [Cursed Inferno](https://terraria.gamepedia.com/Cursed_Inferno) | Dropped by [World Feeders](https://terraria.gamepedia.com/World_Feeder), [Clingers](https://terraria.gamepedia.com/Clinger), and [Vile Ghouls](https://terraria.gamepedia.com/Vile_Ghoul) | Liquid
-| ![](https://d1u5p3l4wpay3k.cloudfront.net/terraria_gamepedia/4/47/Ichor.png) | **[Ichor](https://terraria.gamepedia.com/Ichor)** | [Ichor](https://terraria.gamepedia.com/Ichor_(debuff)) | Dropped by [Ichor Stickers](https://terraria.gamepedia.com/Ichor_Sticker) and [Tainted Ghouls](https://terraria.gamepedia.com/Tainted_Ghoul) | Liquid
-| ![](https://d1u5p3l4wpay3k.cloudfront.net/terraria_gamepedia/b/b6/Stinger.png) | **[Stinger](https://terraria.gamepedia.com/Stinger)** | [Poisoned](https://terraria.gamepedia.com/Poisoned) | Dropped by [Hornets](https://terraria.gamepedia.com/Hornet) and [Spiked Jungle Slimes](https://terraria.gamepedia.com/Spiked_Jungle_Slime)  | Liquid
-| ![](https://d1u5p3l4wpay3k.cloudfront.net/terraria_gamepedia/3/30/Vial_of_Venom.png) | **[Vial of Venom](https://terraria.gamepedia.com/Vial_of_Venom)** | [Venom](https://terraria.gamepedia.com/Venom) | Purchased from [Witch Doctor](https://terraria.gamepedia.com/Witch_Doctor) | Liquid
-| ![](https://d1u5p3l4wpay3k.cloudfront.net/terraria_gamepedia/4/43/Gold_Dust.png) | **[Gold Dust](https://terraria.gamepedia.com/Gold_Dust)** | [Midas](https://terraria.gamepedia.com/Midas) | Purchased from [Merchant](https://terraria.gamepedia.com/Merchant) | Powder
+| ![](https://d1u5p3l4wpay3k.cloudfront.net/terraria_gamepedia/b/b6/Stinger.png) | **[Stinger](https://terraria.gamepedia.com/Stinger)** | Inflicts [Poisoned](https://terraria.gamepedia.com/Poisoned) | Dropped by [Hornets](https://terraria.gamepedia.com/Hornet) and [Spiked Jungle Slimes](https://terraria.gamepedia.com/Spiked_Jungle_Slime)  | Liquid
+| ![](https://d1u5p3l4wpay3k.cloudfront.net/terraria_gamepedia/4/43/Gold_Dust.png) | **[Gold Dust](https://terraria.gamepedia.com/Gold_Dust)** | Inflicts [Midas](https://terraria.gamepedia.com/Midas) | Purchased from [Merchant](https://terraria.gamepedia.com/Merchant) after defeating the [Wall of Flesh](https://terraria.gamepedia.com/Wall_of_Flesh) | Powder
+| ![](https://d1u5p3l4wpay3k.cloudfront.net/terraria_gamepedia/1/19/Cursed_Flame.png) | **[Cursed Flame](https://terraria.gamepedia.com/Cursed_Flame)** | Inflicts [Cursed Inferno](https://terraria.gamepedia.com/Cursed_Inferno) | Dropped by [World Feeders](https://terraria.gamepedia.com/World_Feeder), [Clingers](https://terraria.gamepedia.com/Clinger), and [Vile Ghouls](https://terraria.gamepedia.com/Vile_Ghoul) | Liquid
+| ![](https://d1u5p3l4wpay3k.cloudfront.net/terraria_gamepedia/4/47/Ichor.png) | **[Ichor](https://terraria.gamepedia.com/Ichor)** | Inflicts [Ichor](https://terraria.gamepedia.com/Ichor_(debuff)) | Dropped by [Ichor Stickers](https://terraria.gamepedia.com/Ichor_Sticker) and [Tainted Ghouls](https://terraria.gamepedia.com/Tainted_Ghoul) | Liquid
+| ![](https://d1u5p3l4wpay3k.cloudfront.net/terraria_gamepedia/a/a8/Nanites.png) | **[Nanites](https://terraria.gamepedia.com/Nanites)** | Inflicts [Confused](https://terraria.gamepedia.com/Confused) | Purchased from [Cyborg](https://terraria.gamepedia.com/Cyborg) | Powder
+| ![](https://d1u5p3l4wpay3k.cloudfront.net/terraria_gamepedia/3/30/Vial_of_Venom.png) | **[Vial of Venom](https://terraria.gamepedia.com/Vial_of_Venom)** | Inflicts [Venom](https://terraria.gamepedia.com/Venom) | Purchased from [Witch Doctor](https://terraria.gamepedia.com/Witch_Doctor) after defeating [Plantera](https://terraria.gamepedia.com/Plantera) | Liquid
 
 </details>
 
