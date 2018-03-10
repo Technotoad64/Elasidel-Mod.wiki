@@ -1,36 +1,54 @@
-Besides each class's main progression, there is also a chain of "banes", materials used to make weapons that apply heavily-damaging debuffs to specific types of enemies and bosses.
+Besides each class's main progression, there is also a chain of "banes", materials used to make weapons that apply heavily-damaging debuffs to specific types of enemies and bosses. Bosses have a partial weakness to a certain bane that is available before fighting them, and a full weakness to a bane that is available directly after defeating them.
 
-## Bane Progression
+Each bane is either classified as liquid, solid, powder, or metal. The Hermeticist class has full access to the banes, while other classes have access to two or three types of bane.
+
+## Bane Accessibility
+
+<details>
+
+| Class | Available Types |
+| :---: | --------------- |
+| Hermetic | All |
+| Acrobatic | Powder and Metal |
+| Artistic | Powder, Liquid (brushes only), and solid (scribblers only) |
+| Illusionist | Solid and Metal |
+| Magic | Liquid and Solid |
+| Melee | Liquid and Powder |
+| Ranged | Powder, Liquid (arrows only), and Metal (bullets only) |
+| Summoner | Solid and Metal |
+| Throwing | Liquid and Powder |
+
+</details>
+
+## Bane List
 
 <details>
 
 | Image  | Name | Debuff | Type of enemy affected | Crafting Ingredients | Type
 | :---: | :---: | --- | --- | --- | --- |
-| ![](https://i.imgur.com/IhY7aHS.png) | **Distilled Water**  | Bane of the Dry | [Desert](https://terraria.gamepedia.com/Desert) enemies | [Tin](https://terraria.gamepedia.com/Tin_Bar)/[Copper](https://terraria.gamepedia.com/Copper_Bar) Bars, and [Bottled Water](https://terraria.gamepedia.com/Bottled_Water) | liquid
-| ![](https://i.imgur.com/R6ypoT9.png) | **Fast-acting Desiccant**  | Bane of Moisture | [Slimes](https://terraria.gamepedia.com/Slime) and [ocean](https://terraria.gamepedia.com/Ocean) enemies | [Tin](https://terraria.gamepedia.com/Tin_Bar)/[Copper](https://terraria.gamepedia.com/Copper_Bar) Bars, and [Silt Blocks](https://terraria.gamepedia.com/Silt_Blocks) | powder
-| ![](https://i.imgur.com/LBElGE7.png) | **Thermite**  | Bane of Cold | [Snow](https://terraria.gamepedia.com/https://terraria.gamepedia.com/Snow_biome) enemies | [Tin](https://terraria.gamepedia.com/Tin_Bar)/[Copper](https://terraria.gamepedia.com/Copper_Bar) Bars, and [Gel](https://terraria.gamepedia.com/Gel) | powder
-| ![](https://i.imgur.com/UxI9eEs.png) | **Ultraviolet Light** | Bane of Darkness | [Underground](https://terraria.gamepedia.com/Underground) enemies | [Amethysts](https://terraria.gamepedia.com/Amethyst) | solid
-| ![](https://i.imgur.com/ynSN3w4.png) | **Purified Silver** | Bane of the Undead | [Undead](https://terraria.gamepedia.com/Category:Undead_Enemy_NPCs) enemies | [Silver](https://terraria.gamepedia.com/Silver_Bar)/[Tungsten Bars](https://terraria.gamepedia.com/Tungsten_Bar), and [Purification Powder](https://terraria.gamepedia.com/Purification_Powder) | metal
-| ![](https://i.imgur.com/k8mpAr7.png) | **Electrum** | Bane of Greed | Greedy enemies¹ | [Gold](https://terraria.gamepedia.com/Gold_Bar)/[Platinum Bars](https://terraria.gamepedia.com/Platinum_Bar), and [Spiky Balls](https://terraria.gamepedia.com/Spiky_Ball) | metal
-| ![](https://i.imgur.com/GXyGKQU.png) | **Osmium** | Bane of the airborne | [Flying](https://terraria.gamepedia.com/Category:_Flying_Enemy_NPCs) enemies | [Demonite](https://terraria.gamepedia.com/Demonite_Bar)/[Crimtane bars](https://terraria.gamepedia.com/Crimtane_Bar) | metal
-| ![](https://i.imgur.com/5q7QBZr.png) | **Concentrated Allicin** | Bane of Disease | [Corruption](https://terraria.gamepedia.com/The_Corruption) enemies | [Shadow Scales](https://terraria.gamepedia.com/Shadow_Scale), and [Rotten Chunks](https://terraria.gamepedia.com/Rotten_Chunk) | liquid
-| ![](https://i.imgur.com/PEOBOtg.png) | **Ferrous Sulfate** | Bane of Blood | [Crimson](https://terraria.gamepedia.com/The_Crimson) enemies | [Tissue Samples](https://terraria.gamepedia.com/Tissue_Sample), and [Vertebraes](https://terraria.gamepedia.com/Vertebrae) | liquid
-| ![](https://i.imgur.com/iR9ZNr9.png) | **Diatomaceous earth** | Bane of Arthropods | Arthropod enemies² | [Sturdy Fossils](https://terraria.gamepedia.com/Sturdy_Fossil) | powder
-| ![](https://i.imgur.com/oWD5C16.png) | **Cadmium** | Bane of Bones | Skeleton enemies | [Meteorite Bars](https://terraria.gamepedia.com/Meteorite_Bar), and [Wire Bulb](https://terraria.gamepedia.com/Wire_Bulb) | metal
-| ![](https://i.imgur.com/4ArbRqx.png) | **Liquid Air** | Bane of Heat | [Underworld](https://terraria.gamepedia.com/The_Underworld) and lava layer enemies | [Hellstone Bars](https://terraria.gamepedia.com/Hellstone_Bar), and [Ice Torches](https://terraria.gamepedia.com/Ice_Torch) | liquid
-| TBA | **Cold-Wrought Iron** | Bane of the Fair Folk | [Hallow](https://terraria.gamepedia.com/The_Hallow) enemies | [Cobalt](https://terraria.gamepedia.com/Cobalt_Bar)/[Palladium](https://terraria.gamepedia.com/Palladium_Bar) Bars, and [Iron](https://terraria.gamepedia.com/Iron_Bar)/[Lead](https://terraria.gamepedia.com/Lead_Bar) Bars | metal
-| TBA | **Infrared Radiation** | Bane of Machines | Machine-related enemies | [Hallowed Bars](https://terraria.gamepedia.com/Hallowed_Bar), and a [Logic Gate Lamp](https://terraria.gamepedia.com/Logic_Gate_Lamp) | solid
-| TBA | **Enriched Uranium** | Bane of Life | [Jungle](https://terraria.gamepedia.com/Jungle) Enemies | [Chlorophyte Bars](https://terraria.gamepedia.com/The_Jungle), and [Cursed Flame](https://terraria.gamepedia.com/Cursed_Flame)/[Ichor](https://terraria.gamepedia.com/Ichor_(Material)) | solid
-| TBA | **Hydrochloric Acid** | Bane of Ancients | [Lihzahrd temple](https://terraria.gamepedia.com/Jungle_Temple) enemies | [Beetle Husks](https://terraria.gamepedia.com/Beetle_Husk), and [Cursed Flame](https://terraria.gamepedia.com/Cursed_Flame)/[Ichor](https://terraria.gamepedia.com/Ichor_(Material)) | liquid
-| TBA | **Himalayan Salt** | Bane of the Otherworldly | [Lunar pillar](https://terraria.gamepedia.com/Celestial_Pillar) enemies | [Fusion Fragments](https://github.com/Technotoad64/Jon-gedel-Nu-telkoltak-Mod/wiki/Pillars#-fusion--fusional-pillar) and [Crystal Shards](https://terraria.gamepedia.com/Crystal_Shard) | powder
-| TBA | **Laudanum** | Bane of the Eldritch | Post-[Moon Lord](https://terraria.gamepedia.com/Moon_Lord) enemies | [Luminite](https://terraria.gamepedia.com/Luminite) and [Daybloom](https://terraria.gamepedia.com/Daybloom) | liquid
+| ![](https://i.imgur.com/IhY7aHS.png) | **Distilled Water**  | Bane of the Dry | [Desert](https://terraria.gamepedia.com/Desert) enemies | [Tin](https://terraria.gamepedia.com/Tin_Bar)/[Copper](https://terraria.gamepedia.com/Copper_Bar) Bars, and [Bottled Water](https://terraria.gamepedia.com/Bottled_Water) | Liquid
+| ![](https://i.imgur.com/R6ypoT9.png) | **Fast-acting Desiccant**  | Bane of Moisture | [Slimes](https://terraria.gamepedia.com/Slime) and [ocean](https://terraria.gamepedia.com/Ocean) enemies | [Tin](https://terraria.gamepedia.com/Tin_Bar)/[Copper](https://terraria.gamepedia.com/Copper_Bar) Bars, and [Silt Blocks](https://terraria.gamepedia.com/Silt_Blocks) | Powder
+| ![](https://i.imgur.com/LBElGE7.png) | **Thermite**  | Bane of Cold | [Snow](https://terraria.gamepedia.com/https://terraria.gamepedia.com/Snow_biome) enemies | [Tin](https://terraria.gamepedia.com/Tin_Bar)/[Copper](https://terraria.gamepedia.com/Copper_Bar) Bars, and [Gel](https://terraria.gamepedia.com/Gel) | Powder
+| ![](https://i.imgur.com/UxI9eEs.png) | **Ultraviolet Light** | Bane of Darkness | [Underground](https://terraria.gamepedia.com/Underground) enemies | [Amethysts](https://terraria.gamepedia.com/Amethyst) | Solid
+| ![](https://i.imgur.com/ynSN3w4.png) | **Purified Silver** | Bane of the Undead | [Undead](https://terraria.gamepedia.com/Category:Undead_Enemy_NPCs) enemies | [Silver](https://terraria.gamepedia.com/Silver_Bar)/[Tungsten Bars](https://terraria.gamepedia.com/Tungsten_Bar), and [Purification Powder](https://terraria.gamepedia.com/Purification_Powder) | Metal
+| ![](https://i.imgur.com/k8mpAr7.png) | **Electrum** | Bane of Greed | Greedy enemies¹ | [Gold](https://terraria.gamepedia.com/Gold_Bar)/[Platinum Bars](https://terraria.gamepedia.com/Platinum_Bar), and [Spiky Balls](https://terraria.gamepedia.com/Spiky_Ball) | Metal
+| ![](https://i.imgur.com/GXyGKQU.png) | **Osmium** | Bane of the airborne | [Flying](https://terraria.gamepedia.com/Category:_Flying_Enemy_NPCs) enemies | [Demonite](https://terraria.gamepedia.com/Demonite_Bar)/[Crimtane bars](https://terraria.gamepedia.com/Crimtane_Bar) | Metal
+| ![](https://i.imgur.com/5q7QBZr.png) | **Concentrated Allicin** | Bane of Disease | [Corruption](https://terraria.gamepedia.com/The_Corruption) enemies | [Shadow Scales](https://terraria.gamepedia.com/Shadow_Scale), and [Rotten Chunks](https://terraria.gamepedia.com/Rotten_Chunk) | Liquid
+| ![](https://i.imgur.com/PEOBOtg.png) | **Ferrous Sulfate** | Bane of Blood | [Crimson](https://terraria.gamepedia.com/The_Crimson) enemies | [Tissue Samples](https://terraria.gamepedia.com/Tissue_Sample), and [Vertebraes](https://terraria.gamepedia.com/Vertebrae) | Liquid
+| ![](https://i.imgur.com/iR9ZNr9.png) | **Diatomaceous earth** | Bane of Arthropods | Arthropod enemies² | [Sturdy Fossils](https://terraria.gamepedia.com/Sturdy_Fossil) | Powder
+| ![](https://i.imgur.com/oWD5C16.png) | **Cadmium** | Bane of Bones | Skeleton enemies | [Meteorite Bars](https://terraria.gamepedia.com/Meteorite_Bar), and [Wire Bulb](https://terraria.gamepedia.com/Wire_Bulb) | Metal
+| ![](https://i.imgur.com/4ArbRqx.png) | **Liquid Air** | Bane of Heat | [Underworld](https://terraria.gamepedia.com/The_Underworld) and lava layer enemies | [Hellstone Bars](https://terraria.gamepedia.com/Hellstone_Bar), and [Ice Torches](https://terraria.gamepedia.com/Ice_Torch) | Liquid
+| TBA | **Cold-Wrought Iron** | Bane of the Fair Folk | [Hallow](https://terraria.gamepedia.com/The_Hallow) enemies | [Cobalt](https://terraria.gamepedia.com/Cobalt_Bar)/[Palladium](https://terraria.gamepedia.com/Palladium_Bar) Bars, and [Iron](https://terraria.gamepedia.com/Iron_Bar)/[Lead](https://terraria.gamepedia.com/Lead_Bar) Bars | Metal
+| TBA | **Infrared Radiation** | Bane of Machines | Machine-related enemies | [Hallowed Bars](https://terraria.gamepedia.com/Hallowed_Bar), and a [Logic Gate Lamp](https://terraria.gamepedia.com/Logic_Gate_Lamp) | Solid
+| TBA | **Enriched Uranium** | Bane of Life | [Jungle](https://terraria.gamepedia.com/Jungle) Enemies | [Chlorophyte Bars](https://terraria.gamepedia.com/The_Jungle), and [Cursed Flame](https://terraria.gamepedia.com/Cursed_Flame)/[Ichor](https://terraria.gamepedia.com/Ichor_(Material)) | Solid
+| TBA | **Hydrochloric Acid** | Bane of Ancients | [Lihzahrd temple](https://terraria.gamepedia.com/Jungle_Temple) enemies | [Beetle Husks](https://terraria.gamepedia.com/Beetle_Husk), and [Cursed Flame](https://terraria.gamepedia.com/Cursed_Flame)/[Ichor](https://terraria.gamepedia.com/Ichor_(Material)) | Liquid
+| TBA | **Himalayan Salt** | Bane of the Otherworldly | [Lunar pillar](https://terraria.gamepedia.com/Celestial_Pillar) enemies | [Fusion Fragments](https://github.com/Technotoad64/Jon-gedel-Nu-telkoltak-Mod/wiki/Pillars#-fusion--fusional-pillar) and [Crystal Shards](https://terraria.gamepedia.com/Crystal_Shard) | Powder
+| TBA | **Laudanum** | Bane of the Eldritch | Post-[Moon Lord](https://terraria.gamepedia.com/Moon_Lord) enemies | [Luminite](https://terraria.gamepedia.com/Luminite) and [Daybloom](https://terraria.gamepedia.com/Daybloom) | Liquid
 
 _¹[Goblins](https://terraria.gamepedia.com/Goblin_Army), [pirates](https://terraria.gamepedia.com/Pirate_Invasion), and enemies from the [Old One's Army](https://terraria.gamepedia.com/Old_One's_Army) event._
 
 _²Insects, arachnids, and crustaceans._
 </details>
-
-Bosses have a partial weakness to a certain bane that is available before fighting them, and a full weakness to a bane that is available directly after defeating them.
 
 ## Boss Weaknesses
 
@@ -53,15 +71,3 @@ Bosses have a partial weakness to a certain bane that is available before fighti
 | [**Moon Lord**](https://terraria.gamepedia.com/Moon_Lord) | Himalayan Salts | Laudanum |
 
 </details>
-
-The Hermeticist class has full access to the banes, while other classes have access to two or three types of bane
-
-Hermetic: liquid, powder, solid, and metal
-Melee: liquid and powder
-Summoning: solid and metal
-Magic: liquid and solid
-Ranged: powder, liquid (arrows only), and metal (bullets only)
-Throwing: liquid and powder
-Artistic: powder, liquid (brushes only), and solid (scribblers only)
-Illusory: solid and metal
-Acrobatic: powder and metal
