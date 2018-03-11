@@ -21,7 +21,7 @@ The main types of yoyo used in the acrobat class are **sleepers** (vanilla yoyos
 
 | Image | Name | Obtaining | [Bane](https://github.com/Technotoad64/Elasidel-Mod/wiki/Banes) Infliction |
 | :---: | :--: | --------- | ----- |
-| ![](https://i.imgur.com/GoSEPXH.png) | **Hybrid °0** | Crafted from a [Wooden Yoyo](https://terraria.gamepedia.com/Wooden_Yoyo) and [Iron](https://terraria.gamepedia.com/Iron_Bar)/[Lead](https://terraria.gamepedia.com/Lead_Bar) bars at an Electroplater | None |
+| ![](https://i.imgur.com/GoSEPXH.png) | **Hybrid °0** | Crafted from a [Wooden Yoyo](https://terraria.gamepedia.com/Wooden_Yoyo) and [Iron](https://terraria.gamepedia.com/Iron_Bar)/[Lead](https://terraria.gamepedia.com/Lead_Bar) Bars at an Electroplater | None |
 | ![](https://i.imgur.com/qj7YizK.png) | **Hybrid °0Ds** | Crafted from Fast-acting Desiccant and a Hybrid °0 at an Electroplater | Fast-acting Dessicant |
 | ![](https://i.imgur.com/j8jROUM.png) | **Hybrid °0Th** | Crafted from Thermite and a Hybrid °0 at an Electroplater | Thermite |
 | ![](https://i.imgur.com/9dYi7ZH.png) | **Hybrid °0Ag** | Crafted from Purified Silver and a Hybrid °0 at an Electroplater | Purified Silver |
@@ -29,7 +29,7 @@ The main types of yoyo used in the acrobat class are **sleepers** (vanilla yoyos
 | ![](https://i.imgur.com/cGPFbIW.png) | **Hybrid °0Os** | Crafted from Osmium and a Hybrid °0 at an Electroplater | Osmium |
 | ![](https://i.imgur.com/HpzHSOK.png) | **Hybrid °0Di** | Crafted from Diatomaceous Earth and a Hybrid °0 at an Electroplater | Diatomaceous Earth |
 | ![](https://i.imgur.com/FJ6MLvY.png) | **Hybrid °0Cd** | Crafted from Cadmium and a Hybrid °0 at an Electroplater | Cadmium |
-| ![](https://i.imgur.com/gGVl9hG.png) | **Hybrid °1a** | Crafted from a Pearlwood Yoyo and [Mythril Bar](https://terraria.gamepedia.com/Mythril_Bar)s at an Electroplater
+| ![](https://i.imgur.com/gGVl9hG.png) | **Hybrid °1a** | Crafted from a Pearlwood Yoyo and [Mythril Bars](https://terraria.gamepedia.com/Mythril_Bar) at an Electroplater
 | ![](https://i.imgur.com/3jBIVNn.png) | **Hybrid °1b** | Crafted from a Pearlwood Yoyo and [Orichalcum Bars](https://terraria.gamepedia.com/Orichalcum_Bar) at an Electroplater
 
 </details>
@@ -60,8 +60,8 @@ The main types of yoyo used in the acrobat class are **sleepers** (vanilla yoyos
 | ![](https://i.imgur.com/OAsjRjd.png) | **Cantata**  | Crafted from an [Enchanted Boomerang](https://terraria.gamepedia.com/Enchanted_Boomerang) at an [Axle Inserter](https://github.com/Technotoad64/Elasidel-Mod/wiki/Crafting-Stations#axle-inserter) |
 | ![](https://i.imgur.com/n2URtDP.png) | **Opes Ex Glacies**  | Crafted from an [Ice Boomerang](https://terraria.gamepedia.com/Ice_Boomerang) at an [Axle Inserter](https://github.com/Technotoad64/Elasidel-Mod/wiki/Crafting-Stations#axle-inserter) |
 | ![](https://i.imgur.com/L6s9EaL.png) | **Natalicium**  | Crafted from a [Wooden Yoyo](https://terraria.gamepedia.com/Wooden_Yoyo) and [Confetti](https://terraria.gamepedia.com/Confetti) at a [Work Bench](https://terraria.gamepedia.com/Work_Bench) |
-| ![](https://i.imgur.com/fYNMO73.png) | **E Lucis Circulo**  | Crafted from a [Light Disc](https://terraria.gamepedia.com/Light_Disc) at an [Axle Inserter](https://github.com/Technotoad64/Elasidel-Mod/wiki/Crafting-Stations#axle-inserter) | Another yoyo appears every 7 seconds (Max 3) |
-| ![](https://i.imgur.com/BYPAFTe.png) | **Vivi Ex Luto**  | Crafted from a [Possessed Hatchet](https://terraria.gamepedia.com/Possessed_Hatchet) at an [Axle Inserter](https://github.com/Technotoad64/Elasidel-Mod/wiki/Crafting-Stations#axle-inserter) | Creates another yoyo every 5 seconds (Max 3) and yoyos home in on enemies |
+| ![](https://i.imgur.com/fYNMO73.png) | **E Lucis Circulo**  | Crafted from a [Light Disc](https://terraria.gamepedia.com/Light_Disc) at an [Axle Inserter](https://github.com/Technotoad64/Elasidel-Mod/wiki/Crafting-Stations#axle-inserter) | Throws up to 3 yoyos |
+| ![](https://i.imgur.com/BYPAFTe.png) | **Vivi Ex Luto**  | Crafted from a [Possessed Hatchet](https://terraria.gamepedia.com/Possessed_Hatchet) at an [Axle Inserter](https://github.com/Technotoad64/Elasidel-Mod/wiki/Crafting-Stations#axle-inserter) | Throws up to 3 yoyos which home in on enemies |
 
 </details>
 
