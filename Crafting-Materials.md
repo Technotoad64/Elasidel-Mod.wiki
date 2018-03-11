@@ -1,6 +1,6 @@
 The crafting materials of the Elasidel mod. A crafting material is an item used to make one or more other items. This is usually done by combining different crafting materials. The Guide can tell if an item can be used as a crafting material. Weapons and Items will not be shown, only basic modded crafting materials.
 
-##Materials
+## Materials
 
 <details>
 
