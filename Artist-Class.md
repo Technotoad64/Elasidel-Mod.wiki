@@ -48,7 +48,7 @@ The Artist class has two main types of weapons: Scribblers and Painters. All wea
 | :---: | :---: | --- | --- |
 | ![](https://i.imgur.com/kFYyEr2.png) | **Topaz Brush**  | Crafted with [Topazes](https://terraria.gamepedia.com/Topaz) and [Tin Bars](https://terraria.gamepedia.com/Tin_Bar) | |
 | ![](https://i.imgur.com/MlW8T9W.png) | **Amethyst Brush**  | Crafted with [Amethysts](https://terraria.gamepedia.com/Amethyst) and [Copper Bars](https://terraria.gamepedia.com/Copper_Bar) | |
-| ![](https://i.imgur.com/wQaDqj6.png) | **Emerald Brush**  | Crafted with [Emeralds](https://terraria.gamepedia.com/Emerald) and [Tungster Bars](https://terraria.gamepedia.com/Tungsten_Bar) | |
+| ![](https://i.imgur.com/wQaDqj6.png) | **Emerald Brush**  | Crafted with [Emeralds](https://terraria.gamepedia.com/Emerald) and [Tungsten Bars](https://terraria.gamepedia.com/Tungsten_Bar) | |
 | ![](https://i.imgur.com/IDiEJXj.png) | **Sapphire Brush**  | Crafted with [Sapphires](https://terraria.gamepedia.com/Sapphire) and [Silver Bars](https://terraria.gamepedia.com/Silver_Bar) | |
 | ![](https://i.imgur.com/Gu6VLrc.png) | **Ruby Brush**  | Crafted with [Rubies](https://terraria.gamepedia.com/Ruby) and [Gold Bars](https://terraria.gamepedia.com/Gold_bar) | |
 | ![](https://i.imgur.com/1ZcxTty.png) | **Diamond Brush**  | Crafted with [Diamonds](https://terraria.gamepedia.com/Diamond) and [Platinum Bars](https://terraria.gamepedia.com/Platinum_Bar) | |
