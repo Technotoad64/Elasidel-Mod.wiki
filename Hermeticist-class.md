@@ -16,6 +16,18 @@
 
 </details>
 
+## Wands
+
+<details>
+
+| Image | Name | Obtaining | Other |
+| :---: | :--: | --------- | ----- |
+| ![](https://cdn.discordapp.com/attachments/415293860759994370/422173316594270210/Demonite_Wand.png) | **Demonite Wand** | Made with [Demonite Bars](https://terraria.gamepedia.com/Demonite_Bar) at an [Iron](https://terraria.gamepedia.com/Pre-Hardmode_Anvils)/[Lead](https://terraria.gamepedia.com/Pre-Hardmode_Anvils) [Anvil](https://terraria.gamepedia.com/Pre-Hardmode_Anvils) | TBA |
+| ![](https://cdn.discordapp.com/attachments/415293860759994370/422173316661510165/Dungeon_Wand_4.png) | **Dungeon Wand** | Obtained from [Dungeon Chests](https://terraria.gamepedia.com/Dungeon_Chest) | TBA |
+| ![](https://cdn.discordapp.com/attachments/415293860759994370/422173317357633558/Inferno_Wand.png) | **Inferno Wand** | Crafted with [Hellstone Bars](https://terraria.gamepedia.com/Hellstone_Bar) at an [Iron](https://terraria.gamepedia.com/Pre-Hardmode_Anvils)/[Lead](https://terraria.gamepedia.com/Pre-Hardmode_Anvils) [Anvil](https://terraria.gamepedia.com/Pre-Hardmode_Anvils) | TBA |
+| ![](https://cdn.discordapp.com/attachments/415293860759994370/422173320134393856/Lung_Mei.png) | **Lung Mei** | Crafted with TBA and TBA | TBA |
+
+</details>
 ## Payloads
 
 <details>
