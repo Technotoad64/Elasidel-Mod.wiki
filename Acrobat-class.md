@@ -19,7 +19,7 @@ The main types of yoyo used in the acrobat class are **sleepers** (vanilla yoyos
 
 ### Baneful Progression
 
-| Image | Name | Obtaining | Bane Infliction |
+| Image | Name | Obtaining | [Bane](https://github.com/Technotoad64/Elasidel-Mod/wiki/Banes) Infliction |
 | :---: | :--: | --------- | ----- |
 | ![](https://i.imgur.com/GoSEPXH.png) | **Hybrid °0** | Crafted from a [Wooden Yoyo](https://terraria.gamepedia.com/Wooden_Yoyo) and [Iron](https://terraria.gamepedia.com/Iron_Bar)/[Lead](https://terraria.gamepedia.com/Lead_Bar) bars at an Electroplater
 | ![](https://i.imgur.com/qj7YizK.png) | **Hybrid °0Ds** | Crafted from Fast-acting Desiccant and a Hybrid °0 at an Electroplater | Fast-acting Dessicant |
