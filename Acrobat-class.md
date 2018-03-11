@@ -61,7 +61,7 @@ The main types of yoyo used in the acrobat class are **sleepers** (vanilla yoyos
 | ![](https://i.imgur.com/n2URtDP.png) | **Opes Ex Glacies**  | Crafted from an [Ice Boomerang](https://terraria.gamepedia.com/Ice_Boomerang) at an [Axle Inserter](https://github.com/Technotoad64/Elasidel-Mod/wiki/Crafting-Stations#axle-inserter) |
 | ![](https://i.imgur.com/L6s9EaL.png) | **Natalicium**  | Crafted from a [Wooden Yoyo](https://terraria.gamepedia.com/Wooden_Yoyo) and [Confetti](https://terraria.gamepedia.com/Confetti) at a [Work Bench](https://terraria.gamepedia.com/Work_Bench) |
 | ![](https://i.imgur.com/fYNMO73.png) | **E Lucis Circulo**  | Crafted from a [Light Disc](https://terraria.gamepedia.com/Light_Disc) at an [Axle Inserter](https://github.com/Technotoad64/Elasidel-Mod/wiki/Crafting-Stations#axle-inserter) | Another yoyo appears every 7 seconds (Max 3) |
-| ![](https://i.imgur.com/BYPAFTe.png) | **Vivi Ex Luto**  | Crafted from a [Possessed Hatchet](https://terraria.gamepedia.com/Possessed_Hatchet) at an [Axle Inserter](https://github.com/Technotoad64/Elasidel-Mod/wiki/Crafting-Stations#axle-inserter) | Yoyo homes in on enemies |
+| ![](https://i.imgur.com/BYPAFTe.png) | **Vivi Ex Luto**  | Crafted from a [Possessed Hatchet](https://terraria.gamepedia.com/Possessed_Hatchet) at an [Axle Inserter](https://github.com/Technotoad64/Elasidel-Mod/wiki/Crafting-Stations#axle-inserter) | Creates another yoyo every 5 seconds (Max 3) and yoyos home in on enemies |
 
 </details>
 
