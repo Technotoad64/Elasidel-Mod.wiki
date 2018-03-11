@@ -1,6 +1,6 @@
 The Artist class has two main types of weapons: Scribblers and Painters. All weapons have a stat called "stroke length", functionally similar to yoyo duration. Stroke length is how far the weapon's main projectile can travel before the weapon has to be fired again. The projectile spawns where the cursor is when the use/attack button starts being held down, but most weapons require line of sight with the area where the projectile will spawn. All weapons deal "artistic" damage.
 
-* **Scribblers** are things like pencils or pens. Scribblers function similarly to Thorium's Kinetic Knife; a small projectile follows the cursor and deals damage when "slashed" across a target. Damage dealt is increased by moving the cursor more quickly, and by hitting a target (can be multiple enemies or the same enemy) multiple times in one stroke; this is to encourage the user the make "scribbling" motions with the cursor instead of just keeping it in place.
+* **Scribblers** are things like pencils or pens. Scribblers function similarly to Thorium's Kinetic Knife; a small projectile follows the cursor and deals damage when "slashed" across a target. Damage dealt is increased by moving the cursor more quickly, and by hitting a target (can be multiple enemies or the same enemy) multiple times in one stroke; this is to encourage the user the make "scribbling" motions with the cursor instead of just keeping it in place. They tend to be able to be usable longer, but have weaker attacks than painters.
 
 * **Painters** are things like sponges or paint brushes. Painters function similarly to a combination of the [Rainbow Gun](https://terraria.gamepedia.com/Rainbow_Gun) and [Magic Missile](https://terraria.gamepedia.com/Magic_Missile); a medium-sized projectile follows the cursor and leaves a damaging trail that persists for a few seconds. The duration of the trail, size of the projectile (and by extension, the trail's width), and the projectile's maximum speed are variable. The idea is that player is "painting" on their screen.
 
@@ -24,19 +24,19 @@ The Artist class has two main types of weapons: Scribblers and Painters. All wea
 
 <details>
 
-| Image  | Name | Obtaining |
-| :---: | :---: | --- |
-| ![](https://i.imgur.com/W5YuRJ8.png) | **Wood Pencil**  | Crafted with 12 [Wood](https://terraria.gamepedia.com/Wood) and 5 [Iron](https://terraria.gamepedia.com/Iron_Bar)/[Lead](https://terraria.gamepedia.com/Lead_Bar) Bars |
-| ![](https://i.imgur.com/zHEPFH0.png) | **Palm Pencil**  | Crafted with 12 [Palm Wood](https://terraria.gamepedia.com/Palm_Wood) and 5 [Iron](https://terraria.gamepedia.com/Iron_Bar)/[Lead](https://terraria.gamepedia.com/Lead_Bar) Bars |
-| ![](https://cdn.discordapp.com/attachments/414226376674115595/422506359360061451/Cactus_Pencil_1.png) | **Cactus Pencil**  | Crafted with 12 [Cactus](https://terraria.gamepedia.com/Cactus) and 5 [Iron](https://terraria.gamepedia.com/Cactus)/[Lead](https://terraria.gamepedia.com/Lead_Bar) Bars  |
-| ![](https://i.imgur.com/dYLckwu.png) | **Rich Mahogany Pencil**  | Crafted with 12 [Rich Mahogany](https://terraria.gamepedia.com/Rich_Mahogany) and 5 [Iron](https://terraria.gamepedia.com/Iron_Bar)/[Lead](https://terraria.gamepedia.com/Lead_Bar) Bars  |
-| TBA | **Boreal Pencil**  | Crafted with 12 [Boreal Wood](https://terraria.gamepedia.com/Boreal_Wood) and 5 [Iron](https://terraria.gamepedia.com/Iron_Bar)/[Lead](https://terraria.gamepedia.com/Lead_Bar) Bars  |
-| ![](https://cdn.discordapp.com/attachments/414091742841798666/422185195542937601/EbonwoodPencil.png) | **Ebonwood Pencil**  | Crafted with 12 [Ebonwood](https://terraria.gamepedia.com/Ebonwood) and 5 [Iron](https://terraria.gamepedia.com/Iron_Bar)/[Lead](https://terraria.gamepedia.com/Lead_Bar) Bars  |
-| ![](https://cdn.discordapp.com/attachments/414091742841798666/422183716253728778/ShadewoodPencil.png) | **Shadewood Pencil**  | Crafted with 12 [Shadewood](https://terraria.gamepedia.com/Shadewood) and 5 [Iron](https://terraria.gamepedia.com/Iron_Bar)/[Lead](https://terraria.gamepedia.com/Lead_Bar) Bars  |
-| TBA | **Dynasty Pencil**  | Crafted with 12 [Dynasty Wood](https://terraria.gamepedia.com/Dynasty_Wood) and 5 [Iron](https://terraria.gamepedia.com/Iron_Bar)/[Lead](https://terraria.gamepedia.com/Lead_Bar) Bars  |
-| ![](https://i.imgur.com/nyuQXIP.png) | **Pearlwood Pencil** | Crafted with 12 [Pearlwood](https://terraria.gamepedia.com/Pearlwood) and 5 [Iron](https://terraria.gamepedia.com/Iron_Bar)/[Lead](https://terraria.gamepedia.com/Lead_Bar) Bars |
-| TBA | **Spooky Pencil**  | Crafted with 12 [Spooky Wood](https://terraria.gamepedia.com/Spooky_Wood) and 5 [Iron](https://terraria.gamepedia.com/Iron_Bar)/[Lead](https://terraria.gamepedia.com/Lead_Bar) Bars  |
-| ![](https://i.imgur.com/UEOEgrQ.png) | **Golden Pen**  | TBA |
+| Image  | Name | Obtaining | Tooltip |
+| :---: | :---: | --- | ------- |
+| ![](https://i.imgur.com/W5YuRJ8.png) | **Wood Pencil**  | Crafted with 12 [Wood](https://terraria.gamepedia.com/Wood) and 5 [Iron](https://terraria.gamepedia.com/Iron_Bar)/[Lead](https://terraria.gamepedia.com/Lead_Bar) Bars | |
+| ![](https://i.imgur.com/zHEPFH0.png) | **Palm Pencil**  | Crafted with 12 [Palm Wood](https://terraria.gamepedia.com/Palm_Wood) and 5 [Iron](https://terraria.gamepedia.com/Iron_Bar)/[Lead](https://terraria.gamepedia.com/Lead_Bar) Bars | |
+| ![](https://cdn.discordapp.com/attachments/414226376674115595/422506359360061451/Cactus_Pencil_1.png) | **Cactus Pencil**  | Crafted with 12 [Cactus](https://terraria.gamepedia.com/Cactus) and 5 [Iron](https://terraria.gamepedia.com/Cactus)/[Lead](https://terraria.gamepedia.com/Lead_Bar) Bars  | _Who would ever write with this?_ |
+| ![](https://i.imgur.com/dYLckwu.png) | **Rich Mahogany Pencil**  | Crafted with 12 [Rich Mahogany](https://terraria.gamepedia.com/Rich_Mahogany) and 5 [Iron](https://terraria.gamepedia.com/Iron_Bar)/[Lead](https://terraria.gamepedia.com/Lead_Bar) Bars  | |
+| TBA | **Boreal Pencil**  | Crafted with 12 [Boreal Wood](https://terraria.gamepedia.com/Boreal_Wood) and 5 [Iron](https://terraria.gamepedia.com/Iron_Bar)/[Lead](https://terraria.gamepedia.com/Lead_Bar) Bars  | |
+| ![](https://cdn.discordapp.com/attachments/414091742841798666/422185195542937601/EbonwoodPencil.png) | **Ebonwood Pencil**  | Crafted with 12 [Ebonwood](https://terraria.gamepedia.com/Ebonwood) and 5 [Iron](https://terraria.gamepedia.com/Iron_Bar)/[Lead](https://terraria.gamepedia.com/Lead_Bar) Bars  | |
+| ![](https://cdn.discordapp.com/attachments/414091742841798666/422183716253728778/ShadewoodPencil.png) | **Shadewood Pencil**  | Crafted with 12 [Shadewood](https://terraria.gamepedia.com/Shadewood) and 5 [Iron](https://terraria.gamepedia.com/Iron_Bar)/[Lead](https://terraria.gamepedia.com/Lead_Bar) Bars  | |
+| TBA | **Dynasty Pencil**  | Crafted with 12 [Dynasty Wood](https://terraria.gamepedia.com/Dynasty_Wood) and 5 [Iron](https://terraria.gamepedia.com/Iron_Bar)/[Lead](https://terraria.gamepedia.com/Lead_Bar) Bars  | _Only the fanciest_ |
+| ![](https://i.imgur.com/nyuQXIP.png) | **Pearlwood Pencil** | Crafted with 12 [Pearlwood](https://terraria.gamepedia.com/Pearlwood) and 5 [Iron](https://terraria.gamepedia.com/Iron_Bar)/[Lead](https://terraria.gamepedia.com/Lead_Bar) Bars | |
+| TBA | **Spooky Pencil**  | Crafted with 12 [Spooky Wood](https://terraria.gamepedia.com/Spooky_Wood) and 5 [Iron](https://terraria.gamepedia.com/Iron_Bar)/[Lead](https://terraria.gamepedia.com/Lead_Bar) Bars  | _Words are the scariest thing_ |
+| ![](https://i.imgur.com/UEOEgrQ.png) | **Golden Pen**  | TBA | TBA |
 
 </details>
 
