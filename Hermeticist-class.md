@@ -12,7 +12,7 @@
 
 | Image | Name | Obtaining | Other |
 | :---: | :--: | --------- | ----- |
-| Tba | Tba | Tba | Tba |
+| TBA | TBA | TBA | TBA |
 
 </details>
 
