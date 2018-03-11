@@ -6,6 +6,16 @@
 
 **Hat**: Circlet
 
+## Rods
+
+<details>
+
+| Image | Name | Obtaining | Other |
+| :---: | :--: | --------- | ----- |
+| Tba | Tba | Tba | Tba |
+
+</details>
+
 <details>
 
 | Image  | Name | Crafting Ingredients |
