@@ -15,7 +15,7 @@ The main types of yoyo used in the acrobat class are **sleepers** (vanilla yoyos
 | :---: | :---: | --------- | ----- |
 | ![](https://i.imgur.com/2T2JrnQ.png) | **Yomega Brain of Cthulhu** | Dropped by [Brain of Cthulhu](https://terraria.gamepedia.com/Brain_of_Cthulhu) | Has a chance to [Confuse](https://terraria.gamepedia.com/Confused) hit enemies |
 | ![](https://i.imgur.com/p3GXbrs.png) | **Chasm** | Crafted from a [Malaise](https://terraria.gamepedia.com/Malaise)/[Artery](https://terraria.gamepedia.com/Artery), [Amazon](https://terraria.gamepedia.com/Amazon), [Valor](https://terraria.gamepedia.com/Valor), and [Cascade](https://terraria.gamepedia.com/Cascade) at a [Demon](https://terraria.gamepedia.com/Altar)/[Crimson](https://terraria.gamepedia.com/Altar) Altar |
-| ![](https://i.imgur.com/sSbUB2Y.png) | **Pearlwood Yoyo** | Crafted from [Pearlwood](https://terraria.gamepedia.com/Pearlwood) and [Cobwebs](https://terraria.gamepedia.com/Cobweb) at a [Work Bench](https://terraria.gamepedia.com/Work_Bench)
+| ![](https://i.imgur.com/sSbUB2Y.png) | **Pearlwood Yoyo** | Crafted from 10 [Pearlwood](https://terraria.gamepedia.com/Pearlwood) and 20 [Cobwebs](https://terraria.gamepedia.com/Cobweb) at a [Work Bench](https://terraria.gamepedia.com/Work_Bench)
 
 ### Baneful Progression
 
@@ -73,6 +73,6 @@ The main types of yoyo used in the acrobat class are **sleepers** (vanilla yoyos
 | :---: | :--: | --------- | ----- |
 | ![](https://i.imgur.com/Hj4WrLt.png) | **Amnesia**  | TBA | TBA |
 | ![](https://i.imgur.com/TqrIsFD.png) | **True Chasm**  | Crafted from a [Broken Hero Sword](https://terraria.gamepedia.com/Broken_Hero_Sword) and a Chasm at a [Mythril](https://terraria.gamepedia.com/Hardmode_Anvils)/[Orichalcum](https://terraria.gamepedia.com/Hardmode_Anvils) Anvil | Creates a [True Night's Edge](https://terraria.gamepedia.com/True_Night%27s_Edge) sword beam every 5 seconds towards the cursor |
-| ![](https://i.imgur.com/yTYYwnI.png) | **Mercurial**  | Crafted from Mercurial Fragments at an [Ancient Manipulator](https://terraria.gamepedia.com/Ancient_Manipulator) | Inflicts [Mercury Sickness](https://github.com/Technotoad64/Elasidel-Mod/wiki/Buffs-and-Debuffs) every 5 hits |
+| ![](https://i.imgur.com/yTYYwnI.png) | **Mercurial**  | Crafted from 18 [Mercurial Fragments](https://github.com/Technotoad64/Elasidel-Mod/wiki/Pillars) at an [Ancient Manipulator](https://terraria.gamepedia.com/Ancient_Manipulator) | Inflicts [Mercury Sickness](https://github.com/Technotoad64/Elasidel-Mod/wiki/Buffs-and-Debuffs) every 5 hits |
 
 </details>
