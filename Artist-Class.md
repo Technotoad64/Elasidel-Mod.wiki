@@ -29,6 +29,8 @@ The Artist class has two main types of weapons: Scribblers and Painters. All wea
 | ![](https://i.imgur.com/W5YuRJ8.png) | **Wood Pencil**  | Crafted with [Wood](https://terraria.gamepedia.com/Wood) and [Iron](https://terraria.gamepedia.com/Iron_Bar)/[Lead](https://terraria.gamepedia.com/Lead_Bar) Bars |
 | ![](https://i.imgur.com/zHEPFH0.png) | **Palm Pencil**  | Crafted with [Palm Wood](https://terraria.gamepedia.com/Palm_Wood) and [Iron](https://terraria.gamepedia.com/Iron_Bar)/[Lead](https://terraria.gamepedia.com/Lead_Bar) Bars |
 | ![](https://i.imgur.com/dYLckwu.png) | **Rich Mahogany Pencil**  | Crafted with [Rich Mahogany](https://terraria.gamepedia.com/Rich_Mahogany) and [Iron](https://terraria.gamepedia.com/Iron_Bar)/[Lead](https://terraria.gamepedia.com/Lead_Bar) Bars  |
+| ![](https://cdn.discordapp.com/attachments/414091742841798666/422185195542937601/EbonwoodPencil.png) | *Ebonwood Pencil**  | Crafted with [Ebonwood](https://terraria.gamepedia.com/Ebonwood) and [Iron](https://terraria.gamepedia.com/Iron_Bar)/[Lead](https://terraria.gamepedia.com/Lead_Bar) Bars  |
+| ![](https://cdn.discordapp.com/attachments/414091742841798666/422183716253728778/ShadewoodPencil.png) | **Shadewood Pencil**  | Crafted with [Shadewood](https://terraria.gamepedia.com/Shadewood) and [Iron](https://terraria.gamepedia.com/Iron_Bar)/[Lead](https://terraria.gamepedia.com/Lead_Bar) Bars  |
 | ![](https://i.imgur.com/nyuQXIP.png) | **Pearlwood Pencil** | Crafted with [Pearlwood](https://terraria.gamepedia.com/Pearlwood) and [Iron](https://terraria.gamepedia.com/Iron_Bar)/[Lead](https://terraria.gamepedia.com/Lead_Bar) Bars |
 | ![](https://i.imgur.com/UEOEgrQ.png) | **Golden Pen**  | TBA |
 
