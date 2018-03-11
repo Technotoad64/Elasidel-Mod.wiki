@@ -54,7 +54,7 @@ The Artist class has two main types of weapons: Scribblers and Painters. All wea
 | ![](https://i.imgur.com/rSMMn9d.png) | **Watercolor Bolt**  | Crafted with a Skyware Brush and a [Water Bolt](https://terraria.gamepedia.com/Water_Bolt) | Projectile isn't slowed by water|
 | ![](https://i.imgur.com/wxqZ9Jv.png) | **Jungle Brush** | Crafted with [Jungle Spores](https://terraria.gamepedia.com/Jungle_Spores) and [Vines](https://terraria.gamepedia.com/Vine)| |
 | ![](https://i.imgur.com/CJFCJdC.png) | **Paradise Brush**  | Found in [dungeon](https://terraria.gamepedia.com/Dungeon) chests | |
-| ![](https://i.imgur.com/grh5TFM.png) | **Great Flamebrush** | Crafted from [Hellstone Bars](https://terraria.gamepedia.com/Hellstone_Bar) | |
+| ![](https://i.imgur.com/grh5TFM.png) | **Great Flamebrush** | Crafted from [Hellstone Bars](https://terraria.gamepedia.com/Hellstone_Bar) | Can inflict [On Fire!](https://terraria.gamepedia.com/On_Fire!) |
 | ![](https://i.imgur.com/HvTbujk.png) | **Night's Shade** | Crafted from Demonite/Crimtane brush, Jungle Brush, Paradise Brush, and Great Flamebrush | |
 | ![](https://i.imgur.com/sMpVXFr.png) | **True Night's Shade** | Crafted from a Night's Shade and a [Broken Hero Sword](https://terraria.gamepedia.com/Broken_Hero_Sword) | |
 | ![](https://i.imgur.com/Qqsadsd.png) | **Excalibrush** | Crafted from [Hallowed Bars](https://terraria.gamepedia.com/Hallowed_Bar) | |
