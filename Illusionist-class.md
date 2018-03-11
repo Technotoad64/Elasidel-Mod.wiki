@@ -20,6 +20,8 @@ For reference, [HERE](https://d1u5p3l4wpay3k.cloudfront.net/terraria_gamepedia/t
 | **Auditory** | High | Medium | Medium | Fast |
 | **Tactile** | Medium | Very High | Small | Medium |
 
+## Gloves
+
 | Image | Name | Type | Obtaining |
 | :---: | :--: | :--: | --------- |
 | ![](https://i.imgur.com/OZWYZfZ.png) | **Green Glove** | Field - Tactile | TBA |
