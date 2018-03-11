@@ -15,7 +15,7 @@ The Artist class has two main types of weapons: Scribblers and Painters. All wea
 
 | Image  | Name | Obtaining | Applies |
 | :---: | :---: | --- | :---: |
-| ![](https://i.imgur.com/cyMHxcU.png) | **Whiteout**  | Crafted using two [Frost Cores](https://terraria.gamepedia.com/Frost_Core) and five [Adamantite](https://terraria.gamepedia.com/Adamantite_Bar)/[Titanium](https://terraria.gamepedia.com/Titanium_Bar) bars | [Blinding Blizzard](https://github.com/Technotoad64/Jon-gedel-Nu-telkoltak-Mod/wiki/Buffs-and-Debuffs#debuffs) |
+| ![](https://i.imgur.com/cyMHxcU.png) | **Whiteout**  | Crafted using two [Frost Cores](https://terraria.gamepedia.com/Frost_Core) and five [Adamantite](https://terraria.gamepedia.com/Adamantite_Bar)/[Titanium](https://terraria.gamepedia.com/Titanium_Bar) Bars | [Blinding Blizzard](https://github.com/Technotoad64/Jon-gedel-Nu-telkoltak-Mod/wiki/Buffs-and-Debuffs#debuffs) |
 | ![](https://i.imgur.com/kwV0kXe.png) | **Skeletron Primer**  | Dropped by [Skeletron Prime](https://terraria.gamepedia.com/Skeletron_Prime) | [Primer](https://github.com/Technotoad64/Jon-gedel-Nu-telkoltak-Mod/wiki/Buffs-and-Debuffs#debuffs) |
 
 </details>
