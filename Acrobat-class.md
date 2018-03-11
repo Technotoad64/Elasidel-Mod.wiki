@@ -73,6 +73,6 @@ The main types of yoyo used in the acrobat class are **sleepers** (vanilla yoyos
 | :---: | :--: | --------- | ----- |
 | ![](https://i.imgur.com/Hj4WrLt.png) | **Amnesia**  | TBA | TBA |
 | ![](https://i.imgur.com/TqrIsFD.png) | **True Chasm**  | Crafted from a [Broken Hero Sword](https://terraria.gamepedia.com/Broken_Hero_Sword) and a Chasm at a [Mythril](https://terraria.gamepedia.com/Hardmode_Anvils)/[Orichalcum](https://terraria.gamepedia.com/Hardmode_Anvils) Anvil | Creates a [True Night's Edge](https://terraria.gamepedia.com/True_Night%27s_Edge) sword beam every 5 seconds towards the cursor |
-| ![](https://i.imgur.com/yTYYwnI.png) | **Mercurial**  | Crafted from Mercurial Fragments at an [Ancient Manipulator](https://terraria.gamepedia.com/Ancient_Manipulator) |
+| ![](https://i.imgur.com/yTYYwnI.png) | **Mercurial**  | Crafted from Mercurial Fragments at an [Ancient Manipulator](https://terraria.gamepedia.com/Ancient_Manipulator) | Inflicts [Mercury Sickness](https://github.com/Technotoad64/Elasidel-Mod/wiki/Buffs-and-Debuffs) every 5 hits |
 
 </details>
