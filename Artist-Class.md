@@ -15,8 +15,8 @@ The Artist class has two main types of weapons: Scribblers and Painters. All wea
 
 | Image  | Name | Obtaining | Applies |
 | :---: | :---: | --- | :---: |
-| ![](https://i.imgur.com/cyMHxcU.png) | **Whiteout**  | Crafted using two [Frost Cores](https://terraria.gamepedia.com/Frost_Core) and five [Adamantite](https://terraria.gamepedia.com/Adamantite_Bar)/[Titanium](https://terraria.gamepedia.com/Titanium_Bar) Bars | [Blinding Blizzard](https://github.com/Technotoad64/Jon-gedel-Nu-telkoltak-Mod/wiki/Buffs-and-Debuffs#debuffs) |
-| ![](https://i.imgur.com/kwV0kXe.png) | **Skeletron Primer**  | Dropped by [Skeletron Prime](https://terraria.gamepedia.com/Skeletron_Prime) | [Primer](https://github.com/Technotoad64/Jon-gedel-Nu-telkoltak-Mod/wiki/Buffs-and-Debuffs#debuffs) |
+| ![](https://i.imgur.com/AhmWZ7o.png) | **Whiteout**  | Has a 23.75% chance of being dropped by [Ice Mimics](https://terraria.gamepedia.com/Mimic) | [Blinding Blizzard](https://github.com/Technotoad64/Jon-gedel-Nu-telkoltak-Mod/wiki/Buffs-and-Debuffs#debuffs) |
+| ![](https://i.imgur.com/9L2L8OY.png) | **Skeletron Primer**  | Dropped by [Skeletron Prime](https://terraria.gamepedia.com/Skeletron_Prime) | [Primer](https://github.com/Technotoad64/Jon-gedel-Nu-telkoltak-Mod/wiki/Buffs-and-Debuffs#debuffs) |
 
 </details>
 
@@ -36,7 +36,7 @@ The Artist class has two main types of weapons: Scribblers and Painters. All wea
 | TBA | **Dynasty Pencil**  | Crafted with 12 [Dynasty Wood](https://terraria.gamepedia.com/Dynasty_Wood) and 5 [Iron](https://terraria.gamepedia.com/Iron_Bar)/[Lead](https://terraria.gamepedia.com/Lead_Bar) Bars  | _Only the fanciest_ |
 | ![](https://i.imgur.com/nyuQXIP.png) | **Pearlwood Pencil** | Crafted with 12 [Pearlwood](https://terraria.gamepedia.com/Pearlwood) and 5 [Iron](https://terraria.gamepedia.com/Iron_Bar)/[Lead](https://terraria.gamepedia.com/Lead_Bar) Bars | |
 | TBA | **Spooky Pencil**  | Crafted with 12 [Spooky Wood](https://terraria.gamepedia.com/Spooky_Wood) and 5 [Iron](https://terraria.gamepedia.com/Iron_Bar)/[Lead](https://terraria.gamepedia.com/Lead_Bar) Bars  | _Words are the scariest thing_ |
-| ![](https://i.imgur.com/UEOEgrQ.png) | **Golden Pen**  | TBA | TBA |
+| ![](https://i.imgur.com/UEOEgrQ.png) | **Golden Pen**  | TBA | |
 
 </details>
 
@@ -55,7 +55,7 @@ The Artist class has two main types of weapons: Scribblers and Painters. All wea
 | ![](https://i.imgur.com/AFktbVq.png) | **Skyware Brush** | Crafted with [Clouds](https://terraria.gamepedia.com/Cloud) and [Fallen Stars](https://terraria.gamepedia.com/Fallen_Star)| |
 | ![](https://i.imgur.com/VmKbMxD.png) | **Demonite Brush**  | Crafted with [Demonite Bars](https://terraria.gamepedia.com/Demonite_Bar) | |
 | ![](https://i.imgur.com/w5NtfkD.png) | **Crimtane Brush**  | Crafted with [Crimtane Bars](https://terraria.gamepedia.com/Crimtane_Bar) | |
-| ![](https://cdn.discordapp.com/attachments/414091742841798666/422462985638903829/Forgotten_Brush.png) | **Forgotten Brush** | TBA | TBA |
+| ![](https://i.imgur.com/5JCFPi3.png) | **Forgotten Brush** | TBA | TBA |
 | ![](https://i.imgur.com/rSMMn9d.png) | **Watercolor Bolt**  | Crafted with a Skyware Brush and a [Water Bolt](https://terraria.gamepedia.com/Water_Bolt) | Projectile isn't slowed by [Liquids](https://terraria.gamepedia.com/Liquids) |
 | ![](https://i.imgur.com/wxqZ9Jv.png) | **Jungle Brush** | Crafted with [Jungle Spores](https://terraria.gamepedia.com/Jungle_Spores) and [Vines](https://terraria.gamepedia.com/Vine)| |
 | ![](https://i.imgur.com/CJFCJdC.png) | **Paradise Brush**  | Found in [dungeon](https://terraria.gamepedia.com/Dungeon) chests | |
