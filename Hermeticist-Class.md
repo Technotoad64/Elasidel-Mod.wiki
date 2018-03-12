@@ -6,16 +6,6 @@
 
 **Hat**: Circlet
 
-## Rods
-
-<details>
-
-| Image | Name | Obtaining | Other |
-| :---: | :--: | --------- | ----- |
-| TBA | TBA | TBA | TBA |
-
-</details>
-
 ## Wands
 
 <details>
@@ -26,6 +16,16 @@
 | ![](https://i.imgur.com/CjlXBnu.png) | **Runic Wand** | Obtained from [Dungeon Chests](https://terraria.gamepedia.com/Dungeon_Chest) |
 | ![](https://i.imgur.com/j0cSbcM.png) | **Inferno Wand** | Crafted with [Hellstone Bars](https://terraria.gamepedia.com/Hellstone_Bar) at an [Iron](https://terraria.gamepedia.com/Pre-Hardmode_Anvils)/[Lead](https://terraria.gamepedia.com/Pre-Hardmode_Anvils) [Anvil](https://terraria.gamepedia.com/Pre-Hardmode_Anvils) |
 | ![](https://i.imgur.com/DuT9j63.png) | **Lung Mei** | TBA |
+
+</details>
+
+## Rods
+
+<details>
+
+| Image | Name | Obtaining | Other |
+| :---: | :--: | --------- | ----- |
+| TBA | TBA | TBA | TBA |
 
 </details>
 
