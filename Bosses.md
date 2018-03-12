@@ -1,4 +1,4 @@
-Below is a lit of all bosses added in the Elasidel mod.
+Below is a list of all bosses added in the Elasidel mod.
 
 ## Van Ghost
 
