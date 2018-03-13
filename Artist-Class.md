@@ -24,7 +24,7 @@ The Artist class has two main types of weapons: Scribblers and Painters. All wea
 
 <details>
 
-| Image  | Name | Obtaining | Tooltip |
+| Image  | Name | Obtaining | Tooltip | 
 | :---: | :---: | --- | ------- |
 | ![](https://i.imgur.com/W5YuRJ8.png) | **Wood Pencil**  | Crafted with 12 [Wood](https://terraria.gamepedia.com/Wood) and 5 [Iron](https://terraria.gamepedia.com/Iron_Bar)/[Lead](https://terraria.gamepedia.com/Lead_Bar) Bars | _HB, huh? Does that stand for "Hyper-Basic"?_ |
 | ![](https://i.imgur.com/zHEPFH0.png) | **Palm Pencil**  | Crafted with 12 [Palm Wood](https://terraria.gamepedia.com/Palm_Wood) and 5 [Iron](https://terraria.gamepedia.com/Iron_Bar)/[Lead](https://terraria.gamepedia.com/Lead_Bar) Bars | _It has that weird, crumbly eraser._ |
@@ -44,27 +44,27 @@ The Artist class has two main types of weapons: Scribblers and Painters. All wea
 
 <details>
 
-| Image  | Name | Obtaining | Other |
-| :---: | :---: | --- | --- |
-| ![](https://i.imgur.com/kFYyEr2.png) | **Topaz Brush**  | Crafted with [Topazes](https://terraria.gamepedia.com/Topaz) and [Tin Bars](https://terraria.gamepedia.com/Tin_Bar) | |
-| ![](https://i.imgur.com/MlW8T9W.png) | **Amethyst Brush**  | Crafted with [Amethysts](https://terraria.gamepedia.com/Amethyst) and [Copper Bars](https://terraria.gamepedia.com/Copper_Bar) | |
-| ![](https://i.imgur.com/wQaDqj6.png) | **Emerald Brush**  | Crafted with [Emeralds](https://terraria.gamepedia.com/Emerald) and [Tungsten Bars](https://terraria.gamepedia.com/Tungsten_Bar) | |
-| ![](https://i.imgur.com/IDiEJXj.png) | **Sapphire Brush**  | Crafted with [Sapphires](https://terraria.gamepedia.com/Sapphire) and [Silver Bars](https://terraria.gamepedia.com/Silver_Bar) | |
-| ![](https://i.imgur.com/Gu6VLrc.png) | **Ruby Brush**  | Crafted with [Rubies](https://terraria.gamepedia.com/Ruby) and [Gold Bars](https://terraria.gamepedia.com/Gold_bar) | |
-| ![](https://i.imgur.com/1ZcxTty.png) | **Diamond Brush**  | Crafted with [Diamonds](https://terraria.gamepedia.com/Diamond) and [Platinum Bars](https://terraria.gamepedia.com/Platinum_Bar) | |
-| ![](https://i.imgur.com/AFktbVq.png) | **Skyware Brush** | Crafted with [Clouds](https://terraria.gamepedia.com/Cloud) and [Fallen Stars](https://terraria.gamepedia.com/Fallen_Star)| |
-| ![](https://i.imgur.com/VmKbMxD.png) | **Demonite Brush**  | Crafted with [Demonite Bars](https://terraria.gamepedia.com/Demonite_Bar) | |
-| ![](https://i.imgur.com/w5NtfkD.png) | **Crimtane Brush**  | Crafted with [Crimtane Bars](https://terraria.gamepedia.com/Crimtane_Bar) | |
-| ![](https://i.imgur.com/5JCFPi3.png) | **Forgotten Brush** | TBA | TBA |
-| ![](https://i.imgur.com/rSMMn9d.png) | **Watercolor Bolt**  | Crafted with a Skyware Brush and a [Water Bolt](https://terraria.gamepedia.com/Water_Bolt) | Projectile isn't slowed by [Liquids](https://terraria.gamepedia.com/Liquids) |
-| ![](https://i.imgur.com/wxqZ9Jv.png) | **Jungle Brush** | Crafted with [Jungle Spores](https://terraria.gamepedia.com/Jungle_Spores) and [Vines](https://terraria.gamepedia.com/Vine)| |
-| ![](https://i.imgur.com/CJFCJdC.png) | **Paradise Brush**  | Found in [dungeon](https://terraria.gamepedia.com/Dungeon) chests | |
-| ![](https://i.imgur.com/grh5TFM.png) | **Great Flamebrush** | Crafted from [Hellstone Bars](https://terraria.gamepedia.com/Hellstone_Bar) | Can inflict [On Fire!](https://terraria.gamepedia.com/On_Fire!) |
-| ![](https://i.imgur.com/HvTbujk.png) | **Night's Shade** | Crafted from Demonite/Crimtane brush, Jungle Brush, Paradise Brush, and Great Flamebrush | |
-| ![](https://i.imgur.com/sMpVXFr.png) | **True Night's Shade** | Crafted from a Night's Shade and a [Broken Hero Sword](https://terraria.gamepedia.com/Broken_Hero_Sword) | |
-| ![](https://i.imgur.com/Qqsadsd.png) | **Excalibrush** | Crafted from [Hallowed Bars](https://terraria.gamepedia.com/Hallowed_Bar) | |
-| ![](https://i.imgur.com/hMWAKEO.png) | **True Excalibrush** | Crafted from an Excalibrush and a [Broken Hero Sword](https://terraria.gamepedia.com/Broken_Hero_Sword) | |
-| ![](https://i.imgur.com/oPQfI5q.png) | **Fonte Gaia**  | Crafted with a True Excalibrush and a True Night's Shade | |
-| ![](https://i.imgur.com/ADkaHL6.png) | **Van Ghost's Roundbrush**  | Dropped by [Van Ghost](https://github.com/Technotoad64/Jon-gedel-Nu-telkoltak-Mod/wiki/Bosses#van-ghost) | Projectile passes through solid blocks |
+| Image  | Name | Obtaining | Other | Tooltip |
+| :---: | :---: | --- | --- | --- |
+| ![](https://i.imgur.com/kFYyEr2.png) | **Topaz Brush**  | Crafted with [Topazes](https://terraria.gamepedia.com/Topaz) and [Tin Bars](https://terraria.gamepedia.com/Tin_Bar) | | |
+| ![](https://i.imgur.com/MlW8T9W.png) | **Amethyst Brush**  | Crafted with [Amethysts](https://terraria.gamepedia.com/Amethyst) and [Copper Bars](https://terraria.gamepedia.com/Copper_Bar) | | |
+| ![](https://i.imgur.com/wQaDqj6.png) | **Emerald Brush**  | Crafted with [Emeralds](https://terraria.gamepedia.com/Emerald) and [Tungsten Bars](https://terraria.gamepedia.com/Tungsten_Bar) | | |
+| ![](https://i.imgur.com/IDiEJXj.png) | **Sapphire Brush**  | Crafted with [Sapphires](https://terraria.gamepedia.com/Sapphire) and [Silver Bars](https://terraria.gamepedia.com/Silver_Bar) | | |
+| ![](https://i.imgur.com/Gu6VLrc.png) | **Ruby Brush**  | Crafted with [Rubies](https://terraria.gamepedia.com/Ruby) and [Gold Bars](https://terraria.gamepedia.com/Gold_bar) | | |
+| ![](https://i.imgur.com/1ZcxTty.png) | **Diamond Brush**  | Crafted with [Diamonds](https://terraria.gamepedia.com/Diamond) and [Platinum Bars](https://terraria.gamepedia.com/Platinum_Bar) | | |
+| ![](https://i.imgur.com/AFktbVq.png) | **Skyware Brush** | Crafted with [Clouds](https://terraria.gamepedia.com/Cloud) and [Fallen Stars](https://terraria.gamepedia.com/Fallen_Star) | | | 
+| ![](https://i.imgur.com/VmKbMxD.png) | **Demonite Brush**  | Crafted with [Demonite Bars](https://terraria.gamepedia.com/Demonite_Bar) | | |
+| ![](https://i.imgur.com/w5NtfkD.png) | **Crimtane Brush**  | Crafted with [Crimtane Bars](https://terraria.gamepedia.com/Crimtane_Bar) | | |
+| ![](https://i.imgur.com/5JCFPi3.png) | **Forgotten Brush** | TBA | TBA | _"For The Colorblind -BR" |
+| ![](https://i.imgur.com/rSMMn9d.png) | **Watercolor Bolt**  | Crafted with a Skyware Brush and a [Water Bolt](https://terraria.gamepedia.com/Water_Bolt) | Projectile isn't slowed by [Liquids](https://terraria.gamepedia.com/Liquids) | |
+| ![](https://i.imgur.com/wxqZ9Jv.png) | **Jungle Brush** | Crafted with [Jungle Spores](https://terraria.gamepedia.com/Jungle_Spores) and [Vines](https://terraria.gamepedia.com/Vine)| | |
+| ![](https://i.imgur.com/CJFCJdC.png) | **Paradise Brush**  | Found in [dungeon](https://terraria.gamepedia.com/Dungeon) chests | | |
+| ![](https://i.imgur.com/grh5TFM.png) | **Great Flamebrush** | Crafted from [Hellstone Bars](https://terraria.gamepedia.com/Hellstone_Bar) | Can inflict [On Fire!](https://terraria.gamepedia.com/On_Fire!) | |
+| ![](https://i.imgur.com/HvTbujk.png) | **Night's Shade** | Crafted from Demonite/Crimtane brush, Jungle Brush, Paradise Brush, and Great Flamebrush | | |
+| ![](https://i.imgur.com/sMpVXFr.png) | **True Night's Shade** | Crafted from a Night's Shade and a [Broken Hero Sword](https://terraria.gamepedia.com/Broken_Hero_Sword) | | |
+| ![](https://i.imgur.com/Qqsadsd.png) | **Excalibrush** | Crafted from [Hallowed Bars](https://terraria.gamepedia.com/Hallowed_Bar) | | |
+| ![](https://i.imgur.com/hMWAKEO.png) | **True Excalibrush** | Crafted from an Excalibrush and a [Broken Hero Sword](https://terraria.gamepedia.com/Broken_Hero_Sword) | | |
+| ![](https://i.imgur.com/oPQfI5q.png) | **Fonte Gaia**  | Crafted with a True Excalibrush and a True Night's Shade | | |
+| ![](https://i.imgur.com/ADkaHL6.png) | **Van Ghost's Roundbrush**  | Dropped by [Van Ghost](https://github.com/Technotoad64/Jon-gedel-Nu-telkoltak-Mod/wiki/Bosses#van-ghost) | Projectile passes through solid blocks | |
 
 </details>
