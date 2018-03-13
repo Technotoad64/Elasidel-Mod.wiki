@@ -27,14 +27,14 @@ The Artist class has two main types of weapons: Scribblers and Painters. All wea
 | Image  | Name | Obtaining | Tooltip |
 | :---: | :---: | --- | ------- |
 | ![](https://i.imgur.com/W5YuRJ8.png) | **Wood Pencil**  | Crafted with 12 [Wood](https://terraria.gamepedia.com/Wood) and 5 [Iron](https://terraria.gamepedia.com/Iron_Bar)/[Lead](https://terraria.gamepedia.com/Lead_Bar) Bars | _HB, huh? Does that stand for "Hyper-Basic"?_ |
-| ![](https://i.imgur.com/zHEPFH0.png) | **Palm Pencil**  | Crafted with 12 [Palm Wood](https://terraria.gamepedia.com/Palm_Wood) and 5 [Iron](https://terraria.gamepedia.com/Iron_Bar)/[Lead](https://terraria.gamepedia.com/Lead_Bar) Bars | _It has that nice, crumbly eraser._ |
+| ![](https://i.imgur.com/zHEPFH0.png) | **Palm Pencil**  | Crafted with 12 [Palm Wood](https://terraria.gamepedia.com/Palm_Wood) and 5 [Iron](https://terraria.gamepedia.com/Iron_Bar)/[Lead](https://terraria.gamepedia.com/Lead_Bar) Bars | _It has that weird, crumbly eraser._ |
 | ![](https://i.imgur.com/pXt3QHD.png) | **Cactus Pencil**  | Crafted with 12 [Cactus](https://terraria.gamepedia.com/Cactus) and 5 [Iron](https://terraria.gamepedia.com/Cactus)/[Lead](https://terraria.gamepedia.com/Lead_Bar) Bars  | _Who would ever write with this?_ |
 | ![](https://i.imgur.com/dYLckwu.png) | **Rich Mahogany Pencil**  | Crafted with 12 [Rich Mahogany](https://terraria.gamepedia.com/Rich_Mahogany) and 5 [Iron](https://terraria.gamepedia.com/Iron_Bar)/[Lead](https://terraria.gamepedia.com/Lead_Bar) Bars  | _Rainforest wood isn't typically "sustainably-sourced"._ |
 | ![](https://i.imgur.com/R2IsO4r.png) | **Boreal Pencil**  | Crafted with 12 [Boreal Wood](https://terraria.gamepedia.com/Boreal_Wood) and 5 [Iron](https://terraria.gamepedia.com/Iron_Bar)/[Lead](https://terraria.gamepedia.com/Lead_Bar) Bars  | _The eraser on this one is... Actually a block of wood?!_ |
 | ![](https://cdn.discordapp.com/attachments/414091742841798666/422185195542937601/EbonwoodPencil.png) | **Ebonwood Pencil**  | Crafted with 12 [Ebonwood](https://terraria.gamepedia.com/Ebonwood) and 5 [Iron](https://terraria.gamepedia.com/Iron_Bar)/[Lead](https://terraria.gamepedia.com/Lead_Bar) Bars  | _Great for shading._ |
 | ![](https://cdn.discordapp.com/attachments/414091742841798666/422183716253728778/ShadewoodPencil.png) | **Shadewood Pencil**  | Crafted with 12 [Shadewood](https://terraria.gamepedia.com/Shadewood) and 5 [Iron](https://terraria.gamepedia.com/Iron_Bar)/[Lead](https://terraria.gamepedia.com/Lead_Bar) Bars  | _Great for "shading". Get it?_ |
-| ![](https://i.imgur.com/8m8CkhR.png) | **Dynasty Pencil**  | Crafted with 12 [Dynasty Wood](https://terraria.gamepedia.com/Dynasty_Wood) and 5 [Iron](https://terraria.gamepedia.com/Iron_Bar)/[Lead](https://terraria.gamepedia.com/Lead_Bar) Bars  | _Only the fanciest_ |
-| ![](https://i.imgur.com/nyuQXIP.png) | **Pearlwood Pencil** | Crafted with 12 [Pearlwood](https://terraria.gamepedia.com/Pearlwood) and 5 [Iron](https://terraria.gamepedia.com/Iron_Bar)/[Lead](https://terraria.gamepedia.com/Lead_Bar) Bars |  |
+| ![](https://i.imgur.com/8m8CkhR.png) | **Dynasty Pencil**  | Crafted with 12 [Dynasty Wood](https://terraria.gamepedia.com/Dynasty_Wood) and 5 [Iron](https://terraria.gamepedia.com/Iron_Bar)/[Lead](https://terraria.gamepedia.com/Lead_Bar) Bars  | _"Only the fanciest", but the eraser just smudges everything_ |
+| ![](https://i.imgur.com/nyuQXIP.png) | **Pearlwood Pencil** | Crafted with 12 [Pearlwood](https://terraria.gamepedia.com/Pearlwood) and 5 [Iron](https://terraria.gamepedia.com/Iron_Bar)/[Lead](https://terraria.gamepedia.com/Lead_Bar) Bars | _If only it came with a Pearl eraser._ |
 | ![](https://i.imgur.com/GucsoAy.png) | **Spooky Pencil**  | Crafted with 12 [Spooky Wood](https://terraria.gamepedia.com/Spooky_Wood) and 5 [Iron](https://terraria.gamepedia.com/Iron_Bar)/[Lead](https://terraria.gamepedia.com/Lead_Bar) Bars  | _Words are the scariest thing_ |
 | ![](https://i.imgur.com/UEOEgrQ.png) | **Golden Pen**  | TBA | |
 
@@ -55,7 +55,7 @@ The Artist class has two main types of weapons: Scribblers and Painters. All wea
 | ![](https://i.imgur.com/AFktbVq.png) | **Skyware Brush** | Crafted with [Clouds](https://terraria.gamepedia.com/Cloud) and [Fallen Stars](https://terraria.gamepedia.com/Fallen_Star)| |
 | ![](https://i.imgur.com/VmKbMxD.png) | **Demonite Brush**  | Crafted with [Demonite Bars](https://terraria.gamepedia.com/Demonite_Bar) | |
 | ![](https://i.imgur.com/w5NtfkD.png) | **Crimtane Brush**  | Crafted with [Crimtane Bars](https://terraria.gamepedia.com/Crimtane_Bar) | |
-| ![](https://i.imgur.com/5JCFPi3.png) | **Forgotten Brush** | TBA | For The Colorblind -BR |
+| ![](https://i.imgur.com/5JCFPi3.png) | **Forgotten Brush** | TBA | TBA |
 | ![](https://i.imgur.com/rSMMn9d.png) | **Watercolor Bolt**  | Crafted with a Skyware Brush and a [Water Bolt](https://terraria.gamepedia.com/Water_Bolt) | Projectile isn't slowed by [Liquids](https://terraria.gamepedia.com/Liquids) |
 | ![](https://i.imgur.com/wxqZ9Jv.png) | **Jungle Brush** | Crafted with [Jungle Spores](https://terraria.gamepedia.com/Jungle_Spores) and [Vines](https://terraria.gamepedia.com/Vine)| |
 | ![](https://i.imgur.com/CJFCJdC.png) | **Paradise Brush**  | Found in [dungeon](https://terraria.gamepedia.com/Dungeon) chests | |
