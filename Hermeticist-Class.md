@@ -35,7 +35,7 @@
 
 | Image  | Name | Crafting Ingredients |
 | :---: | :---: | --- |
-| TBA | **Aqueous Payload** | 15 Distilled Waters |
+| ![](https://i.imgur.com/gd1u3r0.png) | **Aqueous Payload** | 15 Distilled Waters |
 | TBA | **Desiccant Payload** | 15 Fast-Acting Desiccants |
 | TBA | **Thermite Payload** | 15 Thermites |
 | TBA | **Ultraviolet Payload** | 15 Ultraviolet Lights |
