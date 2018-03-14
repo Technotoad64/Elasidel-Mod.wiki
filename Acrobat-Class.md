@@ -13,7 +13,7 @@ The main types of yoyo used in the acrobat class are **sleepers** (vanilla yoyos
 
 | Image  | Name | Obtaining | Other |
 | :---: | :---: | --------- | ----- |
-| ![](https://i.imgur.com/2T2JrnQ.png) | **Yomega Brain of Cthulhu** | Dropped by [Brain of Cthulhu](https://terraria.gamepedia.com/Brain_of_Cthulhu) | Has a chance to [Confuse](https://terraria.gamepedia.com/Confused) hit enemies |
+| ![](https://i.imgur.com/2T2JrnQ.png) | **Yomega Brain of Cthulhu** | Dropped by [Brain of Cthulhu](https://terraria.gamepedia.com/Brain_of_Cthulhu) | Has a chance to inflict [Confused](https://terraria.gamepedia.com/Confused) hit enemies |
 | ![](https://i.imgur.com/p3GXbrs.png) | **Chasm** | Crafted from a [Malaise](https://terraria.gamepedia.com/Malaise)/[Artery](https://terraria.gamepedia.com/Artery), [Amazon](https://terraria.gamepedia.com/Amazon), [Valor](https://terraria.gamepedia.com/Valor), and [Cascade](https://terraria.gamepedia.com/Cascade) at a [Demon](https://terraria.gamepedia.com/Altar)/[Crimson](https://terraria.gamepedia.com/Altar) Altar |
 | ![](https://i.imgur.com/sSbUB2Y.png) | **Pearlwood Yoyo** | Crafted from 10 [Pearlwood](https://terraria.gamepedia.com/Pearlwood) and 20 [Cobwebs](https://terraria.gamepedia.com/Cobweb) at a [Work Bench](https://terraria.gamepedia.com/Work_Bench)
 
@@ -46,6 +46,7 @@ The yoyos on the table below are all crafted with a [bane](https://github.com/Te
 | ![](https://i.imgur.com/FxAoQyk.png) | **Die Schnitzel**  | Crafted from a [The Meatball](https://terraria.gamepedia.com/The_Meatball) at an [Axle Inserter](https://github.com/Technotoad64/Elasidel-Mod/wiki/Crafting-Stations#axle-inserter) |
 | ![](https://i.imgur.com/6gkGXh5.png) | **Duolunic**  | Crafted from a [Blue Moon](https://terraria.gamepedia.com/Blue_Moon) at an [Axle Inserter](https://github.com/Technotoad64/Elasidel-Mod/wiki/Crafting-Stations#axle-inserter) | Emits Light |
 | ![](https://i.imgur.com/Kx565i0.png) | **Heliorage**  | Crafted from a [Sunfury](https://terraria.gamepedia.com/Sunfury) at an [Axle Inserter](https://github.com/Technotoad64/Elasidel-Mod/wiki/Crafting-Stations#axle-inserter) | Emits light and has a 10% chance to inflict [On Fire!](https://terraria.gamepedia.com/On_Fire!) |
+| ![](https://cdn.discordapp.com/attachments/415678470417416202/423593145499123713/De_Wae.png) | **Sebonzakura**  | Crafted from a [Dao of Pow](https://terraria.gamepedia.com/Dao_of_Pow) at an [Axle Inserter](https://github.com/Technotoad64/Elasidel-Mod/wiki/Crafting-Stations#axle-inserter) | Has a 1 in seven chance of every hit it does when thrown to cause [Confused](https://terraria.gamepedia.com/Confused) |
 | ![](https://i.imgur.com/5Lx66ZG.png) | **Floral**  | Crafted from a [Flower Pow](https://terraria.gamepedia.com/Flower_Pow) at an [Axle Inserter](https://github.com/Technotoad64/Elasidel-Mod/wiki/Crafting-Stations#axle-inserter) | Can shoot damaging petals at the enemy every 4 seconds (Creates a spread of 3 petals after [Golem](https://terraria.gamepedia.com/Golem) has been defeated) |
 | ![](https://i.imgur.com/06rJeK1.png) | **The Outsider**  | Dropped by [Martian Saucer](https://terraria.gamepedia.com/Martian_Saucer) | Creates an [Electrosphere](https://terraria.gamepedia.com/Electrosphere_Launcher) when used |
 
