@@ -14,7 +14,7 @@
 | :---: | :--: | --------- |
 | ![](https://i.imgur.com/4bCG2tb.png) | **Demonite Wand** | Made with [Demonite Bars](https://terraria.gamepedia.com/Demonite_Bar) at an [Iron](https://terraria.gamepedia.com/Pre-Hardmode_Anvils)/[Lead](https://terraria.gamepedia.com/Pre-Hardmode_Anvils) [Anvil](https://terraria.gamepedia.com/Pre-Hardmode_Anvils) |
 | ![](https://i.imgur.com/CjlXBnu.png) | **Runic Wand** | Obtained from [Dungeon Chests](https://terraria.gamepedia.com/Dungeon_Chest) |
-| ![](https://i.imgur.com/BLxXYkD.png) | **Inferno Wand** | Crafted with [Hellstone Bars](https://terraria.gamepedia.com/Hellstone_Bar) at an [Iron](https://terraria.gamepedia.com/Pre-Hardmode_Anvils)/[Lead](https://terraria.gamepedia.com/Pre-Hardmode_Anvils) [Anvil](https://terraria.gamepedia.com/Pre-Hardmode_Anvils) |
+| ![](https://i.imgur.com/dJazWtH.png) | **Inferno Wand** | Crafted with [Hellstone Bars](https://terraria.gamepedia.com/Hellstone_Bar) at an [Iron](https://terraria.gamepedia.com/Pre-Hardmode_Anvils)/[Lead](https://terraria.gamepedia.com/Pre-Hardmode_Anvils) [Anvil](https://terraria.gamepedia.com/Pre-Hardmode_Anvils) |
 | ![](https://i.imgur.com/pbaPCHB.png) | **Lung Mei** | TBA |
 
 </details>
