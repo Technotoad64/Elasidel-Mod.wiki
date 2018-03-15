@@ -46,7 +46,7 @@
 | TBA | **Ferrous Payload** | 15 Ferrous Sulfates |
 | TBA | **Diatomaceous Payload** | 15 Diatomaceous earths |
 | TBA | **Cadmium Payload** | 15 Cadmiums |
-| TBA | **Subzero Payload** | 15 Liquid Airs |
+| ![](https://i.imgur.com/ioYPkMR.png) | **Subzero Payload** | 15 Liquid Airs |
 | TBA | **Cold-Wrought Payload** | 15 Cold-Wrought Irons |
 | TBA | **Infrared Payload** | 15 Infrared Radiations |
 | TBA | **Uranium Payload** | 15 Enriched Uranium |
