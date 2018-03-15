@@ -43,7 +43,7 @@
 | TBA | **Electrum Payload** | 15 Electrums |
 | TBA | **Osmium Payload** | 15 Osmiums |
 | ![](https://i.imgur.com/g6S0rUq.png) | **Allicin Payload** | 15 Concentrated Allicins |
-| TBA | **Ferrous Payload** | 15 Ferrous Sulfates |
+| ![](https://i.imgur.com/u3OYQBW.png) | **Ferrous Payload** | 15 Ferrous Sulfates |
 | TBA | **Diatomaceous Payload** | 15 Diatomaceous earths |
 | TBA | **Cadmium Payload** | 15 Cadmiums |
 | ![](https://i.imgur.com/ioYPkMR.png) | **Subzero Payload** | 15 Liquid Airs |
@@ -51,7 +51,7 @@
 | TBA | **Infrared Payload** | 15 Infrared Radiations |
 | TBA | **Uranium Payload** | 15 Enriched Uranium |
 | ![](https://i.imgur.com/Ck6kiRz.png) | **Hydrochloric Payload** | 15 Hydrochloric Acids |
-| TBA | **Himalayan Payload** | 15 Himalayan Salts |
+| ![](https://i.imgur.com/0DVn3Pl.png) | **Himalayan Payload** | 15 Himalayan Salts |
 | TBA | **Somniferum Payload** | 15 Incenses of Somniferum |
 
 </details>
