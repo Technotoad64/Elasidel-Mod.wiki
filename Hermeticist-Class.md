@@ -42,7 +42,7 @@
 | TBA | **Silver Payload** | 15 Purified Silvers |
 | TBA | **Electrum Payload** | 15 Electrums |
 | TBA | **Osmium Payload** | 15 Osmiums |
-| TBA | **Allicin Payload** | 15 Concentrated Allicins |
+| ![](https://i.imgur.com/g6S0rUq.png) | **Allicin Payload** | 15 Concentrated Allicins |
 | TBA | **Ferrous Payload** | 15 Ferrous Sulfates |
 | TBA | **Diatomaceous Payload** | 15 Diatomaceous earths |
 | TBA | **Cadmium Payload** | 15 Cadmiums |
