@@ -4,6 +4,8 @@
 
 **How to use rods**: Click somewhere not occupied by a block to place a pentacle on the ground where you clicked. After an enemy gets on or directly above it, it detonates, sending high-damage, debuff-applying projectiles in a fountain upwards (Like a Geyser trap). Right click to detonate the pentacle manually. Unlike sentries, pentacles use no mana but must be replaced after each detonation.
 
+The buff/debuff that wands and rods apply depend on which payload the player is using. To determine which one will be prioritized, check how [ammunition](https://terraria.gamepedia.com/Ammunition) works. Payloads aren't consumed and hermetic weapons don't work without at least one of them on the player's inventory.
+
 **Hat**: Circlet
 
 ## Wands
