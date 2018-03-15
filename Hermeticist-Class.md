@@ -51,7 +51,7 @@
 | TBA | **Infrared Payload** | 15 Infrared Radiations |
 | TBA | **Uranium Payload** | 15 Enriched Uranium |
 | ![](https://i.imgur.com/Ck6kiRz.png) | **Hydrochloric Payload** | 15 Hydrochloric Acids |
-| ![](https://i.imgur.com/0DVn3Pl.png) | **Himalayan Payload** | 15 Himalayan Salts |
+| ![](https://i.imgur.com/L8yM83g.png) | **Himalayan Payload** | 15 Himalayan Salts |
 | TBA | **Somniferum Payload** | 15 Incenses of Somniferum |
 
 </details>
