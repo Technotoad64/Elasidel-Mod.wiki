@@ -49,7 +49,8 @@ _¹[Goblins](https://terraria.gamepedia.com/Goblin_Army), [pirates](https://terr
 
 _²Insects, arachnids, and crustaceans._
 
-###Reagents
+### Reagents
+
 Reagents are technically not banes, but they're treated as such for crafting purposes:
 
 | Image  | Name | Projectile Effect | Contact Effect (if different) | Crafting Ingredients | Type
