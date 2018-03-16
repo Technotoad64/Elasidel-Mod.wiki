@@ -38,8 +38,8 @@ The buff/debuff that wands and rods apply depend on which payload the player is 
 | Image  | Name | Crafting Ingredients |
 | :---: | :---: | --- |
 | ![](https://i.imgur.com/gd1u3r0.png) | **Aqueous Payload** | 15 Distilled Waters |
-| TBA | **Desiccant Payload** | 15 Fast-Acting Desiccants |
-| TBA | **Thermite Payload** | 15 Thermites |
+| ![](https://i.imgur.com/VzYCROK.png) | **Desiccant Payload** | 15 Fast-Acting Desiccants |
+| ![](https://i.imgur.com/SFzEIkR.png) | **Thermite Payload** | 15 Thermites |
 | TBA | **Ultraviolet Payload** | 15 Ultraviolet Lights |
 | TBA | **Silver Payload** | 15 Purified Silvers |
 | TBA | **Electrum Payload** | 15 Electrums |
