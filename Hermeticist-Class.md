@@ -46,7 +46,7 @@ The buff/debuff that wands and rods apply depend on which payload the player is 
 | ![](https://i.imgur.com/ZPuizf5.png) | **Osmium Payload** | 15 Osmiums |
 | ![](https://i.imgur.com/g6S0rUq.png) | **Allicin Payload** | 15 Concentrated Allicins |
 | ![](https://i.imgur.com/u3OYQBW.png) | **Ferrous Payload** | 15 Ferrous Sulfates |
-| TBA | **Diatomaceous Payload** | 15 Diatomaceous earths |
+| ![](https://i.imgur.com/X3ExtdA.png) | **Diatomaceous Payload** | 15 Diatomaceous earths |
 | TBA | **Cadmium Payload** | 15 Cadmiums |
 | ![](https://i.imgur.com/ioYPkMR.png) | **Subzero Payload** | 15 Liquid Airs |
 | TBA | **Cold-Wrought Payload** | 15 Cold-Wrought Irons |
