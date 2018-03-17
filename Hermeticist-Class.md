@@ -47,13 +47,13 @@ The buff/debuff that wands and rods apply depend on which payload the player is 
 | ![](https://i.imgur.com/g6S0rUq.png) | **Allicin Payload** | 15 Concentrated Allicins |
 | ![](https://i.imgur.com/u3OYQBW.png) | **Ferrous Payload** | 15 Ferrous Sulfates |
 | ![](https://i.imgur.com/X3ExtdA.png) | **Diatomaceous Payload** | 15 Diatomaceous earths |
-| TBA | **Cadmium Payload** | 15 Cadmiums |
+| ![](https://i.imgur.com/0b5eWmb.png) | **Cadmium Payload** | 15 Cadmiums |
 | ![](https://i.imgur.com/ioYPkMR.png) | **Subzero Payload** | 15 Liquid Airs |
 | TBA | **Cold-Wrought Payload** | 15 Cold-Wrought Irons |
 | TBA | **Infrared Payload** | 15 Infrared Radiations |
 | TBA | **Uranium Payload** | 15 Enriched Uranium |
 | ![](https://i.imgur.com/Ck6kiRz.png) | **Hydrochloric Payload** | 15 Hydrochloric Acids |
 | ![](https://i.imgur.com/L8yM83g.png) | **Himalayan Payload** | 15 Himalayan Salts |
-| TBA | **Somniferum Payload** | 15 Incenses of Somniferum |
+| ![](https://i.imgur.com/oz9ojDi.png) | **Somniferum Payload** | 15 Incenses of Somniferum |
 
 </details>
