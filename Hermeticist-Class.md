@@ -51,7 +51,7 @@ The buff/debuff that wands and rods apply depend on which payload the player is 
 | ![](https://i.imgur.com/ioYPkMR.png) | **Subzero Payload** | 15 Liquid Airs |
 | ![](https://i.imgur.com/nNKI4hZ.png) | **Cold-Wrought Payload** | 15 Cold-Wrought Irons |
 | ![](https://i.imgur.com/bDMQbl0.png) | **Infrared Payload** | 15 Infrared Radiations |
-| TBA | **Uranium Payload** | 15 Enriched Uranium |
+| ![](https://i.imgur.com/XT7xnk1.png) | **Uranium Payload** | 15 Enriched Uranium |
 | ![](https://i.imgur.com/Ck6kiRz.png) | **Hydrochloric Payload** | 15 Hydrochloric Acids |
 | ![](https://i.imgur.com/L8yM83g.png) | **Himalayan Payload** | 15 Himalayan Salts |
 | ![](https://i.imgur.com/oz9ojDi.png) | **Somniferum Payload** | 15 Incenses of Somniferum |
