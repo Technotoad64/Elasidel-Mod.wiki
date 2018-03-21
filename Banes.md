@@ -53,7 +53,7 @@ _²Insects, arachnids, and crustaceans._
 
 Reagents are technically not banes, but they're treated as such for crafting purposes:
 
-| Image  | Name | Projectile Effect | Contact Effect (if different) | Crafting Ingredients | Type
+| Image  | Name | Projectile Effect | Contact Effect (if different) | Obtaining | Type
 | :---: | :---: | --- | --- | --- | --- |
 | ![](https://d1u5p3l4wpay3k.cloudfront.net/terraria_gamepedia/7/72/Confetti.png) | **[Confetti](https://terraria.gamepedia.com/Confetti)** | Releases aesthetic particles |  | Purchased from [Party Girl](https://terraria.gamepedia.com/Party_Girl) | Powder
 | ![](https://d1u5p3l4wpay3k.cloudfront.net/terraria_gamepedia/9/9c/Fallen_Star.png) | **[Fallen Star](https://terraria.gamepedia.com/Fallen_Star)** | Ignores gravity and pierces | 15% extra knockback | Fall from the sky at night | Solid
