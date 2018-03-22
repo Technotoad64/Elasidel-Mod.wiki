@@ -62,6 +62,6 @@ For reference, [HERE](https://d1u5p3l4wpay3k.cloudfront.net/terraria_gamepedia/t
 | Image | Name | Defense | Obtaining | Set Bonus | Tooltip |
 | :---: | :--: | :-----: | --------- | --------- | ------- |
 | ![](https://i.imgur.com/EGBZP1W.png) |**Corporate Armor** | 18 | Crafted with [Shadow Scales](https://terraria.gamepedia.com/Shadow_Scale), [Silk](https://terraria.gamepedia.com/Silk), and Violet Thread | Boosts Illusory damage, and slows dissipation and decay speed. Set Bonus: auditory barriers are placed more quickly | <details>_"Corruption isn't always purple"_</details> |
-| TBA |**Karmazyni Armor** | 18 | Crafted with [Tissue Samples](https://terraria.gamepedia.com/Tissue_Sample), [Silk](https://terraria.gamepedia.com/Silk), and Red Thread | Boosts Illusory damage, and slows dissipation and decay speed. Set Bonus: auditory fields last longer | <details>_"Reduced to the feuds, fortunes, and the follies of a few."_</details> |
+| ![](https://i.imgur.com/wEt44Ep.png) |**Karmazyni Armor** | 18 | Crafted with [Tissue Samples](https://terraria.gamepedia.com/Tissue_Sample), [Silk](https://terraria.gamepedia.com/Silk), and Red Thread | Boosts Illusory damage, and slows dissipation and decay speed. Set Bonus: auditory fields last longer | <details>_"Reduced to the feuds, fortunes, and the follies of a few."_</details> |
 
 </details>
