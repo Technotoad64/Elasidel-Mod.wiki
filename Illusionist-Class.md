@@ -1,4 +1,4 @@
-**Illusionists** have two main types of weapons: Fields and Barriers. The fields and barriers can be optical illusions, auditory illusions, or tactile illusions.
+**Illusionists** have two main types of weapons: Fields and Barriers. The fields and barriers can be optical illusions, auditory illusions, or tactile illusions. Only tactile illusions can deal critical hits.
 
 **Hat**: Top Hat
 
