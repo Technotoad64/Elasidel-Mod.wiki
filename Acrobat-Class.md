@@ -35,9 +35,9 @@ The yoyos on the table below are all crafted with a [bane](https://github.com/Te
 | ![](https://i.imgur.com/3jBIVNn.png) | **Hybrid °1b** | Crafted from a Pearlwood Yoyo and [Orichalcum Bars](https://terraria.gamepedia.com/Orichalcum_Bar) at an Electroplater
 
 #### Reagents
-| Image | Name | Obtaining | Inflicts |
+| Image | Name | Obtaining | Effects |
 | :---: | :--: | --------- | ----- |
-| ![](https://i.imgur.com/dc9SWf8.png) | **Natalicium**  | Crafted from a [Wooden Yoyo](https://terraria.gamepedia.com/Wooden_Yoyo) and [Confetti](https://terraria.gamepedia.com/Confetti) at a [Work Bench](https://terraria.gamepedia.com/Work_Bench) |
+| ![](https://i.imgur.com/dc9SWf8.png) | **Natalicium**  | Crafted from a [Wooden Yoyo](https://terraria.gamepedia.com/Wooden_Yoyo) and [Confetti](https://terraria.gamepedia.com/Confetti) at a [Work Bench](https://terraria.gamepedia.com/Work_Bench) | Releases confetti projectiles while used |
 
 </details>
 
