@@ -52,11 +52,10 @@ The Artist class has two main types of weapons: Scribblers and Painters. All wea
 | ![](https://i.imgur.com/IDiEJXj.png) | **Sapphire Brush**  | Crafted with [Sapphires](https://terraria.gamepedia.com/Sapphire) and [Silver Bars](https://terraria.gamepedia.com/Silver_Bar) | | |
 | ![](https://i.imgur.com/Gu6VLrc.png) | **Ruby Brush**  | Crafted with [Rubies](https://terraria.gamepedia.com/Ruby) and [Gold Bars](https://terraria.gamepedia.com/Gold_bar) | | |
 | ![](https://i.imgur.com/1ZcxTty.png) | **Diamond Brush**  | Crafted with [Diamonds](https://terraria.gamepedia.com/Diamond) and [Platinum Bars](https://terraria.gamepedia.com/Platinum_Bar) | | |
-| ![](https://i.imgur.com/AFktbVq.png) | **Skyware Brush** | Crafted with [Clouds](https://terraria.gamepedia.com/Cloud) and [Fallen Stars](https://terraria.gamepedia.com/Fallen_Star) | High knockback | | 
 | ![](https://i.imgur.com/VmKbMxD.png) | **Demonite Brush**  | Crafted with [Demonite Bars](https://terraria.gamepedia.com/Demonite_Bar) | | |
 | ![](https://i.imgur.com/w5NtfkD.png) | **Crimtane Brush**  | Crafted with [Crimtane Bars](https://terraria.gamepedia.com/Crimtane_Bar) | | |
 | ![](https://i.imgur.com/5JCFPi3.png) | **Forgotten Brush** | TBA | TBA | _"For The Colorblind -Mad Dog"_ |
-| ![](https://i.imgur.com/rSMMn9d.png) | **Watercolor Bolt**  | Crafted with a Skyware Brush and a [Water Bolt](https://terraria.gamepedia.com/Water_Bolt) | Projectile isn't slowed by [Liquids](https://terraria.gamepedia.com/Liquids) | |
+| ![](https://i.imgur.com/rSMMn9d.png) | **Watercolor Bolt**  | Crafted with a Diamond/Ruby Brush and a [Water Bolt](https://terraria.gamepedia.com/Water_Bolt) | Projectile isn't slowed by [Liquids](https://terraria.gamepedia.com/Liquids) | |
 | ![](https://i.imgur.com/wxqZ9Jv.png) | **Jungle Brush** | Crafted with [Jungle Spores](https://terraria.gamepedia.com/Jungle_Spores) and [Vines](https://terraria.gamepedia.com/Vine)| | |
 | ![](https://i.imgur.com/CJFCJdC.png) | **Paradise Brush**  | Found in [dungeon](https://terraria.gamepedia.com/Dungeon) chests | | |
 | ![](https://i.imgur.com/grh5TFM.png) | **Great Flamebrush** | Crafted from [Hellstone Bars](https://terraria.gamepedia.com/Hellstone_Bar) | Can inflict [On Fire!](https://terraria.gamepedia.com/On_Fire!) | |
