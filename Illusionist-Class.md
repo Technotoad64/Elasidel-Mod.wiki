@@ -24,14 +24,14 @@ For reference, [HERE](https://d1u5p3l4wpay3k.cloudfront.net/terraria_gamepedia/t
 
 | Image | Name | Type | Obtaining |
 | :---: | :--: | :--: | --------- |
-| ![](https://i.imgur.com/OZWYZfZ.png) | **Green Glove** | Field - Tactile | TBA |
-| ![](https://i.imgur.com/Hduj1X4.png) | **Violet Glove** | Field - Tactile | TBA |
-| ![](https://i.imgur.com/t07HAMy.png) | **Red Glove** | Field - Tactile | TBA |
-| ![](https://i.imgur.com/nokZQko.png) | **Black Glove** | Field - Tactile | TBA |
-| ![](https://i.imgur.com/uGwq4ti.png) | **Pink Glove** | Field - Tactile | TBA |
-| ![](https://i.imgur.com/ismmdfb.png) | **White Glove** | Field - Tactile | TBA |
+| ![](https://i.imgur.com/OZWYZfZ.png) | **Green Glove** | Field - Tactile | 3 [Green Thread](https://terraria.gamepedia.com/Thread) and 10 [Silk](https://terraria.gamepedia.com/Silk) at a [Loom](https://terraria.gamepedia.com/Loom) |
+| ![](https://i.imgur.com/Hduj1X4.png) | **Violet Glove** | Field - Tactile | 3 Violet Thread and 10 [Silk](https://terraria.gamepedia.com/Silk) at a [Loom](https://terraria.gamepedia.com/Loom) |
+| ![](https://i.imgur.com/t07HAMy.png) | **Red Glove** | Field - Tactile | 3 Red Thread and 10 [Silk](https://terraria.gamepedia.com/Silk) at a [Loom](https://terraria.gamepedia.com/Loom) |
+| ![](https://i.imgur.com/nokZQko.png) | **Black Glove** | Field - Tactile | 3 [Black Thread](https://terraria.gamepedia.com/Thread) and 10 [Silk](https://terraria.gamepedia.com/Silk) at a [Loom](https://terraria.gamepedia.com/Loom) |
+| ![](https://i.imgur.com/uGwq4ti.png) | **Pink Glove** | Field - Tactile | 3 [Pink Thread](https://terraria.gamepedia.com/Thread) and 10 [Silk](https://terraria.gamepedia.com/Silk) at a [Loom](https://terraria.gamepedia.com/Loom) |
+| ![](https://i.imgur.com/ismmdfb.png) | **Pale Glove** | Field - Tactile | TBA |
 | ![](https://i.imgur.com/T4nb5en.png) | **Molten Glove** | Field - Tactile | TBA |
-| ![](https://i.imgur.com/MHi19CT.png) | **Blue Glove** | Field - Tactile | TBA |
+| ![](https://i.imgur.com/MHi19CT.png) | **Blue Glove** | Field - Tactile | 3 Blue Thread and 10 [Silk](https://terraria.gamepedia.com/Silk) at a [Loom](https://terraria.gamepedia.com/Loom)|
 | ![](https://i.imgur.com/KMUkdjr.png) | **Ancient Glove** | Field - Tactile | TBA |
 | ![](https://i.imgur.com/PC0w4FC.png) | **Cursed Glove** | Field - Tactile | TBA |
 
