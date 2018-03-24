@@ -21,6 +21,7 @@ The main types of yoyo used in the acrobat class are **sleepers** (vanilla yoyos
 | ![](https://i.imgur.com/UTcj3tQ.png) | **Detonation**  | Crafted from a [Wooden Yoyo](https://terraria.gamepedia.com/Wooden_Yoyo) and [Explosive Powder](https://terraria.gamepedia.com/Explosive_Powder?version=0cbec5ebd37e11b108e09bb8f37bdc30) at a [Work Bench](https://terraria.gamepedia.com/Work_Bench) | Explodes on every fifth hit |
 | ![](https://i.imgur.com/X6ZprNe.png) | **Victorian**  | Crafted from a [Wooden Yoyo](https://terraria.gamepedia.com/Wooden_Yoyo) and [Cogs](https://terraria.gamepedia.com/Cog) at a [Work Bench](https://terraria.gamepedia.com/Work_Bench) | Spreads damaging cogs on the ground on hit |
 | ![](https://i.imgur.com/cGmGrM8.png) | **Cyber**  | Crafted from a [Wooden Yoyo](https://terraria.gamepedia.com/Wooden_Yoyo) and [Nanites](https://terraria.gamepedia.com/Nanites) at a [Work Bench](https://terraria.gamepedia.com/Work_Bench) | Inflicts [Confused](https://terraria.gamepedia.com/Confused) |
+| ![](https://i.imgur.com/tOzsfNp.png) | **Aurum**  | Crafted from a [Wooden Yoyo](https://terraria.gamepedia.com/Wooden_Yoyo) and [Gold Dust](https://terraria.gamepedia.com/Gold_Dust) at a [Work Bench](https://terraria.gamepedia.com/Work_Bench) | Inflicts [Midas](https://terraria.gamepedia.com/Midas) |
 
 ### Baneful Progression
 
