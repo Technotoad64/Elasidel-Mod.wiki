@@ -1,15 +1,15 @@
-Below is a list of crafting materials in the Elasidel mod.
+Below is a list of every crafting material added in the Elasidel mod.
 
 A crafting material is an item used to make one or more other items. Only items whose main purpose is to craft other items will be shown.
 
 <details>
 
-| Image  | Name | Obtaining | Items Made | Other Uses |
-| :---: | :---: | --- | --- | --- |
-| ![](https://i.imgur.com/ul4cfzI.png) | **Cursed Cloth** | Crafted with 5 [Ectoplasm](https://terraria.gamepedia.com/Ectoplasm) and 3 [Silk](https://terraria.gamepedia.com/Silk) at a [Loom](https://terraria.gamepedia.com/Loom) | TBA | Can be used on the [Cursed Painting](https://github.com/Technotoad64/Elasidel-Mod/wiki/Cursed-Painting) to summon the [Van Ghost](https://github.com/Technotoad64/Elasidel-Mod/wiki/Bosses) Boss |
+| Image  | Name | Obtaining | Used to Craft | Other |
+| :----: | :--: | --------- | :-----------: | ----- |
 | ![](https://i.imgur.com/Ojityav.png) | **Violet Thread** | Crafted with 3 [Corrupt Seeds](https://terraria.gamepedia.com/Corrupt_Seeds) at a [Loom](https://terraria.gamepedia.com/Loom) | TBA |  |
 | ![](https://i.imgur.com/VkhsyrJ.png) | **Red Thread** | Crafted with 3 [Crimson Seeds](https://terraria.gamepedia.com/Crimson_Seeds) at a [Loom](https://terraria.gamepedia.com/Loom) | TBA |  |
 | ![](https://i.imgur.com/9Szcd6W.png) | **Blue Thread** | Crafted with 3 [Hallowed Seeds](https://terraria.gamepedia.com/Hallowed_Seeds) at a [Loom](https://terraria.gamepedia.com/Loom) | TBA |  |
+| ![](https://i.imgur.com/ul4cfzI.png) | **Cursed Cloth** | Crafted with 5 [Ectoplasm](https://terraria.gamepedia.com/Ectoplasm) and 3 [Silk](https://terraria.gamepedia.com/Silk) at a [Loom](https://terraria.gamepedia.com/Loom) | TBA | Can be used on the [Cursed Painting](https://github.com/Technotoad64/Elasidel-Mod/wiki/Cursed-Painting) to summon the [Van Ghost](https://github.com/Technotoad64/Elasidel-Mod/wiki/Bosses) Boss |
 
 
 </details>
