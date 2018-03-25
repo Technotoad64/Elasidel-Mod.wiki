@@ -1,8 +1,8 @@
-## ![](https://i.imgur.com/FNxHsPj.png) Traveling Hermeticist
+## ![](https://i.imgur.com/FNxHsPj.png) Traveling Chemist
 
 <details>
 
-The **Traveling Hermeticist** is an NPC that randomly spawns on the Overworld.
+The **Traveling Chemist** is an NPC that randomly spawns on the Overworld.
 
 ### Items sold
 
@@ -18,11 +18,11 @@ The **Traveling Hermeticist** is an NPC that randomly spawns on the Overworld.
 | ![](https://cdn.discordapp.com/attachments/415293860759994370/422477384323956736/AcidTippedArrow.png) | **Acid-Tipped Arrows** | TBA | While in the [Jungle](https://terraria.gamepedia.com/Jungle) after [Golem](https://terraria.gamepedia.com/Golem) has been defeated |
 </details>
 
-## ![](https://i.imgur.com/KHyNZXu.png) Traveling Artist
+## ![](https://i.imgur.com/KHyNZXu.png) Traveling Painter
 
 <details>
 
-The **Traveling Artist** is an NPC that randomly spawns on the Overworld.
+The **Traveling Painter** is an NPC that randomly spawns on the Overworld.
 
 ### Items sold
 
@@ -37,5 +37,31 @@ The **Traveling Artist** is an NPC that randomly spawns on the Overworld.
 | ![](https://d1u5p3l4wpay3k.cloudfront.net/terraria_gamepedia/3/37/Place_Above_the_Clouds.png) | **Place Above the Clouds** | 1 ![](https://d1u5p3l4wpay3k.cloudfront.net/terraria_gamepedia/1/1f/Gold_Coin.png) | While in the [Space](https://terraria.gamepedia.com/Space) |
 | ![](https://d1u5p3l4wpay3k.cloudfront.net/terraria_gamepedia/9/9b/Evil_Presence.png) | **Evil Presence** | 1 ![](https://d1u5p3l4wpay3k.cloudfront.net/terraria_gamepedia/1/1f/Gold_Coin.png) | During a [Blood Moon](https://terraria.gamepedia.com/Blood_Moon) |
 | ![](https://d1u5p3l4wpay3k.cloudfront.net/terraria_gamepedia/0/08/The_Land_of_Deceiving_Looks.png) | **The Land of Deceiving Looks** | 1 ![](https://d1u5p3l4wpay3k.cloudfront.net/terraria_gamepedia/1/1f/Gold_Coin.png) | While in the [Hallow](https://terraria.gamepedia.com/The_Hallow) |
-| ![](https://d1u5p3l4wpay3k.cloudfront.net/terraria_gamepedia/b/b9/Sky_Guardian.png) | **Sky Guardian** | 1 ![](https://d1u5p3l4wpay3k.cloudfront.net/terraria_gamepedia/1/1f/Gold_Coin.png) | While in the [Space](https://terraria.gamepedia.com/Space) during [Hardmode](https://terraria.gamepedia.com/Hardmode) |
+| ![](https://d1u5p3l4wpay3k.cloudfront.net/terraria_gamepedia/b/b9/Sky_Guardian.png) | **Sky Guardian** | 1 ![](https://d1u5p3l4wpay3k.cloudfront.net/terraria_gamepedia/1/1f/Gold_Coin.png) | While in [Space](https://terraria.gamepedia.com/Space) during [Hardmode](https://terraria.gamepedia.com/Hardmode) |
 | ![](https://i.imgur.com/VRpkonc.png) | **Arid Winds** | 1 ![](https://d1u5p3l4wpay3k.cloudfront.net/terraria_gamepedia/1/1f/Gold_Coin.png) | While in the [Desert](https://terraria.gamepedia.com/Desert) during [Hardmode](https://terraria.gamepedia.com/Hardmode) |
+</details>
+
+## ![](https://i.imgur.com/oGWFrxo.png) Kishin
+
+<details>
+
+The **Kishin** is an NPC that moves into a vacant house built in the Ebony biome.
+
+### Items sold
+
+| Image  | Name | Cost | Availability |
+| :---: | :---: | :---: | --- |
+| ![](https://d1u5p3l4wpay3k.cloudfront.net/terraria_gamepedia/8/88/Vile_Powder.png) | **Vile Powder** | 1 ![](https://d1u5p3l4wpay3k.cloudfront.net/terraria_gamepedia/4/4e/Silver_Coin.png) | At all times |
+| ![](https://d1u5p3l4wpay3k.cloudfront.net/terraria_gamepedia/2/23/Worm_Tooth.png) | **Worm Tooth** | 1 ![](https://d1u5p3l4wpay3k.cloudfront.net/terraria_gamepedia/4/4e/Silver_Coin.png) | At all times |
+| ![](https://d1u5p3l4wpay3k.cloudfront.net/terraria_gamepedia/0/04/Rotten_Chunk.png) | **Rotten Chunk** | 10 ![](https://d1u5p3l4wpay3k.cloudfront.net/terraria_gamepedia/4/43/Copper_Coin.png) | At all times |
+| ![](https://d1u5p3l4wpay3k.cloudfront.net/terraria_gamepedia/a/a6/Deathweed_Planter_Box.png?version=681b1c3ac67ec1b1713aa1f1e947becb) | **Deathweed Planter Box** | 1 ![](https://d1u5p3l4wpay3k.cloudfront.net/terraria_gamepedia/4/4e/Silver_Coin.png) | At all times |
+| ![](https://d1u5p3l4wpay3k.cloudfront.net/terraria_gamepedia/6/65/Corrupt_Grass_Wall.png) | **Corrupt Grass Wall** | 10 ![](https://d1u5p3l4wpay3k.cloudfront.net/terraria_gamepedia/4/43/Copper_Coin.png) | At all times |
+| ![](https://d1u5p3l4wpay3k.cloudfront.net/terraria_gamepedia/f/fa/Ebonstone_Wall.png) | **Ebonstone Wall** | 10 ![](https://d1u5p3l4wpay3k.cloudfront.net/terraria_gamepedia/4/43/Copper_Coin.png) | At all times |
+| ![](https://d1u5p3l4wpay3k.cloudfront.net/terraria_gamepedia/5/54/Deathweed_Seeds.png) | **Deathweed Seeds** | 80 ![](https://d1u5p3l4wpay3k.cloudfront.net/terraria_gamepedia/4/43/Copper_Coin.png) | At night |
+| ![](https://d1u5p3l4wpay3k.cloudfront.net/terraria_gamepedia/8/80/Corrupt_Seeds.png) | **Corrupt Seeds** | 5 ![](https://d1u5p3l4wpay3k.cloudfront.net/terraria_gamepedia/4/4e/Silver_Coin.png) | At all times in a Corrupt world |
+| ![](https://d1u5p3l4wpay3k.cloudfront.net/terraria_gamepedia/8/80/Corrupt_Seeds.png) | **Corrupt Seeds** | 6 ![](https://d1u5p3l4wpay3k.cloudfront.net/terraria_gamepedia/4/4e/Silver_Coin.png) | After Skeletron has been defeated in a Crimson world |
+| ![](https://d1u5p3l4wpay3k.cloudfront.net/terraria_gamepedia/a/a4/Vitamins.png) | **Cursed Torch** | 3 ![](https://d1u5p3l4wpay3k.cloudfront.net/terraria_gamepedia/4/4e/Silver_Coin.png) | During [Hardmode](https://terraria.gamepedia.com/Hardmode) |
+| ![](https://d1u5p3l4wpay3k.cloudfront.net/terraria_gamepedia/1/18/Blindfold.png) | **Blindfold** | 10 ![](https://d1u5p3l4wpay3k.cloudfront.net/terraria_gamepedia/1/1f/Gold_Coin.png) | During [Hardmode](https://terraria.gamepedia.com/Hardmode) |
+| ![](https://d1u5p3l4wpay3k.cloudfront.net/terraria_gamepedia/a/a4/Vitamins.png) | **Vitamins** | 10 ![](https://d1u5p3l4wpay3k.cloudfront.net/terraria_gamepedia/1/1f/Gold_Coin.png) | During [Hardmode](https://terraria.gamepedia.com/Hardmode) |
+| ![](https://d1u5p3l4wpay3k.cloudfront.net/terraria_gamepedia/1/14/Purple_Solution.png) | **Purple Solution** | 25 ![](https://d1u5p3l4wpay3k.cloudfront.net/terraria_gamepedia/4/4e/Silver_Coin.png) | After any [Mechanical Boss](https://terraria.gamepedia.com/Mechanical_Bosses) has been defeated |
+</details>
