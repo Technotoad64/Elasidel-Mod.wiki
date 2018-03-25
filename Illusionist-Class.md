@@ -53,6 +53,12 @@ For reference, [HERE](https://d1u5p3l4wpay3k.cloudfront.net/terraria_gamepedia/t
 | **Auditory** | Medium | As if platform | Medium | Very Slow | Very High | Very Slow |
 | **Tactile** | High | As if block | Low | Medium | Medium | Medium |
 
+## Lenses
+
+| Image | Name | Type | Obtaining |
+| :---: | :--: | :--: | --------- |
+| ![](https://i.imgur.com/Nr5oVtm.png) | **Demonite Lens** | Barrier - Optical | 10 [Demonite Bars](https://terraria.gamepedia.com/Demonite_Bar) at an [Anvil](https://terraria.gamepedia.com/Pre-Hardmode_Anvils) |
+| ![](https://i.imgur.com/84oeF7n.png) | **Crimtane Lens** | Barrier - Optical | 10 [Crimtane Bars](https://terraria.gamepedia.com/Crimtane_Bar) at an [Anvil](https://terraria.gamepedia.com/Pre-Hardmode_Anvils) |
 </details>
 
 ## Armor sets
