@@ -8,6 +8,7 @@ A crafting material is an item used to make one or more other items. Only items 
 | :----: | :--: | --------- | :-----------: | ----- |
 | ![](https://i.imgur.com/Ojityav.png) | **Violet Thread** | Crafted with 3 [Corrupt Seeds](https://terraria.gamepedia.com/Corrupt_Seeds) at a [Loom](https://terraria.gamepedia.com/Loom) | TBA |  |
 | ![](https://i.imgur.com/VkhsyrJ.png) | **Red Thread** | Crafted with 3 [Crimson Seeds](https://terraria.gamepedia.com/Crimson_Seeds) at a [Loom](https://terraria.gamepedia.com/Loom) | TBA |  |
+| ![](https://i.imgur.com/0I73WJw.png) | **Ancient Cobalt Bar** | Crafted from any [Dungeon](https://terraria.gamepedia.com/Dungeon) Chest item at a [Hellforge](https://terraria.gamepedia.com/Hellforge) | Any Dungeon Chest item |  |
 | ![](https://i.imgur.com/9Szcd6W.png) | **Blue Thread** | Crafted with 3 [Hallowed Seeds](https://terraria.gamepedia.com/Hallowed_Seeds) at a [Loom](https://terraria.gamepedia.com/Loom) | TBA |  |
 | ![](https://i.imgur.com/ul4cfzI.png) | **Cursed Cloth** | Crafted with 5 [Ectoplasm](https://terraria.gamepedia.com/Ectoplasm) and 3 [Silk](https://terraria.gamepedia.com/Silk) at a [Loom](https://terraria.gamepedia.com/Loom) | TBA | Can be used on the [Cursed Painting](https://github.com/Technotoad64/Elasidel-Mod/wiki/Cursed-Painting) to summon the [Van Ghost](https://github.com/Technotoad64/Elasidel-Mod/wiki/Bosses) Boss |
 
