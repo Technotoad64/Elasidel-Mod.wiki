@@ -69,5 +69,6 @@ The **Kishin** is an NPC that moves into a vacant house built in the Ebony biome
 | ![](https://d1u5p3l4wpay3k.cloudfront.net/terraria_gamepedia/a/a4/Vitamins.png) | **Vitamins** | 10 ![](https://d1u5p3l4wpay3k.cloudfront.net/terraria_gamepedia/1/1f/Gold_Coin.png) | During [Hardmode](https://terraria.gamepedia.com/Hardmode) |
 | ![](https://d1u5p3l4wpay3k.cloudfront.net/terraria_gamepedia/1/16/Nazar.png) | **Nazar** | 10 ![](https://d1u5p3l4wpay3k.cloudfront.net/terraria_gamepedia/1/1f/Gold_Coin.png) | During [Hardmode](https://terraria.gamepedia.com/Hardmode) |
 | ![](https://d1u5p3l4wpay3k.cloudfront.net/terraria_gamepedia/1/14/Purple_Solution.png) | **Purple Solution** | 25 ![](https://d1u5p3l4wpay3k.cloudfront.net/terraria_gamepedia/4/4e/Silver_Coin.png) | After any [Mechanical Boss](https://terraria.gamepedia.com/Mechanical_Bosses) has been defeated |
+| ![](https://i.imgur.com/14t8zlU.png) | **Diluted Purple Solution** | 12 ![](https://d1u5p3l4wpay3k.cloudfront.net/terraria_gamepedia/4/4e/Silver_Coin.png) | After any [Mechanical Boss](https://terraria.gamepedia.com/Mechanical_Bosses) has been defeated |
 | ![](https://i.imgur.com/LovJt4u.png) | **Black Blood** | 2 ![](https://d1u5p3l4wpay3k.cloudfront.net/terraria_gamepedia/1/1f/Gold_Coin.png) | During Hardmode, when Maniac is present |
 </details>
