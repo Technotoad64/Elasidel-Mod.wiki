@@ -72,3 +72,34 @@ The **Kishin** is an NPC that moves into a vacant house built in the Ebony biome
 | ![](https://i.imgur.com/14t8zlU.png) | **Diluted Purple Solution** | 12 ![](https://d1u5p3l4wpay3k.cloudfront.net/terraria_gamepedia/4/4e/Silver_Coin.png) | After any [Mechanical Boss](https://terraria.gamepedia.com/Mechanical_Bosses) has been defeated |
 | ![](https://i.imgur.com/LovJt4u.png) | **Black Blood** | 2 ![](https://d1u5p3l4wpay3k.cloudfront.net/terraria_gamepedia/1/1f/Gold_Coin.png) | During Hardmode, when Maniac is present |
 </details>
+
+## ![](img_here) Maniac
+
+<details>
+
+The **Maniac** is an NPC that moves into a vacant house built in the Carnage biome.
+
+### Items sold
+
+| Image  | Name | Cost | Availability |
+| :---: | :---: | :---: | --- |
+| ![](https://d1u5p3l4wpay3k.cloudfront.net/terraria_gamepedia/f/f2/Vertebrae.png) | **Vertebrae** | 10 ![](https://d1u5p3l4wpay3k.cloudfront.net/terraria_gamepedia/4/43/Copper_Coin.png) | At all times |
+| ![](https://d1u5p3l4wpay3k.cloudfront.net/terraria_gamepedia/d/d2/Vicious_Powder.png) | **Vicious Powder** | 1 ![](https://d1u5p3l4wpay3k.cloudfront.net/terraria_gamepedia/4/4e/Silver_Coin.png) | At all times |
+| ![](https://d1u5p3l4wpay3k.cloudfront.net/terraria_gamepedia/4/48/Crimsonweed_Planter_Box.png?version=06e965e4f663f632eabe259949666205) | **Deathweed Planter Box** | 1 ![](https://d1u5p3l4wpay3k.cloudfront.net/terraria_gamepedia/4/4e/Silver_Coin.png) | At all times |
+| ![](https://d1u5p3l4wpay3k.cloudfront.net/terraria_gamepedia/5/54/Deathweed_Seeds.png) | **Deathweed Seeds** | 80 ![](https://d1u5p3l4wpay3k.cloudfront.net/terraria_gamepedia/4/43/Copper_Coin.png) | [Moon Phase](https://terraria.gamepedia.com/Moon_phase) 1 |
+| ![](https://d1u5p3l4wpay3k.cloudfront.net/terraria_gamepedia/8/85/Crimson_Grass_Wall.png) | **Crimson Grass Wall** | 10 ![](https://d1u5p3l4wpay3k.cloudfront.net/terraria_gamepedia/4/43/Copper_Coin.png) | At all times |
+| ![](https://d1u5p3l4wpay3k.cloudfront.net/terraria_gamepedia/0/0c/Crimstone_Wall.png) | **Crimstone Wall** | 10 ![](https://d1u5p3l4wpay3k.cloudfront.net/terraria_gamepedia/4/43/Copper_Coin.png) | At all times |
+| ![](https://d1u5p3l4wpay3k.cloudfront.net/terraria_gamepedia/d/d3/Crimson_Seeds.png) | **Crimson Seeds** | 5 ![](https://d1u5p3l4wpay3k.cloudfront.net/terraria_gamepedia/4/4e/Silver_Coin.png) | At all times in a Corrupt world |
+| ![](https://d1u5p3l4wpay3k.cloudfront.net/terraria_gamepedia/e/ec/Blood_Water.png) | **Blood Water** | 2 ![](https://d1u5p3l4wpay3k.cloudfront.net/terraria_gamepedia/4/4e/Silver_Coin.png) | At all times in a Crimson world |
+| ![](https://i.imgur.com/2gTsn35.png) | **Tainted Water** | 2 ![](https://d1u5p3l4wpay3k.cloudfront.net/terraria_gamepedia/4/4e/Silver_Coin.png) | At all times |
+| ![](https://i.imgur.com/XCw5WsZ.png) | **Shade Water** | 3 ![](https://d1u5p3l4wpay3k.cloudfront.net/terraria_gamepedia/4/4e/Silver_Coin.png) | After Brain of Cthulhu has been defeated in a Crimson world|
+| ![](https://d1u5p3l4wpay3k.cloudfront.net/terraria_gamepedia/d/d3/Crimson_Seeds.png) | **Crimson Seeds** | 6 ![](https://d1u5p3l4wpay3k.cloudfront.net/terraria_gamepedia/4/4e/Silver_Coin.png) | After Skeletron has been defeated in a Crimson world |
+| ![](https://d1u5p3l4wpay3k.cloudfront.net/terraria_gamepedia/e/ec/Blood_Water.png) | **Blood Water** | 3 ![](https://d1u5p3l4wpay3k.cloudfront.net/terraria_gamepedia/4/4e/Silver_Coin.png) | After Skeletron has been defeated in a Crimson world |
+| ![](https://d1u5p3l4wpay3k.cloudfront.net/terraria_gamepedia/e/ef/Ichor_Torch.png) | **Ichor Torch** | 3 ![](https://d1u5p3l4wpay3k.cloudfront.net/terraria_gamepedia/4/4e/Silver_Coin.png) | During [Hardmode](https://terraria.gamepedia.com/Hardmode) |
+| ![](https://d1u5p3l4wpay3k.cloudfront.net/terraria_gamepedia/1/18/Blindfold.png) | **Blindfold** | 10 ![](https://d1u5p3l4wpay3k.cloudfront.net/terraria_gamepedia/1/1f/Gold_Coin.png) | During [Hardmode](https://terraria.gamepedia.com/Hardmode), [Moon Phase](https://terraria.gamepedia.com/Moon_phase) 1-2 |
+| ![](https://d1u5p3l4wpay3k.cloudfront.net/terraria_gamepedia/a/a4/Vitamins.png) | **Vitamins** | 10 ![](https://d1u5p3l4wpay3k.cloudfront.net/terraria_gamepedia/1/1f/Gold_Coin.png) | During [Hardmode](https://terraria.gamepedia.com/Hardmode), [Moon Phase](https://terraria.gamepedia.com/Moon_phase) 3-4 |
+| ![](https://d1u5p3l4wpay3k.cloudfront.net/terraria_gamepedia/1/16/Nazar.png) | **Nazar** | 10 ![](https://d1u5p3l4wpay3k.cloudfront.net/terraria_gamepedia/1/1f/Gold_Coin.png) | During [Hardmode](https://terraria.gamepedia.com/Hardmode), [Moon Phase](https://terraria.gamepedia.com/Moon_phase) 5-6 |
+| ![](https://d1u5p3l4wpay3k.cloudfront.net/terraria_gamepedia/5/5d/Red_Solution.png) | **Red Solution** | 25 ![](https://d1u5p3l4wpay3k.cloudfront.net/terraria_gamepedia/4/4e/Silver_Coin.png) | After any [Mechanical Boss](https://terraria.gamepedia.com/Mechanical_Bosses) has been defeated |
+| ![](https://i.imgur.com/TVsZsBD.png) | **Diluted Red Solution** | 12 ![](https://d1u5p3l4wpay3k.cloudfront.net/terraria_gamepedia/4/4e/Silver_Coin.png) | After any [Mechanical Boss](https://terraria.gamepedia.com/Mechanical_Bosses) has been defeated |
+| ![](https://i.imgur.com/LovJt4u.png) | **Black Blood** | 2 ![](https://d1u5p3l4wpay3k.cloudfront.net/terraria_gamepedia/1/1f/Gold_Coin.png) | During Hardmode, when Kishin is present |
+</details>
