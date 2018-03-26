@@ -68,3 +68,4 @@ The **Kishin** is an NPC that moves into a vacant house built in the Ebony biome
 | ![](https://d1u5p3l4wpay3k.cloudfront.net/terraria_gamepedia/1/16/Nazar.png) | **Nazar** | 10 ![](https://d1u5p3l4wpay3k.cloudfront.net/terraria_gamepedia/1/1f/Gold_Coin.png) | During [Hardmode](https://terraria.gamepedia.com/Hardmode) |
 | ![](https://d1u5p3l4wpay3k.cloudfront.net/terraria_gamepedia/1/14/Purple_Solution.png) | **Purple Solution** | 25 ![](https://d1u5p3l4wpay3k.cloudfront.net/terraria_gamepedia/4/4e/Silver_Coin.png) | After any [Mechanical Boss](https://terraria.gamepedia.com/Mechanical_Bosses) has been defeated |
 </details>
+| | **Black Blood** | TBA | When Maniac is in the world |
