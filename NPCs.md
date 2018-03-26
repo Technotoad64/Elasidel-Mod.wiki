@@ -51,13 +51,13 @@ The **Kishin** is an NPC that moves into a vacant house built in the Ebony biome
 
 | Image  | Name | Cost | Availability |
 | :---: | :---: | :---: | --- |
-| ![](https://d1u5p3l4wpay3k.cloudfront.net/terraria_gamepedia/8/88/Vile_Powder.png) | **Vile Powder** | 1 ![](https://d1u5p3l4wpay3k.cloudfront.net/terraria_gamepedia/4/4e/Silver_Coin.png) | At all times |
-| ![](https://d1u5p3l4wpay3k.cloudfront.net/terraria_gamepedia/2/23/Worm_Tooth.png) | **Worm Tooth** | 1 ![](https://d1u5p3l4wpay3k.cloudfront.net/terraria_gamepedia/4/4e/Silver_Coin.png) | At all times |
 | ![](https://d1u5p3l4wpay3k.cloudfront.net/terraria_gamepedia/0/04/Rotten_Chunk.png) | **Rotten Chunk** | 10 ![](https://d1u5p3l4wpay3k.cloudfront.net/terraria_gamepedia/4/43/Copper_Coin.png) | At all times |
+| ![](https://d1u5p3l4wpay3k.cloudfront.net/terraria_gamepedia/2/23/Worm_Tooth.png) | **Worm Tooth** | 1 ![](https://d1u5p3l4wpay3k.cloudfront.net/terraria_gamepedia/4/4e/Silver_Coin.png) | At all times |
+| ![](https://d1u5p3l4wpay3k.cloudfront.net/terraria_gamepedia/8/88/Vile_Powder.png) | **Vile Powder** | 1 ![](https://d1u5p3l4wpay3k.cloudfront.net/terraria_gamepedia/4/4e/Silver_Coin.png) | At all times |
 | ![](https://d1u5p3l4wpay3k.cloudfront.net/terraria_gamepedia/a/a6/Deathweed_Planter_Box.png?version=681b1c3ac67ec1b1713aa1f1e947becb) | **Deathweed Planter Box** | 1 ![](https://d1u5p3l4wpay3k.cloudfront.net/terraria_gamepedia/4/4e/Silver_Coin.png) | At all times |
+| ![](https://d1u5p3l4wpay3k.cloudfront.net/terraria_gamepedia/5/54/Deathweed_Seeds.png) | **Deathweed Seeds** | 80 ![](https://d1u5p3l4wpay3k.cloudfront.net/terraria_gamepedia/4/43/Copper_Coin.png) | [Moon Phase](https://terraria.gamepedia.com/Moon_phase) 1 |
 | ![](https://d1u5p3l4wpay3k.cloudfront.net/terraria_gamepedia/6/65/Corrupt_Grass_Wall.png) | **Corrupt Grass Wall** | 10 ![](https://d1u5p3l4wpay3k.cloudfront.net/terraria_gamepedia/4/43/Copper_Coin.png) | At all times |
 | ![](https://d1u5p3l4wpay3k.cloudfront.net/terraria_gamepedia/f/fa/Ebonstone_Wall.png) | **Ebonstone Wall** | 10 ![](https://d1u5p3l4wpay3k.cloudfront.net/terraria_gamepedia/4/43/Copper_Coin.png) | At all times |
-| ![](https://d1u5p3l4wpay3k.cloudfront.net/terraria_gamepedia/5/54/Deathweed_Seeds.png) | **Deathweed Seeds** | 80 ![](https://d1u5p3l4wpay3k.cloudfront.net/terraria_gamepedia/4/43/Copper_Coin.png) | [Moon Phase](https://terraria.gamepedia.com/Moon_phase) 1 |
 | ![](https://d1u5p3l4wpay3k.cloudfront.net/terraria_gamepedia/8/80/Corrupt_Seeds.png) | **Corrupt Seeds** | 5 ![](https://d1u5p3l4wpay3k.cloudfront.net/terraria_gamepedia/4/4e/Silver_Coin.png) | At all times in a Corrupt world |
 | ![](https://d1u5p3l4wpay3k.cloudfront.net/terraria_gamepedia/c/c9/Unholy_Water.png) | **Unholy Water** | 2 ![](https://d1u5p3l4wpay3k.cloudfront.net/terraria_gamepedia/4/4e/Silver_Coin.png) | At all times in a Corrupt world |
 | ![](https://i.imgur.com/XCw5WsZ.png) | **Shade Water** | 2 ![](https://d1u5p3l4wpay3k.cloudfront.net/terraria_gamepedia/4/4e/Silver_Coin.png) | At all times |
