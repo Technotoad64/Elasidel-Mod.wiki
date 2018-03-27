@@ -1,0 +1,1 @@
+The following is a list of weapons added by the Elasidel Mod that are not intended for classes added by the Elasidel Mod
