@@ -1,0 +1,1 @@
+The Ebony biome is a "weakened" version of the Corruption. All of the enemy spawns are identical to the Corruption's, but the spawn rates are lower. Unlike the Corruption, the Ebony does not spread, and NPCs can live in it. Corruption will not spread to Ebony except by method of Purple Solution or thrown Unholy Water.
