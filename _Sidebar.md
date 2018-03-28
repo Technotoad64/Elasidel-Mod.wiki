@@ -19,7 +19,12 @@
 
 [**Cursed Painting**](https://github.com/Technotoad64/Elasidel-Mod/wiki/Cursed-Painting)
 
-[**Lunar Colony**](https://github.com/Technotoad64/Elasidel-Mod/wiki/Lunar-Colony)
+**Biomes:**
+* [**Ebony**](https://github.com/Technotoad64/Elasidel-Mod/wiki/The-Ebony)
+* [**Carnage**](https://github.com/Technotoad64/Elasidel-Mod/wiki/Carnage)
+* [**Lunar Colony**](https://github.com/Technotoad64/Elasidel-Mod/wiki/Lunar-Colony)
+
+
 
 [**NPCs**](https://github.com/Technotoad64/Elasidel-Mod/wiki/NPCs)
 
