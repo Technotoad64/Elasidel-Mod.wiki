@@ -1,3 +1,5 @@
+Below is a list of all NPCs added in the Elasidel mod.
+
 ## ![](https://i.imgur.com/FNxHsPj.png) Traveling Chemist
 
 <details>
