@@ -2,4 +2,4 @@ The Ebony biome is a "weakened" version of the Corruption. All of the enemy spaw
 
 | Dropped | Placed | Name  | Replaces |
 | :-----: | :----: | :---: | -------- |
-| ![](https://i.imgur.com/e2m8OZW.png) | ![](https://i.imgur.com/mbwDvvJ.png) | Shadestone | Stone or Ebonstone
+| ![](https://i.imgur.com/ofFrXDr.png) | ![](https://i.imgur.com/OZiOLbj.png) | Shadowstone | Stone or Ebonstone
