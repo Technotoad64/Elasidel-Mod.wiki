@@ -12,13 +12,13 @@ For reference, [HERE](https://d1u5p3l4wpay3k.cloudfront.net/terraria_gamepedia/t
 * **Auditory fields** are medium in size (between .5 and .75 times the size of an Inferno Potion) and do high damage and medium knockback, but decrease in size very quickly. Their main purpose is to be used as an "active" field. 
 * **Tactile fields** are very small (between .25 and .5 times the size of an Inferno Potion) and decay at a medium rate, and do medium damage and very high knockback. Their main purpose is to keep smaller, faster enemies off of your back, or reward you for taking risks and getting in close (similar to Battle Rods's fishing knives).
 
-<details>
-
 | Type | Damage | Knockback | Size | Decay Speed |
 | :--: | :----: | :-------: | :--: | :---------: |
 | **Optical** | Low | None | Large | Slow |
 | **Auditory** | High | Medium | Medium | Fast |
 | **Tactile** | Medium | Very High | Small | Medium |
+
+<details>
 
 ## Gloves
 
@@ -45,13 +45,13 @@ For reference, [HERE](https://d1u5p3l4wpay3k.cloudfront.net/terraria_gamepedia/t
 * **Auditory barriers** can be placed from a medium distance and last for the longest, and you can have a very large number of them active at a time, but are placed somewhat slowly. They deal medium knockback. Auditory barriers do not block or damage projectiles, and act as platforms for purposes of player or enemy movement. Their main function is to control an area, and attack targets that are large and stay in (or repeatedly pass through) a specific area (like most bosses). 
 * **Tactile barriers** can be placed at and dissipate at a medium speed, and a good number of them can be placed at once, but not as many as auditory barriers. They deal high knockback. Tactile barriers damage and block projectiles, and also block player and enemy movement. Their main function is to stop enemies from going into a certain area, box small groups of enemies in (damaging them very quickly since they're constantly in contact with the blocks this way), and to be used as mundane transportation (such as resetting wing flight time).
 
-<details>
-
 | Type | Knockback | Interaction| Placement Range | Placement Speed | Placement Limit | Decay Speed |
 | :--: | :-------: | ---------- | :-------------: | :-------------: | :-------------: | :---------: |
 | **Optical** | Low | As if air | High | Very Fast | Low | Fast |
 | **Auditory** | Medium | As if platform | Medium | Very Slow | Very High | Very Slow |
 | **Tactile** | High | As if block | Low | Medium | Medium | Medium |
+
+<details>
 
 ## Lenses
 
