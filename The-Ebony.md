@@ -8,5 +8,7 @@ The Ebony biome is a "weakened" version of the Corruption. All of the enemy spaw
 | :-----: | :----: | :---: | -------- |
 | N/A | ![](https://i.imgur.com/508tePY.png) | **Shadowgrass** | Grass or Corrupt Grass
 | ![](https://i.imgur.com/ofFrXDr.png) | ![](https://i.imgur.com/OZiOLbj.png) | **Shadowstone** | Stone or Ebonstone
+| ![](https://i.imgur.com/Inbf84A.png) | ![]() | **Shadowsand** | Sand or Ebonsand
+| ![](https://i.imgur.com/9nSgSyi.png) | ![]() | **Purplish Ice** | Ice or Purple Ice
 
 </details>
