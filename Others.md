@@ -1,7 +1,8 @@
-Below is a list of weapons added in the Elasidel mod that are not intended to be used with any class added in the mod.
+Below is a list of weapons added in the Elasidel mod that are not added as part of a new class.
 
 | Image  | Name | Obtaining | Damage type | Other |
 | :---: | :---: | --------- | ----------- | ----- |
+| ![](https://i.imgur.com/vvaLuXD.png) | Serpent Staff | 8 [Jungle Spore](https://terraria.gamepedia.com/Jungle_Spores)s, 5 [Stinger](https://terraria.gamepedia.com/Stinger)s, and 1 [Vine](https://terraria.gamepedia.com/Vine) at an [Anvil](https://terraria.gamepedia.com/Pre-Hardmode_Anvils) | Melee | 
 | ![](https://i.imgur.com/vvaLuXD.png) | Uncanny Sword | 5 Black Blood and a [Muramasa](https://terraria.gamepedia.com/Muramasa) at a [Hardmode Anvil](https://terraria.gamepedia.com/Hardmode_Anvils) | Melee | 
 | ![](https://i.imgur.com/KmwnPxR.png) | Rose Thorn Storm | 5 Black Blood and a [Nettle Burst](https://terraria.gamepedia.com/Nettle_Burst) at a [Hardmode Anvil](https://terraria.gamepedia.com/Hardmode_Anvils) | Magic | 
 | ![](https://i.imgur.com/ctyGVP5.png) | Arachne Head | 5 Black Blood and a [Medusa Head](https://terraria.gamepedia.com/Medusa_Head) at a [Hardmode Anvil](https://terraria.gamepedia.com/Hardmode_Anvils) | Magic | 
