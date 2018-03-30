@@ -55,6 +55,7 @@ The yoyos on the table below are all crafted with a [bane](https://github.com/Te
 | ![](https://cdn.discordapp.com/attachments/415678470417416202/423593145499123713/De_Wae.png) | **Sebonzakura**  | Crafted from a [Dao of Pow](https://terraria.gamepedia.com/Dao_of_Pow) at an [Axle Inserter](https://github.com/Technotoad64/Elasidel-Mod/wiki/Crafting-Stations#axle-inserter) | 1/7 chance to inflict [Confused](https://terraria.gamepedia.com/Confused) on hit |
 | ![](https://i.imgur.com/5Lx66ZG.png) | **Floral**  | Crafted from a [Flower Pow](https://terraria.gamepedia.com/Flower_Pow) at an [Axle Inserter](https://github.com/Technotoad64/Elasidel-Mod/wiki/Crafting-Stations#axle-inserter) | Can shoot damaging petals at the enemy every 4 seconds (Creates a spread of 3 petals after [Golem](https://terraria.gamepedia.com/Golem) has been defeated) |
 | ![](https://i.imgur.com/06rJeK1.png) | **The Outsider**  | Dropped by [Martian Saucer](https://terraria.gamepedia.com/Martian_Saucer) | Creates an [Electrosphere](https://terraria.gamepedia.com/Electrosphere_Launcher) around the player as a shield when used. |
+| ![](https://i.imgur.com/63CPnO1.png) | **Lumen**  | Crafted from a [Phosphorous](https://github.com/Technotoad64/Elasidel-Mod/wiki/Others) at an [Axle Inserter](https://github.com/Technotoad64/Elasidel-Mod/wiki/Crafting-Stations#axle-inserter) | Emits very bright light |
 
 </details>
 
