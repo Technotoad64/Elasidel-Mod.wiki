@@ -83,6 +83,6 @@ The yoyos on the table below are all crafted with a [bane](https://github.com/Te
 | ![](https://i.imgur.com/Hj4WrLt.png) | **Amnesia**  | TBA | |
 | ![](https://i.imgur.com/TqrIsFD.png) | **True Chasm**  | Crafted from a [Broken Hero Sword](https://terraria.gamepedia.com/Broken_Hero_Sword) and a Chasm at a [Mythril](https://terraria.gamepedia.com/Hardmode_Anvils)/[Orichalcum](https://terraria.gamepedia.com/Hardmode_Anvils) Anvil | Creates a [True Night's Edge](https://terraria.gamepedia.com/True_Night%27s_Edge) sword beam every 5 seconds towards the cursor |
 | ![](https://i.imgur.com/ISUDEaC.png) | **Cirque du Monde**  | TBA | TBA |
-| ![](https://i.imgur.com/yTYYwnI.png) | **Mercurial**  | Crafted from 18 [Mercurial Fragments](https://github.com/Technotoad64/Elasidel-Mod/wiki/Pillars) at an [Ancient Manipulator](https://terraria.gamepedia.com/Ancient_Manipulator) | Inflicts [Mercury Sickness](https://github.com/Technotoad64/Elasidel-Mod/wiki/Buffs-and-Debuffs) every 5 hits |
+| ![](https://i.imgur.com/yTYYwnI.png) | **Mercurial**  | Crafted from 18 [Mercurial Fragments](https://github.com/Technotoad64/Elasidel-Mod/wiki/Pillars#-mercury--mercurial-pillar) at an [Ancient Manipulator](https://terraria.gamepedia.com/Ancient_Manipulator) | Inflicts [Mercury Sickness](https://github.com/Technotoad64/Elasidel-Mod/wiki/Buffs-and-Debuffs) every 5 hits |
 
 </details>
