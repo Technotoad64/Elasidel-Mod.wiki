@@ -2,6 +2,7 @@ Below is a list of weapons added in the Elasidel mod that are not added as part 
 
 | Image  | Name | Obtaining | Damage type | Other |
 | :---: | :---: | --------- | ----------- | ----- |
+| ![](https://i.imgur.com/xWhrAxP.png) | Thrown Poison Dart | 100 from one [Stinger](https://terraria.gamepedia.com/Stinger) By Hand | Throwing | 
 | ![](https://i.imgur.com/qNnyiIH.png) | Unholy Goat Staff | 9 [Demonite Bar](https://terraria.gamepedia.com/Demonite_Bar)s at an [Anvil](https://terraria.gamepedia.com/Pre-Hardmode_Anvils) | Summon | 
 | ![](https://i.imgur.com/Z24KeOP.png) | Bloody Goat Staff | 9 [Crimtane Bar](https://terraria.gamepedia.com/Crimtane_Bar)s at an [Anvil](https://terraria.gamepedia.com/Pre-Hardmode_Anvils) | Summon | 
 | ![](https://i.imgur.com/R6maj4y.png) | Serpent Staff | 8 [Jungle Spore](https://terraria.gamepedia.com/Jungle_Spores)s, 5 [Stinger](https://terraria.gamepedia.com/Stinger)s, and 1 [Vine](https://terraria.gamepedia.com/Vine) at an [Anvil](https://terraria.gamepedia.com/Pre-Hardmode_Anvils) | Summon | 
