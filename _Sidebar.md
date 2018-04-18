@@ -2,6 +2,11 @@
 
 [**Banes**](https://github.com/Technotoad64/Elasidel-Mod/wiki/Banes)
 
+**Biomes:**
+* [**Ebony**](https://github.com/Technotoad64/Elasidel-Mod/wiki/The-Ebony)
+* [**Carnage**](https://github.com/Technotoad64/Elasidel-Mod/wiki/Carnage)
+* [**Lunar Colony**](https://github.com/Technotoad64/Elasidel-Mod/wiki/Lunar-Colony)
+
 [**Bosses**](https://github.com/Technotoad64/Elasidel-Mod/wiki/Bosses)
 
 [**Buffs and Debuffs**](https://github.com/Technotoad64/Elasidel-Mod/wiki/Buffs-and-Debuffs)
@@ -18,13 +23,6 @@
 [**Crafting Stations**](https://github.com/Technotoad64/Elasidel-Mod/wiki/Crafting-Stations)
 
 [**Cursed Painting**](https://github.com/Technotoad64/Elasidel-Mod/wiki/Cursed-Painting)
-
-**Biomes:**
-* [**Ebony**](https://github.com/Technotoad64/Elasidel-Mod/wiki/The-Ebony)
-* [**Carnage**](https://github.com/Technotoad64/Elasidel-Mod/wiki/Carnage)
-* [**Lunar Colony**](https://github.com/Technotoad64/Elasidel-Mod/wiki/Lunar-Colony)
-
-
 
 [**NPCs**](https://github.com/Technotoad64/Elasidel-Mod/wiki/NPCs)
 
