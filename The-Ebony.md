@@ -6,13 +6,13 @@ The Ebony biome is a "weakened" version of the Corruption. All of the enemy spaw
 
 | Dropped | Placed | Name  | Replaces |
 | :-----: | :----: | :---: | -------- |
-| N/A | ![]() | **Dark Mushroom** | Mushroom or Vile Mushroom
-| N/A | ![]() | **Duskweed** | Daybloom or Deathweed
+| ![]() | ![]() | **Dark Mushroom** | Mushroom or Vile Mushroom
+| ![]() | ![]() | **Duskweed** | Daybloom or Deathweed
 | N/A | ![](https://i.imgur.com/508tePY.png) | **Shadowgrass** | Grass or Corrupt Grass
 | N/A | ![](https://i.imgur.com/RcwQyCR.png) | **Shadow Vine** | Vine
-| N/A | ![]() | **Shadow Cactus** | Cactus or Corrupted Cactus
+| N/A | ![](https://i.imgur.com/ifIXwGj.png) | **Shadow Cactus** | Cactus or Corrupted Cactus
 | ![](https://i.imgur.com/ofFrXDr.png) | ![](https://i.imgur.com/OZiOLbj.png) | **Shadowstone** | Stone or Ebonstone
-| ![](https://i.imgur.com/Inbf84A.png) | ![]() | **Shadowsand** | Sand or Ebonsand
+| ![](https://i.imgur.com/Inbf84A.png) | ![](https://i.imgur.com/QgriDbX.png) | **Shadowsand** | Sand or Ebonsand
 | ![](https://i.imgur.com/HkHjMdM.png) | ![]() | **Hardened Shadowsand** | Hardened Sand or Hardened Ebonsand
 | ![](https://i.imgur.com/VmtRWpH.png) | ![]() | **Shadowsandstone** | Sandstone or Ebonsandstone
 | ![](https://i.imgur.com/9nSgSyi.png) | ![](https://i.imgur.com/ESR7Fgk.png) | **Purplish Ice** | Ice or Purple Ice
