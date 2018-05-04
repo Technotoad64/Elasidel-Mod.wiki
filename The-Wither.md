@@ -7,7 +7,7 @@ The Wither biome is a "weakened" version of the Corruption. All of the enemy spa
 | Dropped | Placed | Name  | Replaces |
 | :-----: | :----: | :---: | -------- |
 | ![](https://i.imgur.com/L5TicQJ.png) | ![](https://i.imgur.com/PkMLYi6.png) | **Withered Mushroom** | Mushroom or Vile Mushroom
-| ![](https://i.imgur.com/DMTDXw8.png) | ![]() | **Duskweed** | Daybloom or Deathweed
+| ![](https://i.imgur.com/DMTDXw8.png) | ![](https://i.imgur.com/SdlUSSF.png) | **Duskweed** | Daybloom or Deathweed
 | N/A | ![](https://i.imgur.com/508tePY.png) | **Withered Grass** | Grass or Corrupt Grass
 | N/A | ![](https://i.imgur.com/RcwQyCR.png) | **Wither Vine** | Vine
 | N/A | ![](https://i.imgur.com/ifIXwGj.png) | **Withered Cactus** | Cactus or Corrupted Cactus
