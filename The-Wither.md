@@ -18,6 +18,7 @@ The Wither biome is a "weakened" version of the Corruption. All of the enemy spa
 | N/A | ![](https://i.imgur.com/ifIXwGj.png) | **Withered Cactus** | Cactus or Corrupted Cactus
 | ![](https://i.imgur.com/HkHjMdM.png) | ![]() | **Hardened Withersand** | Hardened Sand or Hardened Ebonsand
 | ![](https://i.imgur.com/VmtRWpH.png) | ![]() | **Withersandstone** | Sandstone or Ebonsandstone
+| ![](https://i.imgur.com/RHDzVTA.png) | ![](https://i.imgur.com/s8rd4OR.png) | **Witherstone Brick** | Sandstone Brick or Ebonstone Brick
 | ![](https://i.imgur.com/9nSgSyi.png) | ![](https://i.imgur.com/ESR7Fgk.png) | **Purplish Ice** | Ice or Purple Ice
 
 
