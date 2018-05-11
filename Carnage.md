@@ -8,18 +8,17 @@ The Carnage biome is a "weakened" version of the Crimson. All of the enemy spawn
 | :-----: | :----: | :---: | -------- |
 | ![]() | ![]() | **Mushroom** | Mushroom or Vile Mushroom
 | ![](https://i.imgur.com/DMTDXw8.png) | ![](https://i.imgur.com/SdlUSSF.png) | **Duskweed** | Daybloom or Deathweed
-| N/A | ![]() | **Grass** | Grass or Crimson Grass
-| N/A | ![]() | **Vine** | Vine or Crimson Vine
-| N/A | ![]() | **tree** | Tree or Crimson Tree
-| N/A | ![]() | **Sapling** | Sapling or Crimson Sapling
-| ![]() | ![]() | **wood** | Wood or Shadewood
+| N/A | ![]() | **Carnage Grass** | Grass or Crimson Grass
+| N/A | ![]() | **Carnage Vine** | Vine or Crimson Vine
+| N/A | ![]() | **Carnage Tree** | Tree or Crimson Tree
+| N/A | ![]() | **Carnage Sapling** | Sapling or Crimson Sapling
+| ![]() | ![]() | **Penumbrawood** | Wood or Shadewood
 | ![]() | ![]() | **Carnalstone** | Stone or Crimstone
 | ![]() | ![]() | **Carnalsand** | Sand or Crimsand
-| N/A | ![]() | **Carnal Cactus** | Cactus or Crimson Cactus
+| N/A | ![]() | **Carnage Cactus** | Cactus or Crimson Cactus
 | ![]() | ![]() | **Hardened Carnalsand** | Hardened Sand or Hardened Crimsand
 | ![]() | ![]() | **Carnalsandstone** | Sandstone or Crimsandstone
 | ![]() | ![]() | **Flesh Brick** | Sandstone Brick or Flesh Block
 | ![]() | ![]() | **Reddish Ice** | Ice or Red Ice
 
-(Carnal carnet?)
 </details>
