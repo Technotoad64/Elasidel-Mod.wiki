@@ -26,3 +26,28 @@ In-universe, it would be because Luminite is a status symbol, which only the ric
 What you're digging up is "raw" Luminite.
 What the Moon Lord carries around is already refined.
 This fixes the fridge-logic of why it doesn't show up under Spelunker potion, why it's mineable with a copper pickaxe, and why it doesn't take a furnace to make into bars.
+
+
+## Terrain
+
+<details>
+
+| Dropped | Placed | Name  | Replaces |
+| :-----: | :----: | :---: | -------- |
+| ![]() | ![]() | **Shyuzos Mushroom** | Mushroom
+| ![]() | ![]() | **Moonrock** | Stone
+| ![]() | ![]() | **Lunar Brick** | Stone Brick
+| ![]() | ![]() | **Igoav Poppy** | Daybloom or Moonglow
+| N/A | ![]() | **Compacted P'Thungsand** | Grass or Jungle Grass
+| N/A | ![]() | **P'Thungvine** | Vine or Jungle Vine
+| N/A | ![]() | **Ith'puphob Sapling** | Sapling or Mahogany Sapling
+| N/A | ![]() | **Ith'puphob Tree** | Tree or Mahogany Tree
+|![]() | ![]() | **P'Thungsand** | Dirt or Mud
+| ![]() | ![]() | **Ith'puphob Wood** | Wood or Rich Mahogany
+| ![]() | ![]() | **Lunar Cactus** | Cactus
+| ![]() | ![]() | **Gifkythsand** | Sand
+| ![]() | ![]() | **Compacted Gifkythsand** | Hardened Sand
+| ![]() | ![]() | **Gifkythrock** | Sandstone
+
+
+</details>
