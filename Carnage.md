@@ -11,15 +11,15 @@ The Carnage biome is a "weakened" version of the Crimson. All of the enemy spawn
 | N/A | ![]() | **Grass** | Grass or Crimson Grass
 | N/A | ![]() | **Vine** | Vine or Crimson Vine
 | N/A | ![]() | **tree** | Tree or Crimson Tree
-| N/A | ![]() | **Sapling** | Sapling or Corrupt Sapling
+| N/A | ![]() | **Sapling** | Sapling or Crimson Sapling
 | ![]() | ![]() | **wood** | Wood or Ebonwood
 | ![]() | ![]() | **stone** | Stone or Ebonstone
 | ![]() | ![]() | **sand** | Sand or Crimsand
 | N/A | ![]() | **Cactus** | Cactus or Crimson Cactus
-| ![]() | ![]() | **Hardened sand** | Hardened Sand or Hardened Crimsand
+| ![]() | ![]() | **Hardened Carnalsand** | Hardened Sand or Hardened Crimsand
 | ![]() | ![]() | **sandstone** | Sandstone or Crimsandstone
 | ![]() | ![]() | **Flesh Brick** | Sandstone Brick or Flesh Block
 | ![]() | ![]() | **Reddish Ice** | Ice or Red Ice
 
-
+(Carnal carnet?)
 </details>
