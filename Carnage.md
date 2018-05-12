@@ -6,7 +6,7 @@ The Carnage biome is a "weakened" version of the Crimson. All of the enemy spawn
 
 | Dropped | Placed | Name  | Replaces |
 | :-----: | :----: | :---: | -------- |
-| ![]() | ![]() | **Mushroom** | Mushroom or Vile Mushroom
+| ![]() | ![]() | **Carnal Mushroom** | Mushroom or Vile Mushroom
 | ![](https://i.imgur.com/DMTDXw8.png) | ![](https://i.imgur.com/SdlUSSF.png) | **Duskweed** | Daybloom or Deathweed
 | N/A | ![]() | **Carnage Grass** | Grass or Crimson Grass
 | N/A | ![]() | **Carnage Vine** | Vine or Crimson Vine
@@ -19,6 +19,6 @@ The Carnage biome is a "weakened" version of the Crimson. All of the enemy spawn
 | ![]() | ![]() | **Hardened Carnalsand** | Hardened Sand or Hardened Crimsand
 | ![]() | ![]() | **Carnalsandstone** | Sandstone or Crimsandstone
 | ![]() | ![]() | **Flesh Brick** | Sandstone Brick or Flesh Block
-| ![]() | ![]() | **Reddish Ice** | Ice or Red Ice
+| ![]() | ![](https://i.imgur.com/3KTnUHy.png) | **Reddish Ice** | Ice or Red Ice
 
 </details>
