@@ -19,6 +19,6 @@ The Carnage biome is a "weakened" version of the Crimson. All of the enemy spawn
 | ![]() | ![]() | **Hardened Carnalsand** | Hardened Sand or Hardened Crimsand
 | ![]() | ![]() | **Carnalsandstone** | Sandstone or Crimsandstone
 | ![]() | ![]() | **Flesh Brick** | Sandstone Brick or Flesh Block
-| ![]() | ![](https://i.imgur.com/3KTnUHy.png) | **Reddish Ice** | Ice or Red Ice
+| ![](https://i.imgur.com/DUwHcu7.png) | ![](https://i.imgur.com/3KTnUHy.png) | **Reddish Ice** | Ice or Red Ice
 
 </details>
