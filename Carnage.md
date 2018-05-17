@@ -13,12 +13,12 @@ The Carnage biome is a "weakened" version of the Crimson. All of the enemy spawn
 | N/A | ![]() | **Carnage Tree** | Tree or Crimson Tree
 | N/A | ![]() | **Carnage Sapling** | Sapling or Crimson Sapling
 | ![]() | ![]() | **Penumbrawood** | Wood or Shadewood
-| ![]() | ![]() | **Carnalstone** | Stone or Crimstone
-| ![]() | ![]() | **Carnalsand** | Sand or Crimsand
-| N/A | ![]() | **Carnage Cactus** | Cactus or Crimson Cactus
+| ![]() | ![](https://i.imgur.com/3KQjgeM.png) | **Carnalstone** | Stone or Crimstone
+| ![](https://i.imgur.com/ciqb2rb.png) | ![](https://i.imgur.com/gnssncx.png) | **Carnalsand** | Sand or Crimsand
+| N/A | ![](https://i.imgur.com/SMtV8LK.png) | **Carnage Cactus** | Cactus or Crimson Cactus
 | ![]() | ![]() | **Hardened Carnalsand** | Hardened Sand or Hardened Crimsand
 | ![]() | ![]() | **Carnalsandstone** | Sandstone or Crimsandstone
-| ![]() | ![]() | **Flesh Brick** | Sandstone Brick or Flesh Block
+| ![](https://i.imgur.com/rYpP4vx.png) | ![](https://i.imgur.com/CACKulw.png) | **Carnalsand Brick** | Sandstone Brick
 | ![](https://i.imgur.com/DUwHcu7.png) | ![](https://i.imgur.com/3KTnUHy.png) | **Reddish Ice** | Ice or Red Ice
 
 </details>
