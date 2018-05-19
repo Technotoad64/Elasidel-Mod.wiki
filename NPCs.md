@@ -91,7 +91,9 @@ The **Maniac** is an NPC that moves into a vacant house built in the Carnage bio
 | :---: | :---: | :---: | --- |
 | ![](https://d1u5p3l4wpay3k.cloudfront.net/terraria_gamepedia/f/f2/Vertebrae.png) | **Vertebrae** | 10 ![](https://d1u5p3l4wpay3k.cloudfront.net/terraria_gamepedia/4/43/Copper_Coin.png) | At all times |
 | ![](https://d1u5p3l4wpay3k.cloudfront.net/terraria_gamepedia/d/d2/Vicious_Powder.png) | **Vicious Powder** | 1 ![](https://d1u5p3l4wpay3k.cloudfront.net/terraria_gamepedia/4/4e/Silver_Coin.png) | At all times |
+| ![](https://i.imgur.com/QsmKsnd.png) | **Duskweed Planter Box** | 1 ![](https://d1u5p3l4wpay3k.cloudfront.net/terraria_gamepedia/4/4e/Silver_Coin.png) | At all times |
 | ![](https://d1u5p3l4wpay3k.cloudfront.net/terraria_gamepedia/4/48/Crimsonweed_Planter_Box.png?version=06e965e4f663f632eabe259949666205) | **Deathweed Planter Box** | 1 ![](https://d1u5p3l4wpay3k.cloudfront.net/terraria_gamepedia/4/4e/Silver_Coin.png) | At all times |
+| ![](https://i.imgur.com/IK98nrn.png) | **Duskweed Seeds** | 80 ![](https://d1u5p3l4wpay3k.cloudfront.net/terraria_gamepedia/4/43/Copper_Coin.png) | During the day |
 | ![](https://d1u5p3l4wpay3k.cloudfront.net/terraria_gamepedia/5/54/Deathweed_Seeds.png) | **Deathweed Seeds** | 80 ![](https://d1u5p3l4wpay3k.cloudfront.net/terraria_gamepedia/4/43/Copper_Coin.png) | [Moon Phase](https://terraria.gamepedia.com/Moon_phase) 1 |
 | ![](https://d1u5p3l4wpay3k.cloudfront.net/terraria_gamepedia/8/85/Crimson_Grass_Wall.png) | **Crimson Grass Wall** | 10 ![](https://d1u5p3l4wpay3k.cloudfront.net/terraria_gamepedia/4/43/Copper_Coin.png) | At all times |
 | ![](https://d1u5p3l4wpay3k.cloudfront.net/terraria_gamepedia/0/0c/Crimstone_Wall.png) | **Crimstone Wall** | 10 ![](https://d1u5p3l4wpay3k.cloudfront.net/terraria_gamepedia/4/43/Copper_Coin.png) | At all times |
