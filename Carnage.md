@@ -13,7 +13,7 @@ The Carnage biome is a "weakened" version of the Crimson. All of the enemy spawn
 | N/A | ![](https://i.imgur.com/a2S0vZi.png) | **Carnage Tree** | Tree or Crimson Tree
 | N/A | ![]() | **Carnage Sapling** | Sapling or Crimson Sapling
 | ![](https://i.imgur.com/mK1MxyZ.png) | ![](https://i.imgur.com/7Gg5Pa6.png) | **Penumbrawood** | Wood or Shadewood
-| ![]() | ![](https://i.imgur.com/H9U6B9d.png) | **Carnalstone** | Stone or Crimstone
+| ![](https://i.imgur.com/U3t9bEf.png) | ![](https://i.imgur.com/H9U6B9d.png) | **Carnalstone** | Stone or Crimstone
 | ![](https://i.imgur.com/ciqb2rb.png) | ![](https://i.imgur.com/gnssncx.png) | **Carnalsand** | Sand or Crimsand
 | N/A | ![](https://i.imgur.com/SMtV8LK.png) | **Carnage Cactus** | Cactus or Crimson Cactus
 | ![]() | ![]() | **Hardened Carnalsand** | Hardened Sand or Hardened Crimsand
