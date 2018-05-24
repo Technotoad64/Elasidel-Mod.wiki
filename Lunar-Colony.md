@@ -37,7 +37,7 @@ This fixes the fridge-logic of why it doesn't show up under Spelunker potion, wh
 | ![]() | ![]() | **Shyuzos Mushroom** | Mushroom
 | ![]() | ![]() | **Moonrock** | Stone
 | ![]() | ![]() | **Lunar Brick** | Stone Brick
-| ![]() | ![]() | **Igoav Poppy** | Daybloom or Moonglow
+| ![](https://i.imgur.com/XTRgDSR.png) | ![](https://i.imgur.com/w0W6KLc.png) | **Igoav Poppy** | Daybloom or Moonglow
 | N/A | ![]() | **Compacted P'Thungsand** | Grass or Jungle Grass
 | N/A | ![]() | **P'Thungvine** | Vine or Jungle Vine
 | N/A | ![]() | **Ith'puphob Sapling** | Sapling or Mahogany Sapling
