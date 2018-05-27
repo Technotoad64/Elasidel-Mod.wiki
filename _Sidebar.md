@@ -3,7 +3,7 @@
 [**Banes**](https://github.com/Technotoad64/Elasidel-Mod/wiki/Banes)
 
 **Biomes:**
-* [**Wither**](https://github.com/Technotoad64/Elasidel-Mod/wiki/The-Wither)
+* [**Wither**](https://github.com/Technotoad64/Elasidel-Mod/wiki/Wither)
 * [**Carnage**](https://github.com/Technotoad64/Elasidel-Mod/wiki/Carnage)
 * [**Lunar Colony**](https://github.com/Technotoad64/Elasidel-Mod/wiki/Lunar-Colony)
 
