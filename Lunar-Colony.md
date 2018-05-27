@@ -38,12 +38,12 @@ This fixes the fridge-logic of why it doesn't show up under Spelunker potion, wh
 | ![]() | ![]() | **Moonrock** | Stone
 | ![]() | ![]() | **Lunar Brick** | Stone Brick
 | ![](https://i.imgur.com/XTRgDSR.png) | ![](https://i.imgur.com/w0W6KLc.png) | **Igoav Poppy** | Daybloom or Moonglow
-| N/A | ![]() | **Compacted P'Þungsand** | Grass or Jungle Grass
-| N/A | ![]() | **P'Þungvine** | Vine or Jungle Vine
-| N/A | ![]() | **Iþ'puφob Sapling** | Sapling or Mahogany Sapling
-| N/A | ![]() | **Iþ'puφob Tree** | Tree or Mahogany Tree
-|![]() | ![]() | **P'Þungsand** | Dirt or Mud
-| ![]() | ![]() | **Iþ'puphob Wood** | Wood or Rich Mahogany
+| N/A | ![]() | **Compacted PÞuŋsand** | Grass or Jungle Grass
+| N/A | ![]() | **PÞuŋvine** | Vine or Jungle Vine
+| N/A | ![]() | **Iþpuφob Sapling** | Sapling or Mahogany Sapling
+| N/A | ![]() | **Iþpuφob Tree** | Tree or Mahogany Tree
+|![]() | ![]() | **PÞuŋsand** | Dirt or Mud
+| ![]() | ![]() | **Iþpuφob Wood** | Wood or Rich Mahogany
 | ![]() | ![]() | **Lunar Cactus** | Cactus
 | ![]() | ![]() | **Gifkyþsand** | Sand
 | ![]() | ![]() | **Compacted Gifkyþsand** | Hardened Sand
