@@ -16,6 +16,7 @@
 * [**Artist**](https://github.com/Technotoad64/Elasidel-Mod/wiki/Artist-Class)
 * [**Hermeticist**](https://github.com/Technotoad64/Elasidel-Mod/wiki/Hermeticist-class)
 * [**Illusionist**](https://github.com/Technotoad64/Elasidel-Mod/wiki/Illusionist-Class)
+* [**Summoner Expansion**](https://github.com/Technotoad64/Elasidel-Mod/wiki/Summoner-Class-Expanded)
 * [**Others**](https://github.com/Technotoad64/Elasidel-Mod/wiki/Others)
 
 [**Crafting Materials**](https://github.com/Technotoad64/Elasidel-Mod/wiki/Crafting-Materials)
