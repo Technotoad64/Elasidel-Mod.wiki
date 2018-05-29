@@ -1,3 +1,5 @@
+Below is a list of all summoner weapons added in the Elasidel mod.
+
 | Image  | Name | Obtaining | Summons | Minion Image |
 | :---: | :---: | --------- | ----------- | :-----: |
 | ![](https://i.imgur.com/qNnyiIH.png) | Unholy Goat Staff | 9 [Demonite Bar](https://terraria.gamepedia.com/Demonite_Bar)s at an [Anvil](https://terraria.gamepedia.com/Pre-Hardmode_Anvils) | Demonite Goat | 
