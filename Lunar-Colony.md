@@ -41,7 +41,7 @@ This is why it doesn't show up under Spelunker potion, why it's mineable with a 
 
 | Dropped | Placed | Name  | Replaces |
 | :-----: | :----: | :---: | -------- |
-| ![]() | ![]() | **Fragment Assembler** | Bone Welder
+| ![]() | ![]() | **Waþφoqaþ' Assembler** | Bone Welder
 | ![]() | ![]() | **Moonrock** | Stone
 | ![]() | ![]() | **[TBA]** | Pink Dungeon Brick
 | ![]() | ![]() | **[TBA]** | Blue Dungeon Brick
@@ -56,5 +56,10 @@ This is why it doesn't show up under Spelunker potion, why it's mineable with a 
 | ![]() | ![]() | **[TBA]** | Bewitching Table
 | ![]() | ![]() | **[TBA]** | Dungeon Furniture
 | ![]() | ![]() | **Pillar Chests** | Biome Chests
+| ![]() | ![]() | **Pillar Keys** | Biome Keys
+| ![]() | ![]() | **[TBA]** | Golden Key
+| ![]() | ![]() | **[TBA]** | Shadow Key
+| ![]() | ![]() | **[TBA]** | Nazar
+| ![]() | ![]() | **[Zaφuqob Translator]** | Tally Counter
 
 </details>
