@@ -15,3 +15,4 @@ Weapons that deal Null damage include the [Flare Gun](https://terraria.gamepedia
 | ![](https://i.imgur.com/U9OOO4W.png) | **Soft Water** | TBA | [Hardened Sand](https://terraria.gamepedia.com/Hardened_Sand) to [Sand](https://terraria.gamepedia.com/Sand), [Desert Fossil](https://terraria.gamepedia.com/Desert_Fossil) to [Silt](https://terraria.gamepedia.com/Silt), and [Ice](https://terraria.gamepedia.com/Ice_Block) to [Thin Ice](https://terraria.gamepedia.com/Thin_Ice), unless there is empty space underneath
 | ![](https://i.imgur.com/iq0XzPn.png) | **Hexed Water** | TBA | TBA
 | ![](https://i.imgur.com/0c7qrPc.png) | **Gray Water** | TBA | TBA
+| ![](https://i.imgur.com/9eFeFVY.png) | **Biφmyþqos Water** | TBA | [Purity](https://terraria.gamepedia.com/Purity) to [Lunar Colony](https://github.com/Technotoad64/Elasidel-Mod/wiki/Lunar-Colony)
