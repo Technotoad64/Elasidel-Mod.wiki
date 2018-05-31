@@ -6,6 +6,10 @@
 * [**Wither**](https://github.com/Technotoad64/Elasidel-Mod/wiki/Wither)
 * [**Carnage**](https://github.com/Technotoad64/Elasidel-Mod/wiki/Carnage)
 * [**Lunar Colony**](https://github.com/Technotoad64/Elasidel-Mod/wiki/Lunar-Colony)
+* [**Forgotten**](https://github.com/Technotoad64/Elasidel-Mod/wiki/Forgotten)
+* [**Remembered**](https://github.com/Technotoad64/Elasidel-Mod/wiki/Remembered)
+* [**Ozone**](https://github.com/Technotoad64/Elasidel-Mod/wiki/Ozone)
+* [**Lavender**](https://github.com/Technotoad64/Elasidel-Mod/wiki/Lavender)
 
 [**Bosses**](https://github.com/Technotoad64/Elasidel-Mod/wiki/Bosses)
 
