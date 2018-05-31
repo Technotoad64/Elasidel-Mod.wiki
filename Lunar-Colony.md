@@ -5,7 +5,7 @@ The Lunar Colony spreads as the Vortexians "lunaform" the area to be more like h
 Luminite grows in it similarly to how Chlorophyte grows in the underground jungle.
 Located within the underground Lunar Colony are be minibiomes called Lunar Slums, similar to the post-plantera dungeon. The Slums are divided into factions marked by banners, indicating what pillar's enemies spawn there. This means that pillar enemies can spawn outside of the actual event, but only in their specific Slums.
 
-Building a house in the surface Lunar Colony allows an NPC to move in, which sells you things like their faction's banners, pillar fragments, etc., but they not Luminite.
+Building a house in the surface Lunar Colony allows an NPC to move in, which sells you things like their faction's banners, pillar fragments, etc., but not Luminite.
 Refined Luminite is a status symbol, which only the rich and powerful can afford in substantial quantities.
 What you're digging up is "raw" Luminite.
 What the Moon Lord carries around is already refined.
@@ -33,5 +33,28 @@ This is why it doesn't show up under Spelunker potion, why it's mineable with a 
 | ![]() | ![]() | **Compacted Gifkyþsand** | Hardened Sand
 | ![]() | ![]() | **Gifkyþrock** | Sandstone
 
+</details>
+
+## Terrain - Slums
+
+<details>
+
+| Dropped | Placed | Name  | Replaces |
+| :-----: | :----: | :---: | -------- |
+| ![]() | ![]() | **Fragment Assembler** | Bone Welder
+| ![]() | ![]() | **Moonrock** | Stone
+| ![]() | ![]() | **[TBA]** | Pink Dungeon Brick
+| ![]() | ![]() | **[TBA]** | Blue Dungeon Brick
+| ![]() | ![]() | **[TBA]** | Green Dungeon Brick
+| ![]() | ![]() | **[TBA]** | Water Bolt
+| ![]() | ![]() | **[TBA]** | Book
+| ![](https://i.imgur.com/Gw5c7O4.png) | ![]() | **Super Healing Potion** | Lesser Healing Potion
+| ![](https://i.imgur.com/9YHpV9C.png) | ![]() | **Super Mana Potion** | Lesser Mana Potion
+| ![]() | ![]() | **[TBA]** | Spike
+| ![]() | ![]() | **[TBA]** | Water Candle
+| ![]() | ![]() | **[TBA]** | Alchemy Table
+| ![]() | ![]() | **[TBA]** | Bewitching Table
+| ![]() | ![]() | **[TBA]** | Dungeon Furniture
+| ![]() | ![]() | **Pillar Chests** | Biome Chests
 
 </details>
