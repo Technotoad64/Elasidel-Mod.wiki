@@ -12,7 +12,7 @@ The main types of yoyo used in the acrobat class are **sleepers** (vanilla yoyos
 ### Main Progression
 
 | Image | Name | Obtaining | Other | Projectile |
-| :---: | :--: | --------- | ----- | ---------- |
+| :---: | :--: | --------- | ----- | :--------: |
 | ![](https://i.imgur.com/sSbUB2Y.png) | **Pearlwood Yoyo** | Crafted from 10 [Pearlwood](https://terraria.gamepedia.com/Pearlwood) and 20 [Cobwebs](https://terraria.gamepedia.com/Cobweb) at a [Work Bench](https://terraria.gamepedia.com/Work_Bench) | 
 | ![](https://i.imgur.com/2T2JrnQ.png) | **Yomega Brain of Cthulhu** | Dropped by [Brain of Cthulhu](https://terraria.gamepedia.com/Brain_of_Cthulhu) | Has a chance to inflict [Confused](https://terraria.gamepedia.com/Confused) hit enemies |
 | ![](https://i.imgur.com/dc9SWf8.png) | **Natalicium**  | Crafted from a [Wooden Yoyo](https://terraria.gamepedia.com/Wooden_Yoyo) and [Confetti](https://terraria.gamepedia.com/Confetti) at a [Work Bench](https://terraria.gamepedia.com/Work_Bench) | Releases confetti projectiles while used |
@@ -64,12 +64,12 @@ The yoyos on the table below are all crafted with a [bane](https://github.com/Te
 
 <details>
 
-| Image | Name | Obtaining | Other |
-| :---: | :--: | --------- | ----- |
-| ![](https://i.imgur.com/NQJ2Px3.png) | **Nativitatis**  | Crafted from a [Fruitcake Chakram](https://terraria.gamepedia.com/Fruitcake_Chakram) at an [Axle Inserter](https://github.com/Technotoad64/Elasidel-Mod/wiki/Crafting-Stations#axle-inserter) | ![](https://i.imgur.com/blrNBRL.png) |
-| ![](https://i.imgur.com/Rsfe0Kz.png) | **Timor Tredecim**  | Crafted from a [Bloody Machete](https://terraria.gamepedia.com/Bloody_Machete) at an [Axle Inserter](https://github.com/Technotoad64/Elasidel-Mod/wiki/Crafting-Stations#axle-inserter) | ![](https://i.imgur.com/1JIPv0g.png) |
-| ![](https://i.imgur.com/OAsjRjd.png) | **Cantata**  | Crafted from an [Enchanted Boomerang](https://terraria.gamepedia.com/Enchanted_Boomerang) at an [Axle Inserter](https://github.com/Technotoad64/Elasidel-Mod/wiki/Crafting-Stations#axle-inserter) | ![](https://i.imgur.com/fFGdZbB.png) |
-| ![](https://i.imgur.com/n2URtDP.png) | **Opes Ex Glacies**  | Crafted from an [Ice Boomerang](https://terraria.gamepedia.com/Ice_Boomerang) at an [Axle Inserter](https://github.com/Technotoad64/Elasidel-Mod/wiki/Crafting-Stations#axle-inserter) | ![](https://i.imgur.com/aowYCKq.png) |
+| Image | Name | Obtaining | Other | Projectile |
+| :---: | :--: | --------- | ----- | :--------: |
+| ![](https://i.imgur.com/NQJ2Px3.png) | **Nativitatis**  | Crafted from a [Fruitcake Chakram](https://terraria.gamepedia.com/Fruitcake_Chakram) at an [Axle Inserter](https://github.com/Technotoad64/Elasidel-Mod/wiki/Crafting-Stations#axle-inserter) |  | ![](https://i.imgur.com/blrNBRL.png) |
+| ![](https://i.imgur.com/Rsfe0Kz.png) | **Timor Tredecim**  | Crafted from a [Bloody Machete](https://terraria.gamepedia.com/Bloody_Machete) at an [Axle Inserter](https://github.com/Technotoad64/Elasidel-Mod/wiki/Crafting-Stations#axle-inserter) |  | ![](https://i.imgur.com/1JIPv0g.png) |
+| ![](https://i.imgur.com/OAsjRjd.png) | **Cantata**  | Crafted from an [Enchanted Boomerang](https://terraria.gamepedia.com/Enchanted_Boomerang) at an [Axle Inserter](https://github.com/Technotoad64/Elasidel-Mod/wiki/Crafting-Stations#axle-inserter) |  | ![](https://i.imgur.com/fFGdZbB.png) |
+| ![](https://i.imgur.com/n2URtDP.png) | **Opes Ex Glacies**  | Crafted from an [Ice Boomerang](https://terraria.gamepedia.com/Ice_Boomerang) at an [Axle Inserter](https://github.com/Technotoad64/Elasidel-Mod/wiki/Crafting-Stations#axle-inserter) |  | ![](https://i.imgur.com/aowYCKq.png) |
 | ![](https://i.imgur.com/fYNMO73.png) | **E Lucis Circulo**  | Crafted from a [Light Disc](https://terraria.gamepedia.com/Light_Disc) at an [Axle Inserter](https://github.com/Technotoad64/Elasidel-Mod/wiki/Crafting-Stations#axle-inserter) | Throws up to 3 yoyos | ![](https://i.imgur.com/1S725yR.png)
 | ![](https://i.imgur.com/BYPAFTe.png) | **Vivi Ex Luto**  | Crafted from a [Possessed Hatchet](https://terraria.gamepedia.com/Possessed_Hatchet) at an [Axle Inserter](https://github.com/Technotoad64/Elasidel-Mod/wiki/Crafting-Stations#axle-inserter) | Throws up to 3 yoyos which home in on enemies | ![](https://i.imgur.com/u96OsuF.png) |
 
