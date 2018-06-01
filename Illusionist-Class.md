@@ -22,12 +22,12 @@ For reference, [HERE](https://d1u5p3l4wpay3k.cloudfront.net/terraria_gamepedia/t
 
 ## Gloves
 
-| Image | Name | Type | Obtaining |
-| :---: | :--: | :--: | --------- |
+| Image | Name | Type | Obtaining | Notes |
+| :---: | :--: | :--: | --------- | ----- |
 | ![](https://i.imgur.com/OZWYZfZ.png) | **Green Glove** | Field - Tactile | 3 [Green Thread](https://terraria.gamepedia.com/Thread) and 10 [Silk](https://terraria.gamepedia.com/Silk) at a [Loom](https://terraria.gamepedia.com/Loom) |
 | ![](https://i.imgur.com/Hduj1X4.png) | **Violet Glove** | Field - Tactile | 3 Violet Thread and 10 [Silk](https://terraria.gamepedia.com/Silk) at a [Loom](https://terraria.gamepedia.com/Loom) |
 | ![](https://i.imgur.com/t07HAMy.png) | **Red Glove** | Field - Tactile | 3 Red Thread and 10 [Silk](https://terraria.gamepedia.com/Silk) at a [Loom](https://terraria.gamepedia.com/Loom) |
-| ![](https://i.imgur.com/5ABIAGi.png) | **Meteor Mirror** | Field - Optical | 10 [Meteorite Bar](https://terraria.gamepedia.com/Meteorite_Bar)s at a Pre-Hardmode [Anvil](https://terraria.gamepedia.com/Pre-Hardmode_Anvils) |
+| ![](https://i.imgur.com/5ABIAGi.png) | **Meteor Mirror** | Field - Optical | 15 [Meteorite Bar](https://terraria.gamepedia.com/Meteorite_Bar)s at a Pre-Hardmode [Anvil](https://terraria.gamepedia.com/Pre-Hardmode_Anvils) | Inflicts [On Fire](https://terraria.gamepedia.com/On_Fire!)
 | ![](https://i.imgur.com/nokZQko.png) | **Black Glove** | Field - Tactile | 3 [Black Thread](https://terraria.gamepedia.com/Thread) and 10 [Silk](https://terraria.gamepedia.com/Silk) at a [Loom](https://terraria.gamepedia.com/Loom) |
 | ![](https://i.imgur.com/uGwq4ti.png) | **Pink Glove** | Field - Tactile | 3 [Pink Thread](https://terraria.gamepedia.com/Thread) and 10 [Silk](https://terraria.gamepedia.com/Silk) at a [Loom](https://terraria.gamepedia.com/Loom) |
 | ![](https://i.imgur.com/ismmdfb.png) | **Pale Glove** | Field - Tactile | TBA |
