@@ -25,13 +25,13 @@ For reference, [HERE](https://d1u5p3l4wpay3k.cloudfront.net/terraria_gamepedia/t
 | Image | Name | Type | Obtaining | Notes |
 | :---: | :--: | :--: | --------- | ----- |
 | ![](https://i.imgur.com/nga18JS.png) | **Copper Fork** | Field - Auditory | 8 [Copper Bar](https://terraria.gamepedia.com/Copper_Bar)s at a [Pre-Hardmode Anvil](https://terraria.gamepedia.com/Pre-Hardmode_Anvils) |
-| ![]() | **Tin Fork** | Field - Auditory | 8 [Tin Bar](https://terraria.gamepedia.com/Tin_Bar)s at a [Pre-Hardmode Anvil](https://terraria.gamepedia.com/Pre-Hardmode_Anvils) |
-| ![]() | **Iron Fork** | Field - Auditory | 8 [Iron Bar](https://terraria.gamepedia.com/Iron_Bar)s at a [Pre-Hardmode Anvil](https://terraria.gamepedia.com/Pre-Hardmode_Anvils) |
+| ![](https://i.imgur.com/yF42LrD.png) | **Tin Fork** | Field - Auditory | 8 [Tin Bar](https://terraria.gamepedia.com/Tin_Bar)s at a [Pre-Hardmode Anvil](https://terraria.gamepedia.com/Pre-Hardmode_Anvils) |
+| ![](https://i.imgur.com/Ph5O63k.png) | **Iron Fork** | Field - Auditory | 8 [Iron Bar](https://terraria.gamepedia.com/Iron_Bar)s at a [Pre-Hardmode Anvil](https://terraria.gamepedia.com/Pre-Hardmode_Anvils) |
 | ![](https://i.imgur.com/N3Pvarw.png) | **Lead Fork** | Field - Auditory | 8 [Lead Bar](https://terraria.gamepedia.com/Lead_Bar)s at a [Pre-Hardmode Anvil](https://terraria.gamepedia.com/Pre-Hardmode_Anvils) |
 | ![](https://i.imgur.com/KhuCcSp.png) | **Silver Fork** | Field - Auditory | 8 [Silver Bar](https://terraria.gamepedia.com/Silver_Bar)s at a [Pre-Hardmode Anvil](https://terraria.gamepedia.com/Pre-Hardmode_Anvils) |
-| ![]() | **Tungsten Fork** | Field - Auditory | 8 [Tungsten Bar](https://terraria.gamepedia.com/Tungsten_Bar)s at a [Pre-Hardmode Anvil](https://terraria.gamepedia.com/Pre-Hardmode_Anvils) |
+| ![](https://i.imgur.com/rD8MNlC.png) | **Tungsten Fork** | Field - Auditory | 8 [Tungsten Bar](https://terraria.gamepedia.com/Tungsten_Bar)s at a [Pre-Hardmode Anvil](https://terraria.gamepedia.com/Pre-Hardmode_Anvils) |
 | ![](https://i.imgur.com/JJGaAXa.png) | **Gold Fork** | Field - Auditory | 8 [Gold Bar](https://terraria.gamepedia.com/Gold_Bar)s at a [Pre-Hardmode Anvil](https://terraria.gamepedia.com/Pre-Hardmode_Anvils) |
-| ![]() | **Platinum Fork** | Field - Auditory | 8 [Platinum Bar](https://terraria.gamepedia.com/Platinum_Bar)s at a [Pre-Hardmode Anvil](https://terraria.gamepedia.com/Pre-Hardmode_Anvils) |
+| ![](https://i.imgur.com/bdzMssv.png) | **Platinum Fork** | Field - Auditory | 8 [Platinum Bar](https://terraria.gamepedia.com/Platinum_Bar)s at a [Pre-Hardmode Anvil](https://terraria.gamepedia.com/Pre-Hardmode_Anvils) |
 | ![](https://i.imgur.com/OZWYZfZ.png) | **Green Glove** | Field - Tactile | 3 [Green Thread](https://terraria.gamepedia.com/Thread) and 10 [Silk](https://terraria.gamepedia.com/Silk) at a [Loom](https://terraria.gamepedia.com/Loom) |
 | ![](https://i.imgur.com/Hduj1X4.png) | **Violet Glove** | Field - Tactile | 3 Violet Thread and 10 [Silk](https://terraria.gamepedia.com/Silk) at a [Loom](https://terraria.gamepedia.com/Loom) |
 | ![](https://i.imgur.com/t07HAMy.png) | **Red Glove** | Field - Tactile | 3 Red Thread and 10 [Silk](https://terraria.gamepedia.com/Silk) at a [Loom](https://terraria.gamepedia.com/Loom) |
