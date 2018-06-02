@@ -20,9 +20,7 @@ For reference, [HERE](https://d1u5p3l4wpay3k.cloudfront.net/terraria_gamepedia/t
 
 <details>
 
-## Gloves
-
-| Image | Name | Type | Obtaining | Notes |
+| Image | Name | Type | Obtaining | Other |
 | :---: | :--: | :--: | --------- | ----- |
 | ![](https://i.imgur.com/nga18JS.png) | **Copper Fork** | Field - Auditory | 8 [Copper Bar](https://terraria.gamepedia.com/Copper_Bar)s at a [Pre-Hardmode Anvil](https://terraria.gamepedia.com/Pre-Hardmode_Anvils) |
 | ![](https://i.imgur.com/yF42LrD.png) | **Tin Fork** | Field - Auditory | 8 [Tin Bar](https://terraria.gamepedia.com/Tin_Bar)s at a [Pre-Hardmode Anvil](https://terraria.gamepedia.com/Pre-Hardmode_Anvils) |
