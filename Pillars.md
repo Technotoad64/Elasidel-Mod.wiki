@@ -40,7 +40,7 @@ Mercury is a sterile place, with the almost complete lack of an atmosphere causi
 
 ***
 
-#### ![](https://forums.terraria.org/index.php?attachments/gas-giant-fragment-png.193445/) **_Gas Giant_ / Gaseous pillar**
+#### ![](https://i.imgur.com/kfGdkqW.png) **_Gas Giant_ / Gaseous pillar**
 * Battle Rods
 * Fisherman
 * Fishing
@@ -66,7 +66,7 @@ When a star of an extremely large size finally collapses, it creates an incredib
 
 ***
 
-#### ![](https://forums.terraria.org/index.php?attachments/pulsar-fragment-ex-low-res-1-png.193434/) **_Pulsar_ / Pulsing pillar**
+#### ![](https://i.imgur.com/PlmAILa.png) **_Pulsar_ / Pulsing pillar**
 * Expanded Sentries
 * Defender
 * Sentry
@@ -149,7 +149,7 @@ Terraria is kind of vague on what exactly this is supposed to be but it features
 
 ***
 
-#### ![](https://forums.terraria.org/index.php?attachments/tesseract-fragment-png.193460/) **_Tesseract_ / Extradimensional pillar**
+#### ![](https://i.imgur.com/1iQMZ3T.png) **_Tesseract_ / Extradimensional pillar**
 * Elasidel
 * [Illusionist](https://github.com/Technotoad64/Jon-gedel-Nu-telkoltak-Mod/wiki/Illusionist-Class)
 * Illusory
@@ -188,7 +188,7 @@ A nebula is a cloud of gas and dust in space. In relatively young galaxies, the 
 
 ***
 
-#### ![](https://forums.terraria.org/index.php?attachments/comet-fragment-png.193462/) **_Comet_ / Cometary pillar**
+#### ![](https://i.imgur.com/a6ian4g.png) **_Comet_ / Cometary pillar**
 * Elasidel
 * [Artist](https://github.com/Technotoad64/Jon-gedel-Nu-telkoltak-Mod/wiki/Artist-Class)
 * Artistic
@@ -214,7 +214,7 @@ This is another vague one. My interpretation of it is that it's a cluster of sta
 
 ***
 
-#### ![](https://forums.terraria.org/index.php?attachments/fusion-fragment-ex-low-res-1-png.193437/) **_Fusion_ / Fusional pillar**
+#### ![](https://i.imgur.com/iVWX9u8.png) **_Fusion_ / Fusional pillar**
 * Elasidel
 * [Hermeticist](https://github.com/Technotoad64/Jon-gedel-Nu-telkoltak-Mod/wiki/Hermetic-Class)
 * Hermetic
