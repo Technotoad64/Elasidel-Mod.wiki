@@ -21,27 +21,29 @@ For reference, [HERE](https://d1u5p3l4wpay3k.cloudfront.net/terraria_gamepedia/t
 <details>
 
 | Image | Name | Type | Obtaining | Other |
-| :---: | :--: | :--: | --------- | ----- |
+| :---: | :--: | :--: | --------- | :---: |
+| ![](https://i.imgur.com/OZWYZfZ.png) | **Green Glove** | Field - Tactile | 3 [Green Thread](https://terraria.gamepedia.com/Thread) and 10 [Silk](https://terraria.gamepedia.com/Silk) at a [Loom](https://terraria.gamepedia.com/Loom) |
 | ![](https://i.imgur.com/nga18JS.png) | **Copper Fork** | Field - Auditory | 8 [Copper Bar](https://terraria.gamepedia.com/Copper_Bar)s at a [Pre-Hardmode Anvil](https://terraria.gamepedia.com/Pre-Hardmode_Anvils) |
 | ![](https://i.imgur.com/yF42LrD.png) | **Tin Fork** | Field - Auditory | 8 [Tin Bar](https://terraria.gamepedia.com/Tin_Bar)s at a [Pre-Hardmode Anvil](https://terraria.gamepedia.com/Pre-Hardmode_Anvils) |
+| ![](https://i.imgur.com/DnMm2R3.png) | **Iron Mirror** | Field - Optical | TBA | Inflicts [Slow](https://terraria.gamepedia.com/Slow) |
+| ![](https://i.imgur.com/KfOeyWx.png) | **Lead Mirror** | Field - Optical | TBA | Inflicts [Slow](https://terraria.gamepedia.com/Slow) |
 | ![](https://i.imgur.com/Ph5O63k.png) | **Iron Fork** | Field - Auditory | 8 [Iron Bar](https://terraria.gamepedia.com/Iron_Bar)s at a [Pre-Hardmode Anvil](https://terraria.gamepedia.com/Pre-Hardmode_Anvils) |
 | ![](https://i.imgur.com/N3Pvarw.png) | **Lead Fork** | Field - Auditory | 8 [Lead Bar](https://terraria.gamepedia.com/Lead_Bar)s at a [Pre-Hardmode Anvil](https://terraria.gamepedia.com/Pre-Hardmode_Anvils) |
+| ![](https://i.imgur.com/Hduj1X4.png) | **Violet Glove** | Field - Tactile | 3 Violet Thread and 10 [Silk](https://terraria.gamepedia.com/Silk) at a [Loom](https://terraria.gamepedia.com/Loom) |
+| ![](https://i.imgur.com/t07HAMy.png) | **Red Glove** | Field - Tactile | 3 Red Thread and 10 [Silk](https://terraria.gamepedia.com/Silk) at a [Loom](https://terraria.gamepedia.com/Loom) |
 | ![](https://i.imgur.com/KhuCcSp.png) | **Silver Fork** | Field - Auditory | 8 [Silver Bar](https://terraria.gamepedia.com/Silver_Bar)s at a [Pre-Hardmode Anvil](https://terraria.gamepedia.com/Pre-Hardmode_Anvils) |
 | ![](https://i.imgur.com/rD8MNlC.png) | **Tungsten Fork** | Field - Auditory | 8 [Tungsten Bar](https://terraria.gamepedia.com/Tungsten_Bar)s at a [Pre-Hardmode Anvil](https://terraria.gamepedia.com/Pre-Hardmode_Anvils) |
 | ![](https://i.imgur.com/JJGaAXa.png) | **Gold Fork** | Field - Auditory | 8 [Gold Bar](https://terraria.gamepedia.com/Gold_Bar)s at a [Pre-Hardmode Anvil](https://terraria.gamepedia.com/Pre-Hardmode_Anvils) |
 | ![](https://i.imgur.com/bdzMssv.png) | **Platinum Fork** | Field - Auditory | 8 [Platinum Bar](https://terraria.gamepedia.com/Platinum_Bar)s at a [Pre-Hardmode Anvil](https://terraria.gamepedia.com/Pre-Hardmode_Anvils) |
-| ![](https://i.imgur.com/UF5Ln34.png) | **Ghastly Fork** | Field - Auditory | TBA |
-| ![](https://i.imgur.com/OZWYZfZ.png) | **Green Glove** | Field - Tactile | 3 [Green Thread](https://terraria.gamepedia.com/Thread) and 10 [Silk](https://terraria.gamepedia.com/Silk) at a [Loom](https://terraria.gamepedia.com/Loom) |
-| ![](https://i.imgur.com/Hduj1X4.png) | **Violet Glove** | Field - Tactile | 3 Violet Thread and 10 [Silk](https://terraria.gamepedia.com/Silk) at a [Loom](https://terraria.gamepedia.com/Loom) |
-| ![](https://i.imgur.com/t07HAMy.png) | **Red Glove** | Field - Tactile | 3 Red Thread and 10 [Silk](https://terraria.gamepedia.com/Silk) at a [Loom](https://terraria.gamepedia.com/Loom) |
 | ![](https://i.imgur.com/5ABIAGi.png) | **Meteor Mirror** | Field - Optical | 15 [Meteorite Bar](https://terraria.gamepedia.com/Meteorite_Bar)s at a Pre-Hardmode [Anvil](https://terraria.gamepedia.com/Pre-Hardmode_Anvils) | Inflicts [On Fire](https://terraria.gamepedia.com/On_Fire!)
+| ![](https://i.imgur.com/ismmdfb.png) | **Pale Glove** | Field - Tactile | TBA |
 | ![](https://i.imgur.com/nokZQko.png) | **Black Glove** | Field - Tactile | 3 [Black Thread](https://terraria.gamepedia.com/Thread) and 10 [Silk](https://terraria.gamepedia.com/Silk) at a [Loom](https://terraria.gamepedia.com/Loom) |
 | ![](https://i.imgur.com/uGwq4ti.png) | **Pink Glove** | Field - Tactile | 3 [Pink Thread](https://terraria.gamepedia.com/Thread) and 10 [Silk](https://terraria.gamepedia.com/Silk) at a [Loom](https://terraria.gamepedia.com/Loom) |
-| ![](https://i.imgur.com/ismmdfb.png) | **Pale Glove** | Field - Tactile | TBA |
 | ![](https://i.imgur.com/T4nb5en.png) | **Molten Glove** | Field - Tactile | TBA |
 | ![](https://i.imgur.com/MHi19CT.png) | **Blue Glove** | Field - Tactile | 3 Blue Thread and 10 [Silk](https://terraria.gamepedia.com/Silk) at a [Loom](https://terraria.gamepedia.com/Loom)|
 | ![](https://i.imgur.com/KMUkdjr.png) | **Ancient Glove** | Field - Tactile | TBA |
 | ![](https://i.imgur.com/PC0w4FC.png) | **Cursed Glove** | Field - Tactile | TBA |
+| ![](https://i.imgur.com/UF5Ln34.png) | **Ghastly Fork** | Field - Auditory | TBA |
 
 </details>
 
