@@ -42,7 +42,7 @@ Mercury is a sterile place, with the almost complete lack of an atmosphere causi
 
 #### ![](https://i.imgur.com/kfGdkqW.png) **_Gas Giant_ / Gaseous pillar**
 * Battle Rods
-* Fisherman
+* Angler
 * Fishing
 
 _"A pressure on your chest makes it hard to breathe..."_
