@@ -66,7 +66,7 @@ When a star of an extremely large size finally collapses, it creates an incredib
 
 ***
 
-#### ![](https://forums.terraria.org/index.php?attachments/pulsar-fragment-ex-low-res-1-png.193434/) **_Pulsar_ / Pulsating pillar**
+#### ![](https://forums.terraria.org/index.php?attachments/pulsar-fragment-ex-low-res-1-png.193434/) **_Pulsar_ / Pulsing pillar**
 * Expanded Sentries
 * Defender
 * Sentry
