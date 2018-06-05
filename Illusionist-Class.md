@@ -65,10 +65,11 @@ For reference, [HERE](https://d1u5p3l4wpay3k.cloudfront.net/terraria_gamepedia/t
 
 ## Lenses
 
-| Image | Name | Type | Obtaining |
-| :---: | :--: | :--: | --------- |
+| Image | Name | Type | Obtaining | Other |
+| :---: | :--: | :--: | --------- | :---: |
 | ![](https://i.imgur.com/Nr5oVtm.png) | **Demonite Lens** | Barrier - Optical | 10 [Demonite Bars](https://terraria.gamepedia.com/Demonite_Bar) at an [Anvil](https://terraria.gamepedia.com/Pre-Hardmode_Anvils) |
 | ![](https://i.imgur.com/84oeF7n.png) | **Crimtane Lens** | Barrier - Optical | 10 [Crimtane Bars](https://terraria.gamepedia.com/Crimtane_Bar) at an [Anvil](https://terraria.gamepedia.com/Pre-Hardmode_Anvils) |
+| ![](https://i.imgur.com/OEpefmm.png) | **Meteor Glove** | Barrier - Tactile | TBA |
 </details>
 
 ## Armor sets
