@@ -55,6 +55,7 @@ The Artist class has two main types of weapons: Scribblers and Painters. All wea
 | ![](https://i.imgur.com/XIVwIVe.png) | **Amber Brush**  | Crafted with [Amber](https://terraria.gamepedia.com/Amber) and [Sturdy Fossil](https://terraria.gamepedia.com/Sturdy_Fossil) | | |
 | ![](https://i.imgur.com/VmKbMxD.png) | **Demonite Brush**  | Crafted with [Demonite Bars](https://terraria.gamepedia.com/Demonite_Bar) | | |
 | ![](https://i.imgur.com/w5NtfkD.png) | **Crimtane Brush**  | Crafted with [Crimtane Bars](https://terraria.gamepedia.com/Crimtane_Bar) | | |
+| ![](https://i.imgur.com/b2vFao3.png) | **Skyware Brush**  | Crafted with 15 [Sunplate_Block](https://terraria.gamepedia.com/Sunplate_Block)s and 10 [Feather](https://terraria.gamepedia.com/Feather)s | | |
 | ![](https://i.imgur.com/5JCFPi3.png) | **Forgotten Brush** | TBA | TBA | _"For The Colorblind" -Mad Dog_ |
 | ![](https://i.imgur.com/rSMMn9d.png) | **Watercolor Bolt**  | Crafted with a Diamond/Ruby Brush and a [Water Bolt](https://terraria.gamepedia.com/Water_Bolt) | Projectile isn't slowed by [Liquids](https://terraria.gamepedia.com/Liquids) | |
 | ![](https://i.imgur.com/wxqZ9Jv.png) | **Jungle Brush** | Crafted with [Jungle Spores](https://terraria.gamepedia.com/Jungle_Spores) and [Vines](https://terraria.gamepedia.com/Vine)| | |
