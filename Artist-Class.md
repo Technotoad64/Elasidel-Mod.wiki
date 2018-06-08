@@ -14,7 +14,7 @@ The Artist class has two main types of weapons: Scribblers and Painters. All wea
 <details>
 
 | Image  | Name | Obtaining | Applies |
-| :---: | :---: | --- | :---: |
+| :----: | :--: | --------- | :-----: |
 | ![](https://i.imgur.com/AhmWZ7o.png) | **Whiteout**  | Has a 23.75% chance of being dropped by [Ice Mimics](https://terraria.gamepedia.com/Mimic) | [Blinding Blizzard](https://github.com/Technotoad64/Jon-gedel-Nu-telkoltak-Mod/wiki/Buffs-and-Debuffs#debuffs) |
 | ![](https://i.imgur.com/PiTz7oK.png) | **Skeletron Primer**  | Dropped by [Skeletron Prime](https://terraria.gamepedia.com/Skeletron_Prime) | [Primer](https://github.com/Technotoad64/Jon-gedel-Nu-telkoltak-Mod/wiki/Buffs-and-Debuffs#debuffs) |
 
@@ -25,7 +25,7 @@ The Artist class has two main types of weapons: Scribblers and Painters. All wea
 <details>
 
 | Image  | Name | Obtaining | Tooltip | 
-| :---: | :---: | --- | ------- |
+| :----: | :--: | --------- | ------- |
 | ![](https://i.imgur.com/W5YuRJ8.png) | **Wood Pencil**  | Crafted with 12 [Wood](https://terraria.gamepedia.com/Wood) and 5 [Iron](https://terraria.gamepedia.com/Iron_Bar)/[Lead](https://terraria.gamepedia.com/Lead_Bar) Bars | _HB, huh? Does that stand for "Hyper-Basic"?_ |
 | ![](https://i.imgur.com/zHEPFH0.png) | **Palm Pencil**  | Crafted with 12 [Palm Wood](https://terraria.gamepedia.com/Palm_Wood) and 5 [Iron](https://terraria.gamepedia.com/Iron_Bar)/[Lead](https://terraria.gamepedia.com/Lead_Bar) Bars | _It has that weird, crumbly eraser_ |
 | ![](https://i.imgur.com/pXt3QHD.png) | **Cactus Pencil**  | Crafted with 12 [Cactus](https://terraria.gamepedia.com/Cactus) and 5 [Iron](https://terraria.gamepedia.com/Cactus)/[Lead](https://terraria.gamepedia.com/Lead_Bar) Bars  | _Who would ever write with this?_ |
@@ -45,7 +45,7 @@ The Artist class has two main types of weapons: Scribblers and Painters. All wea
 <details>
 
 | Image  | Name | Obtaining | Other | Tooltip |
-| :---: | :---: | --- | --- | --- |
+| :----: | :--: | --------- | :---: | ------- |
 | ![](https://i.imgur.com/kFYyEr2.png) | **Topaz Brush**  | Crafted with [Topazes](https://terraria.gamepedia.com/Topaz) and [Tin Bars](https://terraria.gamepedia.com/Tin_Bar) | | |
 | ![](https://i.imgur.com/MlW8T9W.png) | **Amethyst Brush**  | Crafted with [Amethysts](https://terraria.gamepedia.com/Amethyst) and [Copper Bars](https://terraria.gamepedia.com/Copper_Bar) | | |
 | ![](https://i.imgur.com/wQaDqj6.png) | **Emerald Brush**  | Crafted with [Emeralds](https://terraria.gamepedia.com/Emerald) and [Tungsten Bars](https://terraria.gamepedia.com/Tungsten_Bar) | | |
