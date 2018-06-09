@@ -1,10 +1,18 @@
 The Artist class has two main types of weapons: Scribblers and Painters. All weapons have a stat called "stroke length", functionally similar to yoyo duration. Stroke length is how far the weapon's main projectile can travel before the weapon has to be fired again. The projectile spawns where the cursor is when the use/attack button starts being held down, but most weapons require line of sight with the area where the projectile will spawn. All weapons deal "artistic" damage. Painters cannot deal critical hits.
 
-* **Scribblers** are things like pencils or pens. Scribblers function similarly to Thorium's Kinetic Knife; a small projectile follows the cursor and deals damage when "slashed" across a target. Damage dealt is increased by moving the cursor more quickly, and by hitting a target (can be multiple enemies or the same enemy) multiple times in one stroke; this is to encourage the user the make "scribbling" motions with the cursor instead of just keeping it in place. They tend to be able to be usable longer, but have weaker attacks than painters.
+* **Scribblers** are things like pencils or pens. Scribblers function similarly to Thorium's Kinetic Knife; a small projectile follows the cursor and deals damage when "slashed" across a target. Damage dealt is increased by moving the cursor more quickly, and by hitting a target (can be multiple enemies or the same enemy) multiple times in one stroke; this is to encourage the user the make "scribbling" motions with the cursor instead of just keeping it in place. They tend to be able to be usable longer, but have weaker individual attacks than painters.
 
-* **Painters** are things like sponges or paint brushes. Painters function similarly to a combination of the [Rainbow Gun](https://terraria.gamepedia.com/Rainbow_Gun) and [Magic Missile](https://terraria.gamepedia.com/Magic_Missile); a medium-sized projectile follows the cursor and leaves a damaging trail that persists for a few seconds. The duration of the trail, size of the projectile (and by extension, the trail's width), and the projectile's maximum speed are variable. The idea is that player is "painting" on their screen.
+* **Painters** are things like sponges or paint brushes. Painters function similarly to a combination of the [Rainbow Gun](https://terraria.gamepedia.com/Rainbow_Gun) and [Magic Missile](https://terraria.gamepedia.com/Magic_Missile); a medium-sized projectile follows the cursor and leaves a damaging trail that persists for a few seconds. (The idea is that player is "painting" on their screen.) 
 
 * **Sprayers** create a lingering cloud of spray that coats enemies to do damage and inflict debuffs. The cloud of spray starts at the player's location, extending towards the cursor. The individual projectiles in the cloud dissipate after a certain number of enemies are hit, instead of over time.
+
+### Stats
+
+* Fluidity: how fast a painter's line can be drawn. Each painter has a maximum projectile speed, proportional to the frequency at which secondary projectiles are placed, so that the line stays largely unbroken. For example, if the projectile is 10px long, and the brush places them three times per second, the projectile's maximum speed is 30px/s. Armors don't affect viscosity, but buffs and debuffs do.
+
+* Permanence: how long a painter's line lasts. Each painter has a maximum number of seconds that the secondary projectiles last. Higher-tier painters have higher permanence, and Artist armor increases the permanence of painters.
+
+* Setting time: how long a painter's line can be drawn. Each painter has a maximum number of seconds that the primary projectiles last. Higher-tier painters have higher permanence, and Artist armor increases the permanence of painters. Setting time can be significantly shorter or longer than permanence.
 
 
 **Hat**: Beret
