@@ -16,6 +16,6 @@ Weapons that deal Null damage include the [Flare Gun](https://terraria.gamepedia
 | ![](https://i.imgur.com/iq0XzPn.png) | **Hexed Water** | TBA | TBA
 | ![](https://i.imgur.com/0c7qrPc.png) | **Gray Water** | TBA | TBA
 | ![](https://i.imgur.com/9eFeFVY.png) | **Biφmyþqos Water** | TBA | Converts [Purity](https://terraria.gamepedia.com/Purity) to [Lunar Colony](https://github.com/Technotoad64/Elasidel-Mod/wiki/Lunar-Colony)
-| ![](https://cdn.discordapp.com/attachments/415294681883082762/458709469153460244/Flare_Water_1.png) | **Flare Water†** | 10 crafted from: one [Flame_Wood](https://sacredtools.gamepedia.com/Flame_Wood), ten [Bottled Water](https://terraria.gamepedia.com/Bottled_Water) and one [Scorched_Sand](https://sacredtools.gamepedia.com/Scorched_Sand) [By Hand](https://terraria.gamepedia.com/By_Hand)| Converts [Purity](https://terraria.gamepedia.com/Purity) to [Flame-Razed Forest](https://sacredtools.gamepedia.com/Flame_Razed_Forest)
+| ![](https://cdn.discordapp.com/attachments/415294681883082762/458709469153460244/Flare_Water_1.png) | **Flare Water†** | 10 crafted from: one [Flame Wood](https://sacredtools.gamepedia.com/Flame_Wood), ten [Bottled Water](https://terraria.gamepedia.com/Bottled_Water) and one [Scorched Sand](https://sacredtools.gamepedia.com/Scorched_Sand) [By Hand](https://terraria.gamepedia.com/By_Hand)| Converts [Purity](https://terraria.gamepedia.com/Purity) to [Flame-Razed Forest](https://sacredtools.gamepedia.com/Flame_Razed_Forest)
 
 †This item is dependant on SacredTools Mod
