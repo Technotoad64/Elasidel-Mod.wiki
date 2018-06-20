@@ -9,7 +9,6 @@ Below is a list of all throwing weapons added in the Elasidel mod.
 | ![](https://i.imgur.com/wmrMBV1.png) | Dante's Dart | One from one [Hellfire Arrow](https://terraria.gamepedia.com/Hellfire_Arrow) By Hand |
 | ![](https://i.imgur.com/N5L7zP1.png) | Unicorn Dart | One from one [Holy Arrow](https://terraria.gamepedia.com/Holy_Arrow) By Hand |
 | ![](https://i.imgur.com/0KaPnhU.png) | Toxic Dart | One from one [Venom Arrow](https://terraria.gamepedia.com/Venom_Arrow) By Hand |
-| ![](https://i.imgur.com/s3FmLoN.png) | Thrown Crystal Dart | One from one [Crystal Dart](https://terraria.gamepedia.com/Crystal_Dart) or 100 from one [Crystal Shard](https://terraria.gamepedia.com/Crystal_Shard) By Hand |
 | ![](https://i.imgur.com/xWhrAxP.png) | Thrown Poison Dart | One from one [Poison Dart](https://terraria.gamepedia.com/Poison_Dart) or 100 from one [Stinger](https://terraria.gamepedia.com/Stinger) By Hand |
 | ![](https://i.imgur.com/s3FmLoN.png) | Thrown Crystal Dart | One from one [Crystal Dart](https://terraria.gamepedia.com/Crystal_Dart) or 100 from one [Crystal Shard](https://terraria.gamepedia.com/Crystal_Shard) By Hand |
 | ![](https://i.imgur.com/YIENAzl.png) | Thrown Cursed Dart | One from one [Cursed Dart](https://terraria.gamepedia.com/Cursed_Dart) or 100 from one [Cursed Flame](https://terraria.gamepedia.com/Cursed_Flame) By Hand |
