@@ -12,10 +12,9 @@ The buff/debuff that wands and rods apply depend on which payload the player is 
 
 <details>
 
-| Image | Name | Obtaining |
-| :---: | :--: | --------- |
-| ![](https://i.imgur.com/4bCG2tb.png) | **Demonite Wand** | Made with [Demonite Bars](https://terraria.gamepedia.com/Demonite_Bar) at an [Iron](https://terraria.gamepedia.com/Pre-Hardmode_Anvils)/[Lead](https://terraria.gamepedia.com/Pre-Hardmode_Anvils) [Anvil](https://terraria.gamepedia.com/Pre-Hardmode_Anvils) |
-| ![](https://i.imgur.com/C9qUAG8.png) | **Runic Wand** | Obtained from [Dungeon Chests](https://terraria.gamepedia.com/Dungeon_Chest) |
+| Image | Name | Obtaining | Releases |
+| :---: | :--: | --------- | -------- |
+| ![](https://i.imgur.com/C9qUAG8.png) | **Heraldic Wand** | Obtained from [Dungeon Chests](https://terraria.gamepedia.com/Dungeon_Chest) |
 | ![](https://cdn.discordapp.com/attachments/414226376674115595/423603848784117770/Inferno_Wand_N_1.png) | **Inferno Wand** | Crafted with [Hellstone Bars](https://terraria.gamepedia.com/Hellstone_Bar) at an [Iron](https://terraria.gamepedia.com/Pre-Hardmode_Anvils)/[Lead](https://terraria.gamepedia.com/Pre-Hardmode_Anvils) [Anvil](https://terraria.gamepedia.com/Pre-Hardmode_Anvils) |
 | ![](https://i.imgur.com/pbaPCHB.png) | **Lung Mei** | TBA |
 
@@ -25,9 +24,10 @@ The buff/debuff that wands and rods apply depend on which payload the player is 
 
 <details>
 
-| Image | Name | Obtaining | Other |
+| Image | Name | Obtaining | Inflicts |
 | :---: | :--: | --------- | ----- |
-| TBA | TBA | TBA | TBA |
+| ![](https://i.imgur.com/4bCG2tb.png) | **Dark Daeva Rod** | Made with [Demonite Bars](https://terraria.gamepedia.com/Demonite_Bar) at an [Iron](https://terraria.gamepedia.com/Pre-Hardmode_Anvils)/[Lead](https://terraria.gamepedia.com/Pre-Hardmode_Anvils) [Anvil](https://terraria.gamepedia.com/Pre-Hardmode_Anvils) | Putrid Rot
+| ![]() | **Red Daeva Rod** | Made with [Demonite Bars](https://terraria.gamepedia.com/Demonite_Bar) at an [Iron](https://terraria.gamepedia.com/Pre-Hardmode_Anvils)/[Lead](https://terraria.gamepedia.com/Pre-Hardmode_Anvils) [Anvil](https://terraria.gamepedia.com/Pre-Hardmode_Anvils) | Bloody Rot
 
 </details>
 
