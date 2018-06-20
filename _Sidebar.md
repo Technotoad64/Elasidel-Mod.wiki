@@ -22,6 +22,7 @@
 * [**Illusionist**](https://github.com/Technotoad64/Elasidel-Mod/wiki/Illusionist-Class)
 * [**Others**](https://github.com/Technotoad64/Elasidel-Mod/wiki/Others)
 * [**Summoner Expansion**](https://github.com/Technotoad64/Elasidel-Mod/wiki/Summoner-Class-Expanded)
+* [**Throwing Expansion**](https://github.com/Technotoad64/Elasidel-Mod/wiki/Throwing-Class-Expanded)
 * [**Terraformer**](https://github.com/Technotoad64/Elasidel-Mod/wiki/Terraformer-Class)
 
 [**Crafting Materials**](https://github.com/Technotoad64/Elasidel-Mod/wiki/Crafting-Materials)
