@@ -12,11 +12,16 @@ The buff/debuff that wands and rods apply depend on which payload the player is 
 
 <details>
 
-| Image | Name | Obtaining | Releases |
-| :---: | :--: | --------- | -------- |
-| ![](https://i.imgur.com/C9qUAG8.png) | **Heraldic Wand** | Obtained from [Dungeon Chests](https://terraria.gamepedia.com/Dungeon_Chest) |
-| ![](https://cdn.discordapp.com/attachments/414226376674115595/423603848784117770/Inferno_Wand_N_1.png) | **Agnian Wand** | Crafted with [Hellstone Bars](https://terraria.gamepedia.com/Hellstone_Bar) at an [Iron](https://terraria.gamepedia.com/Pre-Hardmode_Anvils)/[Lead](https://terraria.gamepedia.com/Pre-Hardmode_Anvils) [Anvil](https://terraria.gamepedia.com/Pre-Hardmode_Anvils) |
-| ![](https://i.imgur.com/pbaPCHB.png) | **Lung Mei** | TBA |
+| Image | Name | Obtaining | Buff |
+| :---: | :--: | --------- | ---- |
+| ![](https://i.imgur.com/4bCG2tb.png) | **Evil-Sealing Wand** | Made with [Demonite Bars](https://terraria.gamepedia.com/Demonite_Bar) at an [Iron](https://terraria.gamepedia.com/Pre-Hardmode_Anvils)/[Lead](https://terraria.gamepedia.com/Pre-Hardmode_Anvils) [Anvil](https://terraria.gamepedia.com/Pre-Hardmode_Anvils) | Sealed
+| ![]() | **Blood-Sealing Wand** | Made with [Crimtane Bars](https://terraria.gamepedia.com/Crimtane_Bar) at an [Iron](https://terraria.gamepedia.com/Pre-Hardmode_Anvils)/[Lead](https://terraria.gamepedia.com/Pre-Hardmode_Anvils) [Anvil](https://terraria.gamepedia.com/Pre-Hardmode_Anvils) | Sealed
+| ![](https://i.imgur.com/C9qUAG8.png) | **Heraldic Wand** | Obtained from [Dungeon Chests](https://terraria.gamepedia.com/Dungeon_Chest) | Charge!
+| ![](https://cdn.discordapp.com/attachments/414226376674115595/423603848784117770/Inferno_Wand_N_1.png) | **Agnian Wand** | Crafted with [Hellstone Bars](https://terraria.gamepedia.com/Hellstone_Bar) at an [Iron](https://terraria.gamepedia.com/Pre-Hardmode_Anvils)/[Lead](https://terraria.gamepedia.com/Pre-Hardmode_Anvils) Anvil | [Weapon Imbue Fire](https://terraria.gamepedia.com/Flask_of_Fire)
+| ![]() | **Growing Wand** | Made with [Jungle Spores](https://terraria.gamepedia.com/Jungle_Spores) and [Vines](https://terraria.gamepedia.com/Vine) at an [Iron](https://terraria.gamepedia.com/Pre-Hardmode_Anvils)/[Lead](https://terraria.gamepedia.com/Pre-Hardmode_Anvils) [Anvil](https://terraria.gamepedia.com/Pre-Hardmode_Anvils) | [Poisoned](https://terraria.gamepedia.com/Poisoned) | Photosynthesis
+| ![]() | **Tranquil Wand** | TBA | Yin Current
+| ![]() | **Awoken Wand** | https://terraria.gamepedia.com/Hallowed_Bar)s at a [Mythril](https://terraria.gamepedia.com/Hardmode_Anvils)/[Orichalcum](https://terraria.gamepedia.com/Hardmode_Anvils) Anvil | Yang Current
+| ![](https://i.imgur.com/pbaPCHB.png) | **Lung Mei** | TBA | Dragon Current
 
 </details>
 
@@ -24,13 +29,13 @@ The buff/debuff that wands and rods apply depend on which payload the player is 
 
 <details>
 
-| Image | Name | Obtaining | Inflicts |
-| :---: | :--: | --------- | ----- |
+| Image | Name | Obtaining | Debuff |
+| :---: | :--: | --------- | ------ |
 | ![]() | **Charred Rod** | Made with [Coal](https://terraria.gamepedia.com/Coal) at an [Iron](https://terraria.gamepedia.com/Pre-Hardmode_Anvils)/[Lead](https://terraria.gamepedia.com/Pre-Hardmode_Anvils) [Anvil](https://terraria.gamepedia.com/Pre-Hardmode_Anvils) | Smoky
 | ![]() | **Rotten Rod** | Made with 100 [Rotten Egg](https://terraria.gamepedia.com/Rotten_Egg)s at an [Iron](https://terraria.gamepedia.com/Pre-Hardmode_Anvils)/[Lead](https://terraria.gamepedia.com/Pre-Hardmode_Anvils) [Anvil](https://terraria.gamepedia.com/Pre-Hardmode_Anvils) | [Stinky](https://terraria.gamepedia.com/Stinky)
-| ![](https://i.imgur.com/4bCG2tb.png) | **Dark Daeva Rod** | Made with [Demonite Bars](https://terraria.gamepedia.com/Demonite_Bar) at an [Iron](https://terraria.gamepedia.com/Pre-Hardmode_Anvils)/[Lead](https://terraria.gamepedia.com/Pre-Hardmode_Anvils) [Anvil](https://terraria.gamepedia.com/Pre-Hardmode_Anvils) | Putrid Rot
-| ![]() | **Red Daeva Rod** | Made with [Demonite Bars](https://terraria.gamepedia.com/Demonite_Bar) at an [Iron](https://terraria.gamepedia.com/Pre-Hardmode_Anvils)/[Lead](https://terraria.gamepedia.com/Pre-Hardmode_Anvils) [Anvil](https://terraria.gamepedia.com/Pre-Hardmode_Anvils) | Bloody Rot
-| ![]() | **Savage Rod** | Made with [Jungle Spores](https://terraria.gamepedia.com/Jungle_Spores) and [Vines](https://terraria.gamepedia.com/Vine) at an [Iron](https://terraria.gamepedia.com/Pre-Hardmode_Anvils)/[Lead](https://terraria.gamepedia.com/Pre-Hardmode_Anvils) [Anvil](https://terraria.gamepedia.com/Pre-Hardmode_Anvils) | [Poisoned](https://terraria.gamepedia.com/Poisoned)
+| ![]() | **Dark Daeva Rod** | Dropped by Shadow Orbs | Putrid Rot
+| ![]() | **Red Daeva Rod** | Dropped by Crimson Hearts | Bloody Rot
+| ![]() | **Savage Rod** | Found in Ivy Chests | [Poisoned](https://terraria.gamepedia.com/Poisoned)
 
 </details>
 
