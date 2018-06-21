@@ -14,7 +14,7 @@ The Lavender Biome is a mixture of the three vanilla spreading biomes, the Corru
 | N/A | ![]() | **Lavender Sapling** | Hallowed Sapling
 | ![]() | ![]() | **Charowood** | Pearlwood
 | ![]() | ![]() | **Charostone** | Pearlstone
-| ![]() | ![]() | **Charosand** | Pearlsand 
+| ![](https://i.imgur.com/9dAfxVS.png) | ![](https://i.imgur.com/UegiIpM.png) | **Charosand** | Pearlsand 
 | ![]() | ![]() | **Hardened Charosand** | Hardened Pearlsand
 | ![]() | ![]() | **Charosandstone** | Pearlsandstone
 | ![]() | ![]() | **Lavender Ice** | Pink Ice
