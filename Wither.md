@@ -12,7 +12,7 @@ The Wither biome is a "weakened" version of the Corruption. All of the enemy spa
 | N/A | ![](https://i.imgur.com/NqThbaw.png) | **Withertree** | Tree or Corrupt Tree
 | N/A | ![](https://i.imgur.com/5rI1Ouk.png) | **Wither Sapling** | Sapling or Corrupt Sapling
 | ![](https://i.imgur.com/l5BEz3C.png) | ![](https://i.imgur.com/CI0Lxmz.png) | **Taupewood** | Wood or Ebonwood
-| ![](https://i.imgur.com/ofFrXDr.png) | ![](https://i.imgur.com/OZiOLbj.png) | **Taupestone** | Stone or Ebonstone
+| ![](https://i.imgur.com/ofFrXDr.png) | ![](https://i.imgur.com/CE0rmNo.png) | **Taupestone** | Stone or Ebonstone
 | ![](https://i.imgur.com/Inbf84A.png) | ![](https://i.imgur.com/QgriDbX.png) | **Taupesand** | Sand or Ebonsand
 | N/A | ![](https://i.imgur.com/ifIXwGj.png) | **Withered Cactus** | Cactus or Corrupted Cactus
 | ![](https://i.imgur.com/HkHjMdM.png) | ![](https://i.imgur.com/oQqMzCO.png) | **Hardened Taupesand** | Hardened Sand or Hardened Ebonsand
