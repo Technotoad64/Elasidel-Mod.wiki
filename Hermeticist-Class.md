@@ -33,8 +33,8 @@ The buff/debuff that wands and rods apply depend on which payload the player is 
 | :---: | :--: | --------- | ------ |
 | ![]() | **Charred Rod** | Made with [Coal](https://terraria.gamepedia.com/Coal) at an [Iron](https://terraria.gamepedia.com/Pre-Hardmode_Anvils)/[Lead](https://terraria.gamepedia.com/Pre-Hardmode_Anvils) [Anvil](https://terraria.gamepedia.com/Pre-Hardmode_Anvils) | Smoky
 | ![]() | **Rotten Rod** | Made with 100 [Rotten Egg](https://terraria.gamepedia.com/Rotten_Egg)s at an [Iron](https://terraria.gamepedia.com/Pre-Hardmode_Anvils)/[Lead](https://terraria.gamepedia.com/Pre-Hardmode_Anvils) [Anvil](https://terraria.gamepedia.com/Pre-Hardmode_Anvils) | [Stinky](https://terraria.gamepedia.com/Stinky)
-| ![](https://i.imgur.com/Rk6XoyI.png) | **Dark Daeva Rod** | Dropped by Shadow Orbs | Rot
-| ![](https://i.imgur.com/8QSeSWt.png) | **Red Daeva Rod** | Dropped by Crimson Hearts | Rot
+| ![](https://i.imgur.com/Rk6XoyI.png) | **Dark Daeva Rod** | Dropped by Shadow Orbs | Sickly
+| ![](https://i.imgur.com/8QSeSWt.png) | **Red Daeva Rod** | Dropped by Crimson Hearts | Sickly
 | ![]() | **Savage Rod** | Found in Ivy Chests | [Poisoned](https://terraria.gamepedia.com/Poisoned)
 
 </details>
