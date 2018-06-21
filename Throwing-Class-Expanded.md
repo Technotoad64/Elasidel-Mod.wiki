@@ -1,4 +1,6 @@
-Below is a list of all throwing weapons added in the Elasidel mod.
+Below is a list of all throwing-related content added in the Elasidel mod.
+
+## Weapons
 
 | Image  | Name | Obtaining | Notes |
 | :----: | :--: | --------- | ----- |
@@ -15,3 +17,9 @@ Below is a list of all throwing weapons added in the Elasidel mod.
 | ![](https://i.imgur.com/JOThkOY.png) | Thrown Ichor Dart | One from one [Ichor Dart](https://terraria.gamepedia.com/Ichor_Dart) or 100 from one [Ichor](https://terraria.gamepedia.com/Ichor) By Hand |
 | ![](https://i.imgur.com/vt8T0SK.png) | Nailhead Caltrop | One from one [Nail](https://terraria.gamepedia.com/Nail) By Hand |
 | ![](https://i.imgur.com/nPtqlac.png) | Vajra | 5 Black Blood and 500 [Throwing Knives](https://terraria.gamepedia.com/Throwing_Knife) at a [Hardmode Anvil](https://terraria.gamepedia.com/Hardmode_Anvils) | Not consumed on use
+
+## Armor
+
+| Image | Name | Defense | Obtaining | Bonus | Set Bonus |
+| :---: | :--: | :-----: | --------- | ----- | --------- |
+| ![](https://i.imgur.com/5xt4yGH.png) | Cobalt Cowl | 5 | 10 [Cobalt Bar](https://terraria.gamepedia.com/Cobalt_Bar)s at a [Pre-Hardmode Anvil](https://terraria.gamepedia.com/Pre-Hardmode_Anvils) | 25% increased throwing velocity, 15% increased throwing damage, and 20% increased throwing critical strike chance | 50% chance to not consume thrown item
