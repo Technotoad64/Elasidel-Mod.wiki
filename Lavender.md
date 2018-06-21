@@ -7,7 +7,6 @@ The Lavender Biome is a mixture of the three vanilla spreading biomes, the Corru
 
 | Dropped | Placed | Name  | Replaces |
 | :-----: | :----: | :---: | -------- |
-| ![](https://i.imgur.com/9wnsXtz.png) | ![]() | **Lavendrite Bar** | Hallowed Bar
 | N/A | ![](https://i.imgur.com/ZJ3k7N3.png) | **Lavender Grass** | Hallowed Grass
 | N/A | ![]() | **Lavender Vine** | Hallowed Vine
 | N/A | ![]() | **Lavender Tree** | Hallowed Tree
