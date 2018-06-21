@@ -18,19 +18,19 @@ This is why it doesn't show up under Spelunker potion, why it's mineable with a 
 
 | Dropped | Placed | Name  | Replaces |
 | :-----: | :----: | :---: | -------- |
-| ![]() | ![]() | **Σyuzos Mushroom** | Mushroom
+| ![]() | ![]() | **Σyuzoshroom** | Mushroom
 | ![]() | ![]() | **Moonrock** | Stone
-| ![]() | ![]() | **Lunar Brick** | Stone Brick
+| ![]() | ![]() | **Moonbrick** | Stone Brick
 | ![](https://i.imgur.com/WC8wpoa.png) | ![](https://i.imgur.com/IxwGkAH.png) | **Igoav Poppy** | Daybloom or Moonglow
-| N/A | ![]() | **Compacted PÞuŋsand** | Grass or Jungle Grass
+| N/A | ![]() | **PÞuŋgrass** | Grass or Jungle Grass
 | N/A | ![]() | **PÞuŋvine** | Vine or Jungle Vine
 | N/A | ![]() | **Iþpuφob Sapling** | Sapling or Mahogany Sapling
 | N/A | ![]() | **Iþpuφob Tree** | Tree or Mahogany Tree
 |![]() | ![]() | **PÞuŋsand** | Dirt or Mud
 | ![]() | ![]() | **Iþpuφob Wood** | Wood or Rich Mahogany
-| ![]() | ![]() | **Lunar Cactus** | Cactus
+| ![]() | ![]() | **Iþpuφob Cactus** | Cactus
 | ![]() | ![]() | **Gifkyþsand** | Sand
-| ![]() | ![]() | **Compacted Gifkyþsand** | Hardened Sand
+| ![]() | ![]() | **Hardened Gifkyþsand** | Hardened Sand
 | ![]() | ![]() | **Gifkyþrock** | Sandstone
 
 </details>
