@@ -20,7 +20,7 @@ The buff/debuff that wands and rods apply depend on which payload the player is 
 | ![](https://i.imgur.com/C9qUAG8.png) | **Heraldic Wand** | Obtained from [Dungeon Chests](https://terraria.gamepedia.com/Dungeon_Chest) | [Ammo Reservation](https://terraria.gamepedia.com/Ammo_Reservation_Potion)
 | ![](https://cdn.discordapp.com/attachments/414226376674115595/423603848784117770/Inferno_Wand_N_1.png) | **Agnian Wand** | Crafted with [Hellstone Bars](https://terraria.gamepedia.com/Hellstone_Bar) at an [Iron](https://terraria.gamepedia.com/Pre-Hardmode_Anvils)/[Lead](https://terraria.gamepedia.com/Pre-Hardmode_Anvils) Anvil | [Weapon Imbue Fire](https://terraria.gamepedia.com/Flask_of_Fire)
 | ![]() | **Tranquil Wand** | An Evil-/Blood-Sealing Wand, Growing Wand, Heraldic Wand, and Agnian Wand at a Demon/Crimson Altar | Yin Current
-| ![]() | **Awoken Wand** | https://terraria.gamepedia.com/Hallowed_Bar)s at a [Mythril](https://terraria.gamepedia.com/Hardmode_Anvils)/[Orichalcum](https://terraria.gamepedia.com/Hardmode_Anvils) Anvil | Yang Current
+| ![]() | **Awoken Wand** | 11 [Hallowed Bar](https://terraria.gamepedia.com/Hallowed_Bar)s at a [Mythril](https://terraria.gamepedia.com/Hardmode_Anvils)/[Orichalcum](https://terraria.gamepedia.com/Hardmode_Anvils) Anvil | Yang Current
 | ![](https://i.imgur.com/pbaPCHB.png) | **Lung Mei** | TBA | Dragon Current
 
 </details>
