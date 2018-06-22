@@ -17,6 +17,7 @@ A crafting material is an item used to make one or more other items. Only items 
 | ![](https://i.imgur.com/bOMd08F.png) | **Frigid Memorium** | TBA | TBA |  |
 | ![](https://i.imgur.com/p7eDr6o.png) | **Verdant Memorium** | TBA | TBA |  |
 | ![](https://i.imgur.com/ojHOHOv.png) | **Macabre Memorium** | TBA | TBA |  |
+| ![](https://i.imgur.com/LovJt4u.png) | **Black Blood** | Bought from Kishin or Maniac post-Plantera | [Vajra](https://github.com/Technotoad64/Elasidel-Mod/wiki/Throwing-Class-Expanded), [Uncanny Sword](https://github.com/Technotoad64/Elasidel-Mod/wiki/Others), [Rose Thorn Storm](https://github.com/Technotoad64/Elasidel-Mod/wiki/Others), and [Arachne Head](https://github.com/Technotoad64/Elasidel-Mod/wiki/Others) |  |
 | ![](https://i.imgur.com/ul4cfzI.png) | **Cursed Cloth** | Crafted with 5 [Ectoplasm](https://terraria.gamepedia.com/Ectoplasm) and 3 [Silk](https://terraria.gamepedia.com/Silk) at a [Loom](https://terraria.gamepedia.com/Loom) | TBA | Can be used on the [Cursed Painting](https://github.com/Technotoad64/Elasidel-Mod/wiki/Cursed-Painting) to summon the [Van Ghost](https://github.com/Technotoad64/Elasidel-Mod/wiki/Bosses) Boss |
 
 
