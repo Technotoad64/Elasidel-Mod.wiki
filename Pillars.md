@@ -149,7 +149,7 @@ Terraria is kind of vague on what exactly this is supposed to be but it features
 
 ***
 
-#### ![](https://i.imgur.com/1iQMZ3T.png) **_Tesseract_ / Extradimensional pillar**
+#### ![](https://i.imgur.com/BjcvzRH.png) **_Tesseract_ / Extradimensional pillar**
 * Elasidel
 * [Illusionist](https://github.com/Technotoad64/Jon-gedel-Nu-telkoltak-Mod/wiki/Illusionist-Class)
 * Illusory
@@ -157,7 +157,7 @@ Terraria is kind of vague on what exactly this is supposed to be but it features
 _"You can't quite tell where anything is..."_
 
 <details>
-A tesseract is to a cube as a cube is to a square. Since we occupy a three-dimensional space, we can fold a net of 2D squares into a 3D cube. If we could move through the fourth dimension, we could fold a net of 3D cubes into a 4D tesseract. From the point of view of a three-dimensional being navigating the inside of a tesseract, space would seem to loop in on itself. Looking far enough behind your back, you could see yourself turning around to look at yourself turning around to look at yourself turning around to look at yourself. You could run towards the horizon, only to see it get further and further away, but also creeping up behind you.
+A tesseract is to a cube what a cube is to a square. Since we occupy a three-dimensional space, we can fold a net of 2D squares into a 3D cube. If we could move through the fourth dimension, we could fold a net of 3D cubes into a 4D tesseract. From the point of view of a three-dimensional being navigating the inside of a tesseract, space would seem to loop in on itself. Looking far enough behind your back, you could see yourself turning around to look at yourself turning around to look at yourself turning around to look at yourself. You could run towards the horizon, only to see it get further and further away, but also creeping up behind you.
 </details>
 
 ***
