@@ -13,10 +13,10 @@ The buff/debuff that wands and rods apply depend on which payload the player is 
 <details>
 
 | Image | Name | Obtaining | Buff |
-| :---: | :--: | --------- | ---- |
+| :---: | :--: | --------- | :--: |
 | ![]() | **Woodland Wand** | Made with [Ligninium Bars](https://github.com/Technotoad64/Elasidel-Mod/wiki/Crafting-Materials) at an [Iron](https://terraria.gamepedia.com/Pre-Hardmode_Anvils)/[Lead](https://terraria.gamepedia.com/Pre-Hardmode_Anvils) [Anvil](https://terraria.gamepedia.com/Pre-Hardmode_Anvils) | Arbor
-| ![](https://i.imgur.com/W7wkTUk.png) | **Evil-Sealing Wand** | Made with [Demonite Bars](https://terraria.gamepedia.com/Demonite_Bar) at an [Iron](https://terraria.gamepedia.com/Pre-Hardmode_Anvils)/[Lead](https://terraria.gamepedia.com/Pre-Hardmode_Anvils) [Anvil](https://terraria.gamepedia.com/Pre-Hardmode_Anvils) | Lesser Seal
-| ![](https://i.imgur.com/FRpYBaZ.png) | **Blood-Sealing Wand** | Made with [Crimtane Bars](https://terraria.gamepedia.com/Crimtane_Bar) at an [Iron](https://terraria.gamepedia.com/Pre-Hardmode_Anvils)/[Lead](https://terraria.gamepedia.com/Pre-Hardmode_Anvils) [Anvil](https://terraria.gamepedia.com/Pre-Hardmode_Anvils) | Lesser Seal
+| ![]() | **Evil-Sealing Wand** | Made with [Demonite Bars](https://terraria.gamepedia.com/Demonite_Bar) at an [Iron](https://terraria.gamepedia.com/Pre-Hardmode_Anvils)/[Lead](https://terraria.gamepedia.com/Pre-Hardmode_Anvils) [Anvil](https://terraria.gamepedia.com/Pre-Hardmode_Anvils) | Lesser Seal
+| ![]() | **Blood-Sealing Wand** | Made with [Crimtane Bars](https://terraria.gamepedia.com/Crimtane_Bar) at an [Iron](https://terraria.gamepedia.com/Pre-Hardmode_Anvils)/[Lead](https://terraria.gamepedia.com/Pre-Hardmode_Anvils) [Anvil](https://terraria.gamepedia.com/Pre-Hardmode_Anvils) | Lesser Seal
 | ![]() | **Growing Wand** | Made with [Jungle Spores](https://terraria.gamepedia.com/Jungle_Spores) and [Vines](https://terraria.gamepedia.com/Vine) at an [Iron](https://terraria.gamepedia.com/Pre-Hardmode_Anvils)/[Lead](https://terraria.gamepedia.com/Pre-Hardmode_Anvils) [Anvil](https://terraria.gamepedia.com/Pre-Hardmode_Anvils) | [Clairvoyance](https://terraria.gamepedia.com/Crystal_Ball)
 | ![](https://i.imgur.com/0PITjvY.png) | **Heraldic Wand** | Obtained from [Dungeon Chests](https://terraria.gamepedia.com/Dungeon_Chest) | [Ammo Reservation](https://terraria.gamepedia.com/Ammo_Reservation_Potion)
 | ![](https://cdn.discordapp.com/attachments/414226376674115595/423603848784117770/Inferno_Wand_N_1.png) | **Agnian Wand** | Crafted with [Hellstone Bars](https://terraria.gamepedia.com/Hellstone_Bar) at an [Iron](https://terraria.gamepedia.com/Pre-Hardmode_Anvils)/[Lead](https://terraria.gamepedia.com/Pre-Hardmode_Anvils) Anvil | [Weapon Imbue Fire](https://terraria.gamepedia.com/Flask_of_Fire)
@@ -31,11 +31,11 @@ The buff/debuff that wands and rods apply depend on which payload the player is 
 <details>
 
 | Image | Name | Obtaining | Debuff |
-| :---: | :--: | --------- | ------ |
+| :---: | :--: | --------- | :----: |
 | ![]() | **Charred Rod** | Made with [Coal](https://terraria.gamepedia.com/Coal) at an [Iron](https://terraria.gamepedia.com/Pre-Hardmode_Anvils)/[Lead](https://terraria.gamepedia.com/Pre-Hardmode_Anvils) [Anvil](https://terraria.gamepedia.com/Pre-Hardmode_Anvils) | Smoky
 | ![]() | **Rotten Rod** | Made with 100 [Rotten Egg](https://terraria.gamepedia.com/Rotten_Egg)s at an [Iron](https://terraria.gamepedia.com/Pre-Hardmode_Anvils)/[Lead](https://terraria.gamepedia.com/Pre-Hardmode_Anvils) [Anvil](https://terraria.gamepedia.com/Pre-Hardmode_Anvils) | [Stinky](https://terraria.gamepedia.com/Stinky)
-| ![](https://i.imgur.com/Rk6XoyI.png) | **Dark Daeva Rod** | Dropped by Shadow Orbs | Sickly
-| ![](https://i.imgur.com/8QSeSWt.png) | **Red Daeva Rod** | Dropped by Crimson Hearts | Sickly
+| ![](https://i.imgur.com/W7wkTUk.png) | **Dark Daeva Rod** | Dropped by Shadow Orbs | Sickly
+| ![](https://i.imgur.com/FRpYBaZ.png) | **Red Daeva Rod** | Dropped by Crimson Hearts | Sickly
 | ![]() | **Savage Rod** | Found in Ivy Chests | [Poisoned](https://terraria.gamepedia.com/Poisoned)
 
 </details>
