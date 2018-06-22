@@ -43,7 +43,7 @@ The **Traveling Painter** is an NPC that randomly spawns on the Overworld.
 | ![](https://i.imgur.com/VRpkonc.png) | **Arid Winds** | 1 ![](https://d1u5p3l4wpay3k.cloudfront.net/terraria_gamepedia/1/1f/Gold_Coin.png) | While in the [Desert](https://terraria.gamepedia.com/Desert) during [Hardmode](https://terraria.gamepedia.com/Hardmode) |
 </details>
 
-## ![](https://i.imgur.com/oGWFrxo.png) Kishin
+## ![](https://cdn.discordapp.com/attachments/414226376674115595/458841486767816707/Kishin_v2.png) Kishin
 
 <details>
 
