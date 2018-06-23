@@ -149,7 +149,7 @@ Terraria is kind of vague on what exactly this is supposed to be but it features
 
 ***
 
-#### ![](https://i.imgur.com/BjcvzRH.png) **_Tesseract_ / Extradimensional pillar**
+#### ![](https://i.imgur.com/k9h9Z4m.png) **_Tesseract_ / Extradimensional pillar**
 * Elasidel
 * [Illusionist](https://github.com/Technotoad64/Jon-gedel-Nu-telkoltak-Mod/wiki/Illusionist-Class)
 * Illusory
