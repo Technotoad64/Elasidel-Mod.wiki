@@ -11,9 +11,9 @@ Below is the list of all buffs and debuffs added in the Elasidel mod.
 | ![]()  | **Greater Skin Seal**  | Immune to [Bleeding](https://terraria.gamepedia.com/Bleeding), Sickly, [On Fire!](https://terraria.gamepedia.com/On_Fire!), [Burning](https://terraria.gamepedia.com/Burning), [Cursed Inferno](https://terraria.gamepedia.com/Cursed_Inferno), [Chilled](https://terraria.gamepedia.com/Chilled) and [Frozen](https://terraria.gamepedia.com/Frozen) | _Your integumentary system is totally protected_ |
 | ![]()  | **Greater Blood Seal**  | Immune to [Bleeding](https://terraria.gamepedia.com/Bleeding), Sickly, [Poisoned](https://terraria.gamepedia.com/Poisoned), [Venom](https://terraria.gamepedia.com/Venom), [Ichor](https://terraria.gamepedia.com/Ichor_(debuff)), Magnetized, and Mercury Sickness | _Your circulatory system is totally protected_ |
 | ![]()  | **Solomon's Seal**  | Immune to [Darkness](https://terraria.gamepedia.com/Darkness), [Silenced](https://terraria.gamepedia.com/Silenced), [Cursed](https://terraria.gamepedia.com/Cursed), [Confused](https://terraria.gamepedia.com/Confused), and [Horrified](https://terraria.gamepedia.com/Wall_of_Flesh#Horrified) | _Your mind is protected_ |
-| ![]() | **Yin Current** | 9% reduced damage taken, enemy spawn rate reduced by 9% | _Cool, dark, passive, sustaining..._ | 
-| ![]() | **Yang Current** | 9% increased damage dealt, enemy spawn rate increased by 9% | _Warm, bright, active, creative..._ | 
-| ![]() | **Dragon Current** | 9% reduced damage taken, 9% increased damage dealt, [Thorns](https://terraria.gamepedia.com/Thorns_Potion) effect, 3HP/s additional regen | _You are at one with the world..._ | 
+| ![](https://i.imgur.com/nFrmyqv.png) | **Yin Current** | 9% reduced damage taken, enemy spawn rate reduced by 9% | _Cool, dark, passive, sustaining..._ | 
+| ![](https://i.imgur.com/lC8kkpO.png) | **Yang Current** | 9% increased damage dealt, enemy spawn rate increased by 9% | _Warm, bright, active, creative..._ | 
+| ![](https://i.imgur.com/C9FzHi8.png) | **Dragon Current** | 9% reduced damage taken, 9% increased damage dealt, [Thorns](https://terraria.gamepedia.com/Thorns_Potion) effect, 3HP/s additional regen | _You are at one with the world..._ | 
 
 </details>
 
