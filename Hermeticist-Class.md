@@ -79,6 +79,6 @@ The buff/debuff that wands and rods apply depend on which payload the player is 
 | :---: | :--: | :-----: | --------- | --------- |
 | ![]() | **Ligninium Armor** | TBA | Crafted with [Ligninium Bar](https://github.com/Technotoad64/Elasidel-Mod/wiki/Crafting-Materials)s at a Pre-Hardmode Anvil | TBA |
 | ![]() | **Hazardous Armor** | TBA | Crafted with 48 [Boulder](https://terraria.gamepedia.com/Boulder)s and 3 [Dart Trap](https://terraria.gamepedia.com/Dart_Trap)s at a Pre-Hardmode Anvil | TBA |
-| ![]() | **Rook Armor** | TBA | Crafted with 288 [Granite Block](https://terraria.gamepedia.com/Granite_Block)s and a [Gladiator Set](https://terraria.gamepedia.com/Gladiator_armor)s at a Pre-Hardmode Anvil | TBA |
+| ![]() | **Rook Armor** | TBA | Crafted with 288 [Granite Block](https://terraria.gamepedia.com/Granite_Block)s and a [Gladiator Set](https://terraria.gamepedia.com/Gladiator_armor) at a Pre-Hardmode Anvil | TBA |
 
 </details>
