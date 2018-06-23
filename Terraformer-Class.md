@@ -22,6 +22,6 @@ Weapons that deal Null damage include the [Flare Gun](https://terraria.gamepedia
 | ![](https://cdn.discordapp.com/attachments/415294681883082762/458718728759148544/Cleansing_Water.png) | **Cleansing Water†²** | 2 crafted from one Verdant Water and one Flare Water [By Hand](https://terraria.gamepedia.com/By_Hand)| Converts [Flame-Razed Forest](https://sacredtools.gamepedia.com/Flame_Razed_Forest) to [Purity](https://terraria.gamepedia.com/Purity)
 
 
-†¹This item is dependant on Spirit Mod
+†¹This item is dependant on [Spirit](http://spiritmod.gamepedia.com) Mod
 
-†²This item is dependant on SacredTools Mod 
+†²This item is dependant on [SacredTools](http://sacredtools.gamepedia.com) Mod 
