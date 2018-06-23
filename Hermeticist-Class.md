@@ -35,10 +35,11 @@ The buff/debuff that wands and rods apply depend on which payload the player is 
 
 | Image | Name | Obtaining | Debuff |
 | :---: | :--: | --------- | :----: |
-| ![](https://i.imgur.com/0Sayqkp.png) | **Charred Rod** | Made with [Coal](https://terraria.gamepedia.com/Coal) at an [Iron](https://terraria.gamepedia.com/Pre-Hardmode_Anvils)/[Lead](https://terraria.gamepedia.com/Pre-Hardmode_Anvils) [Anvil](https://terraria.gamepedia.com/Pre-Hardmode_Anvils) | Smoky
+| ![](https://i.imgur.com/0Sayqkp.png) | **Charred Rod** | Made with 2 [Coal](https://terraria.gamepedia.com/Coal) at an [Iron](https://terraria.gamepedia.com/Pre-Hardmode_Anvils)/[Lead](https://terraria.gamepedia.com/Pre-Hardmode_Anvils) [Anvil](https://terraria.gamepedia.com/Pre-Hardmode_Anvils) | Smoky
 | ![]() | **Rotten Rod** | Made with 100 [Rotten Egg](https://terraria.gamepedia.com/Rotten_Egg)s at an [Iron](https://terraria.gamepedia.com/Pre-Hardmode_Anvils)/[Lead](https://terraria.gamepedia.com/Pre-Hardmode_Anvils) [Anvil](https://terraria.gamepedia.com/Pre-Hardmode_Anvils) | [Stinky](https://terraria.gamepedia.com/Stinky)
 | ![](https://i.imgur.com/W7wkTUk.png) | **Dark Daeva Rod** | Dropped by Shadow Orbs | Sickly
 | ![](https://i.imgur.com/FRpYBaZ.png) | **Red Daeva Rod** | Dropped by Crimson Hearts | Sickly
+| ![]() | **Geothermal Rod** | Made with 1 [Geyser](https://terraria.gamepedia.com/Geyser) at an [Iron](https://terraria.gamepedia.com/Pre-Hardmode_Anvils)/[Lead](https://terraria.gamepedia.com/Pre-Hardmode_Anvils) [Anvil](https://terraria.gamepedia.com/Pre-Hardmode_Anvils) | [On Fire!](https://terraria.gamepedia.com/On_Fire!)
 | ![]() | **Savage Rod** | Found in Ivy Chests | [Poisoned](https://terraria.gamepedia.com/Poisoned)
 
 </details>
@@ -67,5 +68,17 @@ The buff/debuff that wands and rods apply depend on which payload the player is 
 | ![](https://i.imgur.com/Ck6kiRz.png) | **Hydrochloric Payload** | 15 Hydrochloric Acids |
 | ![](https://i.imgur.com/L8yM83g.png) | **Himalayan Payload** | 15 Himalayan Salts |
 | ![](https://i.imgur.com/oz9ojDi.png) | **Somniferum Payload** | 15 Incenses of Somniferum |
+
+</details>
+
+## Armor sets
+
+<details>
+
+| Image | Name | Defense | Obtaining | Set Bonus |
+| :---: | :--: | :-----: | --------- | --------- |
+| ![]() | **Ligninium Armor** | TBA | Crafted with [Ligninium Bar](https://github.com/Technotoad64/Elasidel-Mod/wiki/Crafting-Materials)s at a Pre-Hardmode Anvil | TBA |
+| ![]() | **Hazardous Armor** | TBA | Crafted with 48 [Boulder](https://terraria.gamepedia.com/Boulder)s and 3 [Dart Trap](https://terraria.gamepedia.com/Dart_Trap)s at a Pre-Hardmode Anvil | TBA |
+| ![]() | **Rook Armor** | TBA | Crafted with 288 [Granite Block](https://terraria.gamepedia.com/Granite_Block)s and a [Gladiator Set](https://terraria.gamepedia.com/Gladiator_armor)s at a Pre-Hardmode Anvil | TBA |
 
 </details>
