@@ -15,11 +15,14 @@ The buff/debuff that wands and rods apply depend on which payload the player is 
 | Image | Name | Obtaining | Buff |
 | :---: | :--: | --------- | :--: |
 | ![]() | **Woodland Wand** | Made with [Ligninium Bars](https://github.com/Technotoad64/Elasidel-Mod/wiki/Crafting-Materials) at an [Iron](https://terraria.gamepedia.com/Pre-Hardmode_Anvils)/[Lead](https://terraria.gamepedia.com/Pre-Hardmode_Anvils) [Anvil](https://terraria.gamepedia.com/Pre-Hardmode_Anvils) | Arbor
-| ![]() | **Evil-Sealing Wand** | Made with [Demonite Bars](https://terraria.gamepedia.com/Demonite_Bar) at an [Iron](https://terraria.gamepedia.com/Pre-Hardmode_Anvils)/[Lead](https://terraria.gamepedia.com/Pre-Hardmode_Anvils) [Anvil](https://terraria.gamepedia.com/Pre-Hardmode_Anvils) | Lesser Seal
-| ![]() | **Blood-Sealing Wand** | Made with [Crimtane Bars](https://terraria.gamepedia.com/Crimtane_Bar) at an [Iron](https://terraria.gamepedia.com/Pre-Hardmode_Anvils)/[Lead](https://terraria.gamepedia.com/Pre-Hardmode_Anvils) [Anvil](https://terraria.gamepedia.com/Pre-Hardmode_Anvils) | Lesser Seal
+| ![]() | **Violet Tallow Wand** | Made with [Demonite Bars](https://terraria.gamepedia.com/Demonite_Bar) at an [Iron](https://terraria.gamepedia.com/Pre-Hardmode_Anvils)/[Lead](https://terraria.gamepedia.com/Pre-Hardmode_Anvils) [Anvil](https://terraria.gamepedia.com/Pre-Hardmode_Anvils) | Lesser Skin Seal
+| ![]() | **Scarlet Tallow Wand** | Made with [Crimtane Bars](https://terraria.gamepedia.com/Crimtane_Bar) at an [Iron](https://terraria.gamepedia.com/Pre-Hardmode_Anvils)/[Lead](https://terraria.gamepedia.com/Pre-Hardmode_Anvils) [Anvil](https://terraria.gamepedia.com/Pre-Hardmode_Anvils) | Lesser Blood Seal
 | ![]() | **Growing Wand** | Made with [Jungle Spores](https://terraria.gamepedia.com/Jungle_Spores) and [Vines](https://terraria.gamepedia.com/Vine) at an [Iron](https://terraria.gamepedia.com/Pre-Hardmode_Anvils)/[Lead](https://terraria.gamepedia.com/Pre-Hardmode_Anvils) [Anvil](https://terraria.gamepedia.com/Pre-Hardmode_Anvils) | [Clairvoyance](https://terraria.gamepedia.com/Crystal_Ball)
 | ![](https://i.imgur.com/0PITjvY.png) | **Heraldic Wand** | Obtained from [Dungeon Chests](https://terraria.gamepedia.com/Dungeon_Chest) | [Ammo Reservation](https://terraria.gamepedia.com/Ammo_Reservation_Potion)
 | ![](https://cdn.discordapp.com/attachments/414226376674115595/423603848784117770/Inferno_Wand_N_1.png) | **Agnian Wand** | Crafted with [Hellstone Bars](https://terraria.gamepedia.com/Hellstone_Bar) at an [Iron](https://terraria.gamepedia.com/Pre-Hardmode_Anvils)/[Lead](https://terraria.gamepedia.com/Pre-Hardmode_Anvils) Anvil | [Weapon Imbue Fire](https://terraria.gamepedia.com/Flask_of_Fire)
+| ![]() | **Violet Ivory Wand** | TBA | Greater Skin Seal
+| ![]() | **Scarlet Ivory Wand** | TBA | Greater Blood Seal
+| ![]() | **White Ivory Wand** | TBA | Solomon's Seal
 | ![]() | **Tranquil Wand** | An Evil-/Blood-Sealing Wand, Growing Wand, Heraldic Wand, and Agnian Wand at a Demon/Crimson Altar | Yin Current
 | ![]() | **Awoken Wand** | 11 [Hallowed Bar](https://terraria.gamepedia.com/Hallowed_Bar)s at a [Mythril](https://terraria.gamepedia.com/Hardmode_Anvils)/[Orichalcum](https://terraria.gamepedia.com/Hardmode_Anvils) Anvil | Yang Current
 | ![](https://i.imgur.com/pbaPCHB.png) | **Lung Mei** | TBA | Dragon Current
