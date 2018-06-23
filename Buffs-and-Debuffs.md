@@ -21,8 +21,8 @@ Below is the list of all buffs and debuffs added in the Elasidel mod.
 | :--: | :--: | ----------- | :-----: | 
 | ![]()  | **Arbor** | Defense increased by 3, 1HP/s additional regen | TBA |
 | ![]()  | **Lesser Seal**  | 5% reduced damage taken | TBA |
-| ![]( | **Yin Current** | 9% reduced damage taken, enemy spawn rate reduced by 9% | _Cool, dark, passive, sustaining..._ | 
+| ![]() | **Yin Current** | 9% reduced damage taken, enemy spawn rate reduced by 9% | _Cool, dark, passive, sustaining..._ | 
 | ![]() | **Yang Current** | 9% increased damage dealt, enemy spawn rate increased by 9% | _Warm, bright, active, creative..._ | 
-| ![]() | **Dragon Current** | 9% reduced damage taken, 9% increased damage dealt, [Thorns](https://terraria.gamepedia.com/Thorns_Potion) effect, 3HP/s additional regen | You are at one with the world..._ | 
+| ![]() | **Dragon Current** | 9% reduced damage taken, 9% increased damage dealt, [Thorns](https://terraria.gamepedia.com/Thorns_Potion) effect, 3HP/s additional regen | _You are at one with the world..._ | 
 
 </details>
