@@ -7,6 +7,7 @@ Below is a list of all throwing-related content added in the Elasidel mod.
 | ![](https://i.imgur.com/kgD6wTc.png) | Fire Throwing Dart | One from one [Flaming Arrow](https://terraria.gamepedia.com/Flaming_Arrow) By Hand |
 | ![](https://i.imgur.com/CEB0sFW.png) | Coldfire Throwing Dart | One from one [Frostburn Arrow](https://terraria.gamepedia.com/Frostburn_Arrow) By Hand |
 | ![](https://i.imgur.com/0YiMZIf.png) | Worm Throwing Dart | One from one [Unholy Arrow](https://terraria.gamepedia.com/Unholy_Arrow) By Hand |
+| ![](https://i.imgur.com/1E4jBn4.png) | Crawler Throwing Dart | One from one [Blood Arrow](https://github.com/Technotoad64/Elasidel-Mod/wiki/Others) By Hand |
 | ![](https://i.imgur.com/MTA3CqG.png) | Joker Throwing Dart | One from one [Jester's Arrow](https://terraria.gamepedia.com/Jester%27s_Arrow) By Hand |
 | ![](https://i.imgur.com/wmrMBV1.png) | Dante's Throwing Dart | One from one [Hellfire Arrow](https://terraria.gamepedia.com/Hellfire_Arrow) By Hand |
 | ![](https://i.imgur.com/N5L7zP1.png) | Unicorn Throwing Dart | One from one [Holy Arrow](https://terraria.gamepedia.com/Holy_Arrow) By Hand |
