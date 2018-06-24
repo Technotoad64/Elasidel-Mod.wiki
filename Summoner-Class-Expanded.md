@@ -1,4 +1,7 @@
-Below is a list of all summoner weapons added in the Elasidel mod.
+Below is a list of all summoner-related content added in the Elasidel mod.
+
+## Weapons
+
 
 | Image  | Name | Obtaining | Summons | Minion Image |
 | :----: | :--: | --------- | ------- | :----------: |
@@ -11,3 +14,16 @@ Below is a list of all summoner weapons added in the Elasidel mod.
 | ![]() | Light's Steed | 12 [Hallowed Bar](https://terraria.gamepedia.com/Hallowed_Bar)s at a [Hardmode Anvil](https://terraria.gamepedia.com/Hardmode_Anvils) | Unicorn | ![](https://i.imgur.com/i1gOlEJ.png)
 | ![]() | True Light's Steed | A Light's Steed and a [Broken Hero Sword](https://terraria.gamepedia.com/Broken_Hero_Sword) at a [Hardmode Anvil](https://terraria.gamepedia.com/Hardmode_Anvils) | Winged Unicorn | ![](https://i.imgur.com/lY8K1Fp.png)
 | ![]() | Mater Terra Vult | A True Light's Steed and a True Night's Beast at a [Hardmode Anvil](https://terraria.gamepedia.com/Hardmode_Anvils) | Draconequus
+
+## Armor
+
+| Image | Name | Defense | Obtaining | Bonus | Set Bonus |
+| :---: | :--: | :-----: | --------- | ----- | --------- |
+| ![](https://i.imgur.com/tZFNsj5.png) | Cobalt Crown | TBA | 10 [Cobalt Bar](https://terraria.gamepedia.com/Cobalt_Bar)s at a [Pre-Hardmode Anvil](https://terraria.gamepedia.com/Pre-Hardmode_Anvils) | TBA | TBA
+| ![](https://i.imgur.com/JL7Wba9.png) | Palladium Crown | TBA | 12 [Palladium Bar](https://terraria.gamepedia.com/Palladium_Bar)s at a [Pre-Hardmode Anvil](https://terraria.gamepedia.com/Pre-Hardmode_Anvils) | TBA | Greatly increases life regeneration after striking an enemy
+| ![](https://i.imgur.com/6Nz8fBo.png) | Mythril Crown | TBA | 10 [Mythril Bar](https://terraria.gamepedia.com/Mythril_Bar)s at a [Hardmode Anvil](https://terraria.gamepedia.com/Hardmode_Anvils) | TBA | TBA
+| ![](https://i.imgur.com/fWnXq1t.png) | Orichalcum Crown | TBA | 12 [Orichalcum Bar](https://terraria.gamepedia.com/Orichalcum_Bar)s at a [Hardmode Anvil](https://terraria.gamepedia.com/Hardmode_Anvils) | TBA | Flower petals will fall on your target for extra damage
+| ![](https://i.imgur.com/mSAvh5u.png) | Adamantite Crown | TBA | 12 [Adamantite Bar](https://terraria.gamepedia.com/Adamantite_Bar)s at a [Hardmode Anvil](https://terraria.gamepedia.com/Hardmode_Anvils) | TBA | TBA
+| ![](https://i.imgur.com/DpNXOJ6.png) | Titanium Crown | TBA | 13 [Titanium Bar](https://terraria.gamepedia.com/Titanium_Bar)s at a [Hardmode Anvil](https://terraria.gamepedia.com/Hardmode_Anvils) | TBA | Briefly become invulnerable after striking an enemy
+| ![](https://i.imgur.com/awElABN.png) | Hallowed Crown | TBA | 12 [Hallowed Bar](https://terraria.gamepedia.com/Hallowed_Bar)s at a [Hardmode Anvil](https://terraria.gamepedia.com/Hardmode_Anvils) | TBA | TBA
+| ![](https://i.imgur.com/UWNVPuX.png) | Chlorophyte Crown | TBA | 12 [Chlorophyte Bar](https://terraria.gamepedia.com/Chlorophyte_Bar)s at a [Hardmode Anvil](https://terraria.gamepedia.com/Hardmode_Anvils) | TBA | Summons a powerful leaf crystal to shoot at nearby enemies
