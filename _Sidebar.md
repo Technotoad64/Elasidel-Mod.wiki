@@ -2,19 +2,6 @@
 
 [**Banes**](https://github.com/Technotoad64/Elasidel-Mod/wiki/Banes)
 
-**Biomes:**
-* [**Wither**](https://github.com/Technotoad64/Elasidel-Mod/wiki/Wither)
-* [**Carnage**](https://github.com/Technotoad64/Elasidel-Mod/wiki/Carnage)
-* [**Forgotten**](https://github.com/Technotoad64/Elasidel-Mod/wiki/Forgotten)
-* [**Lavender**](https://github.com/Technotoad64/Elasidel-Mod/wiki/Lavender)
-* [**Lunar Colony**](https://github.com/Technotoad64/Elasidel-Mod/wiki/Lunar-Colony)
-* [**Ozone**](https://github.com/Technotoad64/Elasidel-Mod/wiki/Ozone)
-* [**Remembered**](https://github.com/Technotoad64/Elasidel-Mod/wiki/Remembered)
-
-[**Bosses**](https://github.com/Technotoad64/Elasidel-Mod/wiki/Bosses)
-
-[**Buffs and Debuffs**](https://github.com/Technotoad64/Elasidel-Mod/wiki/Buffs-and-Debuffs)
-
 **Classes:**
 * [**Acrobat**](https://github.com/Technotoad64/Elasidel-Mod/wiki/Acrobat-Class)
 * [**Artist**](https://github.com/Technotoad64/Elasidel-Mod/wiki/Artist-Class)
@@ -24,6 +11,19 @@
 * [**Others**](https://github.com/Technotoad64/Elasidel-Mod/wiki/Others)
 * [**Summoner Expansion**](https://github.com/Technotoad64/Elasidel-Mod/wiki/Summoner-Class-Expanded)
 * [**Throwing Expansion**](https://github.com/Technotoad64/Elasidel-Mod/wiki/Throwing-Class-Expanded)
+
+[**Bosses**](https://github.com/Technotoad64/Elasidel-Mod/wiki/Bosses)
+
+[**Buffs and Debuffs**](https://github.com/Technotoad64/Elasidel-Mod/wiki/Buffs-and-Debuffs)
+
+**Biomes:**
+* [**Wither**](https://github.com/Technotoad64/Elasidel-Mod/wiki/Wither)
+* [**Carnage**](https://github.com/Technotoad64/Elasidel-Mod/wiki/Carnage)
+* [**Forgotten**](https://github.com/Technotoad64/Elasidel-Mod/wiki/Forgotten)
+* [**Lavender**](https://github.com/Technotoad64/Elasidel-Mod/wiki/Lavender)
+* [**Lunar Colony**](https://github.com/Technotoad64/Elasidel-Mod/wiki/Lunar-Colony)
+* [**Ozone**](https://github.com/Technotoad64/Elasidel-Mod/wiki/Ozone)
+* [**Remembered**](https://github.com/Technotoad64/Elasidel-Mod/wiki/Remembered)
 
 [**Crafting Materials**](https://github.com/Technotoad64/Elasidel-Mod/wiki/Crafting-Materials)
 
