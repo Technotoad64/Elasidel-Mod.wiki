@@ -15,9 +15,10 @@ The buff/debuff that wands and rods apply depend on which payload the player is 
 | Image | Name | Obtaining | Buff |
 | :---: | :--: | --------- | :--: |
 | ![]() | **Woodland Wand** | Made with [Ligninium Bars](https://github.com/Technotoad64/Elasidel-Mod/wiki/Crafting-Materials) at an [Iron](https://terraria.gamepedia.com/Pre-Hardmode_Anvils)/[Lead](https://terraria.gamepedia.com/Pre-Hardmode_Anvils) [Anvil](https://terraria.gamepedia.com/Pre-Hardmode_Anvils) | Arbor
+| ![]() | **Stellar Wand** | Made with 20 [Meteorite Bar](https://terraria.gamepedia.com/Meteorite_Bar)s and 5 [Fallen Star](https://terraria.gamepedia.com/Fallen_Star)s at an [Iron](https://terraria.gamepedia.com/Pre-Hardmode_Anvils)/[Lead](https://terraria.gamepedia.com/Pre-Hardmode_Anvils) [Anvil](https://terraria.gamepedia.com/Pre-Hardmode_Anvils) | [Mana Regeneration](https://terraria.gamepedia.com/Mana_Regeneration_Potion)
 | ![]() | **Violet Tallow Wand** | Made with [Demonite Bars](https://terraria.gamepedia.com/Demonite_Bar) at an [Iron](https://terraria.gamepedia.com/Pre-Hardmode_Anvils)/[Lead](https://terraria.gamepedia.com/Pre-Hardmode_Anvils) [Anvil](https://terraria.gamepedia.com/Pre-Hardmode_Anvils) | Lesser Skin Seal
 | ![]() | **Scarlet Tallow Wand** | Made with [Crimtane Bars](https://terraria.gamepedia.com/Crimtane_Bar) at an [Iron](https://terraria.gamepedia.com/Pre-Hardmode_Anvils)/[Lead](https://terraria.gamepedia.com/Pre-Hardmode_Anvils) [Anvil](https://terraria.gamepedia.com/Pre-Hardmode_Anvils) | Lesser Blood Seal
-| ![]() | **Growing Wand** | Made with [Jungle Spores](https://terraria.gamepedia.com/Jungle_Spores) and [Vines](https://terraria.gamepedia.com/Vine) at an [Iron](https://terraria.gamepedia.com/Pre-Hardmode_Anvils)/[Lead](https://terraria.gamepedia.com/Pre-Hardmode_Anvils) [Anvil](https://terraria.gamepedia.com/Pre-Hardmode_Anvils) | [Mana Regeneration](https://terraria.gamepedia.com/Mana_Regeneration_Potion)
+| ![]() | **Growing Wand** | Made with [Jungle Spores](https://terraria.gamepedia.com/Jungle_Spores) and [Vines](https://terraria.gamepedia.com/Vine) at an [Iron](https://terraria.gamepedia.com/Pre-Hardmode_Anvils)/[Lead](https://terraria.gamepedia.com/Pre-Hardmode_Anvils) [Anvil](https://terraria.gamepedia.com/Pre-Hardmode_Anvils) | [Magic Power](https://terraria.gamepedia.com/Magic_Power_Potion)
 | ![](https://i.imgur.com/0PITjvY.png) | **Heraldic Wand** | Obtained from [Dungeon Chests](https://terraria.gamepedia.com/Dungeon_Chest) | [Ammo Reservation](https://terraria.gamepedia.com/Ammo_Reservation_Potion)
 | ![](https://i.imgur.com/UHtjg3P.png) | **Agnian Wand** | Crafted with [Hellstone Bars](https://terraria.gamepedia.com/Hellstone_Bar) at an [Iron](https://terraria.gamepedia.com/Pre-Hardmode_Anvils)/[Lead](https://terraria.gamepedia.com/Pre-Hardmode_Anvils) Anvil | [Weapon Imbue Fire](https://terraria.gamepedia.com/Flask_of_Fire)
 | ![]() | **Violet Ivory Wand** | TBA | Greater Skin Seal
@@ -39,8 +40,9 @@ The buff/debuff that wands and rods apply depend on which payload the player is 
 | ![]() | **Rotten Rod** | Made with 100 [Rotten Egg](https://terraria.gamepedia.com/Rotten_Egg)s at an [Iron](https://terraria.gamepedia.com/Pre-Hardmode_Anvils)/[Lead](https://terraria.gamepedia.com/Pre-Hardmode_Anvils) [Anvil](https://terraria.gamepedia.com/Pre-Hardmode_Anvils) | [Stinky](https://terraria.gamepedia.com/Stinky)
 | ![](https://i.imgur.com/W7wkTUk.png) | **Dark Daeva Rod** | Dropped by Shadow Orbs | Sickly
 | ![](https://i.imgur.com/FRpYBaZ.png) | **Red Daeva Rod** | Dropped by Crimson Hearts | Sickly
-| ![]() | **Geothermal Rod** | Made with 1 [Geyser](https://terraria.gamepedia.com/Geyser) at an [Iron](https://terraria.gamepedia.com/Pre-Hardmode_Anvils)/[Lead](https://terraria.gamepedia.com/Pre-Hardmode_Anvils) [Anvil](https://terraria.gamepedia.com/Pre-Hardmode_Anvils) | [On Fire!](https://terraria.gamepedia.com/On_Fire!)
-| ![]() | **Savage Rod** | Found in Ivy Chests | [Poisoned](https://terraria.gamepedia.com/Poisoned)
+| ![]() | **Geothermal Rod** | Made with 1 [Geyser](https://terraria.gamepedia.com/Geyser) at an [Iron](https://terraria.gamepedia.com/Pre-Hardmode_Anvils)/[Lead](https://terraria.gamepedia.com/Pre-Hardmode_Anvils) [Anvil](https://terraria.gamepedia.com/Pre-Hardmode_Anvils) | [Slow](https://terraria.gamepedia.com/Slow)
+| ![]() | **Savage Rod** | Found in [Ivy Chest](https://terraria.gamepedia.com/Ivy_Chest)s | [Poisoned](https://terraria.gamepedia.com/Poisoned)
+| ![]() | **Hellbent Rod** | Found in [Shadow Chest](https://terraria.gamepedia.com/Shadow_Chest)s | [On Fire!](https://terraria.gamepedia.com/On_Fire!)
 
 </details>
 
