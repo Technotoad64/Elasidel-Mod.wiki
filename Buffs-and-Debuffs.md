@@ -5,7 +5,7 @@ Below is the list of all buffs and debuffs added in the Elasidel mod.
 
 | Icon | Name | Description | Tooltip | 
 | :--: | :--: | ----------- | :-----: | 
-| ![]()  | **Arbor** | Defense increased by 4 | _Wooden fibers protect you a bit_ |
+| ![](https://i.imgur.com/2qS3bzA.png)  | **Arbor** | Defense increased by 4 | _Wooden fibers protect you a bit_ |
 | ![]()  | **Lesser Skin Seal**  | Immune to [Bleeding](https://terraria.gamepedia.com/Bleeding), Sickly, and [On Fire!](https://terraria.gamepedia.com/On_Fire!) | _Your integumentary system is somewhat protected_ |
 | ![]()  | **Lesser Blood Seal**  | Immune to [Bleeding](https://terraria.gamepedia.com/Bleeding), Sickly, and [Poisoned](https://terraria.gamepedia.com/Poisoned) | _Your circulatory system is somewhat protected_ |
 | ![]()  | **Greater Skin Seal**  | Immune to [Bleeding](https://terraria.gamepedia.com/Bleeding), Sickly, [On Fire!](https://terraria.gamepedia.com/On_Fire!), [Burning](https://terraria.gamepedia.com/Burning), [Cursed Inferno](https://terraria.gamepedia.com/Cursed_Inferno), [Chilled](https://terraria.gamepedia.com/Chilled) and [Frozen](https://terraria.gamepedia.com/Frozen) | _Your integumentary system is totally protected_ |
