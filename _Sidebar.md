@@ -23,8 +23,6 @@
 
 [**Bosses**](https://github.com/Technotoad64/Elasidel-Mod/wiki/Bosses)
 
-[**NPCs**](https://github.com/Technotoad64/Elasidel-Mod/wiki/NPCs)
-
 [**Buffs and Debuffs**](https://github.com/Technotoad64/Elasidel-Mod/wiki/Buffs-and-Debuffs)
 
 [**Crafting Materials**](https://github.com/Technotoad64/Elasidel-Mod/wiki/Crafting-Materials)
@@ -32,5 +30,7 @@
 [**Crafting Stations**](https://github.com/Technotoad64/Elasidel-Mod/wiki/Crafting-Stations)
 
 [**Cursed Painting**](https://github.com/Technotoad64/Elasidel-Mod/wiki/Cursed-Painting)
+
+[**NPCs**](https://github.com/Technotoad64/Elasidel-Mod/wiki/NPCs)
 
 [**Pillars**](https://github.com/Technotoad64/Elasidel-Mod/wiki/Pillars)
