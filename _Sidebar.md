@@ -1,7 +1,5 @@
 [**Home**](https://github.com/Technotoad64/Elasidel-Mod/wiki/)
 
-[**Banes**](https://github.com/Technotoad64/Elasidel-Mod/wiki/Banes)
-
 **Classes:**
 * [**Acrobat**](https://github.com/Technotoad64/Elasidel-Mod/wiki/Acrobat-Class)
 * [**Artist**](https://github.com/Technotoad64/Elasidel-Mod/wiki/Artist-Class)
@@ -12,10 +10,6 @@
 * [**Summoner Expansion**](https://github.com/Technotoad64/Elasidel-Mod/wiki/Summoner-Class-Expanded)
 * [**Throwing Expansion**](https://github.com/Technotoad64/Elasidel-Mod/wiki/Throwing-Class-Expanded)
 
-[**Bosses**](https://github.com/Technotoad64/Elasidel-Mod/wiki/Bosses)
-
-[**Buffs and Debuffs**](https://github.com/Technotoad64/Elasidel-Mod/wiki/Buffs-and-Debuffs)
-
 **Biomes:**
 * [**Wither**](https://github.com/Technotoad64/Elasidel-Mod/wiki/Wither)
 * [**Carnage**](https://github.com/Technotoad64/Elasidel-Mod/wiki/Carnage)
@@ -25,12 +19,18 @@
 * [**Ozone**](https://github.com/Technotoad64/Elasidel-Mod/wiki/Ozone)
 * [**Remembered**](https://github.com/Technotoad64/Elasidel-Mod/wiki/Remembered)
 
-[**Crafting Materials**](https://github.com/Technotoad64/Elasidel-Mod/wiki/Crafting-Materials)
+[**Banes**](https://github.com/Technotoad64/Elasidel-Mod/wiki/Banes)
 
-[**Cursed Painting**](https://github.com/Technotoad64/Elasidel-Mod/wiki/Cursed-Painting)
+[**Bosses**](https://github.com/Technotoad64/Elasidel-Mod/wiki/Bosses)
+
+[**NPCs**](https://github.com/Technotoad64/Elasidel-Mod/wiki/NPCs)
+
+[**Buffs and Debuffs**](https://github.com/Technotoad64/Elasidel-Mod/wiki/Buffs-and-Debuffs)
+
+[**Crafting Materials**](https://github.com/Technotoad64/Elasidel-Mod/wiki/Crafting-Materials)
 
 [**Crafting Stations**](https://github.com/Technotoad64/Elasidel-Mod/wiki/Crafting-Stations)
 
-[**NPCs**](https://github.com/Technotoad64/Elasidel-Mod/wiki/NPCs)
+[**Cursed Painting**](https://github.com/Technotoad64/Elasidel-Mod/wiki/Cursed-Painting)
 
 [**Pillars**](https://github.com/Technotoad64/Elasidel-Mod/wiki/Pillars)
