@@ -1,5 +1,15 @@
 **Illusionists** have two main types of weapons: Fields and Barriers. The fields and barriers can be optical illusions, auditory illusions, or tactile illusions. Only tactile illusions can deal critical hits.
 
+### Stats
+
+* Decay speed: how quickly Fields shrink. All Illusory Field weapons have a base decay speed, which buffs/debuffs, accessories, and armors can increase or reduce by a percentage. Multiple reductions in decay speed are combined additively, preventing diminishing returns, but cannot go beyond -70%.
+
+* Dissipation speed: how quickly Barriers disappear. All Illusory Barrier weapons have a base dissipation speed, which buffs/debuffs, accessories, and armors can increase or reduce by a percentage. Multiple reductions in decay speed are combined additively, preventing diminishing returns, but cannot go beyond -70%.
+
+* Magnification: a bonus to how large a field is when it's deployed. Magnification is affected by buffs/debuffs and accessories, but not armor, and caps at +150%.
+
+* Reach: a bonus to how far away from the player barriers can be placed. Reach is affected by accessories and caps at +10.
+
 **Hat**: Top Hat
 
 ## Fields
@@ -27,6 +37,7 @@ For reference, [HERE](https://d1u5p3l4wpay3k.cloudfront.net/terraria_gamepedia/t
 | ![](https://i.imgur.com/yF42LrD.png) | **Tin Fork** | Field - Auditory | 8 [Tin Bar](https://terraria.gamepedia.com/Tin_Bar)s at a [Pre-Hardmode Anvil](https://terraria.gamepedia.com/Pre-Hardmode_Anvils) |
 | ![](https://i.imgur.com/DnMm2R3.png) | **Iron Mirror** | Field - Optical | TBA | Inflicts [Slow](https://terraria.gamepedia.com/Slow) |
 | ![](https://i.imgur.com/KfOeyWx.png) | **Lead Mirror** | Field - Optical | TBA | Inflicts [Slow](https://terraria.gamepedia.com/Slow) |
+| ![]() | **Brainwave Mirror** | Field - Optical | 8 [Tissue Sample](https://terraria.gamepedia.com/Tissue_Sample)s at a [Pre-Hardmode Anvil](https://terraria.gamepedia.com/Pre-Hardmode_Anvils) | _Corruption isn't always purple_ |
 | ![](https://i.imgur.com/Ph5O63k.png) | **Iron Fork** | Field - Auditory | 8 [Iron Bar](https://terraria.gamepedia.com/Iron_Bar)s at a [Pre-Hardmode Anvil](https://terraria.gamepedia.com/Pre-Hardmode_Anvils) |
 | ![](https://i.imgur.com/N3Pvarw.png) | **Lead Fork** | Field - Auditory | 8 [Lead Bar](https://terraria.gamepedia.com/Lead_Bar)s at a [Pre-Hardmode Anvil](https://terraria.gamepedia.com/Pre-Hardmode_Anvils) |
 | ![](https://i.imgur.com/Hduj1X4.png) | **Violet Glove** | Field - Tactile | 3 Violet Thread and 10 [Silk](https://terraria.gamepedia.com/Silk) at a [Loom](https://terraria.gamepedia.com/Loom) |
@@ -35,6 +46,7 @@ For reference, [HERE](https://d1u5p3l4wpay3k.cloudfront.net/terraria_gamepedia/t
 | ![](https://i.imgur.com/rD8MNlC.png) | **Tungsten Fork** | Field - Auditory | 8 [Tungsten Bar](https://terraria.gamepedia.com/Tungsten_Bar)s at a [Pre-Hardmode Anvil](https://terraria.gamepedia.com/Pre-Hardmode_Anvils) |
 | ![](https://i.imgur.com/JJGaAXa.png) | **Gold Fork** | Field - Auditory | 8 [Gold Bar](https://terraria.gamepedia.com/Gold_Bar)s at a [Pre-Hardmode Anvil](https://terraria.gamepedia.com/Pre-Hardmode_Anvils) |
 | ![](https://i.imgur.com/bdzMssv.png) | **Platinum Fork** | Field - Auditory | 8 [Platinum Bar](https://terraria.gamepedia.com/Platinum_Bar)s at a [Pre-Hardmode Anvil](https://terraria.gamepedia.com/Pre-Hardmode_Anvils) |
+| ![]() | **Earworm Fork** | Field - Auditory | 8 [Shadow Scale](https://terraria.gamepedia.com/Shadow_Scale)s at a [Pre-Hardmode Anvil](https://terraria.gamepedia.com/Pre-Hardmode_Anvils) | _Corruption isn't always purple_ |
 | ![](https://i.imgur.com/5ABIAGi.png) | **Meteor Mirror** | Field - Optical | 15 [Meteorite Bar](https://terraria.gamepedia.com/Meteorite_Bar)s at a Pre-Hardmode [Anvil](https://terraria.gamepedia.com/Pre-Hardmode_Anvils) | Inflicts [On Fire](https://terraria.gamepedia.com/On_Fire!)
 | ![](https://i.imgur.com/ismmdfb.png) | **Pale Glove** | Field - Tactile | TBA |
 | ![](https://i.imgur.com/nokZQko.png) | **Black Glove** | Field - Tactile | 3 [Black Thread](https://terraria.gamepedia.com/Thread) and 10 [Silk](https://terraria.gamepedia.com/Silk) at a [Loom](https://terraria.gamepedia.com/Loom) |
@@ -57,9 +69,9 @@ For reference, [HERE](https://d1u5p3l4wpay3k.cloudfront.net/terraria_gamepedia/t
 
 | Type | Knockback | Interaction| Placement Range | Placement Speed | Placement Limit | Decay Speed |
 | :--: | :-------: | ---------- | :-------------: | :-------------: | :-------------: | :---------: |
-| **Optical** | Low | As if air | High | Very Fast | Low | Fast |
-| **Auditory** | Medium | As if platform | Medium | Very Slow | Very High | Very Slow |
-| **Tactile** | High | As if block | Low | Medium | Medium | Medium |
+| **Optical** | Low | As if air | 15 Tiles | Very Fast | Low | Fast |
+| **Auditory** | Medium | As if platform | 10 Tiles| Very Slow | Very High | Very Slow |
+| **Tactile** | High | As if block | 5 Tiles | Medium | Medium | Medium |
 
 <details>
 
@@ -76,9 +88,9 @@ For reference, [HERE](https://d1u5p3l4wpay3k.cloudfront.net/terraria_gamepedia/t
 
 <details>
 
-| Image | Name | Defense | Obtaining | Set Bonus | Tooltip |
-| :---: | :--: | :-----: | --------- | --------- | ------- |
-| ![](https://i.imgur.com/EGBZP1W.png) |**Corporate Armor** | 18 | Crafted with [Shadow Scales](https://terraria.gamepedia.com/Shadow_Scale), [Silk](https://terraria.gamepedia.com/Silk), and Violet Thread | Boosts Illusory damage, and slows dissipation and decay speed. Set Bonus: auditory barriers are placed more quickly | <details>_Corruption isn't always purple_</details> |
-| ![](https://i.imgur.com/RirRa4c.png) |**Karmazyni Armor** | 18 | Crafted with [Tissue Samples](https://terraria.gamepedia.com/Tissue_Sample), [Silk](https://terraria.gamepedia.com/Silk), and Red Thread | Boosts Illusory damage, and slows dissipation and decay speed. Set Bonus: auditory fields last longer | <details>_Reduced to the feuds, fortunes, and the follies of a few_</details> |
+| Image | Name | Defense | Obtaining | Set Bonus |
+| :---: | :--: | :-----: | --------- | --------- |
+| ![](https://i.imgur.com/EGBZP1W.png) |**Corporate Armor** | 18 | Crafted with [Shadow Scales](https://terraria.gamepedia.com/Shadow_Scale), [Silk](https://terraria.gamepedia.com/Silk), and Violet Thread | Increased Illusory damage and reduced dissipation and decay speed. Set Bonus: Further decay speed reduction for Auditory weapons | 
+| ![](https://i.imgur.com/RirRa4c.png) |**Karmazyni Armor** | 18 | Crafted with [Tissue Samples](https://terraria.gamepedia.com/Tissue_Sample), [Silk](https://terraria.gamepedia.com/Silk), and Red Thread | Boosts Illusory damage, and slows dissipation and decay speed. Set Bonus: Optical Magnification |
 
 </details>
