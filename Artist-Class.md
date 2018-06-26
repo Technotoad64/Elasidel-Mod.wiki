@@ -8,7 +8,7 @@ The Artist class has two main types of weapons: Scribblers and Painters. All wea
 
 ### Stats
 
-* Fluidity: how fast a painter's line can be drawn. Each painter has a maximum projectile speed, proportional to the frequency at which secondary projectiles are placed, so that the line stays largely unbroken. For example, if the projectile is 10px long, and the brush places them three times per second, the projectile's maximum speed is 30px/s. Armors don't affect viscosity, but buffs and debuffs do.
+* Fluidity: how fast a painter's line can be drawn. Each painter has a maximum projectile speed, proportional to the frequency at which secondary projectiles are placed, so that the line stays largely unbroken. For example, if the projectile is 10px long, and the brush places them three times per second, the projectile's maximum speed is 30px/s. Armors don't affect fluidity, but buffs and debuffs do.
 
 * Permanence: how long a painter's line lasts. Each painter has a maximum number of seconds that the secondary projectiles last. Higher-tier painters have higher permanence, and Artist armor increases the permanence of painters.
 
