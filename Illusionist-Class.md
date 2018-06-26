@@ -37,7 +37,7 @@ For reference, [HERE](https://d1u5p3l4wpay3k.cloudfront.net/terraria_gamepedia/t
 | ![](https://i.imgur.com/yF42LrD.png) | **Tin Fork** | Field - Auditory | 8 [Tin Bar](https://terraria.gamepedia.com/Tin_Bar)s at a [Pre-Hardmode Anvil](https://terraria.gamepedia.com/Pre-Hardmode_Anvils) |
 | ![](https://i.imgur.com/DnMm2R3.png) | **Iron Mirror** | Field - Optical | TBA | Inflicts [Slow](https://terraria.gamepedia.com/Slow) |
 | ![](https://i.imgur.com/KfOeyWx.png) | **Lead Mirror** | Field - Optical | TBA | Inflicts [Slow](https://terraria.gamepedia.com/Slow) |
-| ![]() | **Brainwave Mirror** | Field - Optical | 8 [Tissue Sample](https://terraria.gamepedia.com/Tissue_Sample)s at a [Pre-Hardmode Anvil](https://terraria.gamepedia.com/Pre-Hardmode_Anvils) | _Corruption isn't always purple_ |
+| ![]() | **Brainwave Mirror** | Field - Optical | 8 [Tissue Sample](https://terraria.gamepedia.com/Tissue_Sample)s at a [Pre-Hardmode Anvil](https://terraria.gamepedia.com/Pre-Hardmode_Anvils) | _Reduced to the feuds, fortunes, and the follies of a few_ |
 | ![](https://i.imgur.com/Ph5O63k.png) | **Iron Fork** | Field - Auditory | 8 [Iron Bar](https://terraria.gamepedia.com/Iron_Bar)s at a [Pre-Hardmode Anvil](https://terraria.gamepedia.com/Pre-Hardmode_Anvils) |
 | ![](https://i.imgur.com/N3Pvarw.png) | **Lead Fork** | Field - Auditory | 8 [Lead Bar](https://terraria.gamepedia.com/Lead_Bar)s at a [Pre-Hardmode Anvil](https://terraria.gamepedia.com/Pre-Hardmode_Anvils) |
 | ![](https://i.imgur.com/Hduj1X4.png) | **Violet Glove** | Field - Tactile | 3 Violet Thread and 10 [Silk](https://terraria.gamepedia.com/Silk) at a [Loom](https://terraria.gamepedia.com/Loom) |
