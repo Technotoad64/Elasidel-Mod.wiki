@@ -24,6 +24,7 @@ Below is the list of all buffs and debuffs added in the Elasidel mod.
 | :--: | :--: | ----------- | :-----: | 
 | ![](https://i.imgur.com/YZPk3v5.png) | **Smoky** | Emit cosmetic smoke particles | _You feel like sneezing_
 | ![]() | **Sickly** | Lose 1HP per second, cannot regen HP | _Slowly losing life_
+| ![]() | **Bees!** | Any enemy or player that dies with this debuff active will release Bee projectiles | _Infested with Bees!_
 | ![](https://i.imgur.com/OEGeEYD.png)  | **Blinding Blizzard** | Is a combination of [Chilled](https://terraria.gamepedia.com/Chilled) and [Frostburn](https://terraria.gamepedia.com/Frostburn) | _Enveloped by frost_ |
 | ![](https://i.imgur.com/WIlvjNl.png)  | **Primer**  | Enemies affected take 15% increased damage from Artist weapons | _Vulnerable to Artistic damage_ |
 | ![](https://forums.terraria.org/index.php?attachments/magnetized-png.193705/) | **Magnetized** | Is a combination of [Electrified](https://terraria.gamepedia.com/Electrified) and [Slow](https://terraria.gamepedia.com/Slow) | _Iron is being pulled from your blood_ 
