@@ -12,7 +12,7 @@ The Artist class has two main types of weapons: Scribblers and Painters. All wea
 
 * Permanence: how long a painter's line lasts. Each painter has a maximum number of seconds that the secondary projectiles last. Higher-tier painters have higher permanence, and Artist armor increases the permanence of painters.
 
-* Setting time: how long a painter's line can be drawn. Each painter has a maximum number of seconds that the primary projectiles last. Higher-tier painters have higher permanence, and Artist armor increases the permanence of painters. Setting time can be significantly shorter or longer than permanence.
+* Setting time: how long a painter's line can be drawn. Each painter has a maximum number of seconds that the primary projectiles last. Higher-tier painters have higher setting time, and Artist armor increases the setting time of painters. Setting time can be significantly shorter or longer than permanence.
 
 
 **Hat**: Beret
