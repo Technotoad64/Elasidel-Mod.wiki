@@ -14,6 +14,8 @@ The Artist class has two main types of weapons: Scribblers and Painters. All wea
 
 * Setting time: how long a painter's line can be drawn. Each painter has a maximum number of seconds that the primary projectiles last. Higher-tier painters have higher setting time, and Artist armor increases the setting time of painters. Setting time can be significantly shorter or longer than permanence.
 
+* Stroke length: how long a scribbler can be used in one go. Each scribbler has a maximum number of seconds that the projectile lasts. Higher-tier scribblers have longer stroke, and Artist armor increases stroke length. 
+
 
 **Hat**: Beret
 
