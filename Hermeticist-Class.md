@@ -1,10 +1,18 @@
 **Hermeticism** is based on three main parts: alchemy, astrology, and theurgy. Alchemy already has a class (though Tremor's interpretation is closer to modern chemistry than Hermeticism's alchemy), so we can't really use it by name. Hermetic alchemy mostly revolves around the processes of distillation and fermentation, which are considered alchemical representations of creation and destruction, or birth and death. Astrology would be somewhat difficult to implement as a weapon, so it would likely work best as a theme for buffs. Hermetic astrology is the belief that, while they don't directly dictate people's actions, the stars and planets have influences on the Earth which can be predicted with relative reliability, like a weather forecast. Lastly, hermetic theurgy says that there are two types of magic: Theurgy, a divine magic that relies on an alliance with divine spirits, and Goëtia, a black magic that relies on an alliance with evil spirits. Mostly, the Hermetic class runs on a combination of ritual magic and sympathetic magic. "As above, so below."
 
-**How to use wands**: Click and hold anywhere to perform a ritual. The ritual is a short channel that releases low-damage, medium-knockback, debuff-applying projectiles around you. The projectiles behave like [Demon Scythe](https://terraria.gamepedia.com/Demon_Scythe) projectiles, moving away from you radially and gaining speed over time. Right click on a player to give them a small buff.
+**How to use wands**: Click and hold anywhere to perform a ritual. The ritual is a short channel that releases medium-damage, medium-knockback, debuff-applying projectiles around you. The projectiles behave like [Demon Scythe](https://terraria.gamepedia.com/Demon_Scythe) projectiles, moving away from you radially and gaining speed over time. Right click on a player (yourself included) to give them a buff. Doing this afflicts you with Divine Limitation, a debuff that prevents you from buffing any players until it runs out, effectively putting your buffing capabilities on cooldown.
 
 **How to use rods**: Click somewhere not occupied by a block to place a pentacle on the ground where you clicked. After an enemy gets on or directly above it, it detonates, sending high-damage, debuff-applying projectiles in a fountain upwards (Like a Geyser trap). Right click to detonate the pentacle manually. Unlike sentries, pentacles use no mana but must be replaced after each detonation.
 
-The buff/debuff that wands and rods apply depend on which payload the player is using. To determine which one will be prioritized, check how [ammunition](https://terraria.gamepedia.com/Ammunition) works. Payloads aren't consumed and hermetic weapons don't work without at least one of them on the player's inventory.
+The bane that wands and rods apply depend on which payload the player is using. To determine which one will be prioritized, check how [ammunition](https://terraria.gamepedia.com/Ammunition) works. Payloads aren't consumed and hermetic weapons don't work without at least one of them in the player's inventory.
+
+### Stats
+
+* Potency: how long an effect applied effect lasts, in seconds. There's buff potency, debuff potency, and bane potency. These are usually raised or lowered as one stat, though they can sometimes be affected individually.
+
+* Impurity: how long you must wait in between uses of any wand to buff, in seconds. 
+
+* Detonation height: how high a rod's projectiles go when the pentacle detonates.
 
 **Hat**: Circlet
 
@@ -28,6 +36,7 @@ The buff/debuff that wands and rods apply depend on which payload the player is 
 | ![]() | **Tranquil Wand** | An Evil-/Blood-Sealing Wand, Growing Wand, Heraldic Wand, and Agnian Wand at a Demon/Crimson Altar | Yin Current
 | ![]() | **Fierce Wand** | 11 [Hallowed Bar](https://terraria.gamepedia.com/Hallowed_Bar)s at a [Mythril](https://terraria.gamepedia.com/Hardmode_Anvils)/[Orichalcum](https://terraria.gamepedia.com/Hardmode_Anvils) Anvil | Yang Current
 | ![](https://i.imgur.com/pbaPCHB.png) | **Lung Mei** | TBA | Dragon Current
+| ![]() | **Tidal Wand** | Dropped by Duke Fishron | Fishron Scales
 
 </details>
 
