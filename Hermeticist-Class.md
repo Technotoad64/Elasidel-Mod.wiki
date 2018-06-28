@@ -8,11 +8,11 @@ The bane that wands and rods apply depend on which payload the player is using. 
 
 ### Stats
 
-* Potency: how long an effect applied effect lasts, in seconds. There's buff potency, debuff potency, and bane potency. These are usually raised or lowered as one stat, though they can sometimes be affected individually.
+* Potency: how long an applied effect lasts, in seconds. There's buff potency, debuff potency, and bane potency. These are usually raised or lowered as one stat, though they can sometimes be affected individually.
 
 * Impurity: how long you must wait in between uses of any wand to buff, in seconds. 
 
-* Detonation height: how high a rod's projectiles go when the pentacle detonates.
+* Detonation power: how high and fast a rod's projectiles go when the pentacle detonates.
 
 **Hat**: Circlet
 
