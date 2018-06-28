@@ -2,13 +2,13 @@
 
 ### Stats
 
-* Decay speed: how quickly Fields shrink. All Illusory Field weapons have a base decay speed, which buffs/debuffs, accessories, and armors can increase or reduce by a percentage. Multiple reductions in decay speed are combined additively, preventing diminishing returns, but cannot go beyond -70%.
+* Decay speed: how quickly Fields shrink. All Illusory Field weapons have a base decay speed, which can be increased or reduced by a percentage. Multiple reductions in decay speed are combined additively, preventing diminishing returns, but cannot go beyond -70%.
 
-* Dissipation speed: how quickly Barriers disappear. All Illusory Barrier weapons have a base dissipation speed, which buffs/debuffs, accessories, and armors can increase or reduce by a percentage. Multiple reductions in decay speed are combined additively, preventing diminishing returns, but cannot go beyond -70%.
+* Dissipation speed: how quickly Barriers disappear. All Illusory Barrier weapons have a base dissipation speed, which can be increased or reduced by a percentage. Multiple reductions in decay speed are combined additively, preventing diminishing returns, but cannot go beyond -70%.
 
-* Magnification: a bonus to how large a field is when it's deployed. Magnification is affected by buffs/debuffs and accessories, but not armor, and caps at +150%.
+* Magnification: a bonus to how large a field is when it's deployed. Magnification caps at +150%.
 
-* Reach: a bonus to how far away from the player barriers can be placed. Reach is affected by accessories and caps at +10.
+* Reach: a bonus to how far away from the player barriers can be placed, in tiles. Reach caps at +10.
 
 **Hat**: Top Hat
 
