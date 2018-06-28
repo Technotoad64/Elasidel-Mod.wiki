@@ -14,6 +14,7 @@ Below is the list of all buffs and debuffs added in the Elasidel mod.
 | ![](https://i.imgur.com/nFrmyqv.png) | **Yin Current** | 9% reduced damage taken, enemy spawn rate reduced by 9% | _Cool, dark, passive, sustaining..._ | 
 | ![](https://i.imgur.com/lC8kkpO.png) | **Yang Current** | 9% increased damage dealt, enemy spawn rate increased by 9% | _Warm, bright, active, creative..._ | 
 | ![](https://i.imgur.com/C9FzHi8.png) | **Dragon Current** | 9% reduced damage taken, 9% increased damage dealt, [Thorns](https://terraria.gamepedia.com/Thorns_Potion) effect, 3HP/s additional regen | _You are at one with the world..._ | 
+| ![]() | **Fishron Scales** | 8% increased damage dealt and 33% increased movement speed when wet, submerged in liquid or below 50% max health; immune to Salty at all times | _You feel just like a Fishron_ | 
 
 </details>
 
