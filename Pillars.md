@@ -188,7 +188,7 @@ A nebula is a cloud of gas and dust in space. In relatively young galaxies, the 
 
 ***
 
-#### ![](https://i.imgur.com/a6ian4g.png) **_Comet_ / Cometary pillar**
+#### ![](https://i.imgur.com/9jx0IJA.png) **_Comet_ / Cometary pillar**
 * Elasidel
 * [Artist](https://github.com/Technotoad64/Jon-gedel-Nu-telkoltak-Mod/wiki/Artist-Class)
 * Artistic
