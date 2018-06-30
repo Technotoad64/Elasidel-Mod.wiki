@@ -14,7 +14,7 @@ The main types of yoyo used in the acrobat class are **sleepers** (vanilla yoyos
 | Image | Name | Obtaining | Other | Projectile |
 | :---: | :--: | --------- | ----- | :--------: |
 | ![](https://i.imgur.com/sSbUB2Y.png) | **Pearlwood Yoyo** | Crafted from 10 [Pearlwood](https://terraria.gamepedia.com/Pearlwood) and 20 [Cobwebs](https://terraria.gamepedia.com/Cobweb) at a [Work Bench](https://terraria.gamepedia.com/Work_Bench) |  | ![](https://i.imgur.com/2um4BY5.png) |
-| ![](https://i.imgur.com/2T2JrnQ.png) | **Yomega Brain of Cthulhu** | Dropped by [Brain of Cthulhu](https://terraria.gamepedia.com/Brain_of_Cthulhu) | Has a chance to inflict [Confused](https://terraria.gamepedia.com/Confused) hit enemies |
+| ![](https://i.imgur.com/2T2JrnQ.png) | **Yomega Brain of Cthulhu** | Dropped by [Brain of Cthulhu](https://terraria.gamepedia.com/Brain_of_Cthulhu) | Has a chance to inflict [Confused](https://terraria.gamepedia.com/Confused) hit enemies | ![](https://i.imgur.com/zCYKknS.png)
 | ![](https://i.imgur.com/dc9SWf8.png) | **Natalicium**  | Crafted from a [Wooden Yoyo](https://terraria.gamepedia.com/Wooden_Yoyo) and [Confetti](https://terraria.gamepedia.com/Confetti) at a [Work Bench](https://terraria.gamepedia.com/Work_Bench) | Releases confetti projectiles while used |
 | ![](https://i.imgur.com/209mHsL.png) | **Mayday**  | Crafted from a [Wooden Yoyo](https://terraria.gamepedia.com/Wooden_Yoyo) and [Meteorite Bars](https://terraria.gamepedia.com/Meteorite_Bar) at a [Work Bench](https://terraria.gamepedia.com/Work_Bench) | Inflicts [On Fire](https://terraria.gamepedia.com/On_Fire!) |
 | ![](https://i.imgur.com/p3GXbrs.png) | **Chasm** | Crafted from a [Malaise](https://terraria.gamepedia.com/Malaise)/[Artery](https://terraria.gamepedia.com/Artery), [Amazon](https://terraria.gamepedia.com/Amazon), [Valor](https://terraria.gamepedia.com/Valor), and [Cascade](https://terraria.gamepedia.com/Cascade) at a [Demon](https://terraria.gamepedia.com/Altar)/[Crimson](https://terraria.gamepedia.com/Altar) Altar |  | ![](https://i.imgur.com/y3SL9x3.png)
@@ -31,13 +31,13 @@ The yoyos on the table below are all crafted with a [bane](https://github.com/Te
 | Image | Name | Obtaining | Inflicts | Projectile |
 | :---: | :--: | --------- | -------- | :--------: |
 | ![](https://i.imgur.com/GoSEPXH.png) | **Hybrid °0** | Crafted from a [Wooden Yoyo](https://terraria.gamepedia.com/Wooden_Yoyo) and [Iron](https://terraria.gamepedia.com/Iron_Bar)/[Lead](https://terraria.gamepedia.com/Lead_Bar) Bars at an Electroplater |  | ![](https://i.imgur.com/6wQCyCL.png) |
-| ![](https://i.imgur.com/qj7YizK.png) | **Hybrid °0Ds** | Crafted from Fast-acting Desiccant and a Hybrid °0 at an Electroplater | Bane of Moisture |
-| ![](https://i.imgur.com/j8jROUM.png) | **Hybrid °0Th** | Crafted from Thermite and a Hybrid °0 at an Electroplater | Bane of Cold |
-| ![](https://i.imgur.com/9dYi7ZH.png) | **Hybrid °0Ag** | Crafted from Purified Silver and a Hybrid °0 at an Electroplater | Bane of the Undead |
-| ![](https://i.imgur.com/KWTEJVO.png) | **Hybrid °0El** | Crafted from Electrum and a Hybrid °0 at an Electroplater | Bane of Greed |
-| ![](https://i.imgur.com/cGPFbIW.png) | **Hybrid °0Os** | Crafted from Osmium and a Hybrid °0 at an Electroplater | Bane of the Airbone |
-| ![](https://i.imgur.com/HpzHSOK.png) | **Hybrid °0Di** | Crafted from Diatomaceous Earth and a Hybrid °0 at an Electroplater | Bane of Arthropods |
-| ![](https://i.imgur.com/FJ6MLvY.png) | **Hybrid °0Cd** | Crafted from Cadmium and a Hybrid °0 at an Electroplater | Bane of Bones |
+| ![](https://i.imgur.com/qj7YizK.png) | **Hybrid °0Ds** | Crafted from Fast-acting Desiccant and a Hybrid °0 at an Electroplater | Bane of Moisture | ![](https://i.imgur.com/beyS6wp.png)
+| ![](https://i.imgur.com/j8jROUM.png) | **Hybrid °0Th** | Crafted from Thermite and a Hybrid °0 at an Electroplater | Bane of Cold | ![](https://i.imgur.com/cJ0jPtX.png)
+| ![](https://i.imgur.com/9dYi7ZH.png) | **Hybrid °0Ag** | Crafted from Purified Silver and a Hybrid °0 at an Electroplater | Bane of the Undead | ![](https://i.imgur.com/cGRqOui.png)
+| ![](https://i.imgur.com/KWTEJVO.png) | **Hybrid °0El** | Crafted from Electrum and a Hybrid °0 at an Electroplater | Bane of Greed | ![](https://i.imgur.com/xQYw0CX.png)
+| ![](https://i.imgur.com/cGPFbIW.png) | **Hybrid °0Os** | Crafted from Osmium and a Hybrid °0 at an Electroplater | Bane of the Airbone | ![](https://i.imgur.com/G2CmcWx.png)
+| ![](https://i.imgur.com/HpzHSOK.png) | **Hybrid °0Di** | Crafted from Diatomaceous Earth and a Hybrid °0 at an Electroplater | Bane of Arthropods | ![](https://i.imgur.com/beyS6wp.png)
+| ![](https://i.imgur.com/FJ6MLvY.png) | **Hybrid °0Cd** | Crafted from Cadmium and a Hybrid °0 at an Electroplater | Bane of Bones | ![](https://i.imgur.com/jkGv9Go.png)
 | ![](https://i.imgur.com/gGVl9hG.png) | **Hybrid °1a** | Crafted from a Pearlwood Yoyo and [Mythril Bars](https://terraria.gamepedia.com/Mythril_Bar) at an Electroplater |  | ![](https://i.imgur.com/v8xTZq5.png) |
 | ![](https://i.imgur.com/3jBIVNn.png) | **Hybrid °1b** | Crafted from a Pearlwood Yoyo and [Orichalcum Bars](https://terraria.gamepedia.com/Orichalcum_Bar) at an Electroplater |  | ![](https://i.imgur.com/ExQY70U.png) |
 
@@ -66,7 +66,7 @@ The yoyos on the table below are all crafted with a [bane](https://github.com/Te
 
 | Image | Name | Obtaining | Other | Projectile |
 | :---: | :--: | --------- | ----- | :--------: |
-| ![](https://i.imgur.com/NQJ2Px3.png) | **Nativitatis**  | Crafted from a [Fruitcake Chakram](https://terraria.gamepedia.com/Fruitcake_Chakram) at an [Axle Inserter](https://github.com/Technotoad64/Elasidel-Mod/wiki/Crafting-Stations#axle-inserter) |  | ![](https://i.imgur.com/blrNBRL.png) |
+| ![](https://i.imgur.com/ebF6KAO.png) | **Nativitatis**  | Crafted from a [Fruitcake Chakram](https://terraria.gamepedia.com/Fruitcake_Chakram) at an [Axle Inserter](https://github.com/Technotoad64/Elasidel-Mod/wiki/Crafting-Stations#axle-inserter) |  | ![](https://i.imgur.com/blrNBRL.png) |
 | ![](https://i.imgur.com/Rsfe0Kz.png) | **Timor Tredecim**  | Crafted from a [Bloody Machete](https://terraria.gamepedia.com/Bloody_Machete) at an [Axle Inserter](https://github.com/Technotoad64/Elasidel-Mod/wiki/Crafting-Stations#axle-inserter) |  | ![](https://i.imgur.com/1JIPv0g.png) |
 | ![](https://i.imgur.com/OAsjRjd.png) | **Cantata**  | Crafted from an [Enchanted Boomerang](https://terraria.gamepedia.com/Enchanted_Boomerang) at an [Axle Inserter](https://github.com/Technotoad64/Elasidel-Mod/wiki/Crafting-Stations#axle-inserter) |  | ![](https://i.imgur.com/fFGdZbB.png) |
 | ![](https://i.imgur.com/n2URtDP.png) | **Opes Ex Glacies**  | Crafted from an [Ice Boomerang](https://terraria.gamepedia.com/Ice_Boomerang) at an [Axle Inserter](https://github.com/Technotoad64/Elasidel-Mod/wiki/Crafting-Stations#axle-inserter) |  | ![](https://i.imgur.com/aowYCKq.png) |
