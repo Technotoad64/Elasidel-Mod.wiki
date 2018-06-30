@@ -21,10 +21,10 @@ A crafting material is an item used to make one or more other items. Only items 
 | ![](https://i.imgur.com/LovJt4u.png) | **Black Blood** | Bought from Kishin or Maniac post-Plantera | [Vajra](https://github.com/Technotoad64/Elasidel-Mod/wiki/Throwing-Class-Expanded), [Uncanny Sword](https://github.com/Technotoad64/Elasidel-Mod/wiki/Others), [Rose Thorn Storm](https://github.com/Technotoad64/Elasidel-Mod/wiki/Others), and [Arachne Head](https://github.com/Technotoad64/Elasidel-Mod/wiki/Others) |  |
 | ![](https://i.imgur.com/ul4cfzI.png) | **Cursed Cloth** | Crafted with 5 [Ectoplasm](https://terraria.gamepedia.com/Ectoplasm) and 3 [Silk](https://terraria.gamepedia.com/Silk) at a [Loom](https://terraria.gamepedia.com/Loom) | TBA | Can be used on the [Cursed Painting](https://github.com/Technotoad64/Elasidel-Mod/wiki/Cursed-Painting) to summon the [Van Ghost](https://github.com/Technotoad64/Elasidel-Mod/wiki/Bosses) Boss |
 | ![](https://forums.terraria.org/index.php?attachments/mercurial-fragment-ex-low-res-png.193444/) | **Mercurial Fragment**  | Dropped by Mercurial Pillar; crafted from three of any fragment | [Mercurial](https://github.com/Technotoad64/Elasidel-Mod/wiki/Acrobat-Class) |  |
-| ![](https://i.imgur.com/k9h9Z4m.png) | **Tesseract Fragment** | Dropped by Tesseract Pillar; crafted from three of any fragment | [Delirium](https://github.com/Technotoad64/Elasidel-Mod/wiki/Illusionist-Class) |  |
-| ![](https://i.imgur.com/a6ian4g.png) | **Comet Fragment** | Dropped by Comet Pillar; crafted from three of any fragment | [TBA] |  |
-| ![](https://i.imgur.com/iVWX9u8.png) | **Fusion Fragment** | Dropped by Fusion Pillar; crafted from three of any fragment | [Himalayan Salt](https://github.com/Technotoad64/Elasidel-Mod/wiki/Banes) |  |
-| ![](https://i.imgur.com/kfGdkqW.png) | **Gas Giant Fragment†¹** | Dropped by Gas Giant Pillar; crafted from three of any fragment | [TBA] |  |
+| ![](https://i.imgur.com/k9h9Z4m.png) | **Tesseract Fragment** | Dropped by Tesseract Pillar; crafted from three of any fragment | [Delirium](https://github.com/Technotoad64/Elasidel-Mod/wiki/Illusionist-Class) | Illusionist |
+| ![](https://i.imgur.com/a6ian4g.png) | **Comet Fragment** | Dropped by Comet Pillar; crafted from three of any fragment | [TBA] | Artist |
+| ![](https://i.imgur.com/iVWX9u8.png) | **Fusion Fragment** | Dropped by Fusion Pillar; crafted from three of any fragment | [Himalayan Salt](https://github.com/Technotoad64/Elasidel-Mod/wiki/Banes) | Hermeticist |
+| ![](https://i.imgur.com/kfGdkqW.png) | **Gas Giant Fragment†¹** | Dropped by Gas Giant Pillar; crafted from three of any fragment | [TBA] | Angler |
 
 †¹This item is dependant on [Battle Rods](https://github.com/JPANv2/UnuBattleRods/wiki) Mod
 </details>
