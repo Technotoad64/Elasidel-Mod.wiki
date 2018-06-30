@@ -5,7 +5,7 @@ A crafting material is an item used to make one or more other items. Only items 
 <details>
 
 | Image  | Name | Obtaining | Used to Craft | Other |
-| :----: | :--: | --------- | :-----------: | ----- |
+| :----: | :--: | --------- | :-----------: | :---: |
 | ![](https://i.imgur.com/BiDca9M.png) | **Crawler Fang** | Dropped by [Blood Crawlers](https://terraria.gamepedia.com/Blood_Crawler) | [Blood Arrow](https://github.com/Technotoad64/Elasidel-Mod/wiki/Others) and [Thorns Potion](https://terraria.gamepedia.com/Thorns_Potion) |  |
 | ![](https://i.imgur.com/Ojityav.png) | **Violet Thread** | Crafted with 3 [Corrupt Seeds](https://terraria.gamepedia.com/Corrupt_Seeds) at a [Loom](https://terraria.gamepedia.com/Loom) | TBA |  |
 | ![](https://i.imgur.com/VkhsyrJ.png) | **Red Thread** | Crafted with 3 [Crimson Seeds](https://terraria.gamepedia.com/Crimson_Seeds) at a [Loom](https://terraria.gamepedia.com/Loom) | TBA |  |
