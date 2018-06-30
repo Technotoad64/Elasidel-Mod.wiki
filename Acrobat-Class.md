@@ -66,7 +66,7 @@ The yoyos on the table below are all crafted with a [bane](https://github.com/Te
 
 | Image | Name | Obtaining | Other | Projectile |
 | :---: | :--: | --------- | ----- | :--------: |
-| ![](https://i.imgur.com/ebF6KAO.png) | **Nativitatis**  | Crafted from a [Fruitcake Chakram](https://terraria.gamepedia.com/Fruitcake_Chakram) at an [Axle Inserter](https://github.com/Technotoad64/Elasidel-Mod/wiki/Crafting-Stations#axle-inserter) |  | ![](https://i.imgur.com/blrNBRL.png) |
+| ![](https://i.imgur.com/NQJ2Px3.png) | **Nativitatis**  | Crafted from a [Fruitcake Chakram](https://terraria.gamepedia.com/Fruitcake_Chakram) at an [Axle Inserter](https://github.com/Technotoad64/Elasidel-Mod/wiki/Crafting-Stations#axle-inserter) |  | ![](https://i.imgur.com/ebF6KAO.png) |
 | ![](https://i.imgur.com/Rsfe0Kz.png) | **Timor Tredecim**  | Crafted from a [Bloody Machete](https://terraria.gamepedia.com/Bloody_Machete) at an [Axle Inserter](https://github.com/Technotoad64/Elasidel-Mod/wiki/Crafting-Stations#axle-inserter) |  | ![](https://i.imgur.com/1JIPv0g.png) |
 | ![](https://i.imgur.com/OAsjRjd.png) | **Cantata**  | Crafted from an [Enchanted Boomerang](https://terraria.gamepedia.com/Enchanted_Boomerang) at an [Axle Inserter](https://github.com/Technotoad64/Elasidel-Mod/wiki/Crafting-Stations#axle-inserter) |  | ![](https://i.imgur.com/fFGdZbB.png) |
 | ![](https://i.imgur.com/n2URtDP.png) | **Opes Ex Glacies**  | Crafted from an [Ice Boomerang](https://terraria.gamepedia.com/Ice_Boomerang) at an [Axle Inserter](https://github.com/Technotoad64/Elasidel-Mod/wiki/Crafting-Stations#axle-inserter) |  | ![](https://i.imgur.com/aowYCKq.png) |
