@@ -24,7 +24,7 @@ A crafting material is an item used to make one or more other items. Only items 
 | ![](https://i.imgur.com/k9h9Z4m.png) | **Tesseract Fragment** | Dropped by Tesseract Pillar; crafted from three of any fragment | [Delirium](https://github.com/Technotoad64/Elasidel-Mod/wiki/Illusionist-Class) | Illusionist |
 | ![](https://i.imgur.com/o4m9aU1.png) | **Comet Fragment** | Dropped by Comet Pillar; crafted from three of any fragment | [TBA] | Artist |
 | ![](https://i.imgur.com/iVWX9u8.png) | **Fusion Fragment** | Dropped by Fusion Pillar; crafted from three of any fragment | [Himalayan Salt](https://github.com/Technotoad64/Elasidel-Mod/wiki/Banes) | Hermeticist |
-| ![](https://i.imgur.com/kfGdkqW.png) | **Gas Giant Fragment†¹** | Dropped by Gas Giant Pillar; crafted from three of any fragment | [TBA] | Angler |
+| ![](https://i.imgur.com/kfGdkqW.png) | **Gas Giant Fragment¹** | Dropped by Gas Giant Pillar; crafted from three of any fragment | [TBA] | Angler |
 
-†¹This item is dependant on [Battle Rods](https://github.com/JPANv2/UnuBattleRods/wiki) Mod
+¹This item is dependant on [Battle Rods](https://github.com/JPANv2/UnuBattleRods/wiki) Mod
 </details>
