@@ -1,5 +1,8 @@
 The Wither biome is a "weakened" version of the Corruption. All of the enemy spawns are identical to the Corruption's, but the spawn rates are lower. Unlike the Corruption, the Wither does not spread, and NPCs can live in it. Corruption will not spread to Wither except by method of Purple Solution or thrown Unholy Water. If there is a vacant house built in the Wither biome, the [Kishin](https://github.com/Technotoad64/Elasidel-Mod/wiki/NPCs#-kishin) [NPC](https://github.com/Technotoad64/Elasidel-Mod/wiki/NPCs) will move in.
 
+Herb:
+![](https://i.imgur.com/SdlUSSF.png)   **Duskweed**
+
 ## Terrain
 
 
