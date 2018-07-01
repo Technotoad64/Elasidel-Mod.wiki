@@ -2,6 +2,9 @@ If diluting solutions makes the Wither and Carnage, what happens if you mix them
 
 The Lavender Biome is a mixture of the three vanilla spreading biomes, the Corruption, Crimson, and Hallow. The biome has a pale violet color scheme, with a theme of "poison, death, and curses".
 
+Herb:
+![]()   **Lavender**
+
 ## Terrain
 
 
