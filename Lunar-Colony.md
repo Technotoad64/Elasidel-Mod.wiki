@@ -11,6 +11,8 @@ What you're digging up is "raw" Luminite.
 What the Moon Lord carries around is already refined.
 This is why it doesn't show up under Spelunker potion, why it's mineable with a copper pickaxe, and why it doesn't take a furnace to make into bars.
 
+Herb:
+![](https://i.imgur.com/IxwGkAH.png)   **Igoav Poppy**
 
 ## Terrain - Surface
 
@@ -21,7 +23,6 @@ This is why it doesn't show up under Spelunker potion, why it's mineable with a 
 | ![]() | ![]() | **Σyuzoshroom** | Mushroom
 | ![]() | ![]() | **Moonrock** | Stone
 | ![]() | ![]() | **Moonbrick** | Stone Brick
-| ![](https://i.imgur.com/WC8wpoa.png) | ![](https://i.imgur.com/IxwGkAH.png) | **Igoav Poppy** | Daybloom or Moonglow
 | N/A | ![]() | **PÞuŋgrass** | Grass or Jungle Grass
 | N/A | ![]() | **PÞuŋvine** | Vine or Jungle Vine
 | N/A | ![]() | **Iþpuφob Sapling** | Sapling or Mahogany Sapling
