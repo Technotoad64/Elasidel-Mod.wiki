@@ -40,7 +40,7 @@ The **Traveling Painter** is an NPC that randomly spawns on the Overworld.
 | ![](https://d1u5p3l4wpay3k.cloudfront.net/terraria_gamepedia/9/9b/Evil_Presence.png) | **Evil Presence** | 1 ![](https://d1u5p3l4wpay3k.cloudfront.net/terraria_gamepedia/1/1f/Gold_Coin.png) | During a [Blood Moon](https://terraria.gamepedia.com/Blood_Moon) |
 | ![](https://d1u5p3l4wpay3k.cloudfront.net/terraria_gamepedia/0/08/The_Land_of_Deceiving_Looks.png) | **The Land of Deceiving Looks** | 1 ![](https://d1u5p3l4wpay3k.cloudfront.net/terraria_gamepedia/1/1f/Gold_Coin.png) | While in the [Hallow](https://terraria.gamepedia.com/The_Hallow) |
 | ![](https://d1u5p3l4wpay3k.cloudfront.net/terraria_gamepedia/b/b9/Sky_Guardian.png) | **Sky Guardian** | 1 ![](https://d1u5p3l4wpay3k.cloudfront.net/terraria_gamepedia/1/1f/Gold_Coin.png) | While in [Space](https://terraria.gamepedia.com/Space) during [Hardmode](https://terraria.gamepedia.com/Hardmode) |
-| ![](https://i.imgur.com/VRpkonc.png) | **Arid Winds** | 1 ![](https://d1u5p3l4wpay3k.cloudfront.net/terraria_gamepedia/1/1f/Gold_Coin.png) | While in the [Desert](https://terraria.gamepedia.com/Desert) during [Hardmode](https://terraria.gamepedia.com/Hardmode) |
+| ![](https://i.imgur.com/ge33VBB.png) | **Arid Winds** | 1 ![](https://d1u5p3l4wpay3k.cloudfront.net/terraria_gamepedia/1/1f/Gold_Coin.png) | While in the [Desert](https://terraria.gamepedia.com/Desert) during [Hardmode](https://terraria.gamepedia.com/Hardmode) |
 </details>
 
 ## ![](https://cdn.discordapp.com/attachments/414226376674115595/458841486767816707/Kishin_v2.png) Kishin
