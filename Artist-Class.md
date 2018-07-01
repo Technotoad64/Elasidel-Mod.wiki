@@ -12,9 +12,11 @@ The Artist class has two main types of weapons: Scribblers and Painters. All wea
 
 * Permanence: how long a painter's line lasts. Each painter has a maximum number of seconds that the secondary projectiles last. Higher-tier painters have higher permanence, and Artist armor increases the permanence of painters.
 
-* Setting time: how long a painter's line can be drawn. Each painter has a maximum number of seconds that the primary projectiles last. Higher-tier painters have higher setting time, and Artist armor increases the setting time of painters. Setting time can be significantly shorter or longer than permanence.
+* Setting time: how long a painter's line can be drawn in one go. Each painter has a maximum number of seconds that the primary projectiles last. Higher-tier painters have higher setting time, and Artist armor increases the setting time of painters. Setting time can be significantly shorter or longer than permanence.
 
 * Stroke length: how long a scribbler can be used in one go. Each scribbler has a maximum number of seconds that the projectile lasts. Higher-tier scribblers have longer stroke, and Artist armor increases stroke length. 
+
+* Imagination: a resource that allows painters to be used, similar in function to mana. Imagination drains while extending the line of a painter, and regenerates naturally. Imagination regeneration rate decreases from taking damage, and will increase or decrease depending on the biome the player is currently in.
 
 
 **Hat**: Beret
@@ -80,3 +82,15 @@ The Artist class has two main types of weapons: Scribblers and Painters. All wea
 | ![](https://i.imgur.com/ADkaHL6.png) | **Van Ghost's Roundbrush**  | Dropped by [Van Ghost](https://github.com/Technotoad64/Jon-gedel-Nu-telkoltak-Mod/wiki/Bosses#van-ghost) | Projectile passes through solid blocks | |
 
 </details>
+
+## Accessories
+
+<details>
+
+| Image  | Name | Effect | Obtaining | Notes |
+| :----: | :--: | ------ | --------- | ----- |
+| ![]() | **Proportional Depth** | Boss presence gives an increase as the health gets lower (not past 4% increase) | TBA |  |
+| ![]() | **Atmospheric Depth** | Rain/Snow give an increase | TBA |  |
+| ![]() | **Color Depth** | Time of day gives an increase scaling by time (highest at sunrise/sunset, lowest at noon) | TBA |  |
+| ![]() | **Shading Depth** | Moon phases give an increase scaling by phase (highest at full moon, lowest at new moon) | TBA |  |
+| ![]() | **Environmental Depth** | Effects of Proportional Depth, Atmospheric Depth, Color Depth, and Shading Depth combined | Proportional Depth, Atmospheric Depth, Color Depth, and Shading Depth at a [Tinkerer's Workshop](https://terraria.gamepedia.com/Tinkerer%27s_Workshop) |  |
