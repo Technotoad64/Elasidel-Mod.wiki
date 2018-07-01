@@ -23,6 +23,7 @@ Below is the list of all buffs and debuffs added in the Elasidel mod.
 
 | Icon | Name | Description | Tooltip | 
 | :--: | :--: | ----------- | :-----: | 
+| ![]() | **Divine Limitation** | Cannot use hermetic wands to buff players | _Your buffing capabilities are on cooldown_
 | ![](https://i.imgur.com/YZPk3v5.png) | **Smoky** | Emit cosmetic smoke particles | _You feel like sneezing_
 | ![]() | **Sickly** | Lose 1HP per second, cannot regen HP | _Slowly losing life_
 | ![](https://i.imgur.com/JXlXKDL.png) | **Bees!** | Any enemy or player that dies with this debuff active will release Bee projectiles | _Infested with Bees!_
