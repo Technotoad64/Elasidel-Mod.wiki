@@ -23,12 +23,12 @@ Herb:
 | ![]() | ![]() | **Σyuzoshroom** | Mushroom
 | ![]() | ![]() | **Moonrock** | Stone
 | ![]() | ![]() | **Moonbrick** | Stone Brick
-| N/A | ![]() | **PÞuŋgrass** | Grass or Jungle Grass
-| N/A | ![]() | **PÞuŋvine** | Vine or Jungle Vine
-| N/A | ![]() | **Iþpuφob Sapling** | Sapling or Mahogany Sapling
-| N/A | ![]() | **Iþpuφob Tree** | Tree or Mahogany Tree
-|![]() | ![]() | **PÞuŋsand** | Dirt or Mud
-| ![]() | ![]() | **Iþpuφob Wood** | Wood or Rich Mahogany
+| N/A | ![]() | **PÞuŋgrass** | Grass
+| N/A | ![]() | **PÞuŋvine** | Vine
+| N/A | ![]() | **Iþpuφob Sapling** | Sapling
+| N/A | ![]() | **Iþpuφob Tree** | Tree
+|![]() | ![]() | **PÞuŋsand** | Dirt
+| ![]() | ![]() | **Iþpuφob Wood** | Wood
 | ![]() | ![]() | **Iþpuφob Cactus** | Cactus
 | ![]() | ![]() | **Gifkyþsand** | Sand
 | ![]() | ![]() | **Hardened Gifkyþsand** | Hardened Sand
