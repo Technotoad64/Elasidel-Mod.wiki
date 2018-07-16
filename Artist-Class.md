@@ -83,6 +83,19 @@ The Artist class has two main types of weapons: Scribblers and Painters. All wea
 
 </details>
 
+## Potions
+
+<details>
+
+| Image  | Name | Effect | Obtaining | Buff Name |
+| :----: | :--: | ------ | --------- | :-------: |
+| ![]() | **Rainbow Crystal** | Permanently increases maximum Imagination | 3 Fallen Stars and 5 Cloud by hand | N/A |
+| ![]() | **Realism Potion** | Imagination regen is more heavily influenced by biomes | TBA | Realism |
+| ![]() | **Surrealism Potion** | Imagination regen is increased in biomes that normally decrease it, but decreased in biomes that normally increase it | TBA | Surrealism |
+| ![]() | **Impressionism Potion** | Imagination regen is more heavily influenced overall | TBA | Impressionism |
+| ![]() | **Expressionism Potion** | Imagination regen is unaffected by anything | TBA | Expressionism |
+</details>
+
 ## Accessories
 
 <details>
@@ -94,3 +107,4 @@ The Artist class has two main types of weapons: Scribblers and Painters. All wea
 | ![]() | **Color Depth** | Time of day gives an increase to Imagination regeneration scaling by time (highest at sunrise/sunset, lowest at noon) | TBA |  |
 | ![]() | **Shading Depth** | Moon phases give an increase to Imagination regeneration scaling by phase (highest at full moon, lowest at new moon) | TBA |  |
 | ![]() | **Environmental Depth** | Effects of Proportional Depth, Atmospheric Depth, Color Depth, and Shading Depth combined | Proportional Depth, Atmospheric Depth, Color Depth, and Shading Depth at a [Tinkerer's Workshop](https://terraria.gamepedia.com/Tinkerer%27s_Workshop) |  |
+</details>
