@@ -89,8 +89,8 @@ The Artist class has two main types of weapons: Scribblers and Painters. All wea
 
 | Image  | Name | Effect | Obtaining | Notes |
 | :----: | :--: | ------ | --------- | ----- |
-| ![]() | **Proportional Depth** | Boss presence gives an increase as the Boss(es)' health gets lower (not past 4% increase) | TBA |  |
-| ![]() | **Atmospheric Depth** | Rain/Snow give an increase | TBA |  |
-| ![]() | **Color Depth** | Time of day gives an increase scaling by time (highest at sunrise/sunset, lowest at noon) | TBA |  |
-| ![]() | **Shading Depth** | Moon phases give an increase scaling by phase (highest at full moon, lowest at new moon) | TBA |  |
+| ![]() | **Proportional Depth** | Boss presence gives an increase to Imagination regeneration as the Boss(es)' health gets lower (not past 4% increase) | TBA |  |
+| ![]() | **Atmospheric Depth** | Rain/Snow give an increase to Imagination regeneration | TBA |  |
+| ![]() | **Color Depth** | Time of day gives an increase to Imagination regeneration scaling by time (highest at sunrise/sunset, lowest at noon) | TBA |  |
+| ![]() | **Shading Depth** | Moon phases give an increase to Imagination regeneration scaling by phase (highest at full moon, lowest at new moon) | TBA |  |
 | ![]() | **Environmental Depth** | Effects of Proportional Depth, Atmospheric Depth, Color Depth, and Shading Depth combined | Proportional Depth, Atmospheric Depth, Color Depth, and Shading Depth at a [Tinkerer's Workshop](https://terraria.gamepedia.com/Tinkerer%27s_Workshop) |  |
