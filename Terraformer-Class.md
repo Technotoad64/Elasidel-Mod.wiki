@@ -6,7 +6,7 @@ Weapons that deal Null damage include the [Flare Gun](https://terraria.gamepedia
 <details>
 
 | Image  | Name | Obtaining | Conversion |
-| :---: | :---: | --------- | ----- |
+| :----: | :--: | --------- | ---------- |
 | ![](https://i.imgur.com/XCw5WsZ.png) | **Shade Water** | 7 crafted from 1 [Unholy Water](https://terraria.gamepedia.com/Thrown_Water) and 1 [Distilled Water](https://github.com/Technotoad64/Elasidel-Mod/wiki/Banes#bane-list) at a [Bottle](https://terraria.gamepedia.com/Bottle_(crafting_station)) | Converts [Purity](https://terraria.gamepedia.com/Purity) or [Corruption](https://terraria.gamepedia.com/The_Corruption) to [Wither](https://github.com/Technotoad64/Elasidel-Mod/wiki/Wither)
 | ![](https://i.imgur.com/2gTsn35.png) | **Tainted Water** | 7 crafted from 1 [Blood Water](https://terraria.gamepedia.com/Thrown_Water) and 1 [Distilled Water](https://github.com/Technotoad64/Elasidel-Mod/wiki/Banes#bane-list) at a [Bottle](https://terraria.gamepedia.com/Bottle_(crafting_station)) | Converts [Purity](https://terraria.gamepedia.com/Purity) or [Crimson](https://terraria.gamepedia.com/The_Crimson) to [Carnage](https://github.com/Technotoad64/Elasidel-Mod/wiki/Carnage)
 | ![](https://i.imgur.com/jjdAZVI.png) | **Verdant Water** | 10 crafted from 1 [Grass Seeds](https://terraria.gamepedia.com/Grass_Seeds), 10 [Bottled Water](https://terraria.gamepedia.com/Bottled_Water) and 1 [Sand Block](https://terraria.gamepedia.com/Sand_Block) [By Hand](https://terraria.gamepedia.com/By_Hand) | Converts [Corruption](https://terraria.gamepedia.com/The_Corruption), [Wither](https://github.com/Technotoad64/Elasidel-Mod/wiki/Wither), [Crimson](https://terraria.gamepedia.com/The_Crimson), [Carnage](https://github.com/Technotoad64/Elasidel-Mod/wiki/Carnage), [Hallow](https://terraria.gamepedia.com/The_Hallow), [Lavender](https://github.com/Technotoad64/Elasidel-Mod/wiki/Lavender) or [Glowing Mushrooms](https://terraria.gamepedia.com/Mushroom_Biome) to [Purity](https://terraria.gamepedia.com/Purity)
@@ -28,3 +28,15 @@ Weapons that deal Null damage include the [Flare Gun](https://terraria.gamepedia
 ¹This item is dependant on [Spirit](http://spiritmod.gamepedia.com) Mod
 
 ²This item is dependant on [SacredTools](http://sacredtools.gamepedia.com) Mod 
+</details>
+
+## Explosives
+
+<details>
+
+| Image  | Name | Obtaining | Blast Radius | Notes |
+| :----: | :--: | --------- | ------------ | ----- |
+| ![]() | **Primed Dynamite** | TBA | 7 Tiles | Explodes in 3 seconds, instead of Dynamite's usual 5 |
+| ![]() | **Primed Bomb** | TBA | 5 Tiles | Explodes in 1.5 seconds, instead of Bombs' usual 3 |
+| ![]() | **** | TBA | X Tiles |  |
+</details>
