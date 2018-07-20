@@ -34,9 +34,26 @@ Weapons that deal Null damage include the [Flare Gun](https://terraria.gamepedia
 
 <details>
 
-| Image  | Name | Obtaining | Blast Radius | Notes |
-| :----: | :--: | --------- | ------------ | ----- |
-| ![]() | **Primed Dynamite** | TBA | 7 Tiles | Explodes in 3 seconds, instead of Dynamite's usual 5 |
-| ![]() | **Primed Bomb** | TBA | 5 Tiles | Explodes in 1.5 seconds, instead of Bombs' usual 3 |
+| Image  | Name | Obtaining | Blast Radius (Tiles) | Notes | Tooltip |
+| :----: | :--: | --------- | -------------------- | ----- | ------- |
+| ![](https://i.imgur.com/kNzaPmz.png) | **Doublemite** | Two Dynamite by hand | 12 |  |
+| ![](https://i.imgur.com/dFPMwHs.png) | **Sticky Doublemite** | Two Sticky Dynamite or one Doublemite and one [Gel](https://terraria.gamepedia.com/Gel) by hand | 12 | Sticks to tiles | _Tossing may be difficult_ |
+| ![](https://i.imgur.com/4B2l21J.png) | **Bouncy Doublemite** | Two Bouncy Dynamite or one Doublemite and one [Pink Gel](https://terraria.gamepedia.com/Pink_Gel) by hand | 12 |  | _This will prove to be an extremely terrible idea_ |
+| ![]() | **Thrifty Bomb** | Two from one Bomb at a Work Bench | 5 | Equivalent to 35% pickaxe power¹ | _Cost-efficient, but weak_
+| ![]() | **Thrifty Dynamite** | Two from one Dynamite at a Work Bench | 7 | Equivalent to 35% pickaxe power¹ | _Cost-efficient, but weak_
+| ![]() | **Thrifty Doublemite** | Two from one Doublemite at a Work Bench | 12 | Equivalent to 35% pickaxe power¹ | _Cost-efficient, but weak_
+| ![](https://i.imgur.com/bm0jObr.png) | **Primed Bomb** | One Bomb by hand| 5 | Explodes in 1.5 seconds, instead of Bombs' usual 3 |
+| ![](https://i.imgur.com/0KeRzp0.png) | **Primed Dynamite** | One Dynamite by hand | 7 | Explodes in 2.5 seconds, instead of Dynamite's usual 5 |
+| ![](https://i.imgur.com/JxyTekH.png) | **Primed Doublemite** | One Doublemite by hand | 12 | Explodes in 3 seconds, instead of Doublemite's usual 8 | _You'd better be ready to run!_ |
+| ![]() | **Powder-Purge Bomb** | TBA | 5 | Only breaks "powder" blocks² |
+| ![]() | **Powder-Purge Dynamite** | TBA | 7 | Only breaks "powder" blocks² |
+| ![]() | **Powder-Purge Doublemite** | TBA | 12 | Only breaks "powder" blocks² |
+| ![]() | **Remote Bomb** | TBA | 5 | Explodes when player right-clicks, instead of after a delay |
+| ![]() | **Remote Dynamite** | TBA | 7 | Explodes when player right-clicks, instead of after a delay |
+| ![]() | **Remote Doublemite** | TBA | 12 | Explodes when player right-clicks, instead of after a delay |
 | ![]() | **** | TBA | X Tiles |  |
+
+¹Will only break blocks that can be mined with a Copper Pickaxe
+
+²Will only break Dirt, pure Sand and pure Hardened Sand, Clay, Mud, Silt, Ash, Snow, and Slush Blocks
 </details>
