@@ -89,7 +89,7 @@ For reference, [HERE](https://d1u5p3l4wpay3k.cloudfront.net/terraria_gamepedia/t
 <details>
 
 | Image | Worn | Name | Defense | Obtaining | Set Bonus |
-| :---: | :--: | :-----: | --------- | --------- |
+| :---: | :--: | :--: | :-----: | --------- | --------- |
 | ![](https://i.imgur.com/EGBZP1W.png) | ![](https://i.imgur.com/wPzZGOt.png) | **Corporate Armor** | 18 | Crafted with [Shadow Scales](https://terraria.gamepedia.com/Shadow_Scale), [Silk](https://terraria.gamepedia.com/Silk), and Violet Thread | Increased Illusory damage and reduced dissipation and decay speed. Set Bonus: Further decay speed reduction for Auditory weapons | 
 | ![](https://i.imgur.com/RirRa4c.png) | ![]() | **Karmazyni Armor** | 18 | Crafted with [Tissue Samples](https://terraria.gamepedia.com/Tissue_Sample), [Silk](https://terraria.gamepedia.com/Silk), and Red Thread | Boosts Illusory damage, and slows dissipation and decay speed. Set Bonus: Optical Magnification |
 
