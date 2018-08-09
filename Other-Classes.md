@@ -8,6 +8,5 @@ Below is a list of weapons added in the Elasidel mod that are not added as part 
 | ![](https://i.imgur.com/KmwnPxR.png) | Rose Thorn Storm | 5 Black Blood and a [Nettle Burst](https://terraria.gamepedia.com/Nettle_Burst) at a [Hardmode Anvil](https://terraria.gamepedia.com/Hardmode_Anvils) | Magic | 
 | ![](https://i.imgur.com/ctyGVP5.png) | Arachne Head | 5 Black Blood and a [Medusa Head](https://terraria.gamepedia.com/Medusa_Head) at a [Hardmode Anvil](https://terraria.gamepedia.com/Hardmode_Anvils) | Magic | 
 | ![]() | Earthen Claymore | Found in Caverns biome chest in the Dungeon | Melee
-| ![]() | Tome of the Unknown Soldier | Found in Forgotten biome chest in the Dungeon | Summon
 | ![]() | Staff of the Tortured | Found in Hell biome chest in the Dungeon | Magic
 | ![](https://i.imgur.com/VqKK7Mp.png) | Phosphorous | TBA | Melee |
