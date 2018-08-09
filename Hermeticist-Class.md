@@ -54,6 +54,7 @@ The bane that wands and rods apply depend on which payload the player is using. 
 | ![]() | **Savage Rod** | Found in [Ivy Chest](https://terraria.gamepedia.com/Ivy_Chest)s | [Poisoned](https://terraria.gamepedia.com/Poisoned)
 | ![]() | **Saccharine Rod** | Dropped by Queen Bee | Bees!
 | ![]() | **Hellbent Rod** | Found in [Shadow Chest](https://terraria.gamepedia.com/Shadow_Chest)s | [On Fire!](https://terraria.gamepedia.com/On_Fire!)
+| ![]() | **Nuclear Rod** | Found in Space biome chest in the Dungeon | Cosmic Rays
 
 </details>
 
