@@ -6,7 +6,7 @@
 * [**Illusionist**](https://github.com/Technotoad64/Elasidel-Mod/wiki/Illusionist-Class)
 * [**Hermeticist**](https://github.com/Technotoad64/Elasidel-Mod/wiki/Hermeticist-class)
 * [**Terraformer**](https://github.com/Technotoad64/Elasidel-Mod/wiki/Terraformer-Class)
-* [**Others**](https://github.com/Technotoad64/Elasidel-Mod/wiki/Others)
+* [**Others**](https://github.com/Technotoad64/Elasidel-Mod/wiki/Other-Classes)
 * [**Summoner Expansion**](https://github.com/Technotoad64/Elasidel-Mod/wiki/Summoner-Class-Expanded)
 * [**Throwing Expansion**](https://github.com/Technotoad64/Elasidel-Mod/wiki/Throwing-Class-Expanded)
 
