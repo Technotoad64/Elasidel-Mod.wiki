@@ -48,6 +48,7 @@ For reference, [HERE](https://d1u5p3l4wpay3k.cloudfront.net/terraria_gamepedia/t
 | ![](https://i.imgur.com/bdzMssv.png) | **Platinum Fork** | Field - Auditory | 8 [Platinum Bar](https://terraria.gamepedia.com/Platinum_Bar)s at a [Pre-Hardmode Anvil](https://terraria.gamepedia.com/Pre-Hardmode_Anvils) |
 | ![]() | **Earworm Fork** | Field - Auditory | 8 [Shadow Scale](https://terraria.gamepedia.com/Shadow_Scale)s at a [Pre-Hardmode Anvil](https://terraria.gamepedia.com/Pre-Hardmode_Anvils) | _Corruption isn't always purple_ |
 | ![](https://i.imgur.com/5ABIAGi.png) | **Meteor Mirror** | Field - Optical | 15 [Meteorite Bar](https://terraria.gamepedia.com/Meteorite_Bar)s at a Pre-Hardmode [Anvil](https://terraria.gamepedia.com/Pre-Hardmode_Anvils) | Inflicts [On Fire](https://terraria.gamepedia.com/On_Fire!)
+| ![]() | **Mirage Mirror** | Field - Optical | Found in Desert biome chest in Dungeon | 
 | ![](https://i.imgur.com/ismmdfb.png) | **Pale Glove** | Field - Tactile | TBA |
 | ![](https://i.imgur.com/nokZQko.png) | **Black Glove** | Field - Tactile | 3 [Black Thread](https://terraria.gamepedia.com/Thread) and 10 [Silk](https://terraria.gamepedia.com/Silk) at a [Loom](https://terraria.gamepedia.com/Loom) |
 | ![](https://i.imgur.com/uGwq4ti.png) | **Pink Glove** | Field - Tactile | 3 [Pink Thread](https://terraria.gamepedia.com/Thread) and 10 [Silk](https://terraria.gamepedia.com/Silk) at a [Loom](https://terraria.gamepedia.com/Loom) |
@@ -74,8 +75,6 @@ For reference, [HERE](https://d1u5p3l4wpay3k.cloudfront.net/terraria_gamepedia/t
 | **Tactile** | High | As if block | 5 Tiles | Medium | Medium | Medium |
 
 <details>
-
-## Lenses
 
 | Image | Name | Type | Obtaining | Other |
 | :---: | :--: | :--: | --------- | :---: |
