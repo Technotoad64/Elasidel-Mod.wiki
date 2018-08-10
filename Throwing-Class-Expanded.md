@@ -18,6 +18,7 @@ Below is a list of all throwing-related content added in the Elasidel mod.
 | ![](https://i.imgur.com/JOThkOY.png) | Ichor Throwing Dart | One from one [Ichor Dart](https://terraria.gamepedia.com/Ichor_Dart) or 100 from one [Ichor](https://terraria.gamepedia.com/Ichor) By Hand |
 | ![](https://i.imgur.com/vt8T0SK.png) | Nailhead Caltrop | One from one [Nail](https://terraria.gamepedia.com/Nail) By Hand |
 | ![](https://i.imgur.com/nPtqlac.png) | Vajra | 5 Black Blood and 500 [Throwing Knives](https://terraria.gamepedia.com/Throwing_Knife) at a [Hardmode Anvil](https://terraria.gamepedia.com/Hardmode_Anvils) | Not consumed on use
+| ![]() | Arcing Thunderbolt | 75-100 dropped by Zeus | 
 
 ## Armor
 
