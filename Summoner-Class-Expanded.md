@@ -15,7 +15,7 @@ Below is a list of all summoner-related content added in the Elasidel mod.
 | ![]() | True Light's Steed | A Light's Steed and a [Broken Hero Sword](https://terraria.gamepedia.com/Broken_Hero_Sword) at a [Hardmode Anvil](https://terraria.gamepedia.com/Hardmode_Anvils) | Winged Unicorn | ![](https://i.imgur.com/lY8K1Fp.png)
 | ![](https://i.imgur.com/viFyU0I.png) | Mater Terra Vult | A True Light's Steed and a True Night's Beast at a [Hardmode Anvil](https://terraria.gamepedia.com/Hardmode_Anvils) | Draconequus
 | ![]() | Tome of the Unknown Soldier | Found in Forgotten biome chest in the Dungeon | Forgotten Warrior
-| ![]() | Lovely Staff | Dropped by Aphrodite | Dove
+| ![]() | Lovely Staff | Dropped by [Aphrodite](https://github.com/Technotoad64/Elasidel-Mod/wiki/Olympian-Invasion) | Dove
 
 ## Armor
 
