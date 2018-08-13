@@ -23,6 +23,8 @@
 
 [**Bosses**](https://github.com/Technotoad64/Elasidel-Mod/wiki/Bosses)
 
+[**Olympian Invasion**](https://github.com/Technotoad64/Elasidel-Mod/wiki/Olympian-Invasion)
+
 [**Buffs and Debuffs**](https://github.com/Technotoad64/Elasidel-Mod/wiki/Buffs-and-Debuffs)
 
 [**Crafting Materials**](https://github.com/Technotoad64/Elasidel-Mod/wiki/Crafting-Materials)
