@@ -22,8 +22,8 @@ Below is a list of all throwing-related content added in the Elasidel mod.
 | ![]() | Stynger Javelin | One from one [Stynger Bolt](https://terraria.gamepedia.com/Stynger_Bolt) By Hand |
 | ![](https://i.imgur.com/ixY2mxL.png) | Jack 'O 'Nade | One from one [Explosive Jack 'O Lantern](https://terraria.gamepedia.com/Explosive_Jack_%27O_Lantern) By Hand |
 | ![](https://i.imgur.com/nPtqlac.png) | Vajra | 5 Black Blood and 500 [Throwing Knives](https://terraria.gamepedia.com/Throwing_Knife) at a [Hardmode Anvil](https://terraria.gamepedia.com/Hardmode_Anvils) | Not consumed on use
-| ![]() | Pomegrenade | 75-100 dropped by Hades | Explodes, releasing explosive pomegranate seeds |
-| ![]() | Arcing Thunderbolt | 75-100 dropped by Zeus | Bounces between enemies like a Crystal Dart |
+| ![]() | Pomegrenade | 75-100 dropped by [Hades](https://github.com/Technotoad64/Elasidel-Mod/wiki/Olympian-Invasion) | Explodes, releasing explosive pomegranate seeds |
+| ![]() | Arcing Thunderbolt | 75-100 dropped by [Zeus](https://github.com/Technotoad64/Elasidel-Mod/wiki/Olympian-Invasion) | Bounces between enemies like a Crystal Dart |
 
 ## Armor
 
