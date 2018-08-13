@@ -20,22 +20,24 @@ The bane that wands and rods apply depend on which payload the player is using. 
 
 <details>
 
-| Image | Name | Obtaining | Buff |
-| :---: | :--: | --------- | :--: |
+| Image | Name | Obtaining | Buff | Notes | Projectile |
+| :---: | :--: | --------- | :--: | ----- | :--------: |
 | ![]() | **Woodland Wand** | Made with [Ligninium Bars](https://github.com/Technotoad64/Elasidel-Mod/wiki/Crafting-Materials) at an [Iron](https://terraria.gamepedia.com/Pre-Hardmode_Anvils)/[Lead](https://terraria.gamepedia.com/Pre-Hardmode_Anvils) [Anvil](https://terraria.gamepedia.com/Pre-Hardmode_Anvils) | Arbor
 | ![](https://i.imgur.com/4UjYpiX.png) | **Starry Sky Wand** | Made with 20 [Meteorite Bar](https://terraria.gamepedia.com/Meteorite_Bar)s and 5 [Fallen Star](https://terraria.gamepedia.com/Fallen_Star)s at an [Iron](https://terraria.gamepedia.com/Pre-Hardmode_Anvils)/[Lead](https://terraria.gamepedia.com/Pre-Hardmode_Anvils) [Anvil](https://terraria.gamepedia.com/Pre-Hardmode_Anvils) | [Gravitation](https://terraria.gamepedia.com/Gravitation_Potion)
 | ![]() | **Sunny Sky Wand** | Made with 10 [Feather](https://terraria.gamepedia.com/Feather)s and 5 [Fallen Star](https://terraria.gamepedia.com/Fallen_Star)s at an [Iron](https://terraria.gamepedia.com/Pre-Hardmode_Anvils)/[Lead](https://terraria.gamepedia.com/Pre-Hardmode_Anvils) [Anvil](https://terraria.gamepedia.com/Pre-Hardmode_Anvils) | [Featherfall](https://terraria.gamepedia.com/Featherfall)
 | ![]() | **Violet Tallow Wand** | Made with [Demonite Bars](https://terraria.gamepedia.com/Demonite_Bar) at an [Iron](https://terraria.gamepedia.com/Pre-Hardmode_Anvils)/[Lead](https://terraria.gamepedia.com/Pre-Hardmode_Anvils) [Anvil](https://terraria.gamepedia.com/Pre-Hardmode_Anvils) | Lesser Skin Seal
 | ![]() | **Scarlet Tallow Wand** | Made with [Crimtane Bars](https://terraria.gamepedia.com/Crimtane_Bar) at an [Iron](https://terraria.gamepedia.com/Pre-Hardmode_Anvils)/[Lead](https://terraria.gamepedia.com/Pre-Hardmode_Anvils) [Anvil](https://terraria.gamepedia.com/Pre-Hardmode_Anvils) | Lesser Blood Seal
-| ![]() | **Growing Wand** | Made with [Jungle Spores](https://terraria.gamepedia.com/Jungle_Spores) and [Vines](https://terraria.gamepedia.com/Vine) at an [Iron](https://terraria.gamepedia.com/Pre-Hardmode_Anvils)/[Lead](https://terraria.gamepedia.com/Pre-Hardmode_Anvils) [Anvil](https://terraria.gamepedia.com/Pre-Hardmode_Anvils) | [Magic Power](https://terraria.gamepedia.com/Magic_Power_Potion)
+| ![]() | **Growing Wand** | Made with [Jungle Spores](https://terraria.gamepedia.com/Jungle_Spores) and [Vines](https://terraria.gamepedia.com/Vine) at an [Iron](https://terraria.gamepedia.com/Pre-Hardmode_Anvils)/[Lead](https://terraria.gamepedia.com/Pre-Hardmode_Anvils) [Anvil](https://terraria.gamepedia.com/Pre-Hardmode_Anvils) | [Magic Power](https://terraria.gamepedia.com/Magic_Power_Potion) | Projectiles apply Poisoned
 | ![](https://i.imgur.com/0PITjvY.png) | **Heraldic Wand** | Obtained from [Dungeon Chests](https://terraria.gamepedia.com/Dungeon_Chest) | [Ammo Reservation](https://terraria.gamepedia.com/Ammo_Reservation_Potion)
-| ![](https://i.imgur.com/UHtjg3P.png) | **Agnian Wand** | Crafted with [Hellstone Bars](https://terraria.gamepedia.com/Hellstone_Bar) at an [Iron](https://terraria.gamepedia.com/Pre-Hardmode_Anvils)/[Lead](https://terraria.gamepedia.com/Pre-Hardmode_Anvils) Anvil | [Weapon Imbue Fire](https://terraria.gamepedia.com/Flask_of_Fire)
+| ![](https://i.imgur.com/UHtjg3P.png) | **Agnian Wand** | Crafted with [Hellstone Bars](https://terraria.gamepedia.com/Hellstone_Bar) at an [Iron](https://terraria.gamepedia.com/Pre-Hardmode_Anvils)/[Lead](https://terraria.gamepedia.com/Pre-Hardmode_Anvils) Anvil | [Weapon Imbue Fire](https://terraria.gamepedia.com/Flask_of_Fire) | Projectiles apply On Fire!
 | ![]() | **Violet Ivory Wand** | TBA | Greater Skin Seal
 | ![]() | **Scarlet Ivory Wand** | TBA | Greater Blood Seal
 | ![]() | **White Ivory Wand** | TBA | Solomon's Seal
-| ![]() | **Tranquil Wand** | An Evil-/Blood-Sealing Wand, Growing Wand, Heraldic Wand, and Agnian Wand at a Demon/Crimson Altar | Yin Current
-| ![]() | **Fierce Wand** | 11 [Hallowed Bar](https://terraria.gamepedia.com/Hallowed_Bar)s at a [Mythril](https://terraria.gamepedia.com/Hardmode_Anvils)/[Orichalcum](https://terraria.gamepedia.com/Hardmode_Anvils) Anvil | Yang Current
-| ![](https://i.imgur.com/pbaPCHB.png) | **Lung Mei** | TBA | Dragon Current
+| ![]() | **Night's Calm** | An Evil-/Blood-Sealing Wand, Growing Wand, Heraldic Wand, and Agnian Wand at a Demon/Crimson Altar | Yin Current
+| ![]() | **Day's Ferocity** | 11 [Hallowed Bar](https://terraria.gamepedia.com/Hallowed_Bar)s at a [Mythril](https://terraria.gamepedia.com/Hardmode_Anvils)/[Orichalcum](https://terraria.gamepedia.com/Hardmode_Anvils) Anvil | Yang Current
+| ![]() | **True Night's Calm** | A Night's Calm and a Broken Hero Sword at a [Mythril](https://terraria.gamepedia.com/Hardmode_Anvils)/[Orichalcum](https://terraria.gamepedia.com/Hardmode_Anvils) Anvil | Yin Current | Projectiles home in on enemies
+| ![]() | **True Day's Ferocity** | A Day's Ferocity and a Broken Hero Sword at a [Mythril](https://terraria.gamepedia.com/Hardmode_Anvils)/[Orichalcum](https://terraria.gamepedia.com/Hardmode_Anvils) Anvil | Yang Current | Projectiles home in on enemies
+| ![](https://i.imgur.com/pbaPCHB.png) | **Lung Mei** | A True Night's Calm and a True Day's Ferocity at a [Mythril](https://terraria.gamepedia.com/Hardmode_Anvils)/[Orichalcum](https://terraria.gamepedia.com/Hardmode_Anvils) Anvil | Dragon Current | Projectiles home in on enemies
 | ![]() | **Tidal Wand** | Dropped by Duke Fishron | Fishron Scales
 
 </details>
@@ -44,8 +46,8 @@ The bane that wands and rods apply depend on which payload the player is using. 
 
 <details>
 
-| Image | Name | Obtaining | Debuff |
-| :---: | :--: | --------- | :----: |
+| Image | Name | Obtaining | Debuff | Notes | Projectile |
+| :---: | :--: | --------- | :----: | ----- | :--------: |
 | ![](https://i.imgur.com/0Sayqkp.png) | **Charred Rod** | Made with 2 [Coal](https://terraria.gamepedia.com/Coal) at an [Iron](https://terraria.gamepedia.com/Pre-Hardmode_Anvils)/[Lead](https://terraria.gamepedia.com/Pre-Hardmode_Anvils) [Anvil](https://terraria.gamepedia.com/Pre-Hardmode_Anvils) | Smoky
 | ![](https://i.imgur.com/iwbcBqp.png) | **Rotten Rod** | Made with 100 [Rotten Egg](https://terraria.gamepedia.com/Rotten_Egg)s at an [Iron](https://terraria.gamepedia.com/Pre-Hardmode_Anvils)/[Lead](https://terraria.gamepedia.com/Pre-Hardmode_Anvils) [Anvil](https://terraria.gamepedia.com/Pre-Hardmode_Anvils) | [Stinky](https://terraria.gamepedia.com/Stinky)
 | ![](https://i.imgur.com/W7wkTUk.png) | **Dark Daeva Rod** | Dropped by Shadow Orbs | Sickly
