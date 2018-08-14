@@ -7,7 +7,8 @@ Below is a list of weapons added in the Elasidel mod that are not added as part 
 | :----: | :--: | --------- | :-----------------: |
 | ![](https://i.imgur.com/w7WcwV2.png) | Hywelbane | 12 Lavendrite Bars at a [Hardmode Anvil](https://terraria.gamepedia.com/Hardmode_Anvils) |
 | ![]() | Shackle Spear | Dropped by [Ares](https://github.com/Technotoad64/Elasidel-Mod/wiki/Olympian-Invasion) |
-| ![](https://i.imgur.com/vvaLuXD.png) | Uncanny Sword | 5 Black Blood and a [Muramasa](https://terraria.gamepedia.com/Muramasa) at a [Hardmode Anvil](https://terraria.gamepedia.com/Hardmode_Anvils) |  | ![]() | Earthen Claymore | Found in Caverns biome chest in the Dungeon |
+| ![](https://i.imgur.com/vvaLuXD.png) | Uncanny Sword | 5 Black Blood and a [Muramasa](https://terraria.gamepedia.com/Muramasa) at a [Hardmode Anvil](https://terraria.gamepedia.com/Hardmode_Anvils) | ![](https://i.imgur.com/PYFiAwo.gif) 
+| ![]() | Earthen Claymore | Found in Caverns biome chest in the Dungeon |
 | ![](https://i.imgur.com/VqKK7Mp.png) | Phosphorous | TBA | ![](https://i.imgur.com/wZakus0.png) |
 
 </details>
