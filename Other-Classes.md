@@ -29,6 +29,20 @@ Below is a list of weapons added in the Elasidel mod that are not added as part 
 
 | Image  | Name | Obtaining | Projectile |
 | :----: | :--: | --------- | :--------: |
+| ![]() | Pyrope Staff | 10 [Pyrope](https://github.com/Technotoad64/Elasidel-Mod/wiki/Crafting-Materials) and 8 [Tin Bars](https://terraria.gamepedia.com/Tin_Bar) at a pre-hardmode anvil | ![]() |
+| ![]() | Nesosilicate Staff | A Pyrope Staff and a [Topaz Staff](https://terraria.gamepedia.com/Topaz_Staff) at a pre-hardmode anvil | ![]() |
+| ![]() | Citrine Staff | 10 [Citrine](https://github.com/Technotoad64/Elasidel-Mod/wiki/Crafting-Materials) and 8 [Copper Bars](https://terraria.gamepedia.com/Copper_Bar) at a pre-hardmode anvil | ![]() |
+| ![]() | Quartz Staff | A Citrine Staff and an [Amethyst Staff](https://terraria.gamepedia.com/Amethyst_Staff) at a pre-hardmode anvil | ![]() |
+| ![]() | Aquamarine Staff | 10 [Aquamarine](https://github.com/Technotoad64/Elasidel-Mod/wiki/Crafting-Materials) and 8 [Tungsten Bars](https://terraria.gamepedia.com/Tungsten_Bar) at a pre-hardmode anvil | ![]() |
+| ![]() | Beryl Staff | An Aquamarine Staff and an [Emerald](https://terraria.gamepedia.com/Emerald_Staff) Staff at a pre-hardmode anvil | ![]() |
+| ![]() | α-Ruby Staff | 10 [Ruby](https://terraria.gamepedia.com/Ruby) and 8 [Silver Bars](https://terraria.gamepedia.com/Silver_Bar) at a pre-hardmode anvil | ![]() |
+| ![]() | Corundum Staff | A [Ruby Staff](https://terraria.gamepedia.com/Ruby_Staff) and a [Sapphire Staff](https://terraria.gamepedia.com/Sapphire_Staff) at a pre-hardmode anvil | ![]() |
+| ![]() | Graphite Staff | 10 [Graphite](https://github.com/Technotoad64/Elasidel-Mod/wiki/Crafting-Materials) and 8 [Platinum Bars](https://terraria.gamepedia.com/Platinum_Bar) at a pre-hardmode anvil | ![]() |
+| ![]() | Carbon Staff | A Graphite Staff and a Diamond Staff at a pre-hardmode anvil | ![]() |
+| ![]() | α-Sapphire Staff | 10 [Sapphire](https://terraria.gamepedia.com/Sapphire) and 8 [Gold Bars](https://terraria.gamepedia.com/Gold_bar) at a pre-hardmode anvil | ![]() |
+| ![]() | α-Corundum Staff | An α-Ruby Staff and an α-Sapphire Staff at a pre-hardmode anvil | ![]() |
+| ![]() | Limestone Staff | 10 [Limestone](https://github.com/Technotoad64/Elasidel-Mod/wiki/Crafting-Materials) and 15 [Sturdy Fossil](https://terraria.gamepedia.com/Sturdy_Fossil) at a pre-hardmode anvil | ![]() |
+| ![]() | Fossil Staff | A Limestone Staff and an [Amber Staff](https://terraria.gamepedia.com/Amber_Staff) at a pre-hardmode anvil | ![]() |
 | ![]() | Book of Omichles | Dropped by [Hecate](https://github.com/Technotoad64/Elasidel-Mod/wiki/Olympian-Invasion) |
 | ![](https://i.imgur.com/KmwnPxR.png) | Rose Thorn Storm | 5 Black Blood and a [Nettle Burst](https://terraria.gamepedia.com/Nettle_Burst) at a [Hardmode Anvil](https://terraria.gamepedia.com/Hardmode_Anvils) | 
 | ![](https://i.imgur.com/ctyGVP5.png) | Arachne Head | 5 Black Blood and a [Medusa Head](https://terraria.gamepedia.com/Medusa_Head) at a [Hardmode Anvil](https://terraria.gamepedia.com/Hardmode_Anvils) |
