@@ -1,10 +1,37 @@
 The Terraformer class is a mini-class specialised for mining, terraforming, and exploration. Weapons for the Terraformer class deal Null damage.
 Weapons that deal Null damage include the [Flare Gun](https://terraria.gamepedia.com/Flare_Gun), [Sandgun](https://terraria.gamepedia.com/Sandgun), [Pickaxes](https://terraria.gamepedia.com/Pickaxes), [Drills](https://terraria.gamepedia.com/Drills), [Axes](https://terraria.gamepedia.com/Axes), [Chainsaws](https://terraria.gamepedia.com/Chainsaws), [Hammers](https://terraria.gamepedia.com/Hammers), [Staff of Regrowth](https://terraria.gamepedia.com/Staff_of_Regrowth), [Land Mine](https://terraria.gamepedia.com/Land_Mine), [Thrown Explosives](https://terraria.gamepedia.com/Explosives_(class)), and [Thrown Waters](https://terraria.gamepedia.com/Thrown_Water).
 
-## Waters
+### Pickaxes
+| Image  | Name | Obtaining | Behaviour |
+| :----: | :--: | --------- | --------- |
+| ![]() | ** ** |  |  |
 
-<details>
+### Axes
+| Image  | Name | Obtaining | Behaviour |
+| :----: | :--: | --------- | --------- |
+| ![]() | ** ** |  |  |
 
+### Hammers
+| Image  | Name | Obtaining | Behaviour |
+| :----: | :--: | --------- | --------- |
+| ![]() | ** ** |  |  |
+
+### Drills
+| Image  | Name | Obtaining | Behaviour |
+| :----: | :--: | --------- | --------- |
+| ![]() | ** ** |  |  |
+
+### Chainsaws
+| Image  | Name | Obtaining | Behaviour |
+| :----: | :--: | --------- | --------- |
+| ![]() | ** ** |  |  |
+
+### Sandguns and Flare Guns
+| Image  | Name | Obtaining | Behaviour |
+| :----: | :--: | --------- | --------- |
+| ![]() | ** ** |  |  |
+
+### Thrown Waters
 | Image  | Name | Obtaining | Conversion |
 | :----: | :--: | --------- | ---------- |
 | ![](https://i.imgur.com/XCw5WsZ.png) | **Shade Water** | 7 crafted from 1 [Unholy Water](https://terraria.gamepedia.com/Thrown_Water) and 1 [Distilled Water](https://github.com/Technotoad64/Elasidel-Mod/wiki/Banes#bane-list) at a [Bottle](https://terraria.gamepedia.com/Bottle_(crafting_station)) | Converts [Purity](https://terraria.gamepedia.com/Purity) or [Corruption](https://terraria.gamepedia.com/The_Corruption) to [Wither](https://github.com/Technotoad64/Elasidel-Mod/wiki/Wither)
@@ -28,32 +55,25 @@ Weapons that deal Null damage include the [Flare Gun](https://terraria.gamepedia
 ¹This item is dependant on [Spirit](http://spiritmod.gamepedia.com) Mod
 
 ²This item is dependant on [SacredTools](http://sacredtools.gamepedia.com) Mod 
-</details>
 
-## Explosives
-
-<details>
-
-| Image  | Name | Obtaining | Blast Radius (Tiles) | Notes | Tooltip |
-| :----: | :--: | --------- | -------------------- | ----- | ------- |
-| ![](https://i.imgur.com/kNzaPmz.png) | **Doublemite** | Two Dynamite by hand | 12 |  |
+### Explosives
+| Image  | Name | Obtaining | Blast Radius (Tiles) | Behaviour | Tooltip |
+| :----: | :--: | --------- | -------------------- | --------- | ------- |
+| ![](https://i.imgur.com/kNzaPmz.png) | **Doublemite** | Two Dynamite by hand | 12 | Explodes in 8 seconds |
 | ![](https://i.imgur.com/dFPMwHs.png) | **Sticky Doublemite** | Two Sticky Dynamite or one Doublemite and one [Gel](https://terraria.gamepedia.com/Gel) by hand | 12 | Sticks to tiles | _Tossing may be difficult_ |
-| ![](https://i.imgur.com/4B2l21J.png) | **Bouncy Doublemite** | Two Bouncy Dynamite or one Doublemite and one [Pink Gel](https://terraria.gamepedia.com/Pink_Gel) by hand | 12 |  | _This will prove to be an extremely terrible idea_ |
+| ![](https://i.imgur.com/4B2l21J.png) | **Bouncy Doublemite** | Two Bouncy Dynamite or one Doublemite and one [Pink Gel](https://terraria.gamepedia.com/Pink_Gel) by hand | 12 | Bounces around | _This will prove to be an extremely terrible idea_ |
 | ![]() | **Thrifty Bomb** | Two from one Bomb at a Work Bench | 5 | Equivalent to 35% pickaxe power¹ | _Cost-efficient, but weak_
 | ![]() | **Thrifty Dynamite** | Two from one Dynamite at a Work Bench | 7 | Equivalent to 35% pickaxe power¹ | _Cost-efficient, but weak_
 | ![]() | **Thrifty Doublemite** | Two from one Doublemite at a Work Bench | 12 | Equivalent to 35% pickaxe power¹ | _Cost-efficient, but weak_
-| ![](https://i.imgur.com/bm0jObr.png) | **Primed Bomb** | One Bomb by hand| 5 | Explodes in 1.5 seconds, instead of Bombs' usual 3 |
-| ![](https://i.imgur.com/0KeRzp0.png) | **Primed Dynamite** | One Dynamite by hand | 7 | Explodes in 2.5 seconds, instead of Dynamite's usual 5 |
-| ![](https://i.imgur.com/JxyTekH.png) | **Primed Doublemite** | One Doublemite by hand | 12 | Explodes in 3 seconds, instead of Doublemite's usual 8 | _You'd better be ready to run!_ |
+| ![](https://i.imgur.com/bm0jObr.png) | **Primed Bomb** | One Bomb by hand | 5 | Explodes in 1.5 seconds |
+| ![](https://i.imgur.com/0KeRzp0.png) | **Primed Dynamite** | One Dynamite by hand | 7 | Explodes in 2.5 seconds |
+| ![](https://i.imgur.com/JxyTekH.png) | **Primed Doublemite** | One Doublemite by hand | 12 | Explodes in 3 seconds | _You'd better be ready to run!_ |
 | ![]() | **Powder-Purge Bomb** | TBA | 5 | Only breaks "powder" blocks² |
 | ![]() | **Powder-Purge Dynamite** | TBA | 7 | Only breaks "powder" blocks² |
 | ![]() | **Powder-Purge Doublemite** | TBA | 12 | Only breaks "powder" blocks² |
-| ![]() | **Remote Bomb** | TBA | 5 | Explodes when player right-clicks, instead of after a delay |
-| ![]() | **Remote Dynamite** | TBA | 7 | Explodes when player right-clicks, instead of after a delay |
-| ![]() | **Remote Doublemite** | TBA | 12 | Explodes when player right-clicks, instead of after a delay |
+| ![]() | **Remote Bomb** | TBA | 8 | Explodes when player right-clicks, instead of after a delay |
 | ![]() | **** | TBA | X Tiles |  |
 
 ¹Will only break blocks that can be mined with a Copper Pickaxe
 
-²Will only break Dirt, pure Sand and pure Hardened Sand, Clay, Mud, Silt, Ash, Snow, and Slush Blocks
-</details>
+²Will only break pure Sand and Hardened Sand, Silt, Ash, Snow, and Slush Blocks
