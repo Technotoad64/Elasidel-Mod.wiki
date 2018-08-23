@@ -65,7 +65,7 @@ The Artist class has two main types of weapons: Scribblers and Painters. All wea
 | ![](https://i.imgur.com/wQaDqj6.png) | **Emerald Brush**  | Crafted with [Emerald](https://terraria.gamepedia.com/Emerald) and [Tungsten Bars](https://terraria.gamepedia.com/Tungsten_Bar) | | |
 | ![]() | **Aquamarine Brush**  | Crafted with [Aquamarine](https://github.com/Technotoad64/Elasidel-Mod/wiki/Crafting-Materials) and [Tungsten Bars](https://terraria.gamepedia.com/Tungsten_Bar) | | |
 | ![](https://i.imgur.com/IDiEJXj.png) | **Sapphire Brush**  | Crafted with [Sapphire](https://terraria.gamepedia.com/Sapphire) and [Silver Bars](https://terraria.gamepedia.com/Silver_Bar) | | |
-| ![]() | ** α-Ruby Brush**  | Crafted with [Ruby](https://terraria.gamepedia.com/Ruby) and [Silver Bars](https://terraria.gamepedia.com/Silver_Bar) | | |
+| ![]() | **α-Ruby Brush**  | Crafted with [Ruby](https://terraria.gamepedia.com/Ruby) and [Silver Bars](https://terraria.gamepedia.com/Silver_Bar) | | |
 | ![](https://i.imgur.com/Gu6VLrc.png) | **Ruby Brush**  | Crafted with [Ruby](https://terraria.gamepedia.com/Ruby) and [Gold Bars](https://terraria.gamepedia.com/Gold_bar) | | |
 | ![]() | **α-Sapphire Brush**  | Crafted with [Sapphire](https://terraria.gamepedia.com/Sapphire) and [Gold Bars](https://terraria.gamepedia.com/Gold_bar) | | |
 | ![](https://i.imgur.com/1ZcxTty.png) | **Diamond Brush**  | Crafted with [Diamond](https://terraria.gamepedia.com/Diamond) and [Platinum Bars](https://terraria.gamepedia.com/Platinum_Bar) | | |
