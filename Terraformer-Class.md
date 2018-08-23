@@ -76,4 +76,4 @@ Weapons that deal Null damage include the [Flare Gun](https://terraria.gamepedia
 
 ¹Will only break blocks that can be mined with a Copper Pickaxe
 
-²Will only break pure Sand and Hardened Sand, Silt, Ash, Snow, and Slush Blocks
+²Will only break Sand, Hardened Sand, Silt, Ash, Snow, and Slush Blocks
