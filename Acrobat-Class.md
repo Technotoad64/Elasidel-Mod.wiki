@@ -1,6 +1,6 @@
 The acrobat class takes the yoyos out of melee and expands on them, similarly to Expanded Sentries taking the sentries out of summoning. The acrobat class's yoyos include yoyos that are used to do techniques (other than "sleeping", which is when the yoyo is kept spinning at the end of its uncoiled string and is how Terraria yoyos are used normally) such as looping (where the yoyo is kept in constant revolution around the hand), off-string (where the yoyo is not tied directly to the string, allowing the yoyo to be thrown from the string and then caught on the string again) or freehand (where the yoyo's string ends in a counterweight instead of being tied to the user's hand, allowing the counterweight to be thrown from hand to hand). The acrobat class also features some things that are similar to yoyos, such as diabolos (which is like a combination of yoyo and juggling, and involves the manipulation of two sticks).
 
-The main types of yoyo used in the acrobat class are **sleepers** (vanilla yoyos), **loopers** (which revolve around the player), **off-string** (which behave like chakram, except they are affected by gravity), and **freehands** (which revolve around a counterweight).
+The main types of yoyo used in the acrobat class are **sleepers** (vanilla yoyos), **loopers** (which revolve around the player), **off-string** (which behave like chakram, except they are affected by gravity), and **freehands** (which closely revolve around a counterweight that behaves like a sleeper).
 
 
 
