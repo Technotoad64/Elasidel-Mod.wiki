@@ -56,8 +56,8 @@ The Artist class has two main types of weapons: Scribblers and Painters. All wea
 
 <details>
 
-| Image  | Name | Obtaining | Other | Tooltip | Projectiles |
-| :----: | :--: | --------- | :---: | ------- | :---------: |
+| Image  | Name | Obtaining | Other | Tooltip | Projectiles | Fluidity | Permanence | Setting Time |
+| :----: | :--: | --------- | :---: | ------- | :---------: | -------- | ---------- | ------------ |
 | ![](https://i.imgur.com/kFYyEr2.png) | **Topaz Brush**  | Crafted with [Topaz](https://terraria.gamepedia.com/Topaz) and [Tin Bars](https://terraria.gamepedia.com/Tin_Bar) | | |
 | ![]() | **Pyrope Brush**  | Crafted with [Pyrope](https://github.com/Technotoad64/Elasidel-Mod/wiki/Crafting-Materials) and [Tin Bars](https://terraria.gamepedia.com/Tin_Bar) | | |
 | ![](https://i.imgur.com/MlW8T9W.png) | **Amethyst Brush**  | Crafted with [Amethyst](https://terraria.gamepedia.com/Amethyst) and [Copper Bars](https://terraria.gamepedia.com/Copper_Bar) | | | ![](https://i.imgur.com/nvCX3mp.png) ![](https://i.imgur.com/cZLd0zH.gif) ![](https://i.imgur.com/oe8ByqY.gif) |
