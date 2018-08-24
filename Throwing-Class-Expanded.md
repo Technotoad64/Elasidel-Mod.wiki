@@ -27,7 +27,7 @@ Below is a list of all throwing-related content added in the Elasidel mod.
 ### Knives
 | Image  | Name | Obtaining | Notes |
 | :----: | :--: | --------- | ----- |
-| ![](https://i.imgur.com/soryKFj.png) | Unchained Knife | One from one [Chain Knife](https://terraria.gamepedia.com/Chain Knife) at a Work Bench | Not consumed on use
+| ![](https://i.imgur.com/soryKFj.png) | Unchained Knife | One from one [Chain Knife](https://terraria.gamepedia.com/Chain_Knife) at a Work Bench | Not consumed on use
 | ![](https://i.imgur.com/nPtqlac.png) | Vajra | 5 Black Blood and 500 [Throwing Knives](https://terraria.gamepedia.com/Throwing_Knife) at a [Hardmode Anvil](https://terraria.gamepedia.com/Hardmode_Anvils) | Not consumed on use
 
 ### Javelins
