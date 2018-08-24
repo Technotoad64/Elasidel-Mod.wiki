@@ -5,35 +5,37 @@ Below is a list of all throwing-related content added in the Elasidel mod.
 ### Darts
 | Image  | Name | Obtaining | Notes |
 | :----: | :--: | --------- | ----- |
-| ![](https://i.imgur.com/kgD6wTc.png) | Fire Throwing Dart | One from one [Flaming Arrow](https://terraria.gamepedia.com/Flaming_Arrow) By Hand |
-| ![](https://i.imgur.com/CEB0sFW.png) | Coldfire Throwing Dart | One from one [Frostburn Arrow](https://terraria.gamepedia.com/Frostburn_Arrow) By Hand |
-| ![](https://i.imgur.com/0YiMZIf.png) | Worm Throwing Dart | One from one [Unholy Arrow](https://terraria.gamepedia.com/Unholy_Arrow) By Hand |
-| ![](https://i.imgur.com/1E4jBn4.png) | Crawler Throwing Dart | One from one [Blood Arrow](https://github.com/Technotoad64/Elasidel-Mod/wiki/Others) By Hand |
-| ![](https://i.imgur.com/MTA3CqG.png) | Joker Throwing Dart | One from one [Jester's Arrow](https://terraria.gamepedia.com/Jester%27s_Arrow) By Hand |
-| ![](https://i.imgur.com/wmrMBV1.png) | Dante's Throwing Dart | One from one [Hellfire Arrow](https://terraria.gamepedia.com/Hellfire_Arrow) By Hand |
-| ![](https://i.imgur.com/N5L7zP1.png) | Unicorn Throwing Dart | One from one [Holy Arrow](https://terraria.gamepedia.com/Holy_Arrow) By Hand |
-| ![](https://i.imgur.com/0KaPnhU.png) | Toxic Throwing Dart | One from one [Venom Arrow](https://terraria.gamepedia.com/Venom_Arrow) By Hand |
-| ![](https://i.imgur.com/xWhrAxP.png) | Poison Throwing Dart | One from one [Poison Dart](https://terraria.gamepedia.com/Poison_Dart) or 100 from one [Stinger](https://terraria.gamepedia.com/Stinger) By Hand |
-| ![](https://i.imgur.com/s3FmLoN.png) | Crystal Throwing Dart | One from one [Crystal Dart](https://terraria.gamepedia.com/Crystal_Dart) or 100 from one [Crystal Shard](https://terraria.gamepedia.com/Crystal_Shard) By Hand |
-| ![](https://i.imgur.com/YIENAzl.png) | Cursed Throwing Dart | One from one [Cursed Dart](https://terraria.gamepedia.com/Cursed_Dart) or 100 from one [Cursed Flame](https://terraria.gamepedia.com/Cursed_Flame) By Hand |
-| ![](https://i.imgur.com/JOThkOY.png) | Ichor Throwing Dart | One from one [Ichor Dart](https://terraria.gamepedia.com/Ichor_Dart) or 100 from one [Ichor](https://terraria.gamepedia.com/Ichor) By Hand |
+| ![](https://i.imgur.com/kgD6wTc.png) | Fire Throwing Dart | One from one [Flaming Arrow](https://terraria.gamepedia.com/Flaming_Arrow) at a Work Bench |
+| ![](https://i.imgur.com/CEB0sFW.png) | Coldfire Throwing Dart | One from one [Frostburn Arrow](https://terraria.gamepedia.com/Frostburn_Arrow) at a Work Bench |
+| ![](https://i.imgur.com/0YiMZIf.png) | Worm Throwing Dart | One from one [Unholy Arrow](https://terraria.gamepedia.com/Unholy_Arrow) at a Work Bench |
+| ![](https://i.imgur.com/1E4jBn4.png) | Crawler Throwing Dart | One from one [Blood Arrow](https://github.com/Technotoad64/Elasidel-Mod/wiki/Others) at a Work Bench |
+| ![](https://i.imgur.com/MTA3CqG.png) | Joker Throwing Dart | One from one [Jester's Arrow](https://terraria.gamepedia.com/Jester%27s_Arrow) at a Work Bench |
+| ![](https://i.imgur.com/wmrMBV1.png) | Dante's Throwing Dart | One from one [Hellfire Arrow](https://terraria.gamepedia.com/Hellfire_Arrow) at a Work Bench |
+| ![](https://i.imgur.com/N5L7zP1.png) | Unicorn Throwing Dart | One from one [Holy Arrow](https://terraria.gamepedia.com/Holy_Arrow) at a Work Bench |
+| ![](https://i.imgur.com/0KaPnhU.png) | Toxic Throwing Dart | One from one [Venom Arrow](https://terraria.gamepedia.com/Venom_Arrow) at a Work Bench |
+| ![](https://i.imgur.com/xWhrAxP.png) | Poison Throwing Dart | One from one [Poison Dart](https://terraria.gamepedia.com/Poison_Dart) or 100 from one [Stinger](https://terraria.gamepedia.com/Stinger) at a Work Bench |
+| ![](https://i.imgur.com/s3FmLoN.png) | Crystal Throwing Dart | One from one [Crystal Dart](https://terraria.gamepedia.com/Crystal_Dart) or 100 from one [Crystal Shard](https://terraria.gamepedia.com/Crystal_Shard) at a Work Bench |
+| ![](https://i.imgur.com/YIENAzl.png) | Cursed Throwing Dart | One from one [Cursed Dart](https://terraria.gamepedia.com/Cursed_Dart) or 100 from one [Cursed Flame](https://terraria.gamepedia.com/Cursed_Flame) at a Work Bench |
+| ![](https://i.imgur.com/JOThkOY.png) | Ichor Throwing Dart | One from one [Ichor Dart](https://terraria.gamepedia.com/Ichor_Dart) or 100 from one [Ichor](https://terraria.gamepedia.com/Ichor) at a Work Bench |
 
 ### Caltrops
 | Image  | Name | Obtaining | Notes |
 | :----: | :--: | --------- | ----- |
-| ![](https://i.imgur.com/vt8T0SK.png) | Nailhead Caltrop | One from one [Nail](https://terraria.gamepedia.com/Nail) By Hand |
-| ![](https://i.imgur.com/XJULAP7.png) | Candy Corn Caltrop | One from one [Candy Corn](https://terraria.gamepedia.com/Candy_Corn) By Hand | Penetrates enemies, ricochets up to 4 times, and sticks to tiles on fifth impact
+| ![](https://i.imgur.com/vt8T0SK.png) | Nailhead Caltrop | One from one [Nail](https://terraria.gamepedia.com/Nail) at a Work Bench |
+| ![](https://i.imgur.com/XJULAP7.png) | Candy Corn Caltrop | One from one [Candy Corn](https://terraria.gamepedia.com/Candy_Corn) at a Work Bench | Penetrates enemies, ricochets up to 4 times, and sticks to tiles on fifth impact
 
 ### Knives
 | Image  | Name | Obtaining | Notes |
 | :----: | :--: | --------- | ----- |
+| ![](https://i.imgur.com/soryKFj.png) | Unchained Knife | One from one [Chain Knife](https://terraria.gamepedia.com/Chain Knife) at a Work Bench | Not consumed on use
 | ![](https://i.imgur.com/nPtqlac.png) | Vajra | 5 Black Blood and 500 [Throwing Knives](https://terraria.gamepedia.com/Throwing_Knife) at a [Hardmode Anvil](https://terraria.gamepedia.com/Hardmode_Anvils) | Not consumed on use
 
 ### Javelins
 | Image  | Name | Obtaining | Notes |
 | :----: | :--: | --------- | ----- |
-| ![](https://i.imgur.com/D27cVZh.png) | Stake Javelin | One from one [Stake](https://terraria.gamepedia.com/Stake) By Hand |
-| ![](https://i.imgur.com/qaqRXwK.png) | Stynger Javelin | One from one [Stynger Bolt](https://terraria.gamepedia.com/Stynger_Bolt) By Hand |
+| ![](https://i.imgur.com/D27cVZh.png) | Stake Javelin | One from one [Stake](https://terraria.gamepedia.com/Stake) at a Work Bench |
+| ![](https://i.imgur.com/2ffUNwA.png) | Stynger Javelin | One from one [Stynger Bolt](https://terraria.gamepedia.com/Stynger_Bolt) at a Work Bench |
+| ![](https://i.imgur.com/nn0potA.png) | South Pole | One from one [North Pole](https://terraria.gamepedia.com/North_Pole) at a Work Bench | Not consumed on use
 | ![]() | Arcing Thunderbolt | 75-100 dropped by [Zeus](https://github.com/Technotoad64/Elasidel-Mod/wiki/Olympian-Invasion) | Bounces between enemies like a Crystal Dart |
 
 ### Grenades
