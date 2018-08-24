@@ -18,12 +18,11 @@
 * [**Lunar Colony**](https://github.com/Technotoad64/Elasidel-Mod/wiki/Lunar-Colony)
 * [**Ozone**](https://github.com/Technotoad64/Elasidel-Mod/wiki/Ozone)
 * [**Remembered**](https://github.com/Technotoad64/Elasidel-Mod/wiki/Remembered)
+* [**Caverns Expansion**](https://github.com/Technotoad64/Elasidel-Mod/wiki/Caverns-Expanded)
 
 [**Banes**](https://github.com/Technotoad64/Elasidel-Mod/wiki/Banes)
 
 [**Bosses**](https://github.com/Technotoad64/Elasidel-Mod/wiki/Bosses)
-
-[**Enemies**](https://github.com/Technotoad64/Elasidel-Mod/wiki/Enemies)
 
 [**Olympian Invasion**](https://github.com/Technotoad64/Elasidel-Mod/wiki/Olympian-Invasion)
 
