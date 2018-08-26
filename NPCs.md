@@ -42,7 +42,9 @@ The **Broker** is an NPC that moves into any available housing if the player has
 | ![](https://d1u5p3l4wpay3k.cloudfront.net/sacredtools_gamepedia_en/f/f9/Infusion_Crystal.png?version=a6be2ae17d3772f36f972c9da8f165c3) | **Infusion Crystal³** | 2 ![](https://d1u5p3l4wpay3k.cloudfront.net/terraria_gamepedia/2/2c/Platinum_Coin.png?version=c838bd08a2e39b5e68da698cf5f4fa23) 50 ![](https://d1u5p3l4wpay3k.cloudfront.net/terraria_gamepedia/1/1f/Gold_Coin.png?version=1d8ff35fcbace590318c748278310663) | After [The Lunarians](https://sacredtools.gamepedia.com/The_Lunarians) have been defeated, if [Nuba](https://sacredtools.gamepedia.com/Nuba) and the [Pandolar Salvager](https://sacredtools.gamepedia.com/Pandolar_Salvager) are present |
 
 ¹This item is dependant on [Thorium](http://thoriummod.gamepedia.com) Mod
+
 ²This item is dependant on [Spirit](http://spiritmod.gamepedia.com) Mod
+
 ³This item is dependant on [SacredTools](http://sacredtools.gamepedia.com) Mod
 
 </details>
