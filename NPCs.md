@@ -1,5 +1,52 @@
 Below is a list of all NPCs added in the Elasidel mod.
 
+## ![]() Folklorist
+
+<details>
+
+The **Folklorist** is an NPC that moves into any available housing after the [TBA] is defeated.
+
+### Items sold
+
+| Image  | Name | Cost | Availability |
+| :----: | :--: | :--: | ------------ |
+| ![]() | **TBA** | TBA | TBA |
+
+
+</details>
+
+## ![]() Broker
+
+<details>
+
+The **Broker** is an NPC that moves into any available housing if the player has a [Defender Medal](https://terraria.gamepedia.com/Defender_Medal), [Vanquisher Medal¹](https://thoriummod.gamepedia.com/Vanquisher_Medal), [Blank Glyph²](https://spiritmod.gamepedia.com/Blank_Glyph), or [Lunar Coin³](https://sacredtools.gamepedia.com/Lunar_Coin), and there are at least 3 NPCs in the world. 
+
+### Items sold
+
+| Image  | Name | Cost | Availability |
+| :----: | :--: | :--: | ------------ |
+| ![](https://d1u5p3l4wpay3k.cloudfront.net/terraria_gamepedia/8/84/Green_Cap.png?version=9387a38002a9886bb27680422dd6159d) | **Green Cap** | 1 ![](https://d1u5p3l4wpay3k.cloudfront.net/terraria_gamepedia/1/1f/Gold_Coin.png?version=1d8ff35fcbace590318c748278310663) | If the [Guide](https://terraria.gamepedia.com/Guide) is present |
+| ![](https://d1u5p3l4wpay3k.cloudfront.net/terraria_gamepedia/3/36/Exotic_Scimitar.png?version=2d2c41eae05bc0c082fea410766e4f4a) | **Exotic Scimitar** | 2 ![](https://d1u5p3l4wpay3k.cloudfront.net/terraria_gamepedia/1/1f/Gold_Coin.png?version=1d8ff35fcbace590318c748278310663) 50![](https://d1u5p3l4wpay3k.cloudfront.net/terraria_gamepedia/4/4e/Silver_Coin.png?version=ef6f4e800d43064edf4b37feb40e8fe7) | If the [Dye Trader](https://terraria.gamepedia.com/Dye_Trader) is present |
+| ![](https://d1u5p3l4wpay3k.cloudfront.net/terraria_gamepedia/d/d1/Ale_Tosser.png?version=14ceabdd6ae16987fc60afd3ea1ca0fd) | **Ale Tosser** | 5 ![](https://d1u5p3l4wpay3k.cloudfront.net/terraria_gamepedia/4/4e/Silver_Coin.png?version=ef6f4e800d43064edf4b37feb40e8fe7) | If the [Tavernkeep](https://terraria.gamepedia.com/Tavernkeep) is present |
+| ![](https://d1u5p3l4wpay3k.cloudfront.net/terraria_gamepedia/9/90/Stylish_Scissors.png?version=5216a37178a112eba898ec84d7d5a2b7) | **Stylish Scissors** | 2 ![](https://d1u5p3l4wpay3k.cloudfront.net/terraria_gamepedia/1/1f/Gold_Coin.png?version=1d8ff35fcbace590318c748278310663) 50![](https://d1u5p3l4wpay3k.cloudfront.net/terraria_gamepedia/4/4e/Silver_Coin.png?version=ef6f4e800d43064edf4b37feb40e8fe7) | If the [Stylist](https://terraria.gamepedia.com/Stylist) is present |
+| ![](https://d1u5p3l4wpay3k.cloudfront.net/terraria_gamepedia/b/b0/Paintball_Gun.png?version=1e2a54bc6bf9622620557d1ddb119fda) | **Paintball Gun** |  2 ![](https://d1u5p3l4wpay3k.cloudfront.net/terraria_gamepedia/1/1f/Gold_Coin.png?version=1d8ff35fcbace590318c748278310663) 50![](https://d1u5p3l4wpay3k.cloudfront.net/terraria_gamepedia/4/4e/Silver_Coin.png?version=ef6f4e800d43064edf4b37feb40e8fe7) | If the [Painter](https://terraria.gamepedia.com/Painter) is present |
+| ![](https://d1u5p3l4wpay3k.cloudfront.net/terraria_gamepedia/8/8a/Red_Hat.png?version=d095a4feac3252ff79ca697079edc543) | **Red Hat** | 1 ![](https://d1u5p3l4wpay3k.cloudfront.net/terraria_gamepedia/1/1f/Gold_Coin.png?version=1d8ff35fcbace590318c748278310663) | If the [Clothier](https://terraria.gamepedia.com/Clothier) is present |
+| ![](https://d1u5p3l4wpay3k.cloudfront.net/terraria_gamepedia/9/9e/Happy_Grenade.png?version=ce0a7fcfdb991a54b9c22a07f5ab6649) | **Happy Grenade** | 2 ![](https://d1u5p3l4wpay3k.cloudfront.net/terraria_gamepedia/4/4e/Silver_Coin.png?version=ef6f4e800d43064edf4b37feb40e8fe7) | If the [Party Girl](https://terraria.gamepedia.com/Party_Girl) is present |
+| ![](https://d1u5p3l4wpay3k.cloudfront.net/terraria_gamepedia/7/7d/Classy_Cane.png?version=88672a33ce37f1c31fbe1330c220a880) | **Classy Cane** | 2 ![](https://d1u5p3l4wpay3k.cloudfront.net/terraria_gamepedia/1/1f/Gold_Coin.png?version=1d8ff35fcbace590318c748278310663) 50![](https://d1u5p3l4wpay3k.cloudfront.net/terraria_gamepedia/4/4e/Silver_Coin.png?version=ef6f4e800d43064edf4b37feb40e8fe7) | If the [Tax Collector](https://terraria.gamepedia.com/Tax_Collector) is present |
+| ![](https://d1u5p3l4wpay3k.cloudfront.net/terraria_gamepedia/f/fb/Peddler%27s_Hat.png?version=05d07693b482fbd05c5c4b717331c1f4) | **Peddler's Hat** | 1 ![](https://d1u5p3l4wpay3k.cloudfront.net/terraria_gamepedia/1/1f/Gold_Coin.png?version=1d8ff35fcbace590318c748278310663) 25![](https://d1u5p3l4wpay3k.cloudfront.net/terraria_gamepedia/4/4e/Silver_Coin.png?version=ef6f4e800d43064edf4b37feb40e8fe7) | During the day |
+| ![](https://d1u5p3l4wpay3k.cloudfront.net/thoriummod_gamepedia_en/f/fd/Family_Heirloom.png?version=7476026cb1436cc6c68944bb02d2c14d) | **Family Heirloom¹** | 2 ![](https://d1u5p3l4wpay3k.cloudfront.net/terraria_gamepedia/2/2c/Platinum_Coin.png?version=c838bd08a2e39b5e68da698cf5f4fa23) 50 ![](https://d1u5p3l4wpay3k.cloudfront.net/terraria_gamepedia/1/1f/Gold_Coin.png?version=1d8ff35fcbace590318c748278310663) | During the night |
+| ![](https://d1u5p3l4wpay3k.cloudfront.net/thoriummod_gamepedia_en/8/83/Thorium_Cube.png?version=3d09c1d6dbf5f3472de8cca7ec599351) | **Thorium Cube¹** | 1 ![](https://d1u5p3l4wpay3k.cloudfront.net/terraria_gamepedia/1/1f/Gold_Coin.png?version=1d8ff35fcbace590318c748278310663) 25![](https://d1u5p3l4wpay3k.cloudfront.net/terraria_gamepedia/4/4e/Silver_Coin.png?version=ef6f4e800d43064edf4b37feb40e8fe7) | If the [Diverman](https://thoriummod.gamepedia.com/Diverman) is present |
+| ![](https://d1u5p3l4wpay3k.cloudfront.net/thoriummod_gamepedia_en/9/98/Exile%27s_Helmet.png?version=5d04d8df63e0742aeaa3d675967816d3) | **Exile's Helmet¹** | 16 ![](https://d1u5p3l4wpay3k.cloudfront.net/terraria_gamepedia/1/1f/Gold_Coin.png?version=1d8ff35fcbace590318c748278310663) 25![](https://d1u5p3l4wpay3k.cloudfront.net/terraria_gamepedia/4/4e/Silver_Coin.png?version=ef6f4e800d43064edf4b37feb40e8fe7) | If the [Weapon Master](https://thoriummod.gamepedia.com/Weapon_Master) is present |
+| ![](https://d1u5p3l4wpay3k.cloudfront.net/thoriummod_gamepedia_en/3/3d/The_Ebon_Hammer.png?version=214e127bc108ddeafcb59eff39523923) | **The Ebon Hammer¹** | 5 ![](https://d1u5p3l4wpay3k.cloudfront.net/terraria_gamepedia/1/1f/Gold_Coin.png?version=1d8ff35fcbace590318c748278310663) | If the [Blacksmith](https://thoriummod.gamepedia.com/Blacksmith) is present |
+| ![](https://d1u5p3l4wpay3k.cloudfront.net/spiritmod_gamepedia_en/5/5a/Keystone_Shard.png?version=de54891b7d261979ddd9771fe97ff879) | **Keystone Shard²** | 80 ![](https://d1u5p3l4wpay3k.cloudfront.net/terraria_gamepedia/4/4e/Silver_Coin.png?version=ef6f4e800d43064edf4b37feb40e8fe7) | During the night |
+| ![](https://d1u5p3l4wpay3k.cloudfront.net/sacredtools_gamepedia_en/f/f9/Infusion_Crystal.png?version=a6be2ae17d3772f36f972c9da8f165c3) | **Infusion Crystal³** | 2 ![](https://d1u5p3l4wpay3k.cloudfront.net/terraria_gamepedia/2/2c/Platinum_Coin.png?version=c838bd08a2e39b5e68da698cf5f4fa23) 50 ![](https://d1u5p3l4wpay3k.cloudfront.net/terraria_gamepedia/1/1f/Gold_Coin.png?version=1d8ff35fcbace590318c748278310663) | After [The Lunarians](https://sacredtools.gamepedia.com/The_Lunarians) have been defeated, if [Nuba](https://sacredtools.gamepedia.com/Nuba) and the [Pandolar Salvager](https://sacredtools.gamepedia.com/Pandolar_Salvager) are present |
+
+¹This item is dependant on [Thorium](http://thoriummod.gamepedia.com) Mod
+²This item is dependant on [Spirit](http://spiritmod.gamepedia.com) Mod
+³This item is dependant on [SacredTools](http://sacredtools.gamepedia.com) Mod
+
+</details>
+
 ## ![](https://i.imgur.com/FNxHsPj.png) Traveling Chemist
 
 <details>
@@ -9,7 +56,7 @@ The **Traveling Chemist** is an NPC that randomly spawns on the Overworld.
 ### Items sold
 
 | Image  | Name | Cost | Availability |
-| :---: | :---: | :---: | --- |
+| :----: | :--: | :--: | ------------ |
 | ![](https://i.imgur.com/SzEuSHG.png) | **Steel-Tipped  Arrow** | TBA | While no other [arrow](https://terraria.gamepedia.com/Arrows) is being sold |
 | ![](https://i.imgur.com/LsIMANM.png) | **Desiccant-Tipped  Arrow** | TBA | While in the [Ocean](https://terraria.gamepedia.com/Ocean) |
 | ![](https://i.imgur.com/ZLcNmU6.png) | **Thermite-Tipped Arrow** | TBA | While in the [Snow Biome](https://terraria.gamepedia.com/Snow_biome) |
