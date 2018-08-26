@@ -18,7 +18,7 @@ Below is a list of all bosses added in the Elasidel mod.
 
 **Spawn**: Summoned by using a Mushstrosity in any Mushroom biome
 
-**Description**: ![https://cdn.discordapp.com/attachments/414030761021145091/471745548257591296/20180725_132607.jpg](This)
+**Description**: [This](https://cdn.discordapp.com/attachments/414030761021145091/471745548257591296/20180725_132607.jpg)
 
 **Attack(s)**: TBA <u>_TBA_</u>
 
