@@ -1,5 +1,41 @@
 Below is a list of all bosses added in the Elasidel mod.
 
+ ## Lord Chitin
+![]()
+<details>
+
+> _Post-[Queen Bee](https://terraria.gamepedia.com/Queen_Bee) Mushroom biome boss_
+
+> **Damage**: TBA/<u>_TBA_</u>
+
+> **Max Life**: TBA/<u>_TBA_</u>
+
+> **Defense**: TBA/<u>_TBA_</u>
+
+> **KB Resist**: 100%
+
+> **Immune to**: [![](https://d1u5p3l4wpay3k.cloudfront.net/terraria_gamepedia/1/11/Poisoned.png?version=05d20a8cccf1161cf713c24edbf37e76)](https://terraria.gamepedia.com/Poisoned)
+
+**Spawn**: Summoned by using a Mushstrosity in any Mushroom biome
+
+**Description**: ![https://cdn.discordapp.com/attachments/414030761021145091/471745548257591296/20180725_132607.jpg](This)
+
+**Attack(s)**: TBA <u>_TBA_</u>
+
+**Lore**: TBA...
+
+### Drops
+
+<details>
+
+| Image | Name | Quantity | Rate |
+| :---: | :--: | :------: | :--: |
+| ![]() | **Gray Scale** | 15-25 | 100% |
+
+</details>
+
+</details>
+
 ## Van Ghost
 
 <details>
@@ -32,6 +68,43 @@ Below is a list of all bosses added in the Elasidel mod.
 | :---: | :--: | :------: | :--: |
 | ![](https://i.imgur.com/HdZ8pPd.png) | **Spectoplasm** | 15-25 | 100% |
 
-</details
+</details>
+</details>
+ 
+ 
+ ## TBA
+![](https://cdn.discordapp.com/attachments/414030761021145091/460274685675044865/Gravedigger_head.png)
+<details>
+
+> _TBA_
+
+> **Damage**: TBA/<u>_TBA_</u>
+
+> **Max Life**: TBA/<u>_TBA_</u>
+
+> **Defense**: TBA/<u>_TBA_</u>
+
+> **KB Resist**: 100%
+
+> **Immune to**: TBA
+
+**Spawn**: TBA
+
+**Description**: TBA
+
+**Attack(s)**: TBA <u>_TBA_</u>
+
+**Lore**: TBA...
+
+### Drops
+
+<details>
+
+| Image | Name | Quantity | Rate |
+| :---: | :--: | :------: | :--: |
+| ![]() | **Gray Scale** | 15-25 | 100% |
 
 </details>
+
+</details>
+
