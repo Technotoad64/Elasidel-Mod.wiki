@@ -4,14 +4,15 @@ Below is a list of all NPCs added in the Elasidel mod.
 
 <details>
 
-The **Folklorist** is an NPC that moves into any available housing after the [TBA] is defeated.
+The **Folklorist** is an NPC that moves into any available housing after the [TBA] is defeated. Selecting the "Story" option in the dialogue window will have the Folklorist say a piece of lore from the Elasidel mod. If the player has a [Lore Item](https://calamitymod.gamepedia.com/Lore#Lore_Items)¹, the Folklorist will trade it for the Treasure Bag of the boss that drops it, even in normal mode.
 
 ### Items sold
 
 | Image  | Name | Cost | Availability |
 | :----: | :--: | :--: | ------------ |
-| ![]() | **TBA** | TBA | TBA |
+| ![]() | **Ancient Pillar** | TBA | Hardmode |
 
+¹This item is dependant on [Calamity](https://calamitymod.gamepedia.com) Mod
 
 </details>
 
