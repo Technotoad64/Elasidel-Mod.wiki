@@ -10,13 +10,13 @@ The **Traveling Chemist** is an NPC that randomly spawns on the Overworld.
 
 | Image  | Name | Cost | Availability |
 | :---: | :---: | :---: | --- |
-| ![](https://i.imgur.com/SzEuSHG.png) | **Steel-Tipped  Arrows** | TBA | While no other [arrow](https://terraria.gamepedia.com/Arrows) is being sold |
-| ![](https://i.imgur.com/LsIMANM.png) | **Desiccant-Tipped  Arrows** | TBA | While in the [Ocean](https://terraria.gamepedia.com/Ocean) |
-| ![](https://i.imgur.com/ZLcNmU6.png) | **Thermite-Tipped Arrows** | TBA | While in the [Snow Biome](https://terraria.gamepedia.com/Snow_biome) |
-| ![](https://i.imgur.com/qkIBfpK.png) | **Allicin-Tipped Arrows** | TBA | While in the [Corruption](https://terraria.gamepedia.com/The_Corruption) after the [Eater of Worlds](https://terraria.gamepedia.com/Eater_of_Worlds) has been defeated |
-| ![](https://i.imgur.com/ue4WSXT.png) | **Ferrous Sulfate-Tipped Arrows** | TBA | While in the [Crimson](https://terraria.gamepedia.com/The_Crimson) after the [Brain of Cthulhu](https://terraria.gamepedia.com/Brain_of_Cthulhu) has been defeated |
-| ![](https://i.imgur.com/h10LhoG.png) | **Diatomite-Tipped Arrows** | TBA | While in the [Jungle](https://terraria.gamepedia.com/Jungle) after [Queen Bee](https://terraria.gamepedia.com/Queen_Bee) has been defeated |
-| ![](https://i.imgur.com/fMdjf6y.png) | **Liquid Air-Tipped Arrows** | TBA | During a [Blood Moon](https://terraria.gamepedia.com/Blood_Moon) |
+| ![](https://i.imgur.com/SzEuSHG.png) | **Steel-Tipped  Arrow** | TBA | While no other [arrow](https://terraria.gamepedia.com/Arrows) is being sold |
+| ![](https://i.imgur.com/LsIMANM.png) | **Desiccant-Tipped  Arrow** | TBA | While in the [Ocean](https://terraria.gamepedia.com/Ocean) |
+| ![](https://i.imgur.com/ZLcNmU6.png) | **Thermite-Tipped Arrow** | TBA | While in the [Snow Biome](https://terraria.gamepedia.com/Snow_biome) |
+| ![](https://i.imgur.com/qkIBfpK.png) | **Allicin-Tipped Arrow** | TBA | While in the [Corruption](https://terraria.gamepedia.com/The_Corruption) after the [Eater of Worlds](https://terraria.gamepedia.com/Eater_of_Worlds) has been defeated |
+| ![](https://i.imgur.com/ue4WSXT.png) | **Ferrous Sulfate-Tipped Arrow** | TBA | While in the [Crimson](https://terraria.gamepedia.com/The_Crimson) after the [Brain of Cthulhu](https://terraria.gamepedia.com/Brain_of_Cthulhu) has been defeated |
+| ![](https://i.imgur.com/h10LhoG.png) | **Diatomite-Tipped Arrow** | TBA | While in the [Jungle](https://terraria.gamepedia.com/Jungle) after [Queen Bee](https://terraria.gamepedia.com/Queen_Bee) has been defeated |
+| ![](https://i.imgur.com/fMdjf6y.png) | **Liquid Air-Tipped Arrow** | TBA | During a [Blood Moon](https://terraria.gamepedia.com/Blood_Moon) |
 | ![](https://cdn.discordapp.com/attachments/415293860759994370/422477384323956736/AcidTippedArrow.png) | **Acid-Tipped Arrows** | TBA | While in the [Jungle](https://terraria.gamepedia.com/Jungle) after [Golem](https://terraria.gamepedia.com/Golem) has been defeated |
 | ![](https://camo.githubusercontent.com/9b7f7f464a188548b0d2f637e8f092701eb58d49/68747470733a2f2f692e696d6775722e636f6d2f476f53455058482e706e67) | **Hybrid °0** | TBA | While no other [yoyo](https://github.com/Technotoad64/Elasidel-Mod/wiki/Acrobat-Class) is being sold |
 | ![](https://camo.githubusercontent.com/98855bf20bbf4ea65f33b651fb7ee8c6c62f9aa7/68747470733a2f2f692e696d6775722e636f6d2f716a3759697a4b2e706e67) | **Hybrid °0Ds** | TBA | While in the [Ocean](https://terraria.gamepedia.com/Ocean) |
@@ -26,6 +26,13 @@ The **Traveling Chemist** is an NPC that randomly spawns on the Overworld.
 | ![](https://camo.githubusercontent.com/be8d9dc5d6573b9dadfe516d7a0b9a5e026ee41d/68747470733a2f2f692e696d6775722e636f6d2f634750466249572e706e67) | **Hybrid °0Os** | TBA | At night, while in the center third of the map, after the [Eye of Cthulhu](https://terraria.gamepedia.com/Eye_of_Cthulhu) has been defeated |
 | ![](https://camo.githubusercontent.com/c605b3d624a8bf29644894d5433f2fe9711e3c09/68747470733a2f2f692e696d6775722e636f6d2f48707a48534f4b2e706e67) | **Hybrid °0Di** | TBA | While in the [Jungle](https://terraria.gamepedia.com/Jungle) after [Queen Bee](https://terraria.gamepedia.com/Queen_Bee) has been defeated |
 | ![](https://camo.githubusercontent.com/fe8eae81dc61e0ed8a2cc322f4e7621bb3b6d82a/68747470733a2f2f692e696d6775722e636f6d2f464a364d4c76592e706e67) | **Hybrid °0Cd** | TBA | At night, while in the outer Dungeon-side third of the map, after the [Eye of Cthulhu](https://terraria.gamepedia.com/Eye_of_Cthulhu) has been defeated |
+| ![]() | **Flask of Desiccant** | TBA | While in the [Ocean](https://terraria.gamepedia.com/Ocean) |
+| ![]() | **Flask of Thermite** | TBA | While in the [Snow Biome](https://terraria.gamepedia.com/Snow_biome) |
+| ![]() | **Flask of Allicin** | TBA | While in the [Corruption](https://terraria.gamepedia.com/The_Corruption) after the [Eater of Worlds](https://terraria.gamepedia.com/Eater_of_Worlds) has been defeated |
+| ![]() | **Flask of Ferrous Sulfate** | TBA | While in the [Crimson](https://terraria.gamepedia.com/The_Crimson) after the [Brain of Cthulhu](https://terraria.gamepedia.com/Brain_of_Cthulhu) has been defeated |
+| ![]() | **Flask of Diatomite** | TBA | While in the [Jungle](https://terraria.gamepedia.com/Jungle) after [Queen Bee](https://terraria.gamepedia.com/Queen_Bee) has been defeated |
+| ![]() | **Flask of Liquid Air** | TBA | During a [Blood Moon](https://terraria.gamepedia.com/Blood_Moon) |
+| ![]() | **Flask of Acid** | TBA | While in the [Jungle](https://terraria.gamepedia.com/Jungle) after [Golem](https://terraria.gamepedia.com/Golem) has been defeated |
 | ![](https://d1u5p3l4wpay3k.cloudfront.net/terraria_gamepedia/4/4e/Yellow_Torch.png?version=3b29f0efe0eb95da95290b9778f91977) | **Yellow Torch** | 1 ![](https://d1u5p3l4wpay3k.cloudfront.net/terraria_gamepedia/4/4e/Silver_Coin.png?version=ef6f4e800d43064edf4b37feb40e8fe7)| Day, while no other [torch](https://terraria.gamepedia.com/Torch) is being sold |
 | ![]() | **Brown Torch** | 1 ![](https://d1u5p3l4wpay3k.cloudfront.net/terraria_gamepedia/4/4e/Silver_Coin.png?version=ef6f4e800d43064edf4b37feb40e8fe7)| Night, while no other [torch](https://terraria.gamepedia.com/Torch) is being sold |
 | ![](https://d1u5p3l4wpay3k.cloudfront.net/terraria_gamepedia/d/d4/Orange_Torch.png?version=aaa222d77837033d72ab4a5c10398882) | **Orange Torch** | 1 ![](https://d1u5p3l4wpay3k.cloudfront.net/terraria_gamepedia/4/4e/Silver_Coin.png?version=ef6f4e800d43064edf4b37feb40e8fe7)| Day, while in the [Desert](https://terraria.gamepedia.com/Desert) |
