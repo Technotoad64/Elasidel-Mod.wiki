@@ -29,14 +29,15 @@ Below is a list of all summoner-related content added in the Elasidel mod.
 | Image  | Name | Obtaining | Summons | Minion Image |
 | :----: | :--: | --------- | ------- | :----------: |
 | ![]() | Lovely Staff | Dropped by [Aphrodite](https://github.com/Technotoad64/Elasidel-Mod/wiki/Olympian-Invasion) | Dove
+</details>
 
 ### Other minions
 <details>
 
-| Image  | Name | Obtaining | Summons | Minion Image | Behaviour |
-| :----: | :--: | --------- | ------- | :----------: | --------- |
+| Image  | Name | Obtaining | Summons | Behaviour | Minion Image |
+| :----: | :--: | --------- | ------- | --------- | :----------: |
 | ![](https://i.imgur.com/crfjv1b.png) | True Night's Beast | A Night's Beast and a [Broken Hero Sword](https://terraria.gamepedia.com/Broken_Hero_Sword) at a [Hardmode Anvil](https://terraria.gamepedia.com/Hardmode_Anvils) | Winged Chimera | Unicorn AI if enemies are within 10 tiles, Bat AI (ID 14) otherwise
-| ![]() | True Light's Steed | A Light's Steed and a [Broken Hero Sword](https://terraria.gamepedia.com/Broken_Hero_Sword) at a [Hardmode Anvil](https://terraria.gamepedia.com/Hardmode_Anvils) | Winged Unicorn | ![](https://i.imgur.com/lY8K1Fp.png) | Unicorn AI if enemies are within 10 tiles, Hovering AI (ID 22) otherwise
+| ![]() | True Light's Steed | A Light's Steed and a [Broken Hero Sword](https://terraria.gamepedia.com/Broken_Hero_Sword) at a [Hardmode Anvil](https://terraria.gamepedia.com/Hardmode_Anvils) | Winged Unicorn | Unicorn AI if enemies are within 10 tiles, Hovering AI (ID 22) otherwise | ![](https://i.imgur.com/lY8K1Fp.png) |
 | ![](https://i.imgur.com/viFyU0I.png) | Mater Terra Vult | A True Light's Steed and a True Night's Beast at a [Hardmode Anvil](https://terraria.gamepedia.com/Hardmode_Anvils) | Draconequus | Unicorn AI if enemies are within 10 tiles, Flying AI (ID 5) otherwise
 | ![]() | Tome of the Unknown Soldier | Found in Forgotten biome chest in the Dungeon | Forgotten Warrior
 
