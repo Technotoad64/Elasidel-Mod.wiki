@@ -2,20 +2,44 @@ Below is a list of all summoner-related content added in the Elasidel mod.
 
 ## Weapons
 
+### [Fighter AI](https://terraria.gamepedia.com/Fighter_AI) (ID 3) minions
+<details>
 
 | Image  | Name | Obtaining | Summons | Minion Image |
 | :----: | :--: | --------- | ------- | :----------: |
 | ![](https://i.imgur.com/qNnyiIH.png) | Unholy Goat Staff | 9 [Demonite Bar](https://terraria.gamepedia.com/Demonite_Bar)s at an [Anvil](https://terraria.gamepedia.com/Pre-Hardmode_Anvils) | Demonite Goat | 
 | ![](https://i.imgur.com/teg78GF.png) | Bloody Goat Staff | 9 [Crimtane Bar](https://terraria.gamepedia.com/Crimtane_Bar)s at an [Anvil](https://terraria.gamepedia.com/Pre-Hardmode_Anvils) | Crimtane Goat | ![](https://i.imgur.com/f1UTl0F.png)
 | ![](https://i.imgur.com/R6maj4y.png) | Serpent Staff | 8 [Jungle Spore](https://terraria.gamepedia.com/Jungle_Spores)s, 5 [Stinger](https://terraria.gamepedia.com/Stinger)s, and 1 [Vine](https://terraria.gamepedia.com/Vine) at an [Anvil](https://terraria.gamepedia.com/Pre-Hardmode_Anvils) | Mahogany Snake | ![](https://i.imgur.com/c3h8kaC.png)
+</details>
+
+### Unicorn [AI](https://terraria.gamepedia.com/AI) (ID 26) minions
+<details>
+
+| Image  | Name | Obtaining | Summons | Minion Image |
+| :----: | :--: | --------- | ------- | :----------: |
 | ![](https://i.imgur.com/8a6x74q.png) | Lion Staff | 10 [Ancient Cobalt Bar](https://github.com/Technotoad64/Elasidel-Mod/wiki/Crafting-Materials)s at an [Anvil](https://terraria.gamepedia.com/Pre-Hardmode_Anvils) or found in a [Dungeon](https://terraria.gamepedia.com/Dungeon) chest | Ancient Lion | 
 | ![](https://i.imgur.com/RrFOZsZ.png) | Night's Beast | A Bloody/Unholy Goat Staff, a Serpent Staff, a Lion Staff, and an [Imp Staff](https://terraria.gamepedia.com/Imp_Staff) at a [Crimson/Demon Altar](https://terraria.gamepedia.com/Altar) | Chimera
-| ![](https://i.imgur.com/crfjv1b.png) | True Night's Beast | A Night's Beast and a [Broken Hero Sword](https://terraria.gamepedia.com/Broken_Hero_Sword) at a [Hardmode Anvil](https://terraria.gamepedia.com/Hardmode_Anvils) | Winged Chimera
 | ![](https://i.imgur.com/7q4aMAd.png) | Light's Steed | 12 [Hallowed Bar](https://terraria.gamepedia.com/Hallowed_Bar)s at a [Hardmode Anvil](https://terraria.gamepedia.com/Hardmode_Anvils) | Unicorn | ![](https://i.imgur.com/i1gOlEJ.png)
-| ![]() | True Light's Steed | A Light's Steed and a [Broken Hero Sword](https://terraria.gamepedia.com/Broken_Hero_Sword) at a [Hardmode Anvil](https://terraria.gamepedia.com/Hardmode_Anvils) | Winged Unicorn | ![](https://i.imgur.com/lY8K1Fp.png)
-| ![](https://i.imgur.com/viFyU0I.png) | Mater Terra Vult | A True Light's Steed and a True Night's Beast at a [Hardmode Anvil](https://terraria.gamepedia.com/Hardmode_Anvils) | Draconequus
-| ![]() | Tome of the Unknown Soldier | Found in Forgotten biome chest in the Dungeon | Forgotten Warrior
+| ![]() | Grim Staff | 12 [Lavendrite Bar](https://github.com/Technotoad64/Elasidel-Mod/wiki/Crafting-Materials)s at a [Hardmode Anvil](https://terraria.gamepedia.com/Hardmode_Anvils) | Church Grim | ![]()
+</details>
+
+### Flying Fish [AI](https://terraria.gamepedia.com/AI) (ID 44) minions
+<details>
+
+| Image  | Name | Obtaining | Summons | Minion Image |
+| :----: | :--: | --------- | ------- | :----------: |
 | ![]() | Lovely Staff | Dropped by [Aphrodite](https://github.com/Technotoad64/Elasidel-Mod/wiki/Olympian-Invasion) | Dove
+
+### Other minions
+<details>
+
+| Image  | Name | Obtaining | Summons | Minion Image | Behaviour |
+| :----: | :--: | --------- | ------- | :----------: | --------- |
+| ![](https://i.imgur.com/crfjv1b.png) | True Night's Beast | A Night's Beast and a [Broken Hero Sword](https://terraria.gamepedia.com/Broken_Hero_Sword) at a [Hardmode Anvil](https://terraria.gamepedia.com/Hardmode_Anvils) | Winged Chimera | Unicorn AI if enemies are within 10 tiles, Bat AI (ID 14) otherwise
+| ![]() | True Light's Steed | A Light's Steed and a [Broken Hero Sword](https://terraria.gamepedia.com/Broken_Hero_Sword) at a [Hardmode Anvil](https://terraria.gamepedia.com/Hardmode_Anvils) | Winged Unicorn | ![](https://i.imgur.com/lY8K1Fp.png) | Unicorn AI if enemies are within 10 tiles, Hovering AI (ID 22) otherwise
+| ![](https://i.imgur.com/viFyU0I.png) | Mater Terra Vult | A True Light's Steed and a True Night's Beast at a [Hardmode Anvil](https://terraria.gamepedia.com/Hardmode_Anvils) | Draconequus | Unicorn AI if enemies are within 10 tiles, Flying AI (ID 5) otherwise
+| ![]() | Tome of the Unknown Soldier | Found in Forgotten biome chest in the Dungeon | Forgotten Warrior
+
 
 ## Armor
 
