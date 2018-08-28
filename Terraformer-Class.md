@@ -1,37 +1,66 @@
 The Terraformer class is a mini-class specialised for mining, terraforming, and exploration. Weapons for the Terraformer class deal Null damage.
 Weapons that deal Null damage include the [Flare Gun](https://terraria.gamepedia.com/Flare_Gun), [Sandgun](https://terraria.gamepedia.com/Sandgun), [Pickaxes](https://terraria.gamepedia.com/Pickaxes), [Drills](https://terraria.gamepedia.com/Drills), [Axes](https://terraria.gamepedia.com/Axes), [Chainsaws](https://terraria.gamepedia.com/Chainsaws), [Hammers](https://terraria.gamepedia.com/Hammers), [Staff of Regrowth](https://terraria.gamepedia.com/Staff_of_Regrowth), [Land Mine](https://terraria.gamepedia.com/Land_Mine), [Thrown Explosives](https://terraria.gamepedia.com/Explosives_(class)), and [Thrown Waters](https://terraria.gamepedia.com/Thrown_Water).
 
+## Weapons
+
+
 ### Pickaxes
+<details>
+
 | Image  | Name | Obtaining | Behaviour |
 | :----: | :--: | --------- | --------- |
 | ![]() | ** ** |  |  |
+</details>
+
 
 ### Axes
+<details>
+
 | Image  | Name | Obtaining | Behaviour |
 | :----: | :--: | --------- | --------- |
 | ![]() | ** ** |  |  |
+</details>
+
 
 ### Hammers
+<details>
+
 | Image  | Name | Obtaining | Behaviour |
 | :----: | :--: | --------- | --------- |
 | ![]() | ** ** |  |  |
+</details>
+
 
 ### Drills
+<details>
+
 | Image  | Name | Obtaining | Behaviour |
 | :----: | :--: | --------- | --------- |
 | ![]() | ** ** |  |  |
+</details>
+
 
 ### Chainsaws
+<details>
+
 | Image  | Name | Obtaining | Behaviour |
 | :----: | :--: | --------- | --------- |
 | ![]() | ** ** |  |  |
+</details>
+
 
 ### Sandguns and Flare Guns
+<details>
+
 | Image  | Name | Obtaining | Behaviour |
 | :----: | :--: | --------- | --------- |
 | ![]() | ** ** |  |  |
+</details>
+
 
 ### Thrown Waters
+<details>
+
 | Image  | Name | Obtaining | Conversion |
 | :----: | :--: | --------- | ---------- |
 | ![](https://i.imgur.com/XCw5WsZ.png) | **Shade Water** | 7 crafted from 1 [Unholy Water](https://terraria.gamepedia.com/Thrown_Water) and 1 [Distilled Water](https://github.com/Technotoad64/Elasidel-Mod/wiki/Banes#bane-list) at a [Bottle](https://terraria.gamepedia.com/Bottle_(crafting_station)) | Converts [Purity](https://terraria.gamepedia.com/Purity) or [Corruption](https://terraria.gamepedia.com/The_Corruption) to [Wither](https://github.com/Technotoad64/Elasidel-Mod/wiki/Wither)
@@ -55,8 +84,12 @@ Weapons that deal Null damage include the [Flare Gun](https://terraria.gamepedia
 ¹This item is dependant on [Spirit](http://spiritmod.gamepedia.com) Mod
 
 ²This item is dependant on [SacredTools](http://sacredtools.gamepedia.com) Mod 
+</details>
+
 
 ### Explosives
+<details>
+
 | Image  | Name | Obtaining | Blast Radius (Tiles) | Behaviour | Tooltip |
 | :----: | :--: | --------- | -------------------- | --------- | ------- |
 | ![](https://i.imgur.com/kNzaPmz.png) | **Doublemite** | Two Dynamite by hand | 12 | Explodes in 8 seconds |
@@ -77,3 +110,4 @@ Weapons that deal Null damage include the [Flare Gun](https://terraria.gamepedia
 ¹Will only break blocks that can be mined with a Copper Pickaxe
 
 ²Will only break Sand, Hardened Sand, Silt, Ash, Snow, and Slush Blocks
+</details>
