@@ -2,7 +2,7 @@ Below is a list of all summoner-related content added in the Elasidel mod.
 
 ## Weapons
 
-### [Fighter AI](https://terraria.gamepedia.com/Fighter_AI) (ID 3) minions
+### [Fighter](https://terraria.gamepedia.com/Fighter_AI) AI (ID 3) minions
 <details>
 
 | Image  | Name | Obtaining | Summons | Minion Image |
