@@ -4,12 +4,15 @@ The main types of yoyo used in the acrobat class are **sleepers** (vanilla yoyos
 
 
 
-
-## Sleepers
+## Yoyos
 
 <details>
 
-### Main Progression
+### Sleepers
+
+<details>
+
+#### Main Progression
 
 | Image | Name | Obtaining | Other | Projectile |
 | :---: | :--: | --------- | ----- | :--------: |
@@ -24,7 +27,7 @@ The main types of yoyo used in the acrobat class are **sleepers** (vanilla yoyos
 | ![](https://i.imgur.com/X6ZprNe.png) | **Victorian**  | Crafted from a [Wooden Yoyo](https://terraria.gamepedia.com/Wooden_Yoyo) and [Cogs](https://terraria.gamepedia.com/Cog) at a [Work Bench](https://terraria.gamepedia.com/Work_Bench) | Spreads damaging cogs on the ground on hit | ![](https://i.imgur.com/6NYZyv1.png)
 | ![](https://i.imgur.com/cGmGrM8.png) | **Cyber**  | Crafted from a [Wooden Yoyo](https://terraria.gamepedia.com/Wooden_Yoyo) and [Nanites](https://terraria.gamepedia.com/Nanites) at a [Work Bench](https://terraria.gamepedia.com/Work_Bench) | Inflicts [Confused](https://terraria.gamepedia.com/Confused) | ![](https://i.imgur.com/rg7HE1E.png)
 
-### Baneful Progression
+#### Baneful Progression
 
 The yoyos on the table below are all crafted with a [bane](https://github.com/Technotoad64/Elasidel-Mod/wiki/Banes).
 
@@ -43,7 +46,7 @@ The yoyos on the table below are all crafted with a [bane](https://github.com/Te
 
 </details>
 
-## Loopers
+### Loopers
 
 <details>
 
@@ -61,7 +64,7 @@ The yoyos on the table below are all crafted with a [bane](https://github.com/Te
 
 </details>
 
-## Off-strings
+### Off-strings
 
 <details>
 
@@ -76,8 +79,7 @@ The yoyos on the table below are all crafted with a [bane](https://github.com/Te
 
 </details>
 
-
-## Freehands
+### Freehands
 
 <details>
 
@@ -88,7 +90,9 @@ The yoyos on the table below are all crafted with a [bane](https://github.com/Te
 | ![](https://i.imgur.com/SnPeLpO.png) | **True Apostolic**  | Crafted from a [Broken Hero Sword](https://terraria.gamepedia.com/Broken_Hero_Sword) and an Apostolic at a [Mythril](https://terraria.gamepedia.com/Hardmode_Anvils)/[Orichalcum](https://terraria.gamepedia.com/Hardmode_Anvils) Anvil | Creates a [True Excalibur](https://terraria.gamepedia.com/True_Excalibur) sword beam every 4 seconds towards the cursor | ![](https://i.imgur.com/qFF6wYR.png) ![](https://i.imgur.com/E2sQ8nb.png)
 | ![](https://i.imgur.com/ISUDEaC.png) | **Cirque du Monde**  | Crafted from a True Chasm and a True Apostolic at a [Mythril](https://terraria.gamepedia.com/Hardmode_Anvils)/[Orichalcum](https://terraria.gamepedia.com/Hardmode_Anvils) Anvil | Creates a [Terra Blade](https://terraria.gamepedia.com/Terra_Blade) sword beam every 2 seconds towards the cursor | ![](https://i.imgur.com/QkZbLxX.png) ![](https://i.imgur.com/ZqNegZw.png)
 | ![]() | **Sage Sage**  | Found in Forest biome chest in the Dungeon | TBA |
-| ![](https://i.imgur.com/yTYYwnI.png) | **Mercurial**  | Crafted from 18 [Mercurial Fragments](https://github.com/Technotoad64/Elasidel-Mod/wiki/Pillars#-mercury--mercurial-pillar) at an [Ancient Manipulator](https://terraria.gamepedia.com/Ancient_Manipulator) | Inflicts [Mercury Sickness](https://github.com/Technotoad64/Elasidel-Mod/wiki/Buffs-and-Debuffs) every 5 hits | ![](https://i.imgur.com/qRF4onW.png) ![](https://i.imgur.com/dTyiSGQ.png)
+| ![](https://i.imgur.com/yTYYwnI.png) | **Mercurial**  | Crafted from 18 [Mercurial Fragments](https://github.com/Technotoad64/Elasidel-Mod/wiki/Pillars#-mercury--mercurial-pillar) at an [Ancient Manipulator](https://terraria.gamepedia.com/Ancient_Manipulator) | Inflicts [Mercury Sickness](https://github.com/Technotoad64/Elasidel-Mod/wiki/Buffs-and-Debuffs) every 5 hits | ![](https://i.imgur.com/qRF4onW.png) ![](https://i.imgur.com/dTyiSGQ.png) |
+
+</details>
 
 </details>
 
@@ -105,7 +109,7 @@ The yoyos on the table below are all crafted with a [bane](https://github.com/Te
 
 <details>
 
-| Image  | Name | Effect | Obtaining | Notes |
+| Image  | Name | Effect | Obtaining | Other |
 | :----: | :--: | ------ | --------- | ----- |
-| ![]() | **TBA** | TBA | TBA |  |
+| ![]() | **TBA** | TBA | TBA | TBA |
 </details>
