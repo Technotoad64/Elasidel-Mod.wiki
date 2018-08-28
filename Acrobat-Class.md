@@ -91,3 +91,21 @@ The yoyos on the table below are all crafted with a [bane](https://github.com/Te
 | ![](https://i.imgur.com/yTYYwnI.png) | **Mercurial**  | Crafted from 18 [Mercurial Fragments](https://github.com/Technotoad64/Elasidel-Mod/wiki/Pillars#-mercury--mercurial-pillar) at an [Ancient Manipulator](https://terraria.gamepedia.com/Ancient_Manipulator) | Inflicts [Mercury Sickness](https://github.com/Technotoad64/Elasidel-Mod/wiki/Buffs-and-Debuffs) every 5 hits | ![](https://i.imgur.com/qRF4onW.png) ![](https://i.imgur.com/dTyiSGQ.png)
 
 </details>
+
+## Potions
+
+<details>
+
+| Image  | Name | Effect | Obtaining | Buff Name |
+| :----: | :--: | ------ | --------- | :-------: |
+| ![]() | **TBA** | TBA | TBA | TBA |
+</details>
+
+## Accessories
+
+<details>
+
+| Image  | Name | Effect | Obtaining | Notes |
+| :----: | :--: | ------ | --------- | ----- |
+| ![]() | **TBA** | TBA | TBA |  |
+</details>
