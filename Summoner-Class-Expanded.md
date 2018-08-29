@@ -29,7 +29,7 @@ Below is a list of all summoner-related content added in the Elasidel mod.
 | Image  | Name | Obtaining | Summons | Minion Image |
 | :----: | :--: | --------- | ------- | :----------: |
 | ![]() | Lovely Staff | Dropped by [Aphrodite](https://github.com/Technotoad64/Elasidel-Mod/wiki/Olympian-Invasion) | Dove
-| ![]() | Shadowflame Staff | Dropped by [Goblin Summoner](https://terraria.gamepedia.com/Goblin_Summoner) | Shadowflame Apparition | ![](https://i.imgur.com/m76HtWs.png)
+| ![]() | Shadowflame Staff | Dropped by [Goblin Summoner](https://terraria.gamepedia.com/Goblin_Summoner) | Shadowflame Apparition | ![](https://i.imgur.com/wfu7mPt.png)
 </details>
 
 ### Other minions
