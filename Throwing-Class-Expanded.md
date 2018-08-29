@@ -21,8 +21,8 @@ Below is a list of all throwing-related content added in the Elasidel mod.
 ### Caltrops
 | Image  | Name | Obtaining | Notes |
 | :----: | :--: | --------- | ----- |
-| ![](https://i.imgur.com/vt8T0SK.png) | Nailhead Caltrop | One from one [Nail](https://terraria.gamepedia.com/Nail) at a Work Bench |
-| ![](https://i.imgur.com/XJULAP7.png) | Candy Corn Caltrop | One from one [Candy Corn](https://terraria.gamepedia.com/Candy_Corn) at a Work Bench | Penetrates enemies, ricochets up to 4 times, and sticks to tiles on fifth impact
+| ![](https://i.imgur.com/vt8T0SK.png) | Nailhead Caltrop | One from one [Nail](https://terraria.gamepedia.com/Nail) at a Work Bench | Explodes after a short delay
+| ![](https://i.imgur.com/XJULAP7.png) | Candy Corn Caltrop | One from one [Candy Corn](https://terraria.gamepedia.com/Candy_Corn) at a Work Bench | Ricochets 4 times before sticking
 
 ### Knives
 | Image  | Name | Obtaining | Notes |
