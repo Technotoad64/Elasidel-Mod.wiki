@@ -1,4 +1,4 @@
-Below is a list of content added to Caverns-level minibiomes by the Elasidel mod.
+Below is a list of content added to Cavern-level environments by the Elasidel mod.
 
 ## Enemies
 | Image | Name | Behaviour | Location | Drops |
