@@ -23,9 +23,12 @@ Below is the list of all buffs and debuffs added in the Elasidel mod.
 
 | Icon | Name | Tooltip | 
 | :--: | :--: | :-----: | 
-| ![](https://i.imgur.com/KmxjP6u.png) | **Shadowflame Apparition** |  _The Unicorn will fight or fly for you_
-| ![](https://i.imgur.com/e6udgQ6.png) | **Unicorn** | _Can't go through walls, but at least it's spelled correctly!_
-| ![](https://i.imgur.com/t08MneX.png) | **Winged Unicorn** | _The Unicorn will fight or fly for you_
+| ![]() | **Demonite Goat** |  _The Demonite Goat will fight for you_
+| ![](https://i.imgur.com/osHzcKr.png) | **Crimtane Goat** |  _The Crimtane Goat will fight for you_
+| ![](https://i.imgur.com/oGjkcC8.png) | **Mahogany Snake** |  _The Mahogany Snake will fight for you_
+| ![](https://i.imgur.com/KmxjP6u.png) | **Shadowflame Apparition** |  _Can't go through walls, but at least it's spelled correctly!_
+| ![](https://i.imgur.com/e6udgQ6.png) | **Unicorn** | _The Unicorn will fight for you_
+| ![](https://i.imgur.com/t08MneX.png) | **Winged Unicorn** | _The Unicorn will fight-or-fly for you_
 </details>
 
 ## Debuffs
