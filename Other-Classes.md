@@ -48,7 +48,7 @@ Below is a list of weapons added in the Elasidel mod that are not added as part 
 | ![](https://i.imgur.com/NFFMRUL.png) | Cyclosil Blaster | A Beryl Dual-Staff, a Carbon Dual-Staff, and 25 [Crystal Shard](https://terraria.gamepedia.com/Crystal_Shard) at a pre-hardmode anvil | ![]() |
 | ![]() | Book of Omichles | Dropped by [Hecate](https://github.com/Technotoad64/Elasidel-Mod/wiki/Olympian-Invasion) |
 | ![](https://i.imgur.com/KmwnPxR.png) | Rose Thorn Storm | 5 Black Blood and a [Nettle Burst](https://terraria.gamepedia.com/Nettle_Burst) at a [Hardmode Anvil](https://terraria.gamepedia.com/Hardmode_Anvils) | 
-| ![](https://i.imgur.com/ctyGVP5.png) | Arachne Head | 5 Black Blood and a [Medusa Head](https://terraria.gamepedia.com/Medusa_Head) at a [Hardmode Anvil](https://terraria.gamepedia.com/Hardmode_Anvils) |
+| ![](https://i.imgur.com/0Sh4CEv.png) | Arachne Head | 5 Black Blood and a [Medusa Head](https://terraria.gamepedia.com/Medusa_Head) at a [Hardmode Anvil](https://terraria.gamepedia.com/Hardmode_Anvils) |
 | ![]() | Staff of the Tortured | Found in Hell biome chest in the Dungeon |
 
 </details>
