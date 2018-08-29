@@ -18,7 +18,7 @@
 * [**Lunar Colony**](https://github.com/Technotoad64/Elasidel-Mod/wiki/Lunar-Colony)
 * [**Ozone**](https://github.com/Technotoad64/Elasidel-Mod/wiki/Ozone)
 * [**Remembered**](https://github.com/Technotoad64/Elasidel-Mod/wiki/Remembered)
-* [**Caverns Expansion**](https://github.com/Technotoad64/Elasidel-Mod/wiki/Caverns-Expanded)
+* [**Cavern Expansion**](https://github.com/Technotoad64/Elasidel-Mod/wiki/Cavern-Expansion)
 
 [**Banes**](https://github.com/Technotoad64/Elasidel-Mod/wiki/Banes)
 
