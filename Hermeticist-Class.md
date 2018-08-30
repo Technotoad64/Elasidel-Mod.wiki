@@ -35,6 +35,7 @@ The bane that wands and rods apply depend on which payload the player is using. 
 | ![]() | **White Ivory Wand** | TBA | Solomon's Seal
 | ![]() | **Night's Calm** | An Evil-/Blood-Sealing Wand, Growing Wand, Heraldic Wand, and Agnian Wand at a Demon/Crimson Altar | Yin Current
 | ![]() | **Day's Ferocity** | 11 [Hallowed Bar](https://terraria.gamepedia.com/Hallowed_Bar)s at a [Mythril](https://terraria.gamepedia.com/Hardmode_Anvils)/[Orichalcum](https://terraria.gamepedia.com/Hardmode_Anvils) Anvil | Yang Current
+| ![]() | **Hearthfire Wand** | Dropped by [Hestia](https://github.com/Technotoad64/Elasidel-Mod/wiki/Olympian-Invasion) | Cozy Hearth | Projectiles obey gravity, bounce, and apply Hellenic Flames
 | ![]() | **True Night's Calm** | A Night's Calm and a Broken Hero Sword at a [Mythril](https://terraria.gamepedia.com/Hardmode_Anvils)/[Orichalcum](https://terraria.gamepedia.com/Hardmode_Anvils) Anvil | Yin Current | Projectiles home in on enemies
 | ![]() | **True Day's Ferocity** | A Day's Ferocity and a Broken Hero Sword at a [Mythril](https://terraria.gamepedia.com/Hardmode_Anvils)/[Orichalcum](https://terraria.gamepedia.com/Hardmode_Anvils) Anvil | Yang Current | Projectiles home in on enemies
 | ![](https://i.imgur.com/pbaPCHB.png) | **Lung Mei** | A True Night's Calm and a True Day's Ferocity at a [Mythril](https://terraria.gamepedia.com/Hardmode_Anvils)/[Orichalcum](https://terraria.gamepedia.com/Hardmode_Anvils) Anvil | Dragon Current | Projectiles home in on enemies
