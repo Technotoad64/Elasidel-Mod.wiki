@@ -4,7 +4,9 @@ Below is a list of all NPCs added in the Elasidel mod.
 
 <details>
 
-The **Folklorist** is an NPC that moves into any available housing after the [TBA] is defeated. Selecting the "Story" option in the dialogue window will have the Folklorist say a piece of lore from the Elasidel mod. If the player has a [Lore Item](https://calamitymod.gamepedia.com/Lore#Lore_Items)¹, the Folklorist will trade it for the Treasure Bag of the boss that drops it, even in normal mode.
+The **Folklorist** is an NPC that moves into any available housing after the [TBA] is defeated. Selecting the "Story" option in the dialogue window will have the Folklorist say a piece of lore from the Elasidel mod. If the player has a [Lore Item](https://calamitymod.gamepedia.com/Lore#Lore_Items)¹, the Folklorist will trade it for the Treasure Bag of the boss that drops it, even in normal mode. The Folklorist will attack nearby enemies with a [Water Bolt](https://terraria.gamepedia.com/Water_Bolt) to defend herself. In Hardmode, she will upgrade to a [Crystal Storm](https://terraria.gamepedia.com/Crystal_Storm).
+
+
 
 ### Items sold
 
@@ -29,7 +31,6 @@ The **Broker** is an NPC that moves into any available housing if the player has
 | Image  | Name | Cost | Availability |
 | :----: | :--: | :--: | ------------ |
 | ![]() | **Iodine Pen** | 2 ![](https://d1u5p3l4wpay3k.cloudfront.net/terraria_gamepedia/1/1f/Gold_Coin.png?version=1d8ff35fcbace590318c748278310663) 50![](https://d1u5p3l4wpay3k.cloudfront.net/terraria_gamepedia/4/4e/Silver_Coin.png?version=ef6f4e800d43064edf4b37feb40e8fe7) | At all times |
-
 | ![](https://d1u5p3l4wpay3k.cloudfront.net/terraria_gamepedia/8/84/Green_Cap.png?version=9387a38002a9886bb27680422dd6159d) | **Green Cap** | 1 ![](https://d1u5p3l4wpay3k.cloudfront.net/terraria_gamepedia/1/1f/Gold_Coin.png?version=1d8ff35fcbace590318c748278310663) | If the [Guide](https://terraria.gamepedia.com/Guide) is present |
 | ![](https://d1u5p3l4wpay3k.cloudfront.net/terraria_gamepedia/3/36/Exotic_Scimitar.png?version=2d2c41eae05bc0c082fea410766e4f4a) | **Exotic Scimitar** | 2 ![](https://d1u5p3l4wpay3k.cloudfront.net/terraria_gamepedia/1/1f/Gold_Coin.png?version=1d8ff35fcbace590318c748278310663) 50![](https://d1u5p3l4wpay3k.cloudfront.net/terraria_gamepedia/4/4e/Silver_Coin.png?version=ef6f4e800d43064edf4b37feb40e8fe7) | If the [Dye Trader](https://terraria.gamepedia.com/Dye_Trader) is present |
 | ![](https://d1u5p3l4wpay3k.cloudfront.net/terraria_gamepedia/d/d1/Ale_Tosser.png?version=14ceabdd6ae16987fc60afd3ea1ca0fd) | **Ale Tosser** | 5 ![](https://d1u5p3l4wpay3k.cloudfront.net/terraria_gamepedia/4/4e/Silver_Coin.png?version=ef6f4e800d43064edf4b37feb40e8fe7) | If the [Tavernkeep](https://terraria.gamepedia.com/Tavernkeep) is present |
@@ -58,7 +59,7 @@ The **Broker** is an NPC that moves into any available housing if the player has
 
 <details>
 
-The **Traveling Chemist** is an NPC that randomly spawns on the Overworld.
+The **Traveling Chemist** is an NPC that randomly spawns on the Overworld. The Traveling Chemist will attack nearby enemies with a Scarlet Tallow Wand (with Thermite Payload) to defend himself. In Hardmode, he will upgrade to a Scarlet Ivory Wand (with Infrared Payload).
 
 ### Items sold
 
@@ -105,8 +106,7 @@ The **Traveling Chemist** is an NPC that randomly spawns on the Overworld.
 
 <details>
 
-The **Traveling Painter** is an NPC that randomly spawns on the Overworld.
-
+The **Traveling Painter** is an NPC that randomly spawns on the Overworld. The Traveling Painter will attack nearby enemies with a Foreground Filbert to defend herself.
 ### Items sold
 
 | Image  | Name | Cost | Availability |
@@ -128,7 +128,7 @@ The **Traveling Painter** is an NPC that randomly spawns on the Overworld.
 
 <details>
 
-The **Kishin** is an NPC that moves into a vacant house built in the Ebony biome.
+The **Kishin** is an NPC that moves into a vacant house built in the Ebony biome. The Kishin will attack nearby enemies with [Poisoned Knives](https://terraria.gamepedia.com/Poisoned_Knife) to defend himself. In Hardmode, he will upgrade to a Vajra.
 
 ### Items sold
 
@@ -164,7 +164,7 @@ The **Kishin** is an NPC that moves into a vacant house built in the Ebony biome
 
 <details>
 
-The **Maniac** is an NPC that moves into a vacant house built in the Carnage biome.
+The **Maniac** is an NPC that moves into a vacant house built in the Carnage biome. The Maniac will attack nearby enemies with Crawler Throwing Darts to defend himself. In Hardmode, he will upgrade to Ichor Throwing Darts.
 
 ### Items sold
 
