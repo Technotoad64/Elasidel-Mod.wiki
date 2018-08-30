@@ -51,6 +51,7 @@ The Artist class has two main types of weapons: Scribblers and Painters. All wea
 | ![](https://i.imgur.com/8m8CkhR.png) | **Dynasty Pencil**  | Crafted with 12 [Dynasty Wood](https://terraria.gamepedia.com/Dynasty_Wood) and 5 [Iron](https://terraria.gamepedia.com/Iron_Bar)/[Lead](https://terraria.gamepedia.com/Lead_Bar) Bars  | _"Only the fanciest", but the eraser just smudges everything_ |
 | ![](https://i.imgur.com/Zz1mC5m.png) | **Pearlwood Pencil** | Crafted with 12 [Pearlwood](https://terraria.gamepedia.com/Pearlwood) and 5 [Iron](https://terraria.gamepedia.com/Iron_Bar)/[Lead](https://terraria.gamepedia.com/Lead_Bar) Bars | _If only it came with a Pearl eraser..._ |
 | ![](https://i.imgur.com/BGeS1Hf.png) | **Spooky Pencil**  | Crafted with 12 [Spooky Wood](https://terraria.gamepedia.com/Spooky_Wood) and 5 [Iron](https://terraria.gamepedia.com/Iron_Bar)/[Lead](https://terraria.gamepedia.com/Lead_Bar) Bars  | _Words are the scariest thing_ |
+| ![]() | **Olive-Wood Pencil**  | Dropped by [Athena](https://github.com/Technotoad64/Elasidel-Mod/wiki/Olympian-Invasion)  | _Sketch out a battle plan!_ |
 | ![](https://i.imgur.com/UEOEgrQ.png) | **Golden Pen**  | TBA | |
 
 </details>
