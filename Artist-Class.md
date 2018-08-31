@@ -141,10 +141,6 @@ The Artist class has two main types of weapons: Scribblers and Painters. All wea
 | Image  | Name | Effect | Obtaining | Buff Name |
 | :----: | :--: | ------ | --------- | :-------: |
 | ![]() | **Rainbow Crystal** | Permanently increases maximum Imagination | 3 Fallen Stars and 5 Cloud by hand | N/A |
-| ![]() | **Realism Potion** | Imagination regen is more heavily influenced by biomes | TBA | Realism |
-| ![]() | **Surrealism Potion** | Imagination regen is increased in biomes that normally decrease it, but decreased in biomes that normally increase it | TBA | Surrealism |
-| ![]() | **Impressionism Potion** | Imagination regen is more heavily influenced overall | TBA | Impressionism |
-| ![]() | **Expressionism Potion** | Imagination regen is unaffected by anything | TBA | Expressionism |
 </details>
 
 ## Accessories
@@ -166,3 +162,4 @@ The Artist class has two main types of weapons: Scribblers and Painters. All wea
 | Image | Name | Defense | Obtaining | Set Bonus |
 | :---: | :--: | :-----: | --------- | --------- |
 | ![]() | **Landscape Armor** | TBA | TBA | Double tap [▼ Down/▲ Up] to switch between illusion-of-depth techniques; Increased Artistic damage scaling on Inspiration regen rate |
+| ![]() | **Stijlmeester Armor** | TBA | TBA | Double tap [▼ Down/▲ Up] to switch between artistic styles; Increased Artistic damage scaling on Inspiration regen rate |
