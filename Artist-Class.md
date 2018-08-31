@@ -32,28 +32,29 @@ The Artist class has two main types of weapons: Scribblers and Painters. All wea
 </details>
 
 ## Scribblers
+<details>
 
 ### Wood Pencils
 <details>
 
-| Image  | Name | Obtaining | Tooltip | Projectiles |
-| :----: | :--: | --------- | ------- | :---------: |
-| ![](https://i.imgur.com/W5YuRJ8.png) | **Wood Pencil**  | Crafted with 12 [Wood](https://terraria.gamepedia.com/Wood) and 5 [Iron](https://terraria.gamepedia.com/Iron_Bar)/[Lead](https://terraria.gamepedia.com/Lead_Bar) Bars | _HB, huh? Does that stand for "Hyper-Basic"?_ | ![]() ![]() |
-| ![](https://i.imgur.com/T3BxuL1.png) | **Pine Pencil**  | Crafted with 12 [Pine Tree Block](https://terraria.gamepedia.com/Pine_Tree_Block)s and 5 [Iron](https://terraria.gamepedia.com/Iron_Bar)/[Lead](https://terraria.gamepedia.com/Lead_Bar) Bars | _It's pine-scented_ | ![]() ![]() |
-| ![]() | **Pumpkin Pencil**  | Crafted with 12 [Pumpkin](https://terraria.gamepedia.com/Pumpkin) and 5 [Iron](https://terraria.gamepedia.com/Iron_Bar)/[Lead](https://terraria.gamepedia.com/Lead_Bar) Bars | _It's pumpkin-scented_ | ![]() ![]() |
-| ![](https://i.imgur.com/zHEPFH0.png) | **Palm Pencil**  | Crafted with 12 [Palm Wood](https://terraria.gamepedia.com/Palm_Wood) and 5 [Iron](https://terraria.gamepedia.com/Iron_Bar)/[Lead](https://terraria.gamepedia.com/Lead_Bar) Bars | _Be sure to hold it correctly_ |
-| ![](https://i.imgur.com/pXt3QHD.png) | **Cactus Pencil**  | Crafted with 12 [Cactus](https://terraria.gamepedia.com/Cactus) and 5 [Iron](https://terraria.gamepedia.com/Cactus)/[Lead](https://terraria.gamepedia.com/Lead_Bar) Bars  | _Who would ever write with this?_ |
-| ![](https://i.imgur.com/dYLckwu.png) | **Rich Mahogany Pencil**  | Crafted with 12 [Rich Mahogany](https://terraria.gamepedia.com/Rich_Mahogany) and 5 [Iron](https://terraria.gamepedia.com/Iron_Bar)/[Lead](https://terraria.gamepedia.com/Lead_Bar) Bars  | _Wood may not be "sustainably-sourced"_ |
-| ![]() | **Mushroom Pencil**  | Crafted with 12 [Glowing Mushroom](https://terraria.gamepedia.com/Glowing_Mushroom) and 5 [Iron](https://terraria.gamepedia.com/Iron_Bar)/[Lead](https://terraria.gamepedia.com/Lead_Bar) Bars | _Perfect for low-light conditions_ | ![]() ![]() |
-| ![](https://i.imgur.com/6fB7cnB.png) | **Boreal Pencil**  | Crafted with 12 [Boreal Wood](https://terraria.gamepedia.com/Boreal_Wood) and 5 [Iron](https://terraria.gamepedia.com/Iron_Bar)/[Lead](https://terraria.gamepedia.com/Lead_Bar) Bars  | _The eraser is actually a block of wood_ |
-| ![](https://cdn.discordapp.com/attachments/414091742841798666/422185195542937601/EbonwoodPencil.png) | **Ebonwood Pencil**  | Crafted with 12 [Ebonwood](https://terraria.gamepedia.com/Ebonwood) and 5 [Iron](https://terraria.gamepedia.com/Iron_Bar)/[Lead](https://terraria.gamepedia.com/Lead_Bar) Bars  | _Great for shading_ |
-| ![](https://cdn.discordapp.com/attachments/414091742841798666/422183716253728778/ShadewoodPencil.png) | **Shadewood Pencil**  | Crafted with 12 [Shadewood](https://terraria.gamepedia.com/Shadewood) and 5 [Iron](https://terraria.gamepedia.com/Iron_Bar)/[Lead](https://terraria.gamepedia.com/Lead_Bar) Bars  | _Great for "shading"... Get it?_ |
-| ![](https://i.imgur.com/8m8CkhR.png) | **Dynasty Pencil**  | Crafted with 12 [Dynasty Wood](https://terraria.gamepedia.com/Dynasty_Wood) and 5 [Iron](https://terraria.gamepedia.com/Iron_Bar)/[Lead](https://terraria.gamepedia.com/Lead_Bar) Bars  | _"Only the fanciest"_ |
-| ![]() | **Feather Pencil**  | Crafted with 10 [Wood](https://terraria.gamepedia.com/Wood), 5 [Iron](https://terraria.gamepedia.com/Iron_Bar)/[Lead](https://terraria.gamepedia.com/Lead_Bar) Bars, and 5 [Feathers](https://terraria.gamepedia.com/Feathers) | _"Yes, the feather IS necessary"_ | ![]() ![]() |
-| ![](https://i.imgur.com/Zz1mC5m.png) | **Pearlwood Pencil** | Crafted with 12 [Pearlwood](https://terraria.gamepedia.com/Pearlwood) and 5 [Iron](https://terraria.gamepedia.com/Iron_Bar)/[Lead](https://terraria.gamepedia.com/Lead_Bar) Bars | _If only it came with a Pearl eraser..._ |
-| ![]() | **Olive-Wood Pencil**  | Dropped by [Athena](https://github.com/Technotoad64/Elasidel-Mod/wiki/Olympian-Invasion)  | _Sketch out a battle plan!_ |
-| ![](https://i.imgur.com/BGeS1Hf.png) | **Spooky Pencil**  | Crafted with 12 [Spooky Wood](https://terraria.gamepedia.com/Spooky_Wood) and 5 [Iron](https://terraria.gamepedia.com/Iron_Bar)/[Lead](https://terraria.gamepedia.com/Lead_Bar) Bars  | _Words are the scariest thing_ |
-| ![]() | **Faber-Castell Pencil**  | Dropped by [Van Ghost](https://github.com/Technotoad64/Jon-gedel-Nu-telkoltak-Mod/wiki/Bosses#van-ghost) | Projectile passes through solid blocks  | _"A capital black and most agreeable"_ |
+| Image  | Name | Obtaining | Notes | Tooltip | Projectile |
+| :----: | :--: | --------- | ----- | ------- | :--------: |
+| ![](https://i.imgur.com/W5YuRJ8.png) | **Wood Pencil**  | Crafted with 12 [Wood](https://terraria.gamepedia.com/Wood) and 5 [Iron](https://terraria.gamepedia.com/Iron_Bar)/[Lead](https://terraria.gamepedia.com/Lead_Bar) Bars |  | _HB, huh? Does that stand for "Hyper-Basic"?_ | ![]() ![]() |
+| ![](https://i.imgur.com/T3BxuL1.png) | **Pine Pencil**  | Crafted with 12 [Pine Tree Block](https://terraria.gamepedia.com/Pine_Tree_Block)s and 5 [Iron](https://terraria.gamepedia.com/Iron_Bar)/[Lead](https://terraria.gamepedia.com/Lead_Bar) Bars |  | _It's pine-scented_ | ![]() ![]() |
+| ![]() | **Pumpkin Pencil**  | Crafted with 12 [Pumpkin](https://terraria.gamepedia.com/Pumpkin) and 5 [Iron](https://terraria.gamepedia.com/Iron_Bar)/[Lead](https://terraria.gamepedia.com/Lead_Bar) Bars |  | _It's pumpkin-scented_ | ![]() ![]() |
+| ![](https://i.imgur.com/zHEPFH0.png) | **Palm Pencil**  | Crafted with 12 [Palm Wood](https://terraria.gamepedia.com/Palm_Wood) and 5 [Iron](https://terraria.gamepedia.com/Iron_Bar)/[Lead](https://terraria.gamepedia.com/Lead_Bar) Bars |  | _Be sure to hold it correctly_ |
+| ![](https://i.imgur.com/pXt3QHD.png) | **Cactus Pencil**  | Crafted with 12 [Cactus](https://terraria.gamepedia.com/Cactus) and 5 [Iron](https://terraria.gamepedia.com/Cactus)/[Lead](https://terraria.gamepedia.com/Lead_Bar) Bars  |  | _Who would want to write with this?_ |
+| ![](https://i.imgur.com/dYLckwu.png) | **Rich Mahogany Pencil**  | Crafted with 12 [Rich Mahogany](https://terraria.gamepedia.com/Rich_Mahogany) and 5 [Iron](https://terraria.gamepedia.com/Iron_Bar)/[Lead](https://terraria.gamepedia.com/Lead_Bar) Bars  |  | _Not exactly "sustainably-sourced"_ |
+| ![]() | **Mushroom Pencil**  | Crafted with 12 [Glowing Mushroom](https://terraria.gamepedia.com/Glowing_Mushroom) and 5 [Iron](https://terraria.gamepedia.com/Iron_Bar)/[Lead](https://terraria.gamepedia.com/Lead_Bar) Bars |  | _Perfect for low-light conditions_ | ![]() ![]() |
+| ![](https://i.imgur.com/6fB7cnB.png) | **Boreal Pencil**  | Crafted with 12 [Boreal Wood](https://terraria.gamepedia.com/Boreal_Wood) and 5 [Iron](https://terraria.gamepedia.com/Iron_Bar)/[Lead](https://terraria.gamepedia.com/Lead_Bar) Bars  |  | _The eraser is actually a block of wood_ |
+| ![](https://cdn.discordapp.com/attachments/414091742841798666/422185195542937601/EbonwoodPencil.png) | **Ebonwood Pencil**  | Crafted with 12 [Ebonwood](https://terraria.gamepedia.com/Ebonwood) and 5 [Iron](https://terraria.gamepedia.com/Iron_Bar)/[Lead](https://terraria.gamepedia.com/Lead_Bar) Bars  |  | _Great for shading_ |
+| ![](https://cdn.discordapp.com/attachments/414091742841798666/422183716253728778/ShadewoodPencil.png) | **Shadewood Pencil**  | Crafted with 12 [Shadewood](https://terraria.gamepedia.com/Shadewood) and 5 [Iron](https://terraria.gamepedia.com/Iron_Bar)/[Lead](https://terraria.gamepedia.com/Lead_Bar) Bars  |  | _Great for "shading"... Get it?_ |
+| ![](https://i.imgur.com/8m8CkhR.png) | **Dynasty Pencil**  | Crafted with 12 [Dynasty Wood](https://terraria.gamepedia.com/Dynasty_Wood) and 5 [Iron](https://terraria.gamepedia.com/Iron_Bar)/[Lead](https://terraria.gamepedia.com/Lead_Bar) Bars  |  | _"Only the fanciest"_ |
+| ![]() | **Feather Pencil**  | Crafted with 10 [Wood](https://terraria.gamepedia.com/Wood), 5 [Iron](https://terraria.gamepedia.com/Iron_Bar)/[Lead](https://terraria.gamepedia.com/Lead_Bar) Bars, and 5 [Feathers](https://terraria.gamepedia.com/Feathers) |  | _"Yes, the feather IS necessary"_ | ![]() ![]() |
+| ![](https://i.imgur.com/Zz1mC5m.png) | **Pearlwood Pencil** | Crafted with 12 [Pearlwood](https://terraria.gamepedia.com/Pearlwood) and 5 [Iron](https://terraria.gamepedia.com/Iron_Bar)/[Lead](https://terraria.gamepedia.com/Lead_Bar) Bars |  | _If only it came with a Pearl eraser..._ |
+| ![]() | **Olive-Wood Pencil**  | Dropped by [Athena](https://github.com/Technotoad64/Elasidel-Mod/wiki/Olympian-Invasion)  |  | _Sketch out a battle plan!_ |
+| ![](https://i.imgur.com/BGeS1Hf.png) | **Spooky Pencil**  | Crafted with 12 [Spooky Wood](https://terraria.gamepedia.com/Spooky_Wood) and 5 [Iron](https://terraria.gamepedia.com/Iron_Bar)/[Lead](https://terraria.gamepedia.com/Lead_Bar) Bars  |  | _Words are the scariest thing_ |
+| ![]() | **Faber-Castell Pencil**  | Dropped by [Van Ghost](https://github.com/Technotoad64/Jon-gedel-Nu-telkoltak-Mod/wiki/Bosses#van-ghost) | Projectile passes through solid blocks | _"A capital black and most agreeable"_ |
 | ![]() | **Blackwing 602**  | TBA |  | _"Half the Pressure, Twice the Speed"_ |
 | ![]() | **IKEA Pencil**  | TBA |  | _It's free!_ |
 </details>
@@ -61,24 +62,24 @@ The Artist class has two main types of weapons: Scribblers and Painters. All wea
 ### Mechanical Pencils
 <details>
 
-| Image  | Name | Obtaining | Tooltip | Projectiles |
-| :----: | :--: | --------- | ------- | :---------: |
+| Image  | Name | Obtaining | Tooltip | Projectile |
+| :----: | :--: | --------- | ------- | :--------: |
 | ![]() | **TBA**  | TBA | |
 </details>
 
 ### Colored Pencils
 <details>
 
-| Image  | Name | Obtaining | Tooltip | Projectiles |
-| :----: | :--: | --------- | ------- | :---------: |
+| Image  | Name | Obtaining | Tooltip | Projectile |
+| :----: | :--: | --------- | ------- | :--------: |
 | ![]() | **TBA**  | TBA | |
 </details>
 
 ### Other Pencils
 <details>
 
-| Image  | Name | Obtaining | Tooltip | Projectiles |
-| :----: | :--: | --------- | ------- | :---------: |
+| Image  | Name | Obtaining | Tooltip | Projectile |
+| :----: | :--: | --------- | ------- | :--------: |
 | ![]() | **Full-Graphite Pencil**  | TBA | |
 | ![]() | **Chinagraph Pencil**  | TBA | |
 | ![]() | **Liquid Pencil**  | TBA | |
@@ -90,10 +91,10 @@ The Artist class has two main types of weapons: Scribblers and Painters. All wea
 ### Ballpoint Pens
 <details>
 
-| Image  | Name | Obtaining | Tooltip | Projectiles |
-| :----: | :--: | --------- | ------- | :---------: |
+| Image  | Name | Obtaining | Tooltip | Projectile |
+| :----: | :--: | --------- | ------- | :--------: |
 | ![](https://i.imgur.com/UEOEgrQ.png) | **Golden Pen**  | TBA | |
-
+</details>
 </details>
 
 ## Painters
@@ -157,9 +158,11 @@ The Artist class has two main types of weapons: Scribblers and Painters. All wea
 | ![]() | **Flex Nib** | TBA | TBA |  |
 | ![]() | **Calligraphic Pounce** | TBA | TBA |  |
 | ![]() | **Bibulous Paper** | TBA | TBA |  |
-| ![]() | **Proportional Depth** | Boss presence gives an increase to Imagination regeneration as the Boss(es)' health gets lower (not past 4% increase) | TBA |  |
-| ![]() | **Atmospheric Depth** | Rain/Snow give an increase to Imagination regeneration | TBA |  |
-| ![]() | **Color Depth** | Time of day gives an increase to Imagination regeneration scaling by time (highest at sunrise/sunset, lowest at noon) | TBA |  |
-| ![]() | **Shading Depth** | Moon phases give an increase to Imagination regeneration scaling by phase (highest at full moon, lowest at new moon) | TBA |  |
-| ![]() | **Environmental Depth** | Effects of Proportional Depth, Atmospheric Depth, Color Depth, and Shading Depth combined | Proportional Depth, Atmospheric Depth, Color Depth, and Shading Depth at a [Tinkerer's Workshop](https://terraria.gamepedia.com/Tinkerer%27s_Workshop) |  |
 </details>
+
+## Armor sets
+<details>
+
+| Image | Name | Defense | Obtaining | Set Bonus |
+| :---: | :--: | :-----: | --------- | --------- |
+| ![]() | **Landscape Armor** | TBA | TBA | Double tap [▼ Down/▲ Up] to switch between illusion-of-depth techniques; Increased Artistic damage scaling on Inspiration regen rate |
