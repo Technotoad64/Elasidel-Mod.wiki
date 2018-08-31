@@ -49,7 +49,7 @@ The bane that wands and rods apply depend on which payload the player is using. 
 
 | Image | Name | Obtaining | Debuff | Notes | Projectile |
 | :---: | :--: | --------- | :----: | ----- | :--------: |
-| ![](https://i.imgur.com/0Sayqkp.png) | **Charred Rod** | Made with 2 [Coal](https://terraria.gamepedia.com/Coal) at an [Iron](https://terraria.gamepedia.com/Pre-Hardmode_Anvils)/[Lead](https://terraria.gamepedia.com/Pre-Hardmode_Anvils) [Anvil](https://terraria.gamepedia.com/Pre-Hardmode_Anvils) | Smoky
+| ![](https://cdn.discordapp.com/attachments/414226376674115595/484872375909875723/Charred_Rod_3.png) | **Charred Rod** | Made with 2 [Coal](https://terraria.gamepedia.com/Coal) at an [Iron](https://terraria.gamepedia.com/Pre-Hardmode_Anvils)/[Lead](https://terraria.gamepedia.com/Pre-Hardmode_Anvils) [Anvil](https://terraria.gamepedia.com/Pre-Hardmode_Anvils) | Smoky
 | ![](https://i.imgur.com/iwbcBqp.png) | **Rotten Rod** | Made with 100 [Rotten Egg](https://terraria.gamepedia.com/Rotten_Egg)s at an [Iron](https://terraria.gamepedia.com/Pre-Hardmode_Anvils)/[Lead](https://terraria.gamepedia.com/Pre-Hardmode_Anvils) [Anvil](https://terraria.gamepedia.com/Pre-Hardmode_Anvils) | [Stinky](https://terraria.gamepedia.com/Stinky)
 | ![](https://i.imgur.com/mPguMUg.png) | **Dark Daeva Rod** | Dropped by Shadow Orbs | Sickly
 | ![](https://i.imgur.com/FRpYBaZ.png) | **Red Daeva Rod** | Dropped by Crimson Hearts | Sickly
