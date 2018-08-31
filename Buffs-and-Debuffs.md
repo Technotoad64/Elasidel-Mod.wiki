@@ -44,7 +44,10 @@ Below is the list of all buffs and debuffs added in the Elasidel mod.
 | ![]() | **Atmospheric Depth** | Rain/Snow give an increase to Imagination regeneration | _Extra Inspiration regen during precipitation_ | Landscape Armor set bonus |
 | ![]() | **Color Depth** | Time of day gives an increase to Imagination regeneration scaling by time (highest at sunrise/sunset, lowest at noon) | _Extra Inspiration regen based on time of day_ | Landscape Armor set bonus |
 | ![]() | **Shading Depth** | Moon phases give an increase to Imagination regeneration scaling by phase (highest at full moon, lowest at new moon) | _Extra Inspiration regen based on moon phase_ | Landscape Armor set bonus |
-
+| ![]() | **Realism** | Imagination regen is more heavily influenced by biomes | __ | Stijlmeester Armor set bonus |
+| ![]() | **Surrealism** | Imagination regen is increased in biomes that normally decrease it, but decreased in biomes that normally increase it | TBA | Stijlmeester Armor set bonus |
+| ![]() | **Impressionism** | Imagination regen is more heavily influenced overall | __ | Stijlmeester Armor set bonus |
+| ![]() | **Expressionism** | Imagination regen is unaffected by anything | __ | Stijlmeester Armor set bonus |
 </details>
 </details>
 
