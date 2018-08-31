@@ -3,33 +3,49 @@ Below is the list of all buffs and debuffs added in the Elasidel mod.
 ## Buffs
 <details>
 
-| Icon | Name | Description | Tooltip | 
-| :--: | :--: | ----------- | :-----: | 
-| ![](https://i.imgur.com/2qS3bzA.png)  | **Arbor** | Defense increased by 4 | _Wooden fibers protect you a bit_ |
-| ![](https://i.imgur.com/cQDvBqa.png)  | **Lesser Skin Seal**  | Immune to [Bleeding](https://terraria.gamepedia.com/Bleeding), Sickly, and [On Fire!](https://terraria.gamepedia.com/On_Fire!) | _Your integumentary system is somewhat protected_ |
-| ![](https://i.imgur.com/k6RGzbE.png)  | **Lesser Blood Seal**  | Immune to [Bleeding](https://terraria.gamepedia.com/Bleeding), Sickly, and [Poisoned](https://terraria.gamepedia.com/Poisoned) | _Your circulatory system is somewhat protected_ |
-| ![](https://i.imgur.com/f2SEGS6.png)  | **Greater Skin Seal**  | Immune to [Bleeding](https://terraria.gamepedia.com/Bleeding), Sickly, [On Fire!](https://terraria.gamepedia.com/On_Fire!), [Burning](https://terraria.gamepedia.com/Burning), [Cursed Inferno](https://terraria.gamepedia.com/Cursed_Inferno), [Chilled](https://terraria.gamepedia.com/Chilled) and [Frozen](https://terraria.gamepedia.com/Frozen) | _Your integumentary system is totally protected_ |
-| ![](https://i.imgur.com/1CV07Ri.png)  | **Greater Blood Seal**  | Immune to [Bleeding](https://terraria.gamepedia.com/Bleeding), Sickly, [Poisoned](https://terraria.gamepedia.com/Poisoned), [Venom](https://terraria.gamepedia.com/Venom), [Ichor](https://terraria.gamepedia.com/Ichor_(debuff)), Magnetized, and Mercury Sickness | _Your circulatory system is totally protected_ |
-| ![](https://i.imgur.com/IvMVXJG.png)  | **Solomon's Seal**  | Immune to [Darkness](https://terraria.gamepedia.com/Darkness), [Silenced](https://terraria.gamepedia.com/Silenced), [Cursed](https://terraria.gamepedia.com/Cursed), [Confused](https://terraria.gamepedia.com/Confused), and [Horrified](https://terraria.gamepedia.com/Wall_of_Flesh#Horrified) | _Your mind is protected_ |
-| ![]() | **Cozy Hearth** | Increases health regeneration | _Life regen is significantly increased_ | 
-| ![](https://i.imgur.com/nFrmyqv.png) | **Yin Current** | 9% reduced damage taken, enemy spawn rate reduced by 9% | _Cool, dark, passive, sustaining..._ | 
-| ![](https://i.imgur.com/lC8kkpO.png) | **Yang Current** | 9% increased damage dealt, enemy spawn rate increased by 9% | _Warm, bright, active, creative..._ | 
-| ![](https://i.imgur.com/C9FzHi8.png) | **Dragon Current** | 9% reduced damage taken, 9% increased damage dealt, [Thorns](https://terraria.gamepedia.com/Thorns_Potion) effect, 3HP/s additional regen | _You are at one with the world..._ | 
-| ![]() | **Fishron Scales** | 8% increased damage dealt and 33% increased movement speed when wet, submerged in liquid, or below 50% max health; immune to Salty at all times | _You feel just like a Fishron_ | 
+### Buffs from Hermeticist wands
+<details>
+
+| Icon | Name | Description | Tooltip | Wand Name |
+| :--: | :--: | ----------- | :-----: | :-------: |
+| ![](https://i.imgur.com/2qS3bzA.png)  | **Arbor** | Defense increased by 4 | _Wooden fibers protect you a bit_ | Woodland Wand
+| ![](https://i.imgur.com/cQDvBqa.png)  | **Lesser Skin Seal**  | Immune to [Bleeding](https://terraria.gamepedia.com/Bleeding), Sickly, and [On Fire!](https://terraria.gamepedia.com/On_Fire!) | _Your integumentary system is somewhat protected_ | Violet Tallow Wand
+| ![](https://i.imgur.com/k6RGzbE.png)  | **Lesser Blood Seal**  | Immune to [Bleeding](https://terraria.gamepedia.com/Bleeding), Sickly, and [Poisoned](https://terraria.gamepedia.com/Poisoned) | _Your circulatory system is somewhat protected_ | Scarlet Tallow Wand
+| ![](https://i.imgur.com/f2SEGS6.png)  | **Greater Skin Seal**  | Immune to [Bleeding](https://terraria.gamepedia.com/Bleeding), Sickly, [On Fire!](https://terraria.gamepedia.com/On_Fire!), [Burning](https://terraria.gamepedia.com/Burning), [Cursed Inferno](https://terraria.gamepedia.com/Cursed_Inferno), [Chilled](https://terraria.gamepedia.com/Chilled) and [Frozen](https://terraria.gamepedia.com/Frozen) | _Your integumentary system is totally protected_ | Violet Ivory Wand
+| ![](https://i.imgur.com/1CV07Ri.png)  | **Greater Blood Seal**  | Immune to [Bleeding](https://terraria.gamepedia.com/Bleeding), Sickly, [Poisoned](https://terraria.gamepedia.com/Poisoned), [Venom](https://terraria.gamepedia.com/Venom), [Ichor](https://terraria.gamepedia.com/Ichor_(debuff)), Magnetized, and Mercury Sickness | _Your circulatory system is totally protected_ | Scarlet Ivory Wand
+| ![](https://i.imgur.com/IvMVXJG.png)  | **Solomon's Seal**  | Immune to [Darkness](https://terraria.gamepedia.com/Darkness), [Silenced](https://terraria.gamepedia.com/Silenced), [Cursed](https://terraria.gamepedia.com/Cursed), [Confused](https://terraria.gamepedia.com/Confused), and [Horrified](https://terraria.gamepedia.com/Wall_of_Flesh#Horrified) | _Your mind is protected_ | White Ivory Wand
+| ![](https://i.imgur.com/nFrmyqv.png) | **Yin Current** | 9% reduced damage taken, enemy spawn rate reduced by 9% | _Cool, dark, passive, sustaining..._ | Night's Calm and True Night's Calm
+| ![](https://i.imgur.com/lC8kkpO.png) | **Yang Current** | 9% increased damage dealt, enemy spawn rate increased by 9% | _Warm, bright, active, creative..._ | Day's Ferocity and True Day's Ferocity
+| ![](https://i.imgur.com/C9FzHi8.png) | **Dragon Current** | 9% reduced damage taken, 9% increased damage dealt, [Thorns](https://terraria.gamepedia.com/Thorns_Potion) effect, 3HP/s additional regen | _You are at one with the world..._ | Lung Mei
+| ![]() | **Fishron Scales** | 8% increased damage dealt and 33% increased movement speed when wet, submerged in liquid, or below 50% max health; immune to Salty at all times | _You feel just like a Fishron_ | Tidal Wand
 
 </details>
 
-## Buffs (minions)
+### Buffs from Summoner staves
 <details>
 
-| Icon | Name | Tooltip | 
-| :--: | :--: | :-----: | 
-| ![]() | **Demonite Goat** |  _The Demonite Goat will fight for you_
-| ![](https://i.imgur.com/osHzcKr.png) | **Crimtane Goat** |  _The Crimtane Goat will fight for you_
-| ![](https://i.imgur.com/oGjkcC8.png) | **Mahogany Snake** |  _The Mahogany Snake will fight for you_
-| ![](https://i.imgur.com/KmxjP6u.png) | **Shadowflame Apparition** |  _Can't go through walls, but at least it's spelled correctly!_
-| ![](https://i.imgur.com/e6udgQ6.png) | **Unicorn** | _The Unicorn will fight for you_
-| ![](https://i.imgur.com/t08MneX.png) | **Winged Unicorn** | _The Unicorn will fight-or-fly for you_
+| Icon | Name | Tooltip | Staff Name |
+| :--: | :--: | :-----: | :--------: |
+| ![]() | **Demonite Goat** |  _The Demonite Goat will fight for you_ | Unholy Goat Staff
+| ![](https://i.imgur.com/osHzcKr.png) | **Crimtane Goat** |  _The Crimtane Goat will fight for you_ | Bloody Goat Staff
+| ![](https://i.imgur.com/oGjkcC8.png) | **Mahogany Snake** |  _The Mahogany Snake will fight for you_ | Serpent Staff
+| ![](https://i.imgur.com/KmxjP6u.png) | **Shadowflame Apparition** |  _Can't go through walls, but at least it's spelled correctly!_ | Shadowflame Staff
+| ![](https://i.imgur.com/e6udgQ6.png) | **Unicorn** | _The Unicorn will fight for you_ | Light's Steed
+| ![](https://i.imgur.com/t08MneX.png) | **Winged Unicorn** | _The Unicorn will fight-or-fly for you_ | True Light's Steed
+</details>
+
+### Buffs from other sources
+<details>
+
+| Icon | Name | Description | Tooltip | Sources |
+| :--: | :--: | ----------- | :-----: | ------- |
+| ![]() | **Cozy Hearth** | Increases health regeneration | _Life regen is significantly increased_ | Olympian Hearth, Hearthfire Wand |
+| ![]() | **Proportional Depth** | Boss presence gives an increase to Imagination regeneration as the Boss(es)' health gets lower (not past 4% increase) | _Extra Inspiration regen near bosses_ | Landscape Armor set bonus |
+| ![]() | **Atmospheric Depth** | Rain/Snow give an increase to Imagination regeneration | _Extra Inspiration regen during precipitation_ | Landscape Armor set bonus |
+| ![]() | **Color Depth** | Time of day gives an increase to Imagination regeneration scaling by time (highest at sunrise/sunset, lowest at noon) | _Extra Inspiration regen based on time of day_ | Landscape Armor set bonus |
+| ![]() | **Shading Depth** | Moon phases give an increase to Imagination regeneration scaling by phase (highest at full moon, lowest at new moon) | _Extra Inspiration regen based on moon phase_ | Landscape Armor set bonus |
+
+</details>
 </details>
 
 ## Debuffs
