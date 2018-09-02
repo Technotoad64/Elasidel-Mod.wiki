@@ -99,7 +99,7 @@ For reference, [HERE](https://d1u5p3l4wpay3k.cloudfront.net/terraria_gamepedia/t
 | ![]() | **Wine Lens** | Barrier - Optical | Dropped by [Bacchus](https://github.com/Technotoad64/Elasidel-Mod/wiki/Olympian-Invasion) |
 </details>
 
-### Auditory
+### Auditory Barriers
 <details>
 
 | Image | Name | Type | Obtaining | Other |
@@ -107,7 +107,7 @@ For reference, [HERE](https://d1u5p3l4wpay3k.cloudfront.net/terraria_gamepedia/t
 | ![]() | ** ** |  |  |  |
 </details>
 
-### Tactile
+### Tactile Barriers
 <details>
 
 | Image | Name | Type | Obtaining | Other |
