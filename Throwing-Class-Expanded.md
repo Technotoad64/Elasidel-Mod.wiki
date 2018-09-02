@@ -1,8 +1,11 @@
 Below is a list of all throwing-related content added in the Elasidel mod.
 
 ## Weapons
+<details>
 
 ### Darts
+<details>
+
 | Image  | Name | Obtaining | Notes |
 | :----: | :--: | --------- | ----- |
 | ![](https://i.imgur.com/kgD6wTc.png) | Fire Throwing Dart | One from one [Flaming Arrow](https://terraria.gamepedia.com/Flaming_Arrow) at a Work Bench |
@@ -17,36 +20,49 @@ Below is a list of all throwing-related content added in the Elasidel mod.
 | ![](https://i.imgur.com/s3FmLoN.png) | Crystal Throwing Dart | One from one [Crystal Dart](https://terraria.gamepedia.com/Crystal_Dart) or 100 from one [Crystal Shard](https://terraria.gamepedia.com/Crystal_Shard) at a Work Bench |
 | ![](https://i.imgur.com/YIENAzl.png) | Cursed Throwing Dart | One from one [Cursed Dart](https://terraria.gamepedia.com/Cursed_Dart) or 100 from one [Cursed Flame](https://terraria.gamepedia.com/Cursed_Flame) at a Work Bench |
 | ![](https://i.imgur.com/JOThkOY.png) | Ichor Throwing Dart | One from one [Ichor Dart](https://terraria.gamepedia.com/Ichor_Dart) or 100 from one [Ichor](https://terraria.gamepedia.com/Ichor) at a Work Bench |
+</details>
 
 ### Caltrops
+<details>
+
 | Image  | Name | Obtaining | Notes |
 | :----: | :--: | --------- | ----- |
 | ![](https://i.imgur.com/vt8T0SK.png) | Nailhead Caltrop | One from one [Nail](https://terraria.gamepedia.com/Nail) at a Work Bench | Explodes after a short delay
 | ![](https://i.imgur.com/XJULAP7.png) | Candy Corn Caltrop | One from one [Candy Corn](https://terraria.gamepedia.com/Candy_Corn) at a Work Bench | Ricochets 4 times before sticking
+</details>
 
 ### Knives
+<details>
+
 | Image  | Name | Obtaining | Notes |
 | :----: | :--: | --------- | ----- |
 | ![](https://i.imgur.com/soryKFj.png) | Unchained Knife | One from one [Chain Knife](https://terraria.gamepedia.com/Chain_Knife) at a Work Bench | Not consumed on use
 | ![](https://i.imgur.com/nPtqlac.png) | Vajra | 5 Black Blood and 500 [Throwing Knives](https://terraria.gamepedia.com/Throwing_Knife) at a [Hardmode Anvil](https://terraria.gamepedia.com/Hardmode_Anvils) | Not consumed on use
+</details>
 
 ### Javelins
+<details>
+
 | Image  | Name | Obtaining | Notes |
 | :----: | :--: | --------- | ----- |
 | ![](https://i.imgur.com/D27cVZh.png) | Stake Javelin | One from one [Stake](https://terraria.gamepedia.com/Stake) at a Work Bench |
 | ![](https://i.imgur.com/2ffUNwA.png) | Stynger Javelin | One from one [Stynger Bolt](https://terraria.gamepedia.com/Stynger_Bolt) at a Work Bench |
 | ![](https://i.imgur.com/nn0potA.png) | South Pole | One from one [North Pole](https://terraria.gamepedia.com/North_Pole) at a Work Bench | Not consumed on use
 | ![]() | Arcing Thunderbolt | 75-100 dropped by [Zeus](https://github.com/Technotoad64/Elasidel-Mod/wiki/Olympian-Invasion) | Bounces between enemies like a Crystal Dart |
+</details>
 
 ### Grenades
+<details>
+
 | Image  | Name | Obtaining | Notes |
 | :----: | :--: | --------- | ----- |
 | ![](https://i.imgur.com/ixY2mxL.png) | Jack 'O 'Nade | One from one [Explosive Jack 'O Lantern](https://terraria.gamepedia.com/Explosive_Jack_%27O_Lantern) By Hand |
 | ![]() | Pomegrenade | 75-100 dropped by [Hades](https://github.com/Technotoad64/Elasidel-Mod/wiki/Olympian-Invasion) | Explodes, releasing explosive pomegranate seeds |
-
-
+</details>
+</details>
 
 ## Armor
+<details>
 
 | Image | Name | Defense | Obtaining | Bonus | Set Bonus |
 | :---: | :--: | :-----: | --------- | ----- | --------- |
@@ -58,3 +74,4 @@ Below is a list of all throwing-related content added in the Elasidel mod.
 | ![](https://i.imgur.com/hPQ42Tu.png) | Titanium Cowl | 9 | 13 [Titanium Bar](https://terraria.gamepedia.com/Titanium_Bar)s at a [Hardmode Anvil](https://terraria.gamepedia.com/Hardmode_Anvils) | TBA | Briefly become invulnerable after striking an enemy
 | ![](https://i.imgur.com/7eisX0e.png) | Hallowed Cowl | 10 | 12 [Hallowed Bar](https://terraria.gamepedia.com/Hallowed_Bar)s at a [Hardmode Anvil](https://terraria.gamepedia.com/Hardmode_Anvils) | TBA | 62.5% chance to not consume thrown item
 | ![](https://i.imgur.com/VnC9uz3.png) | Chlorophyte Cowl | 14 | 12 [Chlorophyte Bar](https://terraria.gamepedia.com/Chlorophyte_Bar)s at a [Hardmode Anvil](https://terraria.gamepedia.com/Hardmode_Anvils) | TBA | Summons a powerful leaf crystal to shoot at nearby enemies
+</details>
