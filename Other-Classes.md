@@ -1,4 +1,4 @@
-Below is a list of weapons added in the Elasidel mod that are not added as part of a new class or expansion to the summoner or throwing classes.
+Below is a list of class-specific content added in the Elasidel mod that is not added as part of a new class or expansion to the summoner or throwing classes.
 
 ## Melee
 <details>
@@ -10,7 +10,6 @@ Below is a list of weapons added in the Elasidel mod that are not added as part 
 | ![](https://i.imgur.com/vvaLuXD.png) | Uncanny Sword | 5 Black Blood and a [Muramasa](https://terraria.gamepedia.com/Muramasa) at a [Hardmode Anvil](https://terraria.gamepedia.com/Hardmode_Anvils) | ![](https://i.imgur.com/PYFiAwo.gif) 
 | ![]() | Earthen Claymore | Found in Caverns biome chest in the Dungeon |
 | ![](https://i.imgur.com/VqKK7Mp.png) | Phosphorous | TBA | ![](https://i.imgur.com/wZakus0.png) |
-
 </details>
 
 ## Ranged
@@ -50,5 +49,12 @@ Below is a list of weapons added in the Elasidel mod that are not added as part 
 | ![](https://i.imgur.com/KmwnPxR.png) | Rose Thorn Storm | 5 Black Blood and a [Nettle Burst](https://terraria.gamepedia.com/Nettle_Burst) at a [Hardmode Anvil](https://terraria.gamepedia.com/Hardmode_Anvils) | 
 | ![](https://i.imgur.com/0Sh4CEv.png) | Arachne Head | 5 Black Blood and a [Medusa Head](https://terraria.gamepedia.com/Medusa_Head) at a [Hardmode Anvil](https://terraria.gamepedia.com/Hardmode_Anvils) |
 | ![]() | Staff of the Tortured | Found in Hell biome chest in the Dungeon |
+</details>
 
+## Accessories
+<details>
+
+| Image  | Name | Effect | Obtaining | Notes |
+| :----: | :--: | ------ | --------- | ----- |
+| ![]() | **Disco Necklace** | 7 added Defense, absorbs 25% of damage done to players on your team (only active above 25% life), increases movement speed after being struck, causes stars to fall and increases length of invincibility after taking damage, and gives a 10% chance to ignore fatal damage (if his happens, the player is healed by 200 health) | Paladin's Shield, Panic Necklace, Star Veil, and Disco Ball at a Hardmode Anvil |  |
 </details>
