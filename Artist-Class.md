@@ -28,7 +28,6 @@ The Artist class has two main types of weapons: Scribblers and Painters. All wea
 | :----: | :--: | --------- | :-----: | :--------: |
 | ![](https://i.imgur.com/AhmWZ7o.png) | **Whiteout**  | Has a 23.75% chance of being dropped by [Ice Mimics](https://terraria.gamepedia.com/Mimic) | [Blinding Blizzard](https://github.com/Technotoad64/Jon-gedel-Nu-telkoltak-Mod/wiki/Buffs-and-Debuffs#debuffs) |
 | ![](https://i.imgur.com/PiTz7oK.png) | **Skeletron Primer**  | Dropped by [Skeletron Prime](https://terraria.gamepedia.com/Skeletron_Prime) | [Primer](https://github.com/Technotoad64/Jon-gedel-Nu-telkoltak-Mod/wiki/Buffs-and-Debuffs#debuffs) |
-
 </details>
 
 ## Scribblers
@@ -131,11 +130,9 @@ The Artist class has two main types of weapons: Scribblers and Painters. All wea
 | ![](https://i.imgur.com/hMWAKEO.png) | **True Excalibrush** | Crafted from an Excalibrush and a [Broken Hero Sword](https://terraria.gamepedia.com/Broken_Hero_Sword) | | |
 | ![](https://i.imgur.com/oPQfI5q.png) | **Fonte Gaia**  | Crafted with a True Excalibrush and a True Night's Shade | | |
 | ![](https://i.imgur.com/ADkaHL6.png) | **Van Ghost's Roundbrush**  | Dropped by [Van Ghost](https://github.com/Technotoad64/Jon-gedel-Nu-telkoltak-Mod/wiki/Bosses#van-ghost) | Projectile passes through solid blocks | |
-
 </details>
 
 ## Potions
-
 <details>
 
 | Image  | Name | Effect | Obtaining | Buff Name |
@@ -144,7 +141,6 @@ The Artist class has two main types of weapons: Scribblers and Painters. All wea
 </details>
 
 ## Accessories
-
 <details>
 
 | Image  | Name | Effect | Obtaining | Notes |
