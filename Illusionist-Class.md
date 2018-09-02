@@ -28,31 +28,38 @@ For reference, [HERE](https://d1u5p3l4wpay3k.cloudfront.net/terraria_gamepedia/t
 | **Auditory** | High | Medium | Medium | Fast |
 | **Tactile** | Medium | Very High | Small | Medium |
 
-### Optical
-| Image | Name | Type | Obtaining | Other |
-| :---: | :--: | :--: | --------- | :---: |
-| ![](https://i.imgur.com/DnMm2R3.png) | **Iron Mirror** | Field - Optical | TBA | Inflicts [Slow](https://terraria.gamepedia.com/Slow) |
-| ![](https://i.imgur.com/KfOeyWx.png) | **Lead Mirror** | Field - Optical | TBA | Inflicts [Slow](https://terraria.gamepedia.com/Slow) |
-| ![]() | **Brainwave Mirror** | Field - Optical | 8 [Tissue Sample](https://terraria.gamepedia.com/Tissue_Sample)s at a [Pre-Hardmode Anvil](https://terraria.gamepedia.com/Pre-Hardmode_Anvils) | _Reduced to the feuds, fortunes, and the follies of a few_ |
-| ![](https://i.imgur.com/5ABIAGi.png) | **Meteor Mirror** | Field - Optical | 15 [Meteorite Bar](https://terraria.gamepedia.com/Meteorite_Bar)s at a Pre-Hardmode [Anvil](https://terraria.gamepedia.com/Pre-Hardmode_Anvils) | Inflicts [On Fire](https://terraria.gamepedia.com/On_Fire!)
-| ![]() | **Mirage Mirror** | Field - Optical | Found in Desert biome chest in Dungeon | 
+### Optical Fields
+<details>
 
-### Auditory
-| Image | Name | Type | Obtaining | Other |
-| :---: | :--: | :--: | --------- | :---: |
-| ![](https://i.imgur.com/nga18JS.png) | **Copper Fork** | Field - Auditory | 8 [Copper Bar](https://terraria.gamepedia.com/Copper_Bar)s at a [Pre-Hardmode Anvil](https://terraria.gamepedia.com/Pre-Hardmode_Anvils) |
-| ![](https://i.imgur.com/yF42LrD.png) | **Tin Fork** | Field - Auditory | 8 [Tin Bar](https://terraria.gamepedia.com/Tin_Bar)s at a [Pre-Hardmode Anvil](https://terraria.gamepedia.com/Pre-Hardmode_Anvils) |
-| ![](https://i.imgur.com/Ph5O63k.png) | **Iron Fork** | Field - Auditory | 8 [Iron Bar](https://terraria.gamepedia.com/Iron_Bar)s at a [Pre-Hardmode Anvil](https://terraria.gamepedia.com/Pre-Hardmode_Anvils) |
-| ![](https://i.imgur.com/N3Pvarw.png) | **Lead Fork** | Field - Auditory | 8 [Lead Bar](https://terraria.gamepedia.com/Lead_Bar)s at a [Pre-Hardmode Anvil](https://terraria.gamepedia.com/Pre-Hardmode_Anvils) |
-| ![](https://i.imgur.com/KhuCcSp.png) | **Silver Fork** | Field - Auditory | 8 [Silver Bar](https://terraria.gamepedia.com/Silver_Bar)s at a [Pre-Hardmode Anvil](https://terraria.gamepedia.com/Pre-Hardmode_Anvils) |
-| ![](https://i.imgur.com/rD8MNlC.png) | **Tungsten Fork** | Field - Auditory | 8 [Tungsten Bar](https://terraria.gamepedia.com/Tungsten_Bar)s at a [Pre-Hardmode Anvil](https://terraria.gamepedia.com/Pre-Hardmode_Anvils) |
-| ![](https://i.imgur.com/JJGaAXa.png) | **Gold Fork** | Field - Auditory | 8 [Gold Bar](https://terraria.gamepedia.com/Gold_Bar)s at a [Pre-Hardmode Anvil](https://terraria.gamepedia.com/Pre-Hardmode_Anvils) |
-| ![](https://i.imgur.com/bdzMssv.png) | **Platinum Fork** | Field - Auditory | 8 [Platinum Bar](https://terraria.gamepedia.com/Platinum_Bar)s at a [Pre-Hardmode Anvil](https://terraria.gamepedia.com/Pre-Hardmode_Anvils) |
-| ![]() | **Earworm Fork** | Field - Auditory | 8 [Shadow Scale](https://terraria.gamepedia.com/Shadow_Scale)s at a [Pre-Hardmode Anvil](https://terraria.gamepedia.com/Pre-Hardmode_Anvils) | _Corruption isn't always purple_ |
-| ![](https://i.imgur.com/UF5Ln34.png) | **Ghastly Fork** | Field - Auditory | TBA |
+| Image | Name | Obtaining | Other |
+| :---: | :--: | --------- | :---: |
+| ![](https://i.imgur.com/DnMm2R3.png) | **Iron Mirror** | TBA | Inflicts [Slow](https://terraria.gamepedia.com/Slow) |
+| ![](https://i.imgur.com/KfOeyWx.png) | **Lead Mirror** | TBA | Inflicts [Slow](https://terraria.gamepedia.com/Slow) |
+| ![]() | **Brainwave Mirror** | 8 [Tissue Sample](https://terraria.gamepedia.com/Tissue_Sample)s at a [Pre-Hardmode Anvil](https://terraria.gamepedia.com/Pre-Hardmode_Anvils) | _Reduced to the feuds, fortunes, and the follies of a few_ |
+| ![](https://i.imgur.com/5ABIAGi.png) | **Meteor Mirror** | 15 [Meteorite Bar](https://terraria.gamepedia.com/Meteorite_Bar)s at a Pre-Hardmode [Anvil](https://terraria.gamepedia.com/Pre-Hardmode_Anvils) | Inflicts [On Fire](https://terraria.gamepedia.com/On_Fire!)
+| ![]() | **Mirage Mirror** | Found in Desert biome chest in Dungeon | 
+</details>
 
+### Auditory Fields
+<details>
 
-### Tactile
+| Image | Name | Obtaining | Other |
+| :---: | :--: | --------- | :---: |
+| ![](https://i.imgur.com/nga18JS.png) | **Copper Fork** | 8 [Copper Bar](https://terraria.gamepedia.com/Copper_Bar)s at a [Pre-Hardmode Anvil](https://terraria.gamepedia.com/Pre-Hardmode_Anvils) |
+| ![](https://i.imgur.com/yF42LrD.png) | **Tin Fork** | 8 [Tin Bar](https://terraria.gamepedia.com/Tin_Bar)s at a [Pre-Hardmode Anvil](https://terraria.gamepedia.com/Pre-Hardmode_Anvils) |
+| ![](https://i.imgur.com/Ph5O63k.png) | **Iron Fork** | 8 [Iron Bar](https://terraria.gamepedia.com/Iron_Bar)s at a [Pre-Hardmode Anvil](https://terraria.gamepedia.com/Pre-Hardmode_Anvils) |
+| ![](https://i.imgur.com/N3Pvarw.png) | **Lead Fork** | 8 [Lead Bar](https://terraria.gamepedia.com/Lead_Bar)s at a [Pre-Hardmode Anvil](https://terraria.gamepedia.com/Pre-Hardmode_Anvils) |
+| ![](https://i.imgur.com/KhuCcSp.png) | **Silver Fork** | 8 [Silver Bar](https://terraria.gamepedia.com/Silver_Bar)s at a [Pre-Hardmode Anvil](https://terraria.gamepedia.com/Pre-Hardmode_Anvils) |
+| ![](https://i.imgur.com/rD8MNlC.png) | **Tungsten Fork** | 8 [Tungsten Bar](https://terraria.gamepedia.com/Tungsten_Bar)s at a [Pre-Hardmode Anvil](https://terraria.gamepedia.com/Pre-Hardmode_Anvils) |
+| ![](https://i.imgur.com/JJGaAXa.png) | **Gold Fork** | 8 [Gold Bar](https://terraria.gamepedia.com/Gold_Bar)s at a [Pre-Hardmode Anvil](https://terraria.gamepedia.com/Pre-Hardmode_Anvils) |
+| ![](https://i.imgur.com/bdzMssv.png) | **Platinum Fork** | 8 [Platinum Bar](https://terraria.gamepedia.com/Platinum_Bar)s at a [Pre-Hardmode Anvil](https://terraria.gamepedia.com/Pre-Hardmode_Anvils) |
+| ![]() | **Earworm Fork**  | 8 [Shadow Scale](https://terraria.gamepedia.com/Shadow_Scale)s at a [Pre-Hardmode Anvil](https://terraria.gamepedia.com/Pre-Hardmode_Anvils) | _Corruption isn't always purple_ |
+| ![](https://i.imgur.com/UF5Ln34.png) | **Ghastly Fork** | TBA |
+</details>
+
+### Tactile Fields
+<details>
+
 | Image | Name | Type | Obtaining | Other |
 | :---: | :--: | :--: | --------- | :---: |
 | ![](https://i.imgur.com/OZWYZfZ.png) | **Green Glove** | Field - Tactile | 3 [Green Thread](https://terraria.gamepedia.com/Thread) and 10 [Silk](https://terraria.gamepedia.com/Silk) at a [Loom](https://terraria.gamepedia.com/Loom) |
@@ -65,7 +72,7 @@ For reference, [HERE](https://d1u5p3l4wpay3k.cloudfront.net/terraria_gamepedia/t
 | ![](https://i.imgur.com/MHi19CT.png) | **Blue Glove** | Field - Tactile | 3 Blue Thread and 10 [Silk](https://terraria.gamepedia.com/Silk) at a [Loom](https://terraria.gamepedia.com/Loom)|
 | ![](https://i.imgur.com/KMUkdjr.png) | **Ancient Glove** | Field - Tactile | TBA |
 | ![](https://i.imgur.com/PC0w4FC.png) | **Cursed Glove** | Field - Tactile | TBA |
-
+</details>
 </details>
 
 ## Barriers
@@ -82,27 +89,37 @@ For reference, [HERE](https://d1u5p3l4wpay3k.cloudfront.net/terraria_gamepedia/t
 | **Auditory** | Medium | As if platform | 10 Tiles| Very Slow | Very High | Very Slow |
 | **Tactile** | High | As if block | 5 Tiles | Medium | Medium | Medium |
 
-### Optical
+### Optical Barriers
+<details>
+
 | Image | Name | Type | Obtaining | Other |
 | :---: | :--: | :--: | --------- | :---: |
 | ![](https://i.imgur.com/Nr5oVtm.png) | **Demonite Lens** | Barrier - Optical | 10 [Demonite Bars](https://terraria.gamepedia.com/Demonite_Bar) at an [Anvil](https://terraria.gamepedia.com/Pre-Hardmode_Anvils) |
 | ![](https://i.imgur.com/84oeF7n.png) | **Crimtane Lens** | Barrier - Optical | 10 [Crimtane Bars](https://terraria.gamepedia.com/Crimtane_Bar) at an [Anvil](https://terraria.gamepedia.com/Pre-Hardmode_Anvils) |
 | ![]() | **Wine Lens** | Barrier - Optical | Dropped by [Bacchus](https://github.com/Technotoad64/Elasidel-Mod/wiki/Olympian-Invasion) |
+</details>
 
 ### Auditory
+<details>
+
 | Image | Name | Type | Obtaining | Other |
 | :---: | :--: | :--: | --------- | :---: |
 | ![]() | ** ** |  |  |  |
+</details>
 
 ### Tactile
+<details>
+
 | Image | Name | Type | Obtaining | Other |
 | :---: | :--: | :--: | --------- | :---: |
 | ![](https://i.imgur.com/OEpefmm.png) | **Meteor Glove** | Barrier - Tactile | TBA |
+</details>
 
 ## Armor sets
+<details>
+
 | Image | Worn | Name | Defense | Obtaining | Set Bonus |
 | :---: | :--: | :--: | :-----: | --------- | --------- |
 | ![](https://i.imgur.com/EGBZP1W.png) | ![](https://i.imgur.com/wPzZGOt.png) | **Corporate Armor** | 18 | Crafted with [Shadow Scales](https://terraria.gamepedia.com/Shadow_Scale), [Silk](https://terraria.gamepedia.com/Silk), and Violet Thread | Increased Illusory damage and reduced dissipation and decay speed. Set Bonus: Further decay speed reduction for Auditory weapons | 
 | ![](https://i.imgur.com/RirRa4c.png) | ![](https://i.imgur.com/Hgmz3Zj.png) | **Karmazyni Armor** | 18 | Crafted with [Tissue Samples](https://terraria.gamepedia.com/Tissue_Sample), [Silk](https://terraria.gamepedia.com/Silk), and Red Thread | Boosts Illusory damage, and slows dissipation and decay speed. Set Bonus: Optical Magnification |
-
 </details>
