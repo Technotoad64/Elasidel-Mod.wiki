@@ -15,11 +15,11 @@ Below is a list of all summoner-related content added in the Elasidel mod.
 ### [Fighter](https://terraria.gamepedia.com/Fighter_AI) AI (ID 3) minions
 <details>
 
-| Image  | Name | Obtaining | Summons | Minion Image |
-| :----: | :--: | --------- | ------- | :----------: |
+| Image  | Name | Obtaining | Summons | Minion Image | Notes |
+| :----: | :--: | --------- | ------- | :----------: | ----- |
 | ![](https://i.imgur.com/qNnyiIH.png) | Unholy Goat Staff | 9 [Demonite Bar](https://terraria.gamepedia.com/Demonite_Bar)s at an [Anvil](https://terraria.gamepedia.com/Pre-Hardmode_Anvils) | Demonite Goat | 
 | ![](https://i.imgur.com/teg78GF.png) | Bloody Goat Staff | 9 [Crimtane Bar](https://terraria.gamepedia.com/Crimtane_Bar)s at an [Anvil](https://terraria.gamepedia.com/Pre-Hardmode_Anvils) | Crimtane Goat | ![](https://i.imgur.com/f1UTl0F.png)
-| ![](https://i.imgur.com/R6maj4y.png) | Serpent Staff | 8 [Jungle Spore](https://terraria.gamepedia.com/Jungle_Spores)s, 5 [Stinger](https://terraria.gamepedia.com/Stinger)s, and 1 [Vine](https://terraria.gamepedia.com/Vine) at an [Anvil](https://terraria.gamepedia.com/Pre-Hardmode_Anvils) | Mahogany Snake | ![](https://i.imgur.com/c3h8kaC.png)
+| ![](https://i.imgur.com/R6maj4y.png) | Serpent Staff | 8 [Jungle Spore](https://terraria.gamepedia.com/Jungle_Spores)s, 5 [Stinger](https://terraria.gamepedia.com/Stinger)s, and 1 [Vine](https://terraria.gamepedia.com/Vine) at an [Anvil](https://terraria.gamepedia.com/Pre-Hardmode_Anvils) | Mahogany Snake | ![](https://i.imgur.com/c3h8kaC.png) | Attacks inflict Poisoned
 </details>
 
 ### Unicorn [AI](https://terraria.gamepedia.com/AI) (ID 26) minions
