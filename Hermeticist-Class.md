@@ -38,7 +38,7 @@ The bane that wands and rods apply depend on which payload the player is using. 
 | ![]() | **Hearthfire Wand** | Dropped by [Hestia](https://github.com/Technotoad64/Elasidel-Mod/wiki/Olympian-Invasion) | Cozy Hearth | Projectiles obey gravity, bounce, and apply Hellenic Flames
 | ![]() | **True Night's Calm** | A Night's Calm and a Broken Hero Sword at a [Mythril](https://terraria.gamepedia.com/Hardmode_Anvils)/[Orichalcum](https://terraria.gamepedia.com/Hardmode_Anvils) Anvil | Yin Current | Projectiles home in on enemies
 | ![]() | **True Day's Ferocity** | A Day's Ferocity and a Broken Hero Sword at a [Mythril](https://terraria.gamepedia.com/Hardmode_Anvils)/[Orichalcum](https://terraria.gamepedia.com/Hardmode_Anvils) Anvil | Yang Current | Projectiles home in on enemies
-| ![](https://cdn.discordapp.com/attachments/414226376674115595/485650362905133077/Lung_Mei_2_1.png) | **Lung Mei** | A True Night's Calm and a True Day's Ferocity at a [Mythril](https://terraria.gamepedia.com/Hardmode_Anvils)/[Orichalcum](https://terraria.gamepedia.com/Hardmode_Anvils) Anvil | Dragon Current | Projectiles home in on enemies
+| ![](https://i.imgur.com/tOVQCiH.png) | **Lung Mei** | A True Night's Calm and a True Day's Ferocity at a [Mythril](https://terraria.gamepedia.com/Hardmode_Anvils)/[Orichalcum](https://terraria.gamepedia.com/Hardmode_Anvils) Anvil | Dragon Current | Projectiles home in on enemies
 | ![]() | **Tidal Wand** | Dropped by Duke Fishron | Fishron Scales
 
 </details>
