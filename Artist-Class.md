@@ -92,6 +92,13 @@ The Artist class has two main types of weapons: Scribblers and Painters. All wea
 
 | Image  | Name | Obtaining | Tooltip | Projectile |
 | :----: | :--: | --------- | ------- | :--------: |
+| ![]() | **Green Acid Pen**  | TBA | Warning: not photo-safe |
+| ![]() | **Red Acid Pen**  | TBA | Warning: not photo-safe |
+| ![]() | **Blue Acid Pen**  | TBA | Warning: not photo-safe |
+| ![]() | **Alizarin Pen**  | TBA | Alizarin adds attractive crimson coloration |
+| ![]() | **Stark's Pen**  | TBA | Sufficient sulfate of indigo is iridescent |
+| ![]() | **Gel Pen**  | TBA | May be sticky before drying |
+| ![]() | **Pink Gel Pen**  | TBA |  |
 | ![](https://i.imgur.com/UEOEgrQ.png) | **Golden Pen**  | TBA | |
 </details>
 </details>
