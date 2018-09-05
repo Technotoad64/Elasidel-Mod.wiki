@@ -1,7 +1,31 @@
 Below is a list of content added to Cavern-level environments by the Elasidel mod.
 
 ## Enemies
+<details>
+
+### Pre-Hardmode
+<details>
+
 | Image | Name | Behaviour | Location | Drops |
 | :---: | :--: | :-------: | :------: | ----- |
-| ![]() | **Marble Pawn** | Hops towards the player | [Marble Cave](https://terraria.gamepedia.com/Marble_Cave)| [Marble Blocks](https://terraria.gamepedia.com/Marble_Block), piece of [Gladiator Set](https://terraria.gamepedia.com/Gladiator_armor) (rarely) |
-| ![]() | **Granite Pawn** | Hops towards the player | [Granite Cave](https://terraria.gamepedia.com/Granite_Cave)| [Granite Blocks](https://terraria.gamepedia.com/Granite_Block), [Night Vision Helmet](https://terraria.gamepedia.com/Night_Vision_Helmet) (rarely) |
+| ![]() | **Marble Pawn** | [Slime AI](https://terraria.gamepedia.com/Slime_AI) | [Marble Cave](https://terraria.gamepedia.com/Marble_Cave)| [Marble Blocks](https://terraria.gamepedia.com/Marble_Block), piece of [Gladiator Set](https://terraria.gamepedia.com/Gladiator_armor) (rarely) |
+| ![]() | **Granite Pawn** | [Slime AI](https://terraria.gamepedia.com/Slime_AI) | [Granite Cave](https://terraria.gamepedia.com/Granite_Cave)| [Granite Blocks](https://terraria.gamepedia.com/Granite_Block), [Night Vision Helmet](https://terraria.gamepedia.com/Night_Vision_Helmet) (rarely) |
+</details>
+
+### Hardmode
+<details>
+
+| Image | Name | Behaviour | Location | Drops |
+| :---: | :--: | :-------: | :------: | ----- |
+| ![]() | **Marble Knight** | Herpling [AI](https://terraria.gamepedia.com/AI) (41) | [Marble Cave](https://terraria.gamepedia.com/Marble_Cave)| [Marble Blocks](https://terraria.gamepedia.com/Marble_Block), piece of [Gladiator Set](https://terraria.gamepedia.com/Gladiator_armor) (rarely) |
+| ![]() | **Marble Bishop** | Like Ice Golem, but inflicts [Slow](https://terraria.gamepedia.com/Slow) instead of Chilled and [Stoned](https://terraria.gamepedia.com/Stoned) instead of Frozen | [Marble Cave](https://terraria.gamepedia.com/Marble_Cave)| [Marble Blocks](https://terraria.gamepedia.com/Marble_Block), piece of [Gladiator Set](https://terraria.gamepedia.com/Gladiator_armor) (rarely) |
+| ![]() | **Marble Rook** | Biome Mimic AI (87), but without jump-and-slam attack | [Marble Cave](https://terraria.gamepedia.com/Marble_Cave)| [Marble Blocks](https://terraria.gamepedia.com/Marble_Block), piece of [Gladiator Set](https://terraria.gamepedia.com/Gladiator_armor) (rarely) |
+| ![]() | **Marble Queen** | TBA; completely invincible, but dies when the associated Marble King dies | [Marble Cave](https://terraria.gamepedia.com/Marble_Cave)| [Marble Blocks](https://terraria.gamepedia.com/Marble_Block), piece of [Gladiator Set](https://terraria.gamepedia.com/Gladiator_armor) (rarely) |
+| ![]() | **Marble King** | Fighter AI, does not attack; death triggers death of associated Marble Queen | [Marble Cave](https://terraria.gamepedia.com/Marble_Cave)| [Marble Blocks](https://terraria.gamepedia.com/Marble_Block), piece of [Gladiator Set](https://terraria.gamepedia.com/Gladiator_armor) (rarely) |
+| ![]() | **Granite Knight** | Herpling [AI](https://terraria.gamepedia.com/AI) (41) | [Granite Cave](https://terraria.gamepedia.com/Granite_Cave)| [Granite Blocks](https://terraria.gamepedia.com/Granite_Block), [Night Vision Helmet](https://terraria.gamepedia.com/Night_Vision_Helmet) (rarely) |
+| ![]() | **Granite Bishop** | Like Ice Golem, but inflicts [Slow](https://terraria.gamepedia.com/Slow) instead of Chilled and [Stoned](https://terraria.gamepedia.com/Stoned) instead of Frozen | [Granite Cave](https://terraria.gamepedia.com/Granite_Cave)| [Granite Blocks](https://terraria.gamepedia.com/Granite_Block), [Night Vision Helmet](https://terraria.gamepedia.com/Night_Vision_Helmet) (rarely) |
+| ![]() | **Granite Rook** | Biome Mimic AI (87), but without jump-and-slam attack | [Granite Cave](https://terraria.gamepedia.com/Granite_Cave)| [Granite Blocks](https://terraria.gamepedia.com/Granite_Block), [Night Vision Helmet](https://terraria.gamepedia.com/Night_Vision_Helmet) (rarely) |
+| ![]() | **Granite Queen** | TBA; completely invincible, but dies when the associated Marble King dies | [Granite Cave](https://terraria.gamepedia.com/Granite_Cave)| [Granite Blocks](https://terraria.gamepedia.com/Granite_Block), [Night Vision Helmet](https://terraria.gamepedia.com/Night_Vision_Helmet) (rarely) |
+| ![]() | **Granite King** | Fighter AI, does not attack; death triggers death of associated Marble Queen | [Granite Cave](https://terraria.gamepedia.com/Granite_Cave)| [Granite Blocks](https://terraria.gamepedia.com/Granite_Block), [Night Vision Helmet](https://terraria.gamepedia.com/Night_Vision_Helmet) (rarely) |
+</details>
+</details>
