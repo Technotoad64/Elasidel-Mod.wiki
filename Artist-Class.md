@@ -112,6 +112,7 @@ The Artist class has two main types of weapons: Scribblers and Painters. All wea
 
 | Image  | Name | Obtaining | Other | Tooltip | Projectile | Fluidity | Permanence | Setting Time |
 | :----: | :--: | --------- | :---: | ------- | :--------: | -------- | ---------- | ------------ |
+| ![]() | **India Ink Brush**  | TBA | | |
 | ![]() | **Squid-Ink Brush**  | TBA | | |
 | ![]() | **Octobrush**  | TBA | | |
 </details>
