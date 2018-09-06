@@ -26,6 +26,7 @@ The Artist class has two main types of weapons: Scribblers and Painters. All wea
 
 | Image  | Name | Obtaining | Applies | Projectile |
 | :----: | :--: | --------- | :-----: | :--------: |
+| ![]() | **The Electrostatic**  | TBA | [TBA](https://github.com/Technotoad64/Jon-gedel-Nu-telkoltak-Mod/wiki/Buffs-and-Debuffs#debuffs) |
 | ![](https://i.imgur.com/AhmWZ7o.png) | **Whiteout**  | Has a 23.75% chance of being dropped by [Ice Mimics](https://terraria.gamepedia.com/Mimic) | [Blinding Blizzard](https://github.com/Technotoad64/Jon-gedel-Nu-telkoltak-Mod/wiki/Buffs-and-Debuffs#debuffs) |
 | ![](https://i.imgur.com/PiTz7oK.png) | **Skeletron Primer**  | Dropped by [Skeletron Prime](https://terraria.gamepedia.com/Skeletron_Prime) | [Primer](https://github.com/Technotoad64/Jon-gedel-Nu-telkoltak-Mod/wiki/Buffs-and-Debuffs#debuffs) |
 </details>
@@ -106,8 +107,17 @@ The Artist class has two main types of weapons: Scribblers and Painters. All wea
 ## Painters
 <details>
 
-| Image  | Name | Obtaining | Other | Tooltip | Projectiles | Fluidity | Permanence | Setting Time |
-| :----: | :--: | --------- | :---: | ------- | :---------: | -------- | ---------- | ------------ |
+### Ink-Based
+<details>
+
+| Image  | Name | Obtaining | Other | Tooltip | Projectile | Fluidity | Permanence | Setting Time |
+| :----: | :--: | --------- | :---: | ------- | :--------: | -------- | ---------- | ------------ |
+| ![]() | **Squid-Ink Brush**  | TBA | | |
+| ![]() | **Octobrush**  | TBA | | |
+</details>
+
+| Image  | Name | Obtaining | Other | Tooltip | Projectile | Fluidity | Permanence | Setting Time |
+| :----: | :--: | --------- | :---: | ------- | :--------: | -------- | ---------- | ------------ |
 | ![](https://i.imgur.com/kFYyEr2.png) | **Topaz Brush**  | Crafted with [Topaz](https://terraria.gamepedia.com/Topaz) and [Tin Bars](https://terraria.gamepedia.com/Tin_Bar) | | |
 | ![]() | **Pyrope Brush**  | Crafted with [Pyrope](https://github.com/Technotoad64/Elasidel-Mod/wiki/Crafting-Materials) and [Tin Bars](https://terraria.gamepedia.com/Tin_Bar) | | |
 | ![](https://i.imgur.com/MlW8T9W.png) | **Amethyst Brush**  | Crafted with [Amethyst](https://terraria.gamepedia.com/Amethyst) and [Copper Bars](https://terraria.gamepedia.com/Copper_Bar) | | | ![](https://i.imgur.com/nvCX3mp.png) ![](https://i.imgur.com/cZLd0zH.gif) ![](https://i.imgur.com/oe8ByqY.gif) |
