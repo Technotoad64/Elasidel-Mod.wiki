@@ -153,6 +153,7 @@ The Artist class has two main types of weapons: Scribblers and Painters. All wea
 | Image  | Name | Effect | Obtaining | Notes |
 | :----: | :--: | ------ | --------- | ----- |
 | ![]() | **Tortillon** | TBA | TBA |  |
+| ![]() | **Glaze** | TBA | TBA |  |
 | ![]() | **Inkwell** | TBA | TBA |  |
 | ![]() | **Flex Nib** | TBA | TBA |  |
 | ![]() | **Calligraphic Pounce** | TBA | TBA |  |
