@@ -30,4 +30,5 @@ The Olympian Invasion is a Pumpkin/Frost Moon-style event featuring Greek mythol
 | ![]() | **Poseidon²** | TBA | Earthshaker's Pole | 10-20 | 100 |
 
 ¹This content is dependant on Thorium Mod
+
 ²This content is dependant on BattleRods Mod
