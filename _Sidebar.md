@@ -32,7 +32,7 @@
 
 [**Crafting Materials**](https://github.com/Technotoad64/Elasidel-Mod/wiki/Crafting-Materials)
 
-[**Crafting Stations**](https://github.com/Technotoad64/Elasidel-Mod/wiki/Crafting-Stations)
+[**Placeables**](https://github.com/Technotoad64/Elasidel-Mod/wiki/Placeables)
 
 [**Cursed Painting**](https://github.com/Technotoad64/Elasidel-Mod/wiki/Cursed-Painting)
 
