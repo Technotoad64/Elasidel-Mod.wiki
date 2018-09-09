@@ -5,6 +5,7 @@ Below is a list of class-specific content added in the Elasidel mod that is not 
 
 | Image  | Name | Obtaining | Projectile (if any) |
 | :----: | :--: | --------- | :-----------------: |
+| ![]() | Red-Noise Razor | Noise Box (Red) at a [Pre-Hardmode Anvil](https://terraria.gamepedia.com/Pre-Hardmode_Anvils) |
 | ![](https://i.imgur.com/w7WcwV2.png) | Hywelbane | 12 Lavendrite Bars at a [Hardmode Anvil](https://terraria.gamepedia.com/Hardmode_Anvils) |
 | ![]() | Shackle Spear | Dropped by [Ares](https://github.com/Technotoad64/Elasidel-Mod/wiki/Olympian-Invasion) |
 | ![](https://i.imgur.com/vvaLuXD.png) | Uncanny Sword | 5 Black Blood and a [Muramasa](https://terraria.gamepedia.com/Muramasa) at a [Hardmode Anvil](https://terraria.gamepedia.com/Hardmode_Anvils) | ![](https://i.imgur.com/PYFiAwo.gif) 
@@ -19,6 +20,7 @@ Below is a list of class-specific content added in the Elasidel mod that is not 
 | :----: | :--: | --------- | ---- |
 | ![](https://i.imgur.com/I23n2tx.png) | Blood Arrow | 5 from 5 [Wooden Arrows](https://terraria.gamepedia.com/Wooden_Arrow) and one [Crawler Fang](https://github.com/Technotoad64/Elasidel-Mod/wiki/Crafting-Materials) at a [Pre-Hardmode Anvil](https://terraria.gamepedia.com/Pre-Hardmode_Anvils); dropped by [Eye of Cthulhu](https://terraria.gamepedia.com/Eye_of_Cthulhu); bought from [Arms Dealer](https://terraria.gamepedia.com/Arms_Dealer) post-[EoW](https://terraria.gamepedia.com/Eater_of_Worlds)/[BoC](https://terraria.gamepedia.com/Brain_of_Cthulhu) at [night](https://terraria.gamepedia.com/Day_and_night_cycle) | Is ammo |
 | ![](https://i.imgur.com/lSTZWzl.png) | Weed Burner | [Illegal Gun Parts](https://terraria.gamepedia.com/Illegal_Gun_Parts), 99 [Torch](https://terraria.gamepedia.com/Torch)es, and 15 [Iron](https://terraria.gamepedia.com/Iron_Bar) or [Lead](https://terraria.gamepedia.com/Lead_Bar) Bars at a [Hardmode Anvil](https://terraria.gamepedia.com/Hardmode_Anvils) | Consumes [Gel](https://terraria.gamepedia.com/Gel)
+| ![]() | Green-Noise Gatling | Noise Box (Green) at a [Pre-Hardmode Anvil](https://terraria.gamepedia.com/Pre-Hardmode_Anvils) |
 | ![]() | Duck Launcher | [Illegal Gun Parts](https://terraria.gamepedia.com/Illegal_Gun_Parts), 25 [Feather](https://terraria.gamepedia.com/Feather)s, and 5 [Souls of Flight](https://terraria.gamepedia.com/Soul_of_Flight) at a [Hardmode Anvil](https://terraria.gamepedia.com/Hardmode_Anvils) | Consumes [Duck](https://terraria.gamepedia.com/Duck)s or [Mallard Duck](https://terraria.gamepedia.com/Mallard_Duck)s
 | ![]() | Moonlight Bow | Dropped by [Artemis](https://github.com/Technotoad64/Elasidel-Mod/wiki/Olympian-Invasion) | Converts Wooden Arrows to Moonlight Arrows |
 </details>
@@ -28,6 +30,7 @@ Below is a list of class-specific content added in the Elasidel mod that is not 
 
 | Image  | Name | Obtaining | Projectile |
 | :----: | :--: | --------- | :--------: |
+| ![]() | White-Noise Washout | Noise Box (White) at a [Pre-Hardmode Anvil](https://terraria.gamepedia.com/Pre-Hardmode_Anvils) |
 | ![](https://i.imgur.com/Zvvt0DR.png) | Pyrope Staff | 10 [Pyrope](https://github.com/Technotoad64/Elasidel-Mod/wiki/Crafting-Materials) and 8 [Tin Bars](https://terraria.gamepedia.com/Tin_Bar) at a pre-hardmode anvil | ![]() |
 | ![](https://i.imgur.com/DJJ4qfg.png) | Nesosil Dual-Staff | A Pyrope Staff and a [Topaz Staff](https://terraria.gamepedia.com/Topaz_Staff) at a pre-hardmode anvil | ![]() |
 | ![](https://i.imgur.com/jdD7Ltw.png) | Citrine Staff | 10 [Citrine](https://github.com/Technotoad64/Elasidel-Mod/wiki/Crafting-Materials) and 8 [Copper Bars](https://terraria.gamepedia.com/Copper_Bar) at a pre-hardmode anvil | ![]() |
