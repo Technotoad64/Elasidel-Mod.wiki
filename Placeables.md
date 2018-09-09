@@ -1,18 +1,21 @@
-Below is a list of all crafting stations added in the Elasidel mod.
+Below is a list of all placeable objects added by the Elasidel mod.
 
-## Axle Inserter
-
+## Crafting Stations
 <details>
 
-| Image (Icon) | Image (Placed) | Name | Type | Dimensions | Use Time | Tooltip |
-| :----------: | :------------: | :--: | :--: | :--------: | :------: | ------- |
-| ![](https://i.imgur.com/g5bwci4.png) | ![](https://i.imgur.com/dFnr4Bm.gif) | Axle Inserter | Furniture - Crafting Station | 3 wide * 2 high | 14 (Very Fast) | _Used to craft yoyos from melee weapons_ |
+### Axle Inserter
+<details>
+
+| Icon | Placed | Dimensions | Tooltip |
+| :--: | :----: | :--------: | ------- |
+| ![](https://i.imgur.com/g5bwci4.png) | ![](https://i.imgur.com/dFnr4Bm.gif) | 3 wide × 2 high | _Used to craft yoyos from melee weapons_ |
 
 The **Axle Inserter** is a crafting station used to craft certain flails and boomerangs into their acrobatic counterparts, loopers and off-strings, respectively.
 
 Crafted from 10 [**Wood**](Terraria.gamepedia.com/Wood) (any), and 2 [**Iron**](Terraria.gamepedia.com/Iron_Bar)/[**Lead**](Terraria.gamepedia.com/Lead_Bar) Bars.
 
-### Used to craft
+#### Used to craft
+<details>
 
 | Image | Name |
 | :---: | :--: |
@@ -27,23 +30,23 @@ Crafted from 10 [**Wood**](Terraria.gamepedia.com/Wood) (any), and 2 [**Iron**](
 | ![](https://i.imgur.com/n2URtDP.png) | **Opes Ex Glacies** |
 | ![](https://i.imgur.com/fYNMO73.png) | **E Lucis Circulo** |
 | ![](https://i.imgur.com/BYPAFTe.png) | **Vivi Ex Luto** | 
-
+</details>
 </details>
 
-## Electroplater
-
+### Electroplater
 <details>
 
-| Image (Icon) | Image (Placed) | Name | Type | Dimensions | Use Time | Tooltip |
-| :----------: | :------------: | :--: | :--: | :--------: | :------: | ------- |
-| TBA | TBA | Electroplater | Furniture - Crafting Station | TBA | 14 (Very Fast) | TBA|
+| Icon | Placed | Dimensions | Tooltip |
+| :--: | :----: | :--------: | ------- |
+| TBA | TBA | TBA | _Used to craft Baneful weapons_ |
 
 
 The **Electroplater** is a crafting station used to craft various weapons that incorporate the banes.
 
 Crafted from 15 [**Wood**](Terraria.gamepedia.com/Wood) (any), 15 [**Wire**](https://terraria.gamepedia.com/Wire) and 3 [**Iron**](Terraria.gamepedia.com/Iron_Bar)/[**Lead**](Terraria.gamepedia.com/Lead_Bar) Bars.
 
-### Used to craft
+#### Used to craft
+<details>
 
 | Image | Name |
 | :---: | :--: |
@@ -65,4 +68,19 @@ Crafted from 15 [**Wood**](Terraria.gamepedia.com/Wood) (any), 15 [**Wire**](htt
 | ![](https://i.imgur.com/h10LhoG.png) | **Diatomite-Tipped Arrows** |
 | ![](https://i.imgur.com/fMdjf6y.png) | **Liquid Air-Tipped Arrows** |
 | TBA![]() | **Acid-Tipped Arrows** |
+</details>
+</details>
+</details>
+
+## House Furniture
+<details>
+</details>
+
+## Miscellaneous 
+<details>
+
+| Icon | Placed | Name | Dimensions | Tooltip |
+| :--: | :----: | :--: | :--------: | ------- |
+| ![](https://i.imgur.com/BY8yGZ3.png) | ![](https://i.imgur.com/eWLfdLH.png) | Pink Banner | 1 wide × 3 high |
+| ![](https://i.imgur.com/1knMdSZ.png) | ![]() | Hellenic Torch | 1 wide × 1 high |
 </details>
