@@ -96,39 +96,39 @@ The Artist class has two main types of weapons: Scribblers and Painters. All wea
 | ![]() | **Green Acid Pen**  | TBA | _Warning: not photo-safe_ |
 | ![]() | **Red Acid Pen**  | TBA | _Warning: not photo-safe_ |
 | ![]() | **Blue Acid Pen**  | TBA | _Warning: not photo-safe_ |
-| ![]() | **Chlorophyte Pen**  | TBA | __ |
+| ![]() | **Chlorophyte Pen**  | TBA | _"Reacts to the light"_ |
 | ![]() | **Glowing Mushroom Pen**  | TBA | _Perfect for low-light conditions_ |
-| ![]() | **Grim Pen**  | TBA | __ |
-| ![]() | **Hades Pen**  | TBA | _"Name's Hades, Lord of the Dead. Hi, how ya doin'?"_ |
+| ![]() | **Grim Pen**  | TBA | _"...And you are wearing his MERCHANDISE?!"_ |
+| ![]() | **Hades Pen**  | TBA | _"...And you are wearing his MERCHANDISE?!"_ |
 | ![]() | **Burning Hades Pen**  | TBA | _"...And you are wearing his MERCHANDISE?!"_ |
 | ![]() | **Shadowflame Hades Pen**  | TBA | _"You know, a little dark, a little gloomy."_ |
-| ![]() | **Living Ocean Pen**  | TBA | __ |
-| ![]() | **Living Flame Pen**  | TBA | __ |
-| ![]() | **Living Rainbow Pen**  | TBA | __ |
+| ![]() | **Living Ocean Pen**  | TBA | _Watch those ripples..._ |
+| ![]() | **Living Flame Pen**  | TBA | _Watch those ripples..._ |
+| ![]() | **Living Rainbow Pen**  | TBA | _Watch those ripples..._ |
 | ![]() | **Martian Pen**  | TBA | _Write your own "Holobook"_ |
 | ![]() | **Midnight Rainbow Pen**  | TBA | _"Like a rainbow in the dark!"_ |
 | ![]() | **Mirage Pen**  | TBA | _Reading may be difficult_ |
 | ![]() | **Negative Pen**  | TBA | _Reading will be very easy_ |
-| ![]() | **Pixie Pen**  | TBA | __ |
-| ![]() | **Phase Pen**  | TBA | __ |
-| ![]() | **Purple Ooze Pen**  | TBA | __ |
-| ![]() | **Reflective Pen**  | TBA | __ |
-| ![]() | **Reflective Copper Pen**  | TBA | __ |
-| ![]() | **Reflective Metal Pen**  | TBA | __ |
-| ![]() | **Reflective Silver Pen**  | TBA | __ |
-| ![]() | **Reflective Obsidian Pen**  | TBA | __ |
-| ![](https://i.imgur.com/UEOEgrQ.png) | **Reflective Gold Pen**  | TBA | |
+| ![]() | **Pixie Pen**  | TBA | _Clap your hands if you believe!_ |
+| ![]() | **Phase Pen**  | TBA | _Beam me up, Scotty_ |
+| ![]() | **Purple Ooze Pen**  | TBA | _Gooey ooze!_ |
+| ![]() | **Reflective Pen**  | TBA | _Strut my stuff, my stuff is so shiny!_ |
+| ![]() | **Reflective Copper Pen**  | TBA | _Strut my stuff, my stuff is so shiny!_ |
+| ![]() | **Reflective Metal Pen**  | TBA | _Strut my stuff, my stuff is so shiny!_ |
+| ![]() | **Reflective Silver Pen**  | TBA | _Strut my stuff, my stuff is so shiny!_ |
+| ![]() | **Reflective Obsidian Pen**  | TBA | _Strut my stuff, my stuff is so shiny!_ |
+| ![](https://i.imgur.com/UEOEgrQ.png) | **Reflective Gold Pen**  | TBA | _Strut my stuff, my stuff is so shiny!_ |
 | ![]() | **Gel Pen**  | TBA | _May be sticky before drying_ |
-| ![]() | **Pink Gel Pen**  | TBA |  |
+| ![]() | **Pink Gel Pen**  | _May be bouncy b-- wait, "bouncy"?_ |  |
 | ![]() | **Shadow Pen**  | TBA | _Like a regular black pen, but REALLY black_ |
-| ![]() | **Shifting Sands Pen**  | TBA | __ |
-| ![]() | **Shifting Pearlsands Pen**  | TBA | __ |
-| ![]() | **Twilight Pen**  | TBA | __ |
-| ![]() | **Wisp Pen**  | TBA | __ |
-| ![]() | **Infernal Wisp Pen**  | TBA | __ |
-| ![]() | **Unicorn Wisp Pen**  | TBA | __ |
-| ![]() | **Skiphs's Blood Pen**  | TBA | __ |
-| ![]() | **Loki's Pen**  | TBA | __ |
+| ![]() | **Shifting Sands Pen**  | TBA | _"The sands of time are flowing"_ |
+| ![]() | **Shifting Pearlsands Pen**  | TBA | _"Unicorns and rainbows are absolutely great!"_ |
+| ![]() | **Twilight Pen**  | TBA | _"You've just crossed over into... the Twilight Zone."_ |
+| ![]() | **Wisp Pen**  | TBA | _Glows brightly_ |
+| ![]() | **Infernal Wisp Pen**  | TBA | _Glows brightly_ |
+| ![]() | **Unicorn Wisp Pen**  | TBA | _Glows brightly_ |
+| ![]() | **Skiphs's-Blood Pen**  | TBA | _Not the best for impersonating devs_ |
+| ![]() | **Loki's Pen**  | TBA | _Not the best for impersonating devs_ |
 | ![]() | **Alizarin Pen**  | TBA | _Alizarin adds attractive crimson coloration_ |
 | ![]() | **Stark's Pen**  | TBA | _Sufficient sulfate of indigo is iridescent_ |
 </details>
