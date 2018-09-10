@@ -99,15 +99,38 @@ The Artist class has two main types of weapons: Scribblers and Painters. All wea
 | ![]() | **Chlorophyte Pen**  | TBA | __ |
 | ![]() | **Glowing Mushroom Pen**  | TBA | _Perfect for low-light conditions_ |
 | ![]() | **Grim Pen**  | TBA | __ |
-| ![]() | **Hades Pen**  | TBA | __ |
-| ![]() | **Burning Hades Pen**  | TBA | _"And you are wearing his MERCHANDISE?!"_ |
-| ![]() | **Shadowflame Hades Pen**  | TBA | __ |
-| ![]() | **Hades Pen**  | TBA | __ |
-| ![]() | **Alizarin Pen**  | TBA | _Alizarin adds attractive crimson coloration_ |
-| ![]() | **Stark's Pen**  | TBA | _Sufficient sulfate of indigo is iridescent_ |
+| ![]() | **Hades Pen**  | TBA | _"Name's Hades, Lord of the Dead. Hi, how ya doin'?"_ |
+| ![]() | **Burning Hades Pen**  | TBA | _"...And you are wearing his MERCHANDISE?!"_ |
+| ![]() | **Shadowflame Hades Pen**  | TBA | _"You know, a little dark, a little gloomy."_ |
+| ![]() | **Living Ocean Pen**  | TBA | __ |
+| ![]() | **Living Flame Pen**  | TBA | __ |
+| ![]() | **Living Rainbow Pen**  | TBA | __ |
+| ![]() | **Martian Pen**  | TBA | _Write your own "Holobook"_ |
+| ![]() | **Midnight Rainbow Pen**  | TBA | _"Like a rainbow in the dark!"_ |
+| ![]() | **Mirage Pen**  | TBA | _Reading may be difficult_ |
+| ![]() | **Negative Pen**  | TBA | _Reading will be very easy_ |
+| ![]() | **Pixie Pen**  | TBA | __ |
+| ![]() | **Phase Pen**  | TBA | __ |
+| ![]() | **Purple Ooze Pen**  | TBA | __ |
+| ![]() | **Reflective Pen**  | TBA | __ |
+| ![]() | **Reflective Copper Pen**  | TBA | __ |
+| ![]() | **Reflective Metal Pen**  | TBA | __ |
+| ![]() | **Reflective Silver Pen**  | TBA | __ |
+| ![]() | **Reflective Obsidian Pen**  | TBA | __ |
+| ![](https://i.imgur.com/UEOEgrQ.png) | **Reflective Gold Pen**  | TBA | |
 | ![]() | **Gel Pen**  | TBA | _May be sticky before drying_ |
 | ![]() | **Pink Gel Pen**  | TBA |  |
-| ![](https://i.imgur.com/UEOEgrQ.png) | **Golden Pen**  | TBA | |
+| ![]() | **Shadow Pen**  | TBA | _Like a regular black pen, but REALLY black_ |
+| ![]() | **Shifting Sands Pen**  | TBA | __ |
+| ![]() | **Shifting Pearlsands Pen**  | TBA | __ |
+| ![]() | **Twilight Pen**  | TBA | __ |
+| ![]() | **Wisp Pen**  | TBA | __ |
+| ![]() | **Infernal Wisp Pen**  | TBA | __ |
+| ![]() | **Unicorn Wisp Pen**  | TBA | __ |
+| ![]() | **Skiphs's Blood Pen**  | TBA | __ |
+| ![]() | **Loki's Pen**  | TBA | __ |
+| ![]() | **Alizarin Pen**  | TBA | _Alizarin adds attractive crimson coloration_ |
+| ![]() | **Stark's Pen**  | TBA | _Sufficient sulfate of indigo is iridescent_ |
 </details>
 </details>
 
