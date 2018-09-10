@@ -26,9 +26,9 @@ The Artist class has two main types of weapons: Scribblers and Painters. All wea
 
 | Image  | Name | Obtaining | Applies | Projectile |
 | :----: | :--: | --------- | :-----: | :--------: |
-| ![]() | **The Electrostatic**  | TBA | [TBA](https://github.com/Technotoad64/Jon-gedel-Nu-telkoltak-Mod/wiki/Buffs-and-Debuffs#debuffs) |
+| ![]() | **Electrostatic**  | TBA | [TBA](https://github.com/Technotoad64/Jon-gedel-Nu-telkoltak-Mod/wiki/Buffs-and-Debuffs#debuffs) |
 | ![](https://i.imgur.com/AhmWZ7o.png) | **Whiteout**  | Has a 23.75% chance of being dropped by [Ice Mimics](https://terraria.gamepedia.com/Mimic) | [Blinding Blizzard](https://github.com/Technotoad64/Jon-gedel-Nu-telkoltak-Mod/wiki/Buffs-and-Debuffs#debuffs) |
-| ![](https://i.imgur.com/PiTz7oK.png) | **Skeletron Primer**  | Dropped by [Skeletron Prime](https://terraria.gamepedia.com/Skeletron_Prime) | [Primer](https://github.com/Technotoad64/Jon-gedel-Nu-telkoltak-Mod/wiki/Buffs-and-Debuffs#debuffs) |
+| ![](https://i.imgur.com/PiTz7oK.png) | **Skeletron Primer**  | 20 [Souls of Fright](https://terraria.gamepedia.com/Soul_of_Fright), 18 [Hallowed Bars](https://terraria.gamepedia.com/Hallowed_Bar), and 15 [Wire](https://terraria.gamepedia.com/Wire) | [Primer](https://github.com/Technotoad64/Jon-gedel-Nu-telkoltak-Mod/wiki/Buffs-and-Debuffs#debuffs) |
 </details>
 
 ## Scribblers
@@ -93,12 +93,14 @@ The Artist class has two main types of weapons: Scribblers and Painters. All wea
 
 | Image  | Name | Obtaining | Tooltip | Projectile |
 | :----: | :--: | --------- | ------- | :--------: |
-| ![]() | **Green Acid Pen**  | TBA | Warning: not photo-safe |
-| ![]() | **Red Acid Pen**  | TBA | Warning: not photo-safe |
-| ![]() | **Blue Acid Pen**  | TBA | Warning: not photo-safe |
-| ![]() | **Alizarin Pen**  | TBA | Alizarin adds attractive crimson coloration |
-| ![]() | **Stark's Pen**  | TBA | Sufficient sulfate of indigo is iridescent |
-| ![]() | **Gel Pen**  | TBA | May be sticky before drying |
+| ![]() | **Green Acid Pen**  | TBA | _Warning: not photo-safe_ |
+| ![]() | **Red Acid Pen**  | TBA | _Warning: not photo-safe_ |
+| ![]() | **Blue Acid Pen**  | TBA | _Warning: not photo-safe_ |
+| ![]() | **Glowing Mushroom Pen**  | TBA | _Perfect for low-light conditions_ |
+| ![]() | **Grim Pen**  | TBA | _Warning: not photo-safe_ |
+| ![]() | **Alizarin Pen**  | TBA | _Alizarin adds attractive crimson coloration_ |
+| ![]() | **Stark's Pen**  | TBA | _Sufficient sulfate of indigo is iridescent_ |
+| ![]() | **Gel Pen**  | TBA | _May be sticky before drying_ |
 | ![]() | **Pink Gel Pen**  | TBA |  |
 | ![](https://i.imgur.com/UEOEgrQ.png) | **Golden Pen**  | TBA | |
 </details>
