@@ -96,8 +96,13 @@ The Artist class has two main types of weapons: Scribblers and Painters. All wea
 | ![]() | **Green Acid Pen**  | TBA | _Warning: not photo-safe_ |
 | ![]() | **Red Acid Pen**  | TBA | _Warning: not photo-safe_ |
 | ![]() | **Blue Acid Pen**  | TBA | _Warning: not photo-safe_ |
+| ![]() | **Chlorophyte Pen**  | TBA | __ |
 | ![]() | **Glowing Mushroom Pen**  | TBA | _Perfect for low-light conditions_ |
-| ![]() | **Grim Pen**  | TBA | _Warning: not photo-safe_ |
+| ![]() | **Grim Pen**  | TBA | __ |
+| ![]() | **Hades Pen**  | TBA | __ |
+| ![]() | **Burning Hades Pen**  | TBA | _"And you are wearing his MERCHANDISE?!"_ |
+| ![]() | **Shadowflame Hades Pen**  | TBA | __ |
+| ![]() | **Hades Pen**  | TBA | __ |
 | ![]() | **Alizarin Pen**  | TBA | _Alizarin adds attractive crimson coloration_ |
 | ![]() | **Stark's Pen**  | TBA | _Sufficient sulfate of indigo is iridescent_ |
 | ![]() | **Gel Pen**  | TBA | _May be sticky before drying_ |
