@@ -93,44 +93,42 @@ The Artist class has two main types of weapons: Scribblers and Painters. All wea
 
 | Image  | Name | Obtaining | Tooltip | Projectile |
 | :----: | :--: | --------- | ------- | :--------: |
-| ![]() | **Green Acid Pen**  | TBA | _Warning: not photo-safe_ |
-| ![]() | **Red Acid Pen**  | TBA | _Warning: not photo-safe_ |
-| ![]() | **Blue Acid Pen**  | TBA | _Warning: not photo-safe_ |
-| ![]() | **Chlorophyte Pen**  | TBA | _"Reacts to the light"_ |
-| ![]() | **Glowing Mushroom Pen**  | TBA | _Perfect for low-light conditions_ |
-| ![]() | **Grim Pen**  | TBA | _"...And you are wearing his MERCHANDISE?!"_ |
+| ![]() | **Glowing Mushroom Pen**  | 20 [Glowing Mushroom](https://terraria.gamepedia.com/Glowing_Mushroom)s at a Pre-Hardmode anvil | _Perfect for low-light conditions_ |
+| ![]() | **Green Acid Pen**  | 20 [Wire](https://terraria.gamepedia.com/Wire) and a [Green Wrench](https://terraria.gamepedia.com/Wrench) | _Warning: not photo-safe_ |
+| ![]() | **Red Acid Pen**  | 20 [Wire](https://terraria.gamepedia.com/Wire) and a [Red Wrench](https://terraria.gamepedia.com/Wrench) | _Warning: not photo-safe_ |
+| ![]() | **Blue Acid Pen**  | 20 [Wire](https://terraria.gamepedia.com/Wire) and a [Blue Wrench](https://terraria.gamepedia.com/Wrench) | _Warning: not photo-safe_ |
+| ![]() | **Chlorophyte Pen**  | 12 [Chlorophyte Bars](https://terraria.gamepedia.com/Chlorophyte_Bar) at a Hardmode anvil | _"Reacts to the light"_ |
+| ![]() | **Grim Pen**  | 15 [Bones](https://terraria.gamepedia.com/Bone) and 20 [Cobweb](https://terraria.gamepedia.com/Cobweb) | Write a Grim Adventure! |
 | ![]() | **Hades Pen**  | TBA | _"...And you are wearing his MERCHANDISE?!"_ |
 | ![]() | **Burning Hades Pen**  | TBA | _"...And you are wearing his MERCHANDISE?!"_ |
-| ![]() | **Shadowflame Hades Pen**  | TBA | _"You know, a little dark, a little gloomy."_ |
+| ![]() | **Shadowflame Hades Pen**  | TBA | _"...And you are wearing his MERCHANDISE?!"_ |
 | ![]() | **Living Ocean Pen**  | TBA | _Watch those ripples..._ |
 | ![]() | **Living Flame Pen**  | TBA | _Watch those ripples..._ |
 | ![]() | **Living Rainbow Pen**  | TBA | _Watch those ripples..._ |
-| ![]() | **Martian Pen**  | TBA | _Write your own "Holobook"_ |
-| ![]() | **Midnight Rainbow Pen**  | TBA | _"Like a rainbow in the dark!"_ |
+| ![]() | **Martian Pen**  | Dropped by [Martian Saucers](https://terraria.gamepedia.com/Martian_Saucer) | _Write your own "Holobook"_ |
+| ![]() | **Midnight Rainbow Pen**  | A Living Rainbow Pen and a Shadow Pen | _"Like a rainbow in the dark!"_ |
 | ![]() | **Mirage Pen**  | TBA | _Reading may be difficult_ |
-| ![]() | **Negative Pen**  | TBA | _Reading will be very easy_ |
-| ![]() | **Pixie Pen**  | TBA | _Clap your hands if you believe!_ |
+| ![]() | **Negative Pen**  | TBA | _Reading may be difficult_ |
+| ![]() | **Pixie Pen**  | 10 [Pixie Dust](https://terraria.gamepedia.com/Pixie_Dust) and 8 [Souls of Light](https://terraria.gamepedia.com/Soul_of_Light) | _Clap your hands if you believe!_ |
 | ![]() | **Phase Pen**  | TBA | _Beam me up, Scotty_ |
 | ![]() | **Purple Ooze Pen**  | TBA | _Gooey ooze!_ |
-| ![]() | **Reflective Pen**  | TBA | _Strut my stuff, my stuff is so shiny!_ |
-| ![]() | **Reflective Copper Pen**  | TBA | _Strut my stuff, my stuff is so shiny!_ |
-| ![]() | **Reflective Metal Pen**  | TBA | _Strut my stuff, my stuff is so shiny!_ |
-| ![]() | **Reflective Silver Pen**  | TBA | _Strut my stuff, my stuff is so shiny!_ |
-| ![]() | **Reflective Obsidian Pen**  | TBA | _Strut my stuff, my stuff is so shiny!_ |
-| ![](https://i.imgur.com/UEOEgrQ.png) | **Reflective Gold Pen**  | TBA | _Strut my stuff, my stuff is so shiny!_ |
-| ![]() | **Gel Pen**  | TBA | _May be sticky before drying_ |
-| ![]() | **Pink Gel Pen**  | _May be bouncy b-- wait, "bouncy"?_ |  |
+| ![]() | **Reflective Pen**  | 30 [Glass](https://terraria.gamepedia.com/Glass) and 8 [Diamonds](https://terraria.gamepedia.com/Diamond)/Graphite | _"Strut my stuff, my stuff is so shiny!_ |
+| ![]() | **Reflective Copper Pen**  | A Reflective Pen and 10 Copper/Tin Bars | _"Strut my stuff, my stuff is so shiny!"_ |
+| ![]() | **Reflective Metal Pen**  | A Reflective Pen and 10 Iron/Lead Bars | _"Strut my stuff, my stuff is so shiny!"_ |
+| ![]() | **Reflective Silver Pen**  | A Reflective Pen and 10 Silver/Tungsten Bars | _"Strut my stuff, my stuff is so shiny!"_ |
+| ![](https://i.imgur.com/UEOEgrQ.png) | **Reflective Gold Pen**  | A Reflective Pen and 10 Gold/Platinum Bars | _"Strut my stuff, my stuff is so shiny!"_ |
+| ![]() | **Reflective Obsidian Pen**  | A Reflective Pen and 16 Obsidian | _"Strut my stuff, my stuff is so shiny!"_ |
+| ![]() | **Gel Pen**  | Sometimes dropped by [King Slime](https://terraria.gamepedia.com/King_Slime), [Spiked Slimes](https://terraria.gamepedia.com/Spiked_Slime), and [Pinky](https://terraria.gamepedia.com/Pinky) | _May be sticky before drying_ |
+| ![]() | **Pink Gel Pen** | A Gel Pen and 10 [Pink Gel](https://terraria.gamepedia.com/Pink_Gel) | _May be bouncy b-- wait, "bouncy"?_ |
 | ![]() | **Shadow Pen**  | TBA | _Like a regular black pen, but REALLY black_ |
-| ![]() | **Shifting Sands Pen**  | TBA | _"The sands of time are flowing"_ |
-| ![]() | **Shifting Pearlsands Pen**  | TBA | _"Unicorns and rainbows are absolutely great!"_ |
+| ![]() | **Shifting Sands Pen**  | 1 [Forbidden Fragment](https://terraria.gamepedia.com/Forbidden_Fragment) and 8 [Amber](https://terraria.gamepedia.com/Amber)/[Limestone](https://github.com/Technotoad64/Elasidel-Mod/wiki/Crafting-Materials) | _"The sands of time are flowing"_ |
+| ![]() | **Shifting Pearlsands Pen**  | A Shifting Sands Pen and 20 [Crystal Shards](https://terraria.gamepedia.com/Crystal_Shard) | _"Unicorns and rainbows are absolutely great!"_ |
 | ![]() | **Twilight Pen**  | TBA | _"You've just crossed over into... the Twilight Zone."_ |
-| ![]() | **Wisp Pen**  | TBA | _Glows brightly_ |
-| ![]() | **Infernal Wisp Pen**  | TBA | _Glows brightly_ |
-| ![]() | **Unicorn Wisp Pen**  | TBA | _Glows brightly_ |
+| ![]() | **Wisp Pen**  | TBA | _Grim grinning (glowing) ghosts_ |
+| ![]() | **Infernal Wisp Pen**  | TBA | _Grim grinning (glowing) ghosts_ |
+| ![]() | **Unicorn Wisp Pen**  | TBA | _Grim grinning (glowing) ghosts_ |
 | ![]() | **Skiphs's-Blood Pen**  | TBA | _Not the best for impersonating devs_ |
 | ![]() | **Loki's Pen**  | TBA | _Not the best for impersonating devs_ |
-| ![]() | **Alizarin Pen**  | TBA | _Alizarin adds attractive crimson coloration_ |
-| ![]() | **Stark's Pen**  | TBA | _Sufficient sulfate of indigo is iridescent_ |
 </details>
 </details>
 
@@ -151,6 +149,8 @@ The Artist class has two main types of weapons: Scribblers and Painters. All wea
 | ![]() | **Dry-Erase Marker**  | TBA | | | | Medium | Low | Low |
 | ![]() | **Highlighting Marker**  | TBA | | | | Medium | Medium | Low |
 | ![]() | **Permanent Marker**  | TBA | | | | Medium | High | Low |
+| ![]() | **Alizarin Pen**  | TBA | _Alizarin adds attractive crimson coloration_ | | | High | Medium | High |
+| ![]() | **Stark's Pen**  | TBA | _Sufficient sulfate of indigo is iridescent_ | | | High | Medium | High |
 </details>
 
 ### Paint-Based
