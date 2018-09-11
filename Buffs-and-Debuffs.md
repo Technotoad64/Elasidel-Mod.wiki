@@ -29,6 +29,8 @@ Below is the list of all buffs and debuffs added in the Elasidel mod.
 | ![]() | **Demonite Goat** |  _The Demonite Goat will fight for you_ | Unholy Goat Staff
 | ![](https://i.imgur.com/osHzcKr.png) | **Crimtane Goat** |  _The Crimtane Goat will fight for you_ | Bloody Goat Staff
 | ![](https://i.imgur.com/oGjkcC8.png) | **Mahogany Snake** |  _The Mahogany Snake will fight for you_ | Serpent Staff
+| ![]() | **Mini-Sentry (RED)** |  _"Ain't that a cute little gun?"_ | Red Mini-Sentry Staff
+| ![]() | **Mini-Sentry (BLU)** |  _"Ain't that a cute little gun?"_ | Blue Mini-Sentry Staff
 | ![](https://i.imgur.com/KmxjP6u.png) | **Shadowflame Apparition** |  _Can't go through walls, but at least it's spelled correctly!_ | Shadowflame Staff
 | ![](https://i.imgur.com/e6udgQ6.png) | **Unicorn** | _The Unicorn will fight for you_ | Light's Steed
 | ![](https://i.imgur.com/t08MneX.png) | **Winged Unicorn** | _The Unicorn will fight-or-fly for you_ | True Light's Steed
