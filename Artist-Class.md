@@ -100,11 +100,11 @@ The Artist class has two main types of weapons: Scribblers and Painters. All wea
 | ![]() | **Chlorophyte Pen**  | 12 [Chlorophyte Bars](https://terraria.gamepedia.com/Chlorophyte_Bar) at a Hardmode anvil | _"Reacts to the light"_ |
 | ![]() | **Grim Pen**  | 15 [Bones](https://terraria.gamepedia.com/Bone) and 20 [Cobweb](https://terraria.gamepedia.com/Cobweb) | Write a Grim Adventure! |
 | ![]() | **Hades Pen**  | Dropped by [Hades](https://github.com/Technotoad64/Elasidel-Mod/wiki/Olympian-Invasion) | _"...And you are wearing his MERCHANDISE?!"_ |
-| ![]() | **Burning Hades Pen**  | TBA | _"...And you are wearing his MERCHANDISE?!"_ |
+| ![]() | **Burning Hades Pen**  | A Hades Pen and a Living Flame Pen | _"...And you are wearing his MERCHANDISE?!"_ |
 | ![]() | **Shadowflame Hades Pen**  | A Hades Pen and a [Shadowflame](https://terraria.gamepedia.com/Shadowflame) [Knife](https://terraria.gamepedia.com/Shadowflame_Knife), [Bow](https://terraria.gamepedia.com/Shadowflame_Bow), [Hex Doll](https://terraria.gamepedia.com/Shadowflame_Hex_Doll), or [Staff](https://github.com/Technotoad64/Elasidel-Mod/wiki/Summoner-Class-Expanded#flying-fish-ai-id-44-minions) | _"...And you are wearing his MERCHANDISE?!"_ |
-| ![]() | **Living Ocean Pen**  | TBA | _Watch those ripples..._ |
-| ![]() | **Living Flame Pen**  | TBA | _Watch those ripples..._ |
-| ![]() | **Living Rainbow Pen**  | TBA | _Watch those ripples..._ |
+| ![]() | **Living Ocean Pen**  | Dropped by [Duke Fishron](https://terraria.gamepedia.com/Duke_Fishron) | _Watch those ripples..._ |
+| ![]() | **Living Flame Pen**  | 35 [Living Fire Block](https://terraria.gamepedia.com/Living_Fire_Block) and 15 [Hellstone Bars](https://terraria.gamepedia.com/Hellstone_Bar) | _Watch those ripples..._ |
+| ![]() | **Living Rainbow Pen**  | A [Rainbow Rod](https://terraria.gamepedia.com/Rainbow_Rod) and 40 [Rainbow Brick](https://terraria.gamepedia.com/Rainbow_Brick) | _Watch those ripples..._ |
 | ![]() | **Martian Pen**  | Dropped by [Martian Saucers](https://terraria.gamepedia.com/Martian_Saucer) | _Write your own "Holobook"_ |
 | ![]() | **Midnight Rainbow Pen**  | A Living Rainbow Pen and a Shadow Pen | _"Like a rainbow in the dark!"_ |
 | ![]() | **Mirage Pen**  | TBA | _Reading may be difficult_ |
