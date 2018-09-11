@@ -23,12 +23,14 @@ The Olympian Invasion is a Pumpkin/Frost Moon-style event featuring Greek mythol
 | ![]() | **Hecate** | TBA | [Book of Omichles](https://github.com/Technotoad64/Elasidel-Mod/wiki/Other-Classes#magic) | 10-20 | 100 |
 | ![]() | **Aphrodite** | TBA | [Lovely Staff](https://github.com/Technotoad64/Elasidel-Mod/wiki/Summoner-Class-Expanded#flying-fish-ai-id-44-minions) | 10-20 | 100 |
 | ![]() | **Hephaestus** | TBA | [Pyroclastic Cane](https://github.com/Technotoad64/Elasidel-Mod/wiki/Summoner-Class-Expanded#stationary-ai-id-0-minions-sentries) | 10-20 | 100 |
-| ![]() | **Hades** | TBA | [Pomegrenade](https://github.com/Technotoad64/Elasidel-Mod/wiki/Throwing-Class-Expanded#grenades) | 10-20 | 100 |
+| ![]() | **Hades** | TBA | [Pomegrenade](https://github.com/Technotoad64/Elasidel-Mod/wiki/Throwing-Class-Expanded#grenades), [Hades Pen](https://github.com/Technotoad64/Elasidel-Mod/wiki/Artist-Class#ballpoint-pens) | 10-20 | 100 |
 | ![]() | **Zeus** | TBA | [Arcing Thunderbolt](https://github.com/Technotoad64/Elasidel-Mod/wiki/Throwing-Class-Expanded#javelins) | 10-20 | 100 |
-| ![]() | **Apollo¹** | TBA | Sun Lyre | 10-20 | 100 |
-| ![]() | **Demeter¹** | TBA | Golden Grain Scythe | 10-20 | 100 |
-| ![]() | **Poseidon²** | TBA | Earthshaker's Pole | 10-20 | 100 |
+| ![]() | **Apollo** | TBA | Sun Lyre¹ | 10-20 | 100 |
+| ![]() | **Demeter** | TBA | Golden Grain Scythe² | 10-20 | 100 |
+| ![]() | **Poseidon** | TBA | Earthshaker's Pole³, Earthshaker's Trident | 10-20 | 100 |
 
-¹This content is dependant on Thorium Mod
+¹If Thorium Mod is detected, this weapon will deal [Symphonic damage](https://thoriummod.gamepedia.com/Bard#Symphonic_Damage)
 
-²This content is dependant on BattleRods Mod
+²If Thorium Mod is detected, this weapon will deal [Radiant damage](https://thoriummod.gamepedia.com/Cleric#Radiant_Damage)
+
+³This weapon is dependent on [BattleRods Mod](https://github.com/JPANv2/UnuBattleRods/wiki)
