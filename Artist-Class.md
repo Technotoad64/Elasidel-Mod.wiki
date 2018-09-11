@@ -99,9 +99,9 @@ The Artist class has two main types of weapons: Scribblers and Painters. All wea
 | ![]() | **Blue Acid Pen**  | 20 [Wire](https://terraria.gamepedia.com/Wire) and a [Blue Wrench](https://terraria.gamepedia.com/Wrench) | _Warning: not photo-safe_ |
 | ![]() | **Chlorophyte Pen**  | 12 [Chlorophyte Bars](https://terraria.gamepedia.com/Chlorophyte_Bar) at a Hardmode anvil | _"Reacts to the light"_ |
 | ![]() | **Grim Pen**  | 15 [Bones](https://terraria.gamepedia.com/Bone) and 20 [Cobweb](https://terraria.gamepedia.com/Cobweb) | Write a Grim Adventure! |
-| ![]() | **Hades Pen**  | TBA | _"...And you are wearing his MERCHANDISE?!"_ |
+| ![]() | **Hades Pen**  | Dropped by [Hades](https://github.com/Technotoad64/Elasidel-Mod/wiki/Olympian-Invasion) | _"...And you are wearing his MERCHANDISE?!"_ |
 | ![]() | **Burning Hades Pen**  | TBA | _"...And you are wearing his MERCHANDISE?!"_ |
-| ![]() | **Shadowflame Hades Pen**  | TBA | _"...And you are wearing his MERCHANDISE?!"_ |
+| ![]() | **Shadowflame Hades Pen**  | A Hades Pen and a [Shadowflame](https://terraria.gamepedia.com/Shadowflame) [Knife](https://terraria.gamepedia.com/Shadowflame_Knife), [Bow](https://terraria.gamepedia.com/Shadowflame_Bow), [Hex Doll](https://terraria.gamepedia.com/Shadowflame_Hex_Doll), or [Staff](https://github.com/Technotoad64/Elasidel-Mod/wiki/Summoner-Class-Expanded#flying-fish-ai-id-44-minions) | _"...And you are wearing his MERCHANDISE?!"_ |
 | ![]() | **Living Ocean Pen**  | TBA | _Watch those ripples..._ |
 | ![]() | **Living Flame Pen**  | TBA | _Watch those ripples..._ |
 | ![]() | **Living Rainbow Pen**  | TBA | _Watch those ripples..._ |
