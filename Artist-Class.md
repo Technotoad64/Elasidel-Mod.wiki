@@ -107,10 +107,10 @@ The Artist class has two main types of weapons: Scribblers and Painters. All wea
 | ![]() | **Living Rainbow Pen**  | A [Rainbow Rod](https://terraria.gamepedia.com/Rainbow_Rod) and 40 [Rainbow Brick](https://terraria.gamepedia.com/Rainbow_Brick) | _Watch those ripples..._ |
 | ![]() | **Martian Pen**  | Dropped by [Martian Saucers](https://terraria.gamepedia.com/Martian_Saucer) | _Write your own "Holobook"_ |
 | ![]() | **Midnight Rainbow Pen**  | A Living Rainbow Pen and a Shadow Pen | _"Like a rainbow in the dark!"_ |
-| ![]() | **Mirage Pen**  | TBA | _Reading may be difficult_ |
+| ![]() | **Mirage Pen**  | A Reflective Pen and 16 [Sturdy Fossil](https://terraria.gamepedia.com/Sturdy_Fossil) | _Reading may be difficult_ |
 | ![]() | **Negative Pen**  | TBA | _Reading may be difficult_ |
 | ![]() | **Pixie Pen**  | 10 [Pixie Dust](https://terraria.gamepedia.com/Pixie_Dust) and 8 [Souls of Light](https://terraria.gamepedia.com/Soul_of_Light) | _Clap your hands if you believe!_ |
-| ![]() | **Phase Pen**  | TBA | _Beam me up, Scotty_ |
+| ![]() | **Phase Pen**  | 20 [Meteorite Bars](https://terraria.gamepedia.com/Meteorite_Bar) | _Beam me up, Scotty_ |
 | ![]() | **Purple Ooze Pen**  | TBA | _Gooey ooze!_ |
 | ![]() | **Reflective Pen**  | 30 [Glass](https://terraria.gamepedia.com/Glass) and 8 [Diamonds](https://terraria.gamepedia.com/Diamond)/Graphite | _"Strut my stuff, my stuff is so shiny!_ |
 | ![]() | **Reflective Copper Pen**  | A Reflective Pen and 10 Copper/Tin Bars | _"Strut my stuff, my stuff is so shiny!"_ |
