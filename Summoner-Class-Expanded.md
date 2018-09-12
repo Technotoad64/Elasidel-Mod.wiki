@@ -31,7 +31,7 @@ Below is a list of all summoner-related content added in the Elasidel mod.
 | ![](https://i.imgur.com/8a6x74q.png) | Lion Staff | 10 [Ancient Cobalt Bar](https://github.com/Technotoad64/Elasidel-Mod/wiki/Crafting-Materials)s at an [Anvil](https://terraria.gamepedia.com/Pre-Hardmode_Anvils) or found in a [Dungeon](https://terraria.gamepedia.com/Dungeon) chest | Ancient Lion | 
 | ![](https://i.imgur.com/RrFOZsZ.png) | Night's Beast | A Bloody/Unholy Goat Staff, a Serpent Staff, a Lion Staff, and an [Imp Staff](https://terraria.gamepedia.com/Imp_Staff) at a [Crimson/Demon Altar](https://terraria.gamepedia.com/Altar) | Chimera
 | ![](https://i.imgur.com/7q4aMAd.png) | Light's Steed | 12 [Hallowed Bar](https://terraria.gamepedia.com/Hallowed_Bar)s at a [Hardmode Anvil](https://terraria.gamepedia.com/Hardmode_Anvils) | Unicorn | ![](https://i.imgur.com/i1gOlEJ.png)
-| ![]() | Grim Staff | 12 [Lavendrite Bar](https://github.com/Technotoad64/Elasidel-Mod/wiki/Crafting-Materials)s at a [Hardmode Anvil](https://terraria.gamepedia.com/Hardmode_Anvils) | Church Grim | ![]()
+| ![]() | Kyrkogrim Staff | 12 [Lavendrite Bar](https://github.com/Technotoad64/Elasidel-Mod/wiki/Crafting-Materials)s at a [Hardmode Anvil](https://terraria.gamepedia.com/Hardmode_Anvils) | Church Grim | ![]()
 </details>
 
 ### Flying Fish [AI](https://terraria.gamepedia.com/AI) (ID 44) minions
