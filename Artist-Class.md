@@ -108,10 +108,10 @@ The Artist class has two main types of weapons: Scribblers and Painters. All wea
 | ![]() | **Martian Pen**  | Dropped by [Martian Saucers](https://terraria.gamepedia.com/Martian_Saucer) | _Write your own "Holobook"_ |
 | ![]() | **Midnight Rainbow Pen**  | A Living Rainbow Pen and a Shadow Pen | _"Like a rainbow in the dark!"_ |
 | ![]() | **Mirage Pen**  | A Reflective Pen and 16 [Sturdy Fossil](https://terraria.gamepedia.com/Sturdy_Fossil) | _Reading may be difficult_ |
-| ![]() | **Negative Pen**  | TBA | _Reading may be difficult_ |
+| ![]() | **Negative Pen**  | A Reflective Pen and a Shadow Pen | _Reading may be difficult_ |
 | ![]() | **Pixie Pen**  | 10 [Pixie Dust](https://terraria.gamepedia.com/Pixie_Dust) and 8 [Souls of Light](https://terraria.gamepedia.com/Soul_of_Light) | _Clap your hands if you believe!_ |
 | ![]() | **Phase Pen**  | 20 [Meteorite Bars](https://terraria.gamepedia.com/Meteorite_Bar) | _Beam me up, Scotty_ |
-| ![]() | **Purple Ooze Pen**  | TBA | _Gooey ooze!_ |
+| ![]() | **Purple Ooze Pen**  | Sold by the Kishin or Maniac for 3 ![](https://d1u5p3l4wpay3k.cloudfront.net/terraria_gamepedia/1/1f/Gold_Coin.png?version=1d8ff35fcbace590318c748278310663) 75 ![](https://d1u5p3l4wpay3k.cloudfront.net/terraria_gamepedia/4/4e/Silver_Coin.png?version=ef6f4e800d43064edf4b37feb40e8fe7) | _Gooey ooze!_ |
 | ![]() | **Reflective Pen**  | 30 [Glass](https://terraria.gamepedia.com/Glass) and 8 [Diamonds](https://terraria.gamepedia.com/Diamond)/Graphite | _"Strut my stuff, my stuff is so shiny!_ |
 | ![]() | **Reflective Copper Pen**  | A Reflective Pen and 10 Copper/Tin Bars | _"Strut my stuff, my stuff is so shiny!"_ |
 | ![]() | **Reflective Metal Pen**  | A Reflective Pen and 10 Iron/Lead Bars | _"Strut my stuff, my stuff is so shiny!"_ |
