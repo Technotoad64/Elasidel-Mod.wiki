@@ -17,7 +17,8 @@ Below is the list of all buffs and debuffs added in the Elasidel mod.
 | ![](https://i.imgur.com/nFrmyqv.png) | **Yin Current** | 9% reduced damage taken, enemy spawn rate reduced by 9% | _Cool, dark, passive, sustaining..._ | Night's Calm and True Night's Calm
 | ![](https://i.imgur.com/lC8kkpO.png) | **Yang Current** | 9% increased damage dealt, enemy spawn rate increased by 9% | _Warm, bright, active, creative..._ | Day's Ferocity and True Day's Ferocity
 | ![](https://i.imgur.com/C9FzHi8.png) | **Dragon Current** | 9% reduced damage taken, 9% increased damage dealt, [Thorns](https://terraria.gamepedia.com/Thorns_Potion) effect, 3HP/s additional regen | _You are at one with the world..._ | Lung Mei
-| ![]() | **Fishron Scales** | 8% increased damage dealt and 33% increased movement speed when wet, submerged in liquid, or below 50% max health; immune to Salty at all times | _You feel just like a Fishron_ | Tidal Wand
+| ![]() | **Fishron Scales** | Immune to Salty | _You're beginning to feel just like a Fishron_ | Tidal Wand
+| ![]() | **Fishron Strength** | 8% increased damage dealt and 33% increased movement speed | _The Fishron becomes you!_ | From having Fishron Scales when wet, submerged in liquid, or below 50% max health
 
 </details>
 
@@ -26,14 +27,19 @@ Below is the list of all buffs and debuffs added in the Elasidel mod.
 
 | Icon | Name | Tooltip | Staff Name |
 | :--: | :--: | :-----: | :--------: |
+| ![]() | **Purple People** |  _The Purple People will fight for you_ | Purple-Noise Populace
 | ![]() | **Demonite Goat** |  _The Demonite Goat will fight for you_ | Unholy Goat Staff
 | ![](https://i.imgur.com/osHzcKr.png) | **Crimtane Goat** |  _The Crimtane Goat will fight for you_ | Bloody Goat Staff
 | ![](https://i.imgur.com/oGjkcC8.png) | **Mahogany Snake** |  _The Mahogany Snake will fight for you_ | Serpent Staff
+| ![]() | **Ancient Lion** |  _The Ancient Lion will fight for you_ | Lion Staff
+| ![]() | **Chimera** |  _The Chimera will fight for you_ | Night's Beast
 | ![]() | **Mini-Sentry (RED)** |  _"Ain't that a cute little gun?"_ | Red Mini-Sentry Staff
 | ![]() | **Mini-Sentry (BLU)** |  _"Ain't that a cute little gun?"_ | Blue Mini-Sentry Staff
 | ![](https://i.imgur.com/KmxjP6u.png) | **Shadowflame Apparition** |  _Can't go through walls, but at least it's spelled correctly!_ | Shadowflame Staff
 | ![](https://i.imgur.com/e6udgQ6.png) | **Unicorn** | _The Unicorn will fight for you_ | Light's Steed
 | ![](https://i.imgur.com/t08MneX.png) | **Winged Unicorn** | _The Unicorn will fight-or-fly for you_ | True Light's Steed
+| ![]() | **Winged Chimera** |  _The Chimera will fight-or-fly for you_ | True Night's Beast
+| ![]() | **Church Grim** |  _The Church Grim will protect your immortal soul_ | Kyrkogrim Staff
 </details>
 
 ### Buffs from other sources
