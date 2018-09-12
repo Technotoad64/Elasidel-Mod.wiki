@@ -134,7 +134,7 @@ The **Kishin** is an NPC that moves into a vacant house built in the Ebony biome
 ### Items sold
 
 | Image  | Name | Cost | Availability |
-| :---: | :---: | :---: | --- |
+| :----: | :--: | :--: | ------------ |
 | ![](https://d1u5p3l4wpay3k.cloudfront.net/terraria_gamepedia/0/04/Rotten_Chunk.png) | **Rotten Chunk** | 10 ![](https://d1u5p3l4wpay3k.cloudfront.net/terraria_gamepedia/4/43/Copper_Coin.png) | At all times |
 | ![](https://d1u5p3l4wpay3k.cloudfront.net/terraria_gamepedia/2/23/Worm_Tooth.png) | **Worm Tooth** | 1 ![](https://d1u5p3l4wpay3k.cloudfront.net/terraria_gamepedia/4/4e/Silver_Coin.png) | At all times |
 | ![](https://d1u5p3l4wpay3k.cloudfront.net/terraria_gamepedia/8/88/Vile_Powder.png) | **Vile Powder** | 1 ![](https://d1u5p3l4wpay3k.cloudfront.net/terraria_gamepedia/4/4e/Silver_Coin.png) | At all times |
@@ -150,6 +150,7 @@ The **Kishin** is an NPC that moves into a vacant house built in the Ebony biome
 | ![](https://i.imgur.com/2gTsn35.png) | **Tainted Water** | 3 ![](https://d1u5p3l4wpay3k.cloudfront.net/terraria_gamepedia/4/4e/Silver_Coin.png) | After Eater of Worlds has been defeated in a Corrupt world|
 | ![](https://d1u5p3l4wpay3k.cloudfront.net/terraria_gamepedia/8/80/Corrupt_Seeds.png) | **Corrupt Seeds** | 6 ![](https://d1u5p3l4wpay3k.cloudfront.net/terraria_gamepedia/4/4e/Silver_Coin.png) | After Skeletron has been defeated in a Crimson world |
 | ![](https://d1u5p3l4wpay3k.cloudfront.net/terraria_gamepedia/c/c9/Unholy_Water.png) | **Unholy Water** | 3 ![](https://d1u5p3l4wpay3k.cloudfront.net/terraria_gamepedia/4/4e/Silver_Coin.png) | After Skeletron has been defeated in a Crimson world |
+| ![]() | **Purple Ooze Pen** | 3 ![](https://d1u5p3l4wpay3k.cloudfront.net/terraria_gamepedia/1/1f/Gold_Coin.png?version=1d8ff35fcbace590318c748278310663) 75 ![](https://d1u5p3l4wpay3k.cloudfront.net/terraria_gamepedia/4/4e/Silver_Coin.png?version=ef6f4e800d43064edf4b37feb40e8fe7) | If the Dye Trader is present |
 | ![](https://d1u5p3l4wpay3k.cloudfront.net/terraria_gamepedia/b/b2/Cursed_Torch.png) | **Cursed Torch** | 3 ![](https://d1u5p3l4wpay3k.cloudfront.net/terraria_gamepedia/4/4e/Silver_Coin.png) | During [Hardmode](https://terraria.gamepedia.com/Hardmode) |
 | ![](https://d1u5p3l4wpay3k.cloudfront.net/terraria_gamepedia/1/19/Cursed_Flame.png) | **Cursed Flame** | 40 ![](https://d1u5p3l4wpay3k.cloudfront.net/terraria_gamepedia/4/4e/Silver_Coin.png) | During [Hardmode](https://terraria.gamepedia.com/Hardmode) at or below [Cavern](https://terraria.gamepedia.com/Cavern) Depth |
 | ![](https://d1u5p3l4wpay3k.cloudfront.net/terraria_gamepedia/0/02/Soul_of_Night.gif) | **Soul of Night** | 10 ![](https://d1u5p3l4wpay3k.cloudfront.net/terraria_gamepedia/4/4e/Silver_Coin.png) | During [Hardmode](https://terraria.gamepedia.com/Hardmode) at night, at or below [Cavern](https://terraria.gamepedia.com/Cavern) Depth |
@@ -185,6 +186,7 @@ The **Maniac** is an NPC that moves into a vacant house built in the Carnage bio
 | ![](https://i.imgur.com/XCw5WsZ.png) | **Shade Water** | 3 ![](https://d1u5p3l4wpay3k.cloudfront.net/terraria_gamepedia/4/4e/Silver_Coin.png) | After Brain of Cthulhu has been defeated in a Crimson world|
 | ![](https://d1u5p3l4wpay3k.cloudfront.net/terraria_gamepedia/d/d3/Crimson_Seeds.png) | **Crimson Seeds** | 6 ![](https://d1u5p3l4wpay3k.cloudfront.net/terraria_gamepedia/4/4e/Silver_Coin.png) | After Skeletron has been defeated in a Corrupt world |
 | ![](https://d1u5p3l4wpay3k.cloudfront.net/terraria_gamepedia/e/ec/Blood_Water.png) | **Blood Water** | 3 ![](https://d1u5p3l4wpay3k.cloudfront.net/terraria_gamepedia/4/4e/Silver_Coin.png) | After Skeletron has been defeated in a Corrupt world |
+| ![]() | **Purple Ooze Pen** | 3 ![](https://d1u5p3l4wpay3k.cloudfront.net/terraria_gamepedia/1/1f/Gold_Coin.png?version=1d8ff35fcbace590318c748278310663) 75 ![](https://d1u5p3l4wpay3k.cloudfront.net/terraria_gamepedia/4/4e/Silver_Coin.png?version=ef6f4e800d43064edf4b37feb40e8fe7) | If the Dye Trader is present |
 | ![](https://d1u5p3l4wpay3k.cloudfront.net/terraria_gamepedia/e/ef/Ichor_Torch.png) | **Ichor Torch** | 3 ![](https://d1u5p3l4wpay3k.cloudfront.net/terraria_gamepedia/4/4e/Silver_Coin.png) | During [Hardmode](https://terraria.gamepedia.com/Hardmode) |
 | ![](https://d1u5p3l4wpay3k.cloudfront.net/terraria_gamepedia/4/47/Ichor.png) | **Ichor** | 45 ![](https://d1u5p3l4wpay3k.cloudfront.net/terraria_gamepedia/4/4e/Silver_Coin.png) | During [Hardmode](https://terraria.gamepedia.com/Hardmode) at or below [Cavern](https://terraria.gamepedia.com/Cavern) Depth |
 | ![](https://d1u5p3l4wpay3k.cloudfront.net/terraria_gamepedia/0/02/Soul_of_Night.gif) | **Soul of Night** | 10 ![](https://d1u5p3l4wpay3k.cloudfront.net/terraria_gamepedia/4/4e/Silver_Coin.png) | During [Hardmode](https://terraria.gamepedia.com/Hardmode) at night, at or below [Cavern](https://terraria.gamepedia.com/Cavern) Depth |
