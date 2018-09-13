@@ -96,31 +96,31 @@ The Artist class has two main types of weapons: Scribblers and Painters. All wea
 | ![]() | **Basic Black Ballpoint**  | 10 [Glass](https://terraria.gamepedia.com/Glass) and 1 [Black Ink](https://terraria.gamepedia.com/Black_Ink) | _A good start, but it could use improvements..._ |
 | ![]() | **Reflective Pen**  | A Basic Black Ballpoint and 8 [Diamonds](https://terraria.gamepedia.com/Diamond) | _Not as dark, but has a nice sheen_ |
 | ![]() | **Shadow Pen**  | A Basic Black Ballpoint and 8 Graphite | _Still a normal black pen, but much darker_ |
-| ![]() | **Negative Pen**  | A Reflective Pen and a Shadow Pen | _Reading may be difficult_ | Inflicts [Inverted](https://github.com/Technotoad64/Elasidel-Mod/wiki/Buffs-and-Debuffs#debuffs) for 1 seconds on every third hit
-| ![]() | **Reflective Copper Pen**  | A Reflective Pen and 10 [Copper](https://terraria.gamepedia.com/Copper_Bar)/[Tin](https://terraria.gamepedia.com/Tin_Bar) Bars | _"Strut my stuff, my stuff is so shiny!"_ |
-| ![]() | **Reflective Metal Pen**  | A Reflective Pen and 10 [Iron](https://terraria.gamepedia.com/Iron_Bar)/[Lead](https://terraria.gamepedia.com/Lead_Bar) Bars | _"Strut my stuff, my stuff is so shiny!"_ |
-| ![]() | **Reflective Silver Pen**  | A Reflective Pen and 10 [Silver](https://terraria.gamepedia.com/Silver_Bar)/[Tungsten](https://terraria.gamepedia.com/Tungsten_Bar) Bars | _"Strut my stuff, my stuff is so shiny!"_ |
-| ![](https://i.imgur.com/UEOEgrQ.png) | **Reflective Gold Pen**  | A Reflective Pen and 10 [Gold](https://terraria.gamepedia.com/Gold_Bar)/[Platinum](https://terraria.gamepedia.com/Platinum_Bar) Bars | _"Strut my stuff, my stuff is so shiny!"_ |
-| ![]() | **Reflective Obsidian Pen**  | A Reflective Pen and 16 Obsidian | _"Strut my stuff, my stuff is so shiny!"_ |
-| ![]() | **Mirage Pen**  | A Reflective Pen and 16 [Sturdy Fossil](https://terraria.gamepedia.com/Sturdy_Fossil) | _Reading may be difficult_ |
-| ![]() | **Gel Pen**  | Sometimes dropped by [King Slime](https://terraria.gamepedia.com/King_Slime), [Spiked Slimes](https://terraria.gamepedia.com/Spiked_Slime), and [Pinky](https://terraria.gamepedia.com/Pinky) | _May be sticky before drying_ | Inflicts [Slime](https://terraria.gamepedia.com/Slime_Gun), 10% chance per hit to inflict [Oozed](https://terraria.gamepedia.com/Oozed)
-| ![]() | **Pink Gel Pen** | A Gel Pen and 10 [Pink Gel](https://terraria.gamepedia.com/Pink_Gel) | _May be bouncy before-- wait, "bouncy"?_ | Inflicts [Slime](https://terraria.gamepedia.com/Slime_Gun), 25% chance per hit to inflict [Oozed](https://terraria.gamepedia.com/Oozed), high knockback
-| ![]() | **Purple Ooze Pen**  | Sold by the Kishin or Maniac for 3 ![](https://d1u5p3l4wpay3k.cloudfront.net/terraria_gamepedia/1/1f/Gold_Coin.png?version=1d8ff35fcbace590318c748278310663) 75 ![](https://d1u5p3l4wpay3k.cloudfront.net/terraria_gamepedia/4/4e/Silver_Coin.png?version=ef6f4e800d43064edf4b37feb40e8fe7) | _Gooey ooze!_ |
-| ![]() | **Skiphs's-Blood Pen**  | A Purple Ooze Pen and a Shadow Pen | _Not the best for impersonating devs_ |
-| ![]() | **Green Acid Pen**  | 20 [Wire](https://terraria.gamepedia.com/Wire) and a [Green Wrench](https://terraria.gamepedia.com/Wrench) | _Warning: not photo-safe_ |
-| ![]() | **Red Acid Pen**  | A Green Acid Pen and a [Red Wrench](https://terraria.gamepedia.com/Wrench) | _Warning: not photo-safe_ |
-| ![]() | **Blue Acid Pen**  | A Red Acid Pen and a [Blue Wrench](https://terraria.gamepedia.com/Wrench) | _Warning: not photo-safe_ |
-| ![]() | **Shifting Sands Pen**  | A Mirage Pen, a [Forbidden Fragment](https://terraria.gamepedia.com/Forbidden_Fragment), and 8 [Amber](https://terraria.gamepedia.com/Amber)/[Limestone](https://github.com/Technotoad64/Elasidel-Mod/wiki/Crafting-Materials) | _"The sands of time are flowing"_ |
-| ![]() | **Shifting Pearlsands Pen** | A Shifting Sands Pen and 20 [Crystal Shards](https://terraria.gamepedia.com/Crystal_Shard) | _"Unicorns and rainbows are absolutely great!"_ |
+| ![]() | **Negative Pen**  | A Reflective Pen and a Shadow Pen | _Reading may be difficult_ | 33% chance to inflict [Inverted](https://github.com/Technotoad64/Elasidel-Mod/wiki/Buffs-and-Debuffs#debuffs) for 1 second
+| ![]() | **Reflective Copper Pen**  | A Reflective Pen and 10 [Copper](https://terraria.gamepedia.com/Copper_Bar)/[Tin](https://terraria.gamepedia.com/Tin_Bar) Bars | _"Strut my stuff, my stuff is so shiny!"_ | 2% Chance to inflict [Stoned](https://terraria.gamepedia.com/Stoned) for 1 second on hit
+| ![]() | **Reflective Metal Pen**  | A Reflective Copper Pen and 10 [Iron](https://terraria.gamepedia.com/Iron_Bar)/[Lead](https://terraria.gamepedia.com/Lead_Bar) Bars | _"Strut my stuff, my stuff is so shiny!"_ | 3% Chance to inflict [Stoned](https://terraria.gamepedia.com/Stoned) for 1 second on hit
+| ![]() | **Reflective Silver Pen**  | A Reflective Metal Pen and 10 [Silver](https://terraria.gamepedia.com/Silver_Bar)/[Tungsten](https://terraria.gamepedia.com/Tungsten_Bar) Bars | _"Strut my stuff, my stuff is so shiny!"_ | 4% Chance to inflict [Stoned](https://terraria.gamepedia.com/Stoned) for 1 second on hit
+| ![](https://i.imgur.com/UEOEgrQ.png) | **Reflective Gold Pen**  | A Reflective Silver Pen and 10 [Gold](https://terraria.gamepedia.com/Gold_Bar)/[Platinum](https://terraria.gamepedia.com/Platinum_Bar) Bars | _"Strut my stuff, my stuff is so shiny!"_ | 5% Chance to inflict [Stoned](https://terraria.gamepedia.com/Stoned) for 1 second on hit
+| ![]() | **Reflective Obsidian Pen**  | A Reflective Gold Pen and 16 Obsidian | _"Strut my stuff, my stuff is so shiny!"_ | 8% Chance to inflict [Stoned](https://terraria.gamepedia.com/Stoned) for 1 second on hit
+| ![]() | **Mirage Pen**  | A Reflective Pen and 16 [Sturdy Fossil](https://terraria.gamepedia.com/Sturdy_Fossil) | _Reading may be difficult_ | 25% chance to inflict [Confused](https://terraria.gamepedia.com/Confused)
+| ![]() | **Gel Pen**  | Sometimes dropped by [King Slime](https://terraria.gamepedia.com/King_Slime), [Spiked Slimes](https://terraria.gamepedia.com/Spiked_Slime), and [Pinky](https://terraria.gamepedia.com/Pinky) | _May be sticky before drying_ | Inflicts [Slime](https://terraria.gamepedia.com/Slime_Gun), critical hits release Slime Spike projectiles
+| ![]() | **Pink Gel Pen** | A Gel Pen and 10 [Pink Gel](https://terraria.gamepedia.com/Pink_Gel) | _May be bouncy before-- wait, "bouncy"?_ | Inflicts [Slime](https://terraria.gamepedia.com/Slime_Gun), critical hits release Slime Spike projectiles, high knockback
+| ![]() | **Purple Ooze Pen**  | Sold by the Kishin or Maniac for 3 ![](https://d1u5p3l4wpay3k.cloudfront.net/terraria_gamepedia/1/1f/Gold_Coin.png?version=1d8ff35fcbace590318c748278310663) 75 ![](https://d1u5p3l4wpay3k.cloudfront.net/terraria_gamepedia/4/4e/Silver_Coin.png?version=ef6f4e800d43064edf4b37feb40e8fe7) | _Gooey ooze!_ | 6% chance to inflict [Oozed](https://terraria.gamepedia.com/Oozed)
+| ![]() | **Skiphs's-Blood Pen**  | A Purple Ooze Pen and a Shadow Pen | _Not the best for impersonating devs_ | 12% chance to inflict [Oozed](https://terraria.gamepedia.com/Oozed)
+| ![]() | **Green Acid Pen**  | 20 [Wire](https://terraria.gamepedia.com/Wire) and a [Green Wrench](https://terraria.gamepedia.com/Wrench) | _Warning: not photo-safe_ | Critical hits release a Battery Acid projectile
+| ![]() | **Red Acid Pen**  | A Green Acid Pen and a [Red Wrench](https://terraria.gamepedia.com/Wrench) | _Warning: not photo-safe_ | Critical hits release two Battery Acid projectiles
+| ![]() | **Blue Acid Pen**  | A Red Acid Pen and a [Blue Wrench](https://terraria.gamepedia.com/Wrench) | _Warning: not photo-safe_ | Critical hits release three Battery Acid projectiles
+| ![]() | **Shifting Sands Pen**  | A Mirage Pen, a [Forbidden Fragment](https://terraria.gamepedia.com/Forbidden_Fragment), and 8 [Amber](https://terraria.gamepedia.com/Amber)/[Limestone](https://github.com/Technotoad64/Elasidel-Mod/wiki/Crafting-Materials) | _"The sands of time are flowing"_ | 25% chance to inflict [Confused](https://terraria.gamepedia.com/Confused)
+| ![]() | **Shifting Pearlsands Pen** | A Shifting Sands Pen and 20 [Crystal Shards](https://terraria.gamepedia.com/Crystal_Shard) | _"Unicorns and rainbows are absolutely great!"_ | 25% chance to inflict [Confused](https://terraria.gamepedia.com/Confused)
 | ![]() | **Hades Pen**  | Dropped by [Hades](https://github.com/Technotoad64/Elasidel-Mod/wiki/Olympian-Invasion) | _"...And you are wearing his MERCHANDISE?!"_ |
 | ![]() | **Loki's Pen**  | A Grim Pen and a Hades Pen | _Not the best for impersonating devs_ |
 | ![]() | **Shadowflame Hades Pen**  | A Hades Pen and a Shadow Pen | _"...And you are wearing his MERCHANDISE?!"_ |
 | ![]() | **Chlorophyte Pen**  | 12 [Chlorophyte Bars](https://terraria.gamepedia.com/Chlorophyte_Bar) at a Hardmode anvil | _"Reacts to the light"_ |
-| ![]() | **Glowing Mushroom Pen**  | A Chlorophyte Pen and 20 [Glowing Mushroom](https://terraria.gamepedia.com/Glowing_Mushroom)s at a Pre-Hardmode anvil | _Perfect for low-light conditions_ |
-| ![]() | **Wisp Pen**  | A Chlorophyte Pen and 9 Ectoplasm | _Grim grinning (glowing) ghosts_ |
+| ![]() | **Glowing Mushroom Pen**  | A Chlorophyte Pen and 20 [Glowing Mushroom](https://terraria.gamepedia.com/Glowing_Mushroom)s at a Pre-Hardmode anvil | _Perfect for low-light conditions_ | Glows dimly
+| ![]() | **Wisp Pen**  | A Chlorophyte Pen and 9 Ectoplasm | _Grim grinning (glowing) ghosts_ | 
 | ![]() | **Twilight Pen**  | A Shadow Pen and a Wisp Pen | _"You've just crossed over into... the Twilight Zone."_ |
-| ![]() | **Pixie Pen**  | A Shifting Pearlsands Pen, a Wisp Pen, and 10 [Pixie Dust](https://terraria.gamepedia.com/Pixie_Dust) | _Clap your hands if you believe!_ |
-| ![]() | **Unicorn Wisp Pen**  | A Wisp Pen and a Shifting Pearlsands Pen | _Grim grinning (glowing) ghosts_ |
+| ![]() | **Unicorn Wisp Pen**  | A Wisp Pen and a Shifting Pearlsands Pen | _Grim grinning (glowing) ghosts_ | 25% chance to inflict [Confused](https://terraria.gamepedia.com/Confused)
+| ![]() | **Pixie Pen**  | A Unicorn Wisp Pen and 10 [Pixie Dust](https://terraria.gamepedia.com/Pixie_Dust) | _Clap your hands if you believe!_ | 25% chance to inflict [Confused](https://terraria.gamepedia.com/Confused), 25% chance to inflict [Slow](https://terraria.gamepedia.com/Slow)
 | ![]() | **Martian Pen**  | Dropped by [Martian Saucers](https://terraria.gamepedia.com/Martian_Saucer) | _Write your own "Holobook"_ |
 | ![]() | **Phase Pen**  | A Martian Pen, a Shadow Pen, and 20 [Meteorite Bars](https://terraria.gamepedia.com/Meteorite_Bar) | _Beam me up, Scotty_ |
 | ![]() | **Living Ocean Pen**  | Dropped by [Duke Fishron](https://terraria.gamepedia.com/Duke_Fishron) | _Watch those ripples..._ |
@@ -193,7 +193,7 @@ The Artist class has two main types of weapons: Scribblers and Painters. All wea
 
 | Image  | Name | Effect | Obtaining | Notes |
 | :----: | :--: | ------ | --------- | ----- |
-| ![]() | **Tortillon** | TBA | TBA |  |
+| ![]() | **Blending Stump** | Scribbler projectiles "overshoot" the cursor, reducing the need for scribbling motions, but giving the player a small damage penalty | TBA |  |
 | ![]() | **Glaze** | TBA | TBA |  |
 | ![]() | **Inkwell** | TBA | TBA |  |
 | ![]() | **Flex Nib** | TBA | TBA |  |
