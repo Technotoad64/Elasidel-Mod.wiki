@@ -91,45 +91,44 @@ The Artist class has two main types of weapons: Scribblers and Painters. All wea
 ### Ballpoint Pens
 <details>
 
-| Image  | Name | Obtaining | Tooltip | Projectile |
-| :----: | :--: | --------- | ------- | :--------: |
+| Image  | Name | Obtaining | Tooltip | Notes | Projectile |
+| :----: | :--: | --------- | ------- | ----- | :--------: |
 | ![]() | **Basic Black Ballpoint**  | 10 [Glass](https://terraria.gamepedia.com/Glass) and 1 [Black Ink](https://terraria.gamepedia.com/Black_Ink) | _A good start, but it could use improvements..._ |
 | ![]() | **Reflective Pen**  | A Basic Black Ballpoint and 8 [Diamonds](https://terraria.gamepedia.com/Diamond) | _Not as dark, but has a nice sheen_ |
-| ![]() | **Shadow Pen**  | A Basic Black Ballpoint and 8 Graphite | _Still a black pen, but much darker_ |
+| ![]() | **Shadow Pen**  | A Basic Black Ballpoint and 8 Graphite | _Still a normal black pen, but much darker_ |
+| ![]() | **Negative Pen**  | A Reflective Pen and a Shadow Pen | _Reading may be difficult_ | Inflicts [Inverted](https://github.com/Technotoad64/Elasidel-Mod/wiki/Buffs-and-Debuffs#debuffs) for 1 seconds on every third hit
 | ![]() | **Reflective Copper Pen**  | A Reflective Pen and 10 [Copper](https://terraria.gamepedia.com/Copper_Bar)/[Tin](https://terraria.gamepedia.com/Tin_Bar) Bars | _"Strut my stuff, my stuff is so shiny!"_ |
 | ![]() | **Reflective Metal Pen**  | A Reflective Pen and 10 [Iron](https://terraria.gamepedia.com/Iron_Bar)/[Lead](https://terraria.gamepedia.com/Lead_Bar) Bars | _"Strut my stuff, my stuff is so shiny!"_ |
 | ![]() | **Reflective Silver Pen**  | A Reflective Pen and 10 [Silver](https://terraria.gamepedia.com/Silver_Bar)/[Tungsten](https://terraria.gamepedia.com/Tungsten_Bar) Bars | _"Strut my stuff, my stuff is so shiny!"_ |
 | ![](https://i.imgur.com/UEOEgrQ.png) | **Reflective Gold Pen**  | A Reflective Pen and 10 [Gold](https://terraria.gamepedia.com/Gold_Bar)/[Platinum](https://terraria.gamepedia.com/Platinum_Bar) Bars | _"Strut my stuff, my stuff is so shiny!"_ |
 | ![]() | **Reflective Obsidian Pen**  | A Reflective Pen and 16 Obsidian | _"Strut my stuff, my stuff is so shiny!"_ |
 | ![]() | **Mirage Pen**  | A Reflective Pen and 16 [Sturdy Fossil](https://terraria.gamepedia.com/Sturdy_Fossil) | _Reading may be difficult_ |
-| ![]() | **Grim Pen**  | A Shadow Pen and 15 [Bones](https://terraria.gamepedia.com/Bone) and 20 [Cobweb](https://terraria.gamepedia.com/Cobweb) | Write a Grim Adventure! |
-| ![]() | **Gel Pen**  | Sometimes dropped by [King Slime](https://terraria.gamepedia.com/King_Slime), [Spiked Slimes](https://terraria.gamepedia.com/Spiked_Slime), and [Pinky](https://terraria.gamepedia.com/Pinky) | _May be sticky before drying_ |
+| ![]() | **Gel Pen**  | Sometimes dropped by [King Slime](https://terraria.gamepedia.com/King_Slime), [Spiked Slimes](https://terraria.gamepedia.com/Spiked_Slime), and [Pinky](https://terraria.gamepedia.com/Pinky) | _May be sticky before drying_ | Inflicts [Slime](https://terraria.gamepedia.com/Slime_Gun), 10% chance per hit to inflict [Oozed](https://terraria.gamepedia.com/Oozed)
+| ![]() | **Pink Gel Pen** | A Gel Pen and 10 [Pink Gel](https://terraria.gamepedia.com/Pink_Gel) | _May be bouncy before-- wait, "bouncy"?_ | Inflicts [Slime](https://terraria.gamepedia.com/Slime_Gun), 25% chance per hit to inflict [Oozed](https://terraria.gamepedia.com/Oozed), high knockback
 | ![]() | **Purple Ooze Pen**  | Sold by the Kishin or Maniac for 3 ![](https://d1u5p3l4wpay3k.cloudfront.net/terraria_gamepedia/1/1f/Gold_Coin.png?version=1d8ff35fcbace590318c748278310663) 75 ![](https://d1u5p3l4wpay3k.cloudfront.net/terraria_gamepedia/4/4e/Silver_Coin.png?version=ef6f4e800d43064edf4b37feb40e8fe7) | _Gooey ooze!_ |
+| ![]() | **Skiphs's-Blood Pen**  | A Purple Ooze Pen and a Shadow Pen | _Not the best for impersonating devs_ |
 | ![]() | **Green Acid Pen**  | 20 [Wire](https://terraria.gamepedia.com/Wire) and a [Green Wrench](https://terraria.gamepedia.com/Wrench) | _Warning: not photo-safe_ |
-| ![]() | **Hades Pen**  | Dropped by [Hades](https://github.com/Technotoad64/Elasidel-Mod/wiki/Olympian-Invasion) | _"...And you are wearing his MERCHANDISE?!"_ |
-| ![]() | **Chlorophyte Pen**  | 12 [Chlorophyte Bars](https://terraria.gamepedia.com/Chlorophyte_Bar) at a Hardmode anvil | _"Reacts to the light"_ |
-| ![]() | **Martian Pen**  | Dropped by [Martian Saucers](https://terraria.gamepedia.com/Martian_Saucer) | _Write your own "Holobook"_ |
-| ![]() | **Living Ocean Pen**  | Dropped by [Duke Fishron](https://terraria.gamepedia.com/Duke_Fishron) | _Watch those ripples..._ |
-| ![]() | **Phase Pen**  | 20 [Meteorite Bars](https://terraria.gamepedia.com/Meteorite_Bar) | _Beam me up, Scotty_ |
-| ![]() | **Negative Pen**  | A Reflective Pen and a Shadow Pen | _Reading may be difficult_ |
+| ![]() | **Red Acid Pen**  | A Green Acid Pen and a [Red Wrench](https://terraria.gamepedia.com/Wrench) | _Warning: not photo-safe_ |
+| ![]() | **Blue Acid Pen**  | A Red Acid Pen and a [Blue Wrench](https://terraria.gamepedia.com/Wrench) | _Warning: not photo-safe_ |
 | ![]() | **Shifting Sands Pen**  | A Mirage Pen, a [Forbidden Fragment](https://terraria.gamepedia.com/Forbidden_Fragment), and 8 [Amber](https://terraria.gamepedia.com/Amber)/[Limestone](https://github.com/Technotoad64/Elasidel-Mod/wiki/Crafting-Materials) | _"The sands of time are flowing"_ |
 | ![]() | **Shifting Pearlsands Pen** | A Shifting Sands Pen and 20 [Crystal Shards](https://terraria.gamepedia.com/Crystal_Shard) | _"Unicorns and rainbows are absolutely great!"_ |
-| ![]() | **Pink Gel Pen** | A Gel Pen and 10 [Pink Gel](https://terraria.gamepedia.com/Pink_Gel) | _May be bouncy before-- wait, "bouncy"?_ |
-| ![]() | **Red Acid Pen**  | A Green Acid Pen and a [Red Wrench](https://terraria.gamepedia.com/Wrench) | _Warning: not photo-safe_ |
-| ![]() | **Blue Acid Pen**  | A Green Acid Pen and a [Blue Wrench](https://terraria.gamepedia.com/Wrench) | _Warning: not photo-safe_ |
-| ![]() | **Glowing Mushroom Pen**  | A Chlorophyte Pen and 20 [Glowing Mushroom](https://terraria.gamepedia.com/Glowing_Mushroom)s at a Pre-Hardmode anvil | _Perfect for low-light conditions_ |
-| ![]() | **Wisp Pen**  | A Chloropyte Pen and Ectoplasm | _Grim grinning (glowing) ghosts_ |
-| ![]() | **Infernal Wisp Pen**  | A Wisp Pen and a Living Flame | _Grim grinning (glowing) ghosts_ |
-| ![]() | **Unicorn Wisp Pen**  | A Wisp Pen and a Shifting Pearlsands Pen | _Grim grinning (glowing) ghosts_ |
-| ![]() | **Burning Hades Pen**  | A Hades Pen and a Living Flame Pen | _"...And you are wearing his MERCHANDISE?!"_ |
+| ![]() | **Hades Pen**  | Dropped by [Hades](https://github.com/Technotoad64/Elasidel-Mod/wiki/Olympian-Invasion) | _"...And you are wearing his MERCHANDISE?!"_ |
+| ![]() | **Loki's Pen**  | A Grim Pen and a Hades Pen | _Not the best for impersonating devs_ |
 | ![]() | **Shadowflame Hades Pen**  | A Hades Pen and a Shadow Pen | _"...And you are wearing his MERCHANDISE?!"_ |
-| ![]() | **Living Flame Pen**  | A Living Ocean Pen, 20 [Living Fire Block](https://terraria.gamepedia.com/Living_Fire_Block), and 15 [Hellstone Bars](https://terraria.gamepedia.com/Hellstone_Bar) | _Watch those ripples..._ |
+| ![]() | **Chlorophyte Pen**  | 12 [Chlorophyte Bars](https://terraria.gamepedia.com/Chlorophyte_Bar) at a Hardmode anvil | _"Reacts to the light"_ |
+| ![]() | **Glowing Mushroom Pen**  | A Chlorophyte Pen and 20 [Glowing Mushroom](https://terraria.gamepedia.com/Glowing_Mushroom)s at a Pre-Hardmode anvil | _Perfect for low-light conditions_ |
+| ![]() | **Wisp Pen**  | A Chlorophyte Pen and 9 Ectoplasm | _Grim grinning (glowing) ghosts_ |
+| ![]() | **Twilight Pen**  | A Shadow Pen and a Wisp Pen | _"You've just crossed over into... the Twilight Zone."_ |
+| ![]() | **Pixie Pen**  | A Shifting Pearlsands Pen, a Wisp Pen, and 10 [Pixie Dust](https://terraria.gamepedia.com/Pixie_Dust) | _Clap your hands if you believe!_ |
+| ![]() | **Unicorn Wisp Pen**  | A Wisp Pen and a Shifting Pearlsands Pen | _Grim grinning (glowing) ghosts_ |
+| ![]() | **Martian Pen**  | Dropped by [Martian Saucers](https://terraria.gamepedia.com/Martian_Saucer) | _Write your own "Holobook"_ |
+| ![]() | **Phase Pen**  | A Martian Pen, a Shadow Pen, and 20 [Meteorite Bars](https://terraria.gamepedia.com/Meteorite_Bar) | _Beam me up, Scotty_ |
+| ![]() | **Living Ocean Pen**  | Dropped by [Duke Fishron](https://terraria.gamepedia.com/Duke_Fishron) | _Watch those ripples..._ |
 | ![]() | **Living Rainbow Pen**  | A Living Ocean Pen and 40 [Rainbow Brick](https://terraria.gamepedia.com/Rainbow_Brick) | _Watch those ripples..._ |
 | ![]() | **Midnight Rainbow Pen**  | A Living Rainbow Pen and a Shadow Pen | _"Like a rainbow in the dark!"_ |
-| ![]() | **Pixie Pen**  | 10 [Pixie Dust](https://terraria.gamepedia.com/Pixie_Dust) and 8 [Souls of Light](https://terraria.gamepedia.com/Soul_of_Light) | _Clap your hands if you believe!_ |
-| ![]() | **Twilight Pen**  | A Shadow Pen and a Wisp Pen | _"You've just crossed over into... the Twilight Zone."_ |
-| ![]() | **Skiphs's-Blood Pen**  | A Purple Ooze Pen and a Shadow Pen | _Not the best for impersonating devs_ |
-| ![]() | **Loki's Pen**  | A Grim Pen and a Hades Pen | _Not the best for impersonating devs_ |
+| ![]() | **Living Flame Pen**  | A Living Ocean Pen, 20 [Living Fire Block](https://terraria.gamepedia.com/Living_Fire_Block), and 15 [Hellstone Bars](https://terraria.gamepedia.com/Hellstone_Bar) | _Watch those ripples..._ |
+| ![]() | **Infernal Wisp Pen**  | A Wisp Pen and a Living Flame Pen | _Grim grinning (glowing) ghosts_ |
+| ![]() | **Burning Hades Pen**  | A Hades Pen and a Living Flame Pen | _"...And you are wearing his MERCHANDISE?!"_ |
 </details>
 </details>
 
