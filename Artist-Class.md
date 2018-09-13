@@ -8,13 +8,13 @@ The Artist class has two main types of weapons: Scribblers and Painters. All wea
 
 ### Stats
 
-* Fluidity: how fast a painter's line can be drawn. Each painter has a maximum projectile speed, proportional to the frequency at which secondary projectiles are placed, so that the line stays largely unbroken. For example, if the projectile is 10px long, and the brush places them three times per second, the projectile's maximum speed is 30px/s. Armors don't affect fluidity, but buffs and debuffs do.
+* Fluidity: how fast a painter's line can be drawn. Each painter has a maximum projectile speed, proportional to the frequency at which secondary projectiles are placed, so that the line stays largely unbroken. For example, if the projectile is 10px long, and the brush places them three times per second, the projectile's maximum speed is 30px/s. 
 
-* Permanence: how long a painter's line lasts. Each painter has a maximum number of seconds that the secondary projectiles last. Higher-tier painters have higher permanence, and Artist armor increases the permanence of painters.
+* Permanence: how long a painter's line lasts. Each painter has a maximum number of seconds that the secondary projectiles last.
 
-* Setting time: how long a painter's line can be drawn in one go. Each painter has a maximum number of seconds that the primary projectiles last. Higher-tier painters have higher setting time, and Artist armor increases the setting time of painters. Setting time can be significantly shorter or longer than permanence.
+* Setting time: how long a painter's line can be drawn in one go. Each painter has a maximum number of seconds that the primary projectiles last. Setting time can be significantly shorter or longer than permanence.
 
-* Stroke length: how long a scribbler can be used in one go. Each scribbler has a maximum number of seconds that the projectile lasts. Higher-tier scribblers have longer stroke, and Artist armor increases stroke length. 
+* Stroke length: how long a scribbler can be used in one go. Each scribbler has a maximum number of seconds that the projectile lasts.
 
 * Imagination: a resource that allows painters to be used, similar in function to mana. Imagination drains while extending the line of a painter, and regenerates naturally. Imagination regeneration rate decreases from taking damage, and will increase or decrease depending on the biome the player is currently in.
 
@@ -166,7 +166,7 @@ The Artist class has two main types of weapons: Scribblers and Painters. All wea
 | ![](https://i.imgur.com/w5NtfkD.png) | **Crimtane Brush**  | Crafted with [Crimtane Bars](https://terraria.gamepedia.com/Crimtane_Bar) | | |
 | ![](https://i.imgur.com/b2vFao3.png) | **Skyware Brush**  | Crafted with 15 [Sunplate_Blocks](https://terraria.gamepedia.com/Sunplate_Block) and 10 [Feathers](https://terraria.gamepedia.com/Feather) | | |
 | ![](https://i.imgur.com/5JCFPi3.png) | **Forgotten Brush** | TBA | TBA | _"For The Colorblind" -Mad Dog_ |
-| ![](https://i.imgur.com/rSMMn9d.png) | **Watercolor Bolt**  | Crafted with a Diamond/Ruby Brush and a [Water Bolt](https://terraria.gamepedia.com/Water_Bolt) | Projectile isn't slowed by [Liquids](https://terraria.gamepedia.com/Liquids) | |
+| ![](https://i.imgur.com/rSMMn9d.png) | **Watercolor Bolt**  | Crafted with a [Water Bolt](https://terraria.gamepedia.com/Water_Bolt) | Projectile isn't slowed by [Liquids](https://terraria.gamepedia.com/Liquids) | |
 | ![](https://i.imgur.com/wxqZ9Jv.png) | **Jungle Brush** | Crafted with [Jungle Spores](https://terraria.gamepedia.com/Jungle_Spores) and [Vines](https://terraria.gamepedia.com/Vine)| | |
 | ![](https://i.imgur.com/CJFCJdC.png) | **Paradise Brush**  | Found in [dungeon](https://terraria.gamepedia.com/Dungeon) chests | | |
 | ![](https://i.imgur.com/Jl1o2Dk.png) | **Honey Brush**  | Dropped by [Queen Bee](https://terraria.gamepedia.com/Queen_Bee) | | |
@@ -194,11 +194,12 @@ The Artist class has two main types of weapons: Scribblers and Painters. All wea
 | Image  | Name | Effect | Obtaining | Notes |
 | :----: | :--: | ------ | --------- | ----- |
 | ![]() | **Blending Stump** | Scribbler projectiles "overshoot" the cursor, reducing the need for scribbling motions, but giving the player a small damage penalty | TBA |  |
+| ![]() | **Tortillon** | Effects of Blending Stump, but without damage penalty | TBA |  |
 | ![]() | **Glaze** | TBA | TBA |  |
 | ![]() | **Inkwell** | TBA | TBA |  |
-| ![]() | **Flex Nib** | TBA | TBA |  |
-| ![]() | **Calligraphic Pounce** | TBA | TBA |  |
-| ![]() | **Bibulous Paper** | TBA | TBA |  |
+| ![]() | **Flex Nib** | Increased fluidity for ink-based painters;  | TBA |  |
+| ![]() | **Calligraphic Pounce** | TBA | 30 Bones |  |
+| ![]() | **Blotting Paper** | Ink-based weapons' projectiles are "mirrored" in relation to the player, but their Setting Time and Stroke Length is halved | TBA |  |
 </details>
 
 ## Armor sets
