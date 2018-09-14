@@ -29,6 +29,7 @@ The main types of yoyo used in the acrobat class are **sleepers** (vanilla yoyos
 
 #### Baneful Progression
 <details>
+
 The yoyos on the table below are all crafted with a [bane](https://github.com/Technotoad64/Elasidel-Mod/wiki/Banes).
 
 | Image | Name | Obtaining | Inflicts | Projectile |
