@@ -141,8 +141,8 @@ The Artist class has two main types of weapons: Scribblers and Painters. All wea
 | Image  | Name | Obtaining | Other | Tooltip | Projectile | Fluidity | Permanence | Setting Time |
 | :----: | :--: | --------- | :---: | ------- | :--------: | -------- | ---------- | ------------ |
 | ![]() | **India Ink Brush**  | TBA | | | | High | High | High |
-| ![]() | **Squid-Ink Brush**  | TBA | | | | Medium | Low | High |
-| ![]() | **Octobrush**  | TBA | | | | Medium | Low | Medium |
+| ![]() | **Squid-Ink Brush**  | TBA | | _"Woomy!"_ | | Medium | Low | High |
+| ![]() | **Octobrush**  | TBA | | _"Veemo!"_ | | Medium | Low | Medium |
 | ![]() | **Fude Pen** | TBA | | _A strange hybrid of pen and brush_ | | High | High | High |
 | ![]() | **Dip Pen**  | TBA | | | | High | Medium | High |
 | ![]() | **Quill Pen**  | TBA | | | | High | Medium | High |
@@ -208,4 +208,4 @@ The Artist class has two main types of weapons: Scribblers and Painters. All wea
 | Image | Name | Defense | Obtaining | Set Bonus |
 | :---: | :--: | :-----: | --------- | --------- |
 | ![]() | **Landscape Armor** | TBA | TBA | Double tap [▼ Down/▲ Up] to switch between illusion-of-depth techniques; Increased Artistic damage scaling on Inspiration regen rate |
-| ![]() | **Stijlmeester Armor** | TBA | TBA | Double tap [▼ Down/▲ Up] to switch between artistic styles; Increased Artistic damage scaling on Inspiration regen rate |
+| ![]() | **Stijlmeester Armor** | TBA | 30 Spectoplasm and 10 Cursed Cloth | Double tap [▼ Down/▲ Up] to switch between artistic styles; Increased Artistic damage scaling on Inspiration regen rate |
