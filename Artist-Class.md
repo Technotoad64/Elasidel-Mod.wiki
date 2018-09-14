@@ -113,12 +113,12 @@ The Artist class has two main types of weapons: Scribblers and Painters. All wea
 | ![]() | **Shifting Sands Pen**  | A Mirage Pen, a [Forbidden Fragment](https://terraria.gamepedia.com/Forbidden_Fragment), and 8 [Amber](https://terraria.gamepedia.com/Amber)/[Limestone](https://github.com/Technotoad64/Elasidel-Mod/wiki/Crafting-Materials) | _"The sands of time are flowing"_ | 25% chance to inflict [Confused](https://terraria.gamepedia.com/Confused)
 | ![]() | **Shifting Pearlsands Pen** | A Shifting Sands Pen and 20 [Crystal Shards](https://terraria.gamepedia.com/Crystal_Shard) | _"Unicorns and rainbows are absolutely great!"_ | 25% chance to inflict [Confused](https://terraria.gamepedia.com/Confused), critical hits release Crystal Shard projectiles
 | ![]() | **Hades Pen**  | Dropped by [Hades](https://github.com/Technotoad64/Elasidel-Mod/wiki/Olympian-Invasion) | _"...And you are wearing his MERCHANDISE?!"_ |
-| ![]() | **Loki's Pen**  | A Grim Pen and a Hades Pen | _Not the best for impersonating devs_ |
+| ![]() | **Loki's Pen**  | A Grim Pen and a Hades Pen | _Not the best for impersonating devs_ | Inflicts Bleeding, On Fire!, Poisoned, and Sickly
 | ![]() | **Shadowflame Hades Pen**  | A Hades Pen and a Shadow Pen | _"...And you are wearing his MERCHANDISE?!"_ |
-| ![]() | **Chlorophyte Pen**  | 12 [Chlorophyte Bars](https://terraria.gamepedia.com/Chlorophyte_Bar) at a Hardmode anvil | _"Reacts to the light"_ |
-| ![]() | **Glowing Mushroom Pen**  | A Chlorophyte Pen and 20 [Glowing Mushroom](https://terraria.gamepedia.com/Glowing_Mushroom)s at a Pre-Hardmode anvil | _Perfect for low-light conditions_ | Glows dimly
-| ![]() | **Wisp Pen**  | A Chlorophyte Pen and 9 Ectoplasm | _Grim grinning (glowing) ghosts_ | 
-| ![]() | **Twilight Pen**  | A Shadow Pen and a Wisp Pen | _"You've just crossed over into... the Twilight Zone."_ |
+| ![]() | **Chlorophyte Pen**  | 12 [Chlorophyte Bars](https://terraria.gamepedia.com/Chlorophyte_Bar) at a Hardmode anvil | _"Reacts to the light"_ | Critical hits release a Spore Cloud projectile
+| ![]() | **Glowing Mushroom Pen**  | A Chlorophyte Pen and 20 [Glowing Mushroom](https://terraria.gamepedia.com/Glowing_Mushroom)s at a Pre-Hardmode anvil | _Perfect for low-light conditions_ | Critical hits release a Spore Cloud projectile, having the weapon selected and standing still puts the player in stealth, increasing critical chance and artistic damage, glows dimly
+| ![]() | **Wisp Pen**  | A Chlorophyte Pen and 9 Ectoplasm | _Grim grinning (glowing) ghosts_ | Glows brightly
+| ![]() | **Twilight Pen**  | A Shadow Pen and a Wisp Pen | _"You've just crossed over into... the Twilight Zone."_ | 
 | ![]() | **Unicorn Wisp Pen**  | A Wisp Pen and a Shifting Pearlsands Pen | _Grim grinning (glowing) ghosts_ | 25% chance to inflict [Confused](https://terraria.gamepedia.com/Confused)
 | ![]() | **Pixie Pen**  | A Unicorn Wisp Pen and 10 [Pixie Dust](https://terraria.gamepedia.com/Pixie_Dust) | _Clap your hands if you believe!_ | 25% chance to inflict [Confused](https://terraria.gamepedia.com/Confused), 25% chance to inflict [Slow](https://terraria.gamepedia.com/Slow)
 | ![]() | **Martian Pen**  | Dropped by [Martian Saucers](https://terraria.gamepedia.com/Martian_Saucer) | _Write your own "Holobook"_ |
@@ -194,11 +194,11 @@ The Artist class has two main types of weapons: Scribblers and Painters. All wea
 | Image  | Name | Effect | Obtaining | Notes |
 | :----: | :--: | ------ | --------- | ----- |
 | ![]() | **Blending Stump** | Scribbler projectiles "overshoot" the cursor, reducing the need for scribbling motions, but giving the player a small damage penalty | TBA |  |
-| ![]() | **Tortillon** | Effects of Blending Stump, but without damage penalty | TBA |  |
+| ![]() | **Tortillon** | Effects of Blending Stump, but without damage penalty | Blending Stump and [TBA] at a hardmode anvil |  |
 | ![]() | **Glaze** | TBA | TBA |  |
-| ![]() | **Inkwell** | TBA | TBA |  |
+| ![]() | **Inkwell** | Ink-based weapons gain autoswing | TBA |  |
 | ![]() | **Flex Nib** | Increased fluidity for ink-based painters;  | TBA |  |
-| ![]() | **Calligraphic Pounce** | TBA | 30 Bones |  |
+| ![]() | **Calligraphic Pounce** | When a painter's projectile touches a solid tile, instead of dissipating, it will break free of the cursor's control and ricochet from all tiles for the remaining duration of its setting time, draining 66% Inspiration | 30 Bones |  |
 | ![]() | **Blotting Paper** | Ink-based weapons' projectiles are "mirrored" in relation to the player, but their Setting Time and Stroke Length is halved | TBA |  |
 </details>
 
