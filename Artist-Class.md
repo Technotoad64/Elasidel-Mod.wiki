@@ -158,10 +158,10 @@ The Artist class has two main types of weapons: Scribblers and Painters. All wea
 
 | Image  | Name | Obtaining | Other | Tooltip | Projectile | Fluidity | Permanence | Setting Time |
 | :----: | :--: | --------- | :---: | ------- | :--------: | -------- | ---------- | ------------ |
-| ![]() | **Ochre Emulsion Brush**  | Crafted with [Topaz](https://terraria.gamepedia.com/Topaz), [Amber](https://terraria.gamepedia.com/Amber), Citrine, and [Tin](https://terraria.gamepedia.com/Tin_Bar)/[Copper](https://terraria.gamepedia.com/Copper_Bar) Bars | | |
-| ![]() | **Navy Emulsion Brush**  | Crafted with [Sapphire](https://terraria.gamepedia.com/Sapphire), [Amethyst](https://terraria.gamepedia.com/Amethyst), and [Lead](https://terraria.gamepedia.com/Lead_Bar)/[Iron](https://terraria.gamepedia.com/Iron_Bar) Bars | | |
-| ![]() | **Viridian Emulsion Brush**  | Crafted with Aquamarine, [Emerald](https://terraria.gamepedia.com/Emerald), Limestone, and [Tungsten](https://terraria.gamepedia.com/Tungsten_Bar)/[Silver](https://terraria.gamepedia.com/Silver_Bar) Bars | | |
-| ![]() | **Mottled Emulsion Brush**  | Crafted with [Diamond](https://terraria.gamepedia.com/Diamond), Graphite, Pyrope, and [Platinum](https://terraria.gamepedia.com/Platinum_Bar)/[Gold](https://terraria.gamepedia.com/Gold_Bar) Bars | | |
+| ![]() | **Ochre Emulsion Flatbrush**  | Crafted with [Topaz](https://terraria.gamepedia.com/Topaz), [Amber](https://terraria.gamepedia.com/Amber), Citrine, and [Tin](https://terraria.gamepedia.com/Tin_Bar)/[Copper](https://terraria.gamepedia.com/Copper_Bar) Bars | | |
+| ![]() | **Navy Emulsion Flatbrush**  | Crafted with [Sapphire](https://terraria.gamepedia.com/Sapphire), [Amethyst](https://terraria.gamepedia.com/Amethyst), and [Lead](https://terraria.gamepedia.com/Lead_Bar)/[Iron](https://terraria.gamepedia.com/Iron_Bar) Bars | | |
+| ![]() | **Viridian Emulsion Flatbrush**  | Crafted with Aquamarine, [Emerald](https://terraria.gamepedia.com/Emerald), Limestone, and [Tungsten](https://terraria.gamepedia.com/Tungsten_Bar)/[Silver](https://terraria.gamepedia.com/Silver_Bar) Bars | | |
+| ![]() | **Mottled Emulsion Flatbrush**  | Crafted with [Diamond](https://terraria.gamepedia.com/Diamond), Graphite, Pyrope, and [Platinum](https://terraria.gamepedia.com/Platinum_Bar)/[Gold](https://terraria.gamepedia.com/Gold_Bar) Bars | | |
 | ![](https://i.imgur.com/VmKbMxD.png) | **Demonite Brush**  | Crafted with [Demonite Bars](https://terraria.gamepedia.com/Demonite_Bar) | | |
 | ![](https://i.imgur.com/w5NtfkD.png) | **Crimtane Brush**  | Crafted with [Crimtane Bars](https://terraria.gamepedia.com/Crimtane_Bar) | | |
 | ![](https://i.imgur.com/b2vFao3.png) | **Skyware Brush**  | Crafted with 15 [Sunplate_Blocks](https://terraria.gamepedia.com/Sunplate_Block) and 10 [Feathers](https://terraria.gamepedia.com/Feather) | | |
@@ -169,7 +169,7 @@ The Artist class has two main types of weapons: Scribblers and Painters. All wea
 | ![](https://i.imgur.com/rSMMn9d.png) | **Watercolor Bolt**  | Crafted with a [Water Bolt](https://terraria.gamepedia.com/Water_Bolt) | Projectile isn't slowed by [Liquids](https://terraria.gamepedia.com/Liquids) | |
 | ![](https://i.imgur.com/wxqZ9Jv.png) | **Jungle Brush** | Crafted with [Jungle Spores](https://terraria.gamepedia.com/Jungle_Spores) and [Vines](https://terraria.gamepedia.com/Vine)| | |
 | ![](https://i.imgur.com/CJFCJdC.png) | **Paradise Brush**  | Found in [dungeon](https://terraria.gamepedia.com/Dungeon) chests | | |
-| ![](https://i.imgur.com/Jl1o2Dk.png) | **Honey Brush**  | Dropped by [Queen Bee](https://terraria.gamepedia.com/Queen_Bee) | | |
+| ![](https://i.imgur.com/Jl1o2Dk.png) | **Sweet Lacquer Roundbrush**  | Dropped by [Queen Bee](https://terraria.gamepedia.com/Queen_Bee) | Paint trail steadily releases Bees | |
 | ![](https://i.imgur.com/grh5TFM.png) | **Great Flamebrush** | Crafted from [Hellstone Bars](https://terraria.gamepedia.com/Hellstone_Bar) | Can inflict [On Fire!](https://terraria.gamepedia.com/On_Fire!) | |
 | ![](https://i.imgur.com/HvTbujk.png) | **Night's Shade** | Crafted from Demonite/Crimtane brush, Jungle Brush, Paradise Brush, and Great Flamebrush | | |
 | ![](https://i.imgur.com/sMpVXFr.png) | **True Night's Shade** | Crafted from a Night's Shade and a [Broken Hero Sword](https://terraria.gamepedia.com/Broken_Hero_Sword) | | |
