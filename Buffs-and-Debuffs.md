@@ -47,6 +47,8 @@ Below is the list of all buffs and debuffs added in the Elasidel mod.
 
 | Icon | Name | Description | Tooltip | Sources |
 | :--: | :--: | ----------- | :-----: | ------- |
+| ![]() | **Prepare The Woosh!** | Right-clicking grants the player Woosh! | _Right-click to WOOSH!_ | TBA |
+| ![]() | **The Woosh!** | Sand projectiles stream from the player towards the cursor, dealing Null damage | _WOOSH!_ | Right-clicking with Prepare The Woosh! active |
 | ![](https://i.imgur.com/ydlLdYl.png) | **Cozy Hearth** | Increases health regeneration | _Life regen is significantly increased_ | Olympian Hearth, Hearthfire Wand |
 | ![]() | **Proportional Depth** | Boss presence gives an increase to Imagination regeneration as the Boss(es)' health gets lower (not past 4% increase) | _Extra Inspiration regen near bosses_ | Landscape Armor set bonus |
 | ![]() | **Atmospheric Depth** | Rain/Snow give an increase to Imagination regeneration | _Extra Inspiration regen during precipitation_ | Landscape Armor set bonus |
