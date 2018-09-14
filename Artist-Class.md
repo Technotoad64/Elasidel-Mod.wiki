@@ -110,17 +110,17 @@ The Artist class has two main types of weapons: Scribblers and Painters. All wea
 | ![]() | **Green Acid Pen**  | 20 [Wire](https://terraria.gamepedia.com/Wire) and a [Green Wrench](https://terraria.gamepedia.com/Wrench) | _Warning: not photo-safe_ | Critical hits release a Battery Acid projectile
 | ![]() | **Red Acid Pen**  | A Green Acid Pen and a [Red Wrench](https://terraria.gamepedia.com/Wrench) | _Warning: not photo-safe_ | Critical hits release two Battery Acid projectiles
 | ![]() | **Blue Acid Pen**  | A Red Acid Pen and a [Blue Wrench](https://terraria.gamepedia.com/Wrench) | _Warning: not photo-safe_ | Critical hits release three Battery Acid projectiles
-| ![]() | **Shifting Sands Pen**  | A Mirage Pen, a [Forbidden Fragment](https://terraria.gamepedia.com/Forbidden_Fragment), and 8 [Amber](https://terraria.gamepedia.com/Amber)/[Limestone](https://github.com/Technotoad64/Elasidel-Mod/wiki/Crafting-Materials) | _"The sands of time are flowing"_ | 25% chance to inflict [Confused](https://terraria.gamepedia.com/Confused)
-| ![]() | **Shifting Pearlsands Pen** | A Shifting Sands Pen and 20 [Crystal Shards](https://terraria.gamepedia.com/Crystal_Shard) | _"Unicorns and rainbows are absolutely great!"_ | 25% chance to inflict [Confused](https://terraria.gamepedia.com/Confused), critical hits release Crystal Shard projectiles
+| ![]() | **Shifting Sands Pen**  | A Mirage Pen, a [Forbidden Fragment](https://terraria.gamepedia.com/Forbidden_Fragment), and 8 [Amber](https://terraria.gamepedia.com/Amber)/[Limestone](https://github.com/Technotoad64/Elasidel-Mod/wiki/Crafting-Materials) | _"The sands of time are flowing"_ | 25% chance to inflict [Confused](https://terraria.gamepedia.com/Confused), killing 10 enemies grants [Prepare The Woosh!](https://github.com/Technotoad64/Elasidel-Mod/wiki/Buffs-and-Debuffs#buffs-from-other-sources)
+| ![]() | **Shifting Pearlsands Pen** | A Shifting Sands Pen and 20 [Crystal Shards](https://terraria.gamepedia.com/Crystal_Shard) | _"Unicorns and rainbows are absolutely great!"_ | 25% chance to inflict [Confused](https://terraria.gamepedia.com/Confused), killing 10 enemies grants [Prepare The Woosh!](https://github.com/Technotoad64/Elasidel-Mod/wiki/Buffs-and-Debuffs#buffs-from-other-sources), critical hits release Crystal Shard projectiles
 | ![]() | **Hades Pen**  | Dropped by [Hades](https://github.com/Technotoad64/Elasidel-Mod/wiki/Olympian-Invasion) | _"...And you are wearing his MERCHANDISE?!"_ |
 | ![]() | **Loki's Pen**  | A Grim Pen and a Hades Pen | _Not the best for impersonating devs_ | Inflicts Bleeding, On Fire!, Poisoned, and Sickly
 | ![]() | **Shadowflame Hades Pen**  | A Hades Pen and a Shadow Pen | _"...And you are wearing his MERCHANDISE?!"_ |
 | ![]() | **Chlorophyte Pen**  | 12 [Chlorophyte Bars](https://terraria.gamepedia.com/Chlorophyte_Bar) at a Hardmode anvil | _"Reacts to the light"_ | Critical hits release a Spore Cloud projectile
 | ![]() | **Glowing Mushroom Pen**  | A Chlorophyte Pen and 20 [Glowing Mushroom](https://terraria.gamepedia.com/Glowing_Mushroom)s at a Pre-Hardmode anvil | _Perfect for low-light conditions_ | Critical hits release a Spore Cloud projectile, having the weapon selected and standing still puts the player in stealth, increasing critical chance and artistic damage, glows dimly
-| ![]() | **Wisp Pen**  | A Chlorophyte Pen and 9 Ectoplasm | _Grim grinning (glowing) ghosts_ | Glows brightly
+| ![]() | **Wisp Pen**  | A Chlorophyte Pen and 9 Ectoplasm | _Grim grinning (glowing) ghosts_ | Glows brightly, critical hits release Spectre Orb projectiles
 | ![]() | **Twilight Pen**  | A Shadow Pen and a Wisp Pen | _"You've just crossed over into... the Twilight Zone."_ | 
-| ![]() | **Unicorn Wisp Pen**  | A Wisp Pen and a Shifting Pearlsands Pen | _Grim grinning (glowing) ghosts_ | 25% chance to inflict [Confused](https://terraria.gamepedia.com/Confused)
-| ![]() | **Pixie Pen**  | A Unicorn Wisp Pen and 10 [Pixie Dust](https://terraria.gamepedia.com/Pixie_Dust) | _Clap your hands if you believe!_ | 25% chance to inflict [Confused](https://terraria.gamepedia.com/Confused), 25% chance to inflict [Slow](https://terraria.gamepedia.com/Slow)
+| ![]() | **Unicorn Wisp Pen**  | A Wisp Pen and a Shifting Pearlsands Pen | _Grim grinning (glowing) ghosts_ | Glows brightly, 25% chance to inflict [Confused](https://terraria.gamepedia.com/Confused), killing 10 enemies grants [Prepare The Woosh!](https://github.com/Technotoad64/Elasidel-Mod/wiki/Buffs-and-Debuffs#buffs-from-other-sources), critical hits release Crystal Shard projectiles and Spectre Orb projectiles
+| ![]() | **Pixie Pen**  | A Unicorn Wisp Pen and 10 [Pixie Dust](https://terraria.gamepedia.com/Pixie_Dust) | _Clap your hands if you believe!_ | Glows brightly, 25% chance to inflict [Confused](https://terraria.gamepedia.com/Confused), killing 10 enemies grants [Prepare The Woosh!](https://github.com/Technotoad64/Elasidel-Mod/wiki/Buffs-and-Debuffs#buffs-from-other-sources), critical hits release Crystal Shard projectiles and Spectre Orb projectiles, 25% chance to inflict [Slow](https://terraria.gamepedia.com/Slow)
 | ![]() | **Martian Pen**  | Dropped by [Martian Saucers](https://terraria.gamepedia.com/Martian_Saucer) | _Write your own "Holobook"_ |
 | ![]() | **Phase Pen**  | A Martian Pen, a Shadow Pen, and 20 [Meteorite Bars](https://terraria.gamepedia.com/Meteorite_Bar) | _Beam me up, Scotty_ |
 | ![]() | **Living Ocean Pen**  | Dropped by [Duke Fishron](https://terraria.gamepedia.com/Duke_Fishron) | _Watch those ripples..._ |
@@ -162,14 +162,14 @@ The Artist class has two main types of weapons: Scribblers and Painters. All wea
 | ![]() | **Navy Emulsion Flatbrush**  | Crafted with [Sapphire](https://terraria.gamepedia.com/Sapphire), [Amethyst](https://terraria.gamepedia.com/Amethyst), and [Lead](https://terraria.gamepedia.com/Lead_Bar)/[Iron](https://terraria.gamepedia.com/Iron_Bar) Bars | | |
 | ![]() | **Viridian Emulsion Flatbrush**  | Crafted with Aquamarine, [Emerald](https://terraria.gamepedia.com/Emerald), Limestone, and [Tungsten](https://terraria.gamepedia.com/Tungsten_Bar)/[Silver](https://terraria.gamepedia.com/Silver_Bar) Bars | | |
 | ![]() | **Mottled Emulsion Flatbrush**  | Crafted with [Diamond](https://terraria.gamepedia.com/Diamond), Graphite, Pyrope, and [Platinum](https://terraria.gamepedia.com/Platinum_Bar)/[Gold](https://terraria.gamepedia.com/Gold_Bar) Bars | | |
-| ![](https://i.imgur.com/VmKbMxD.png) | **Demonite Brush**  | Crafted with [Demonite Bars](https://terraria.gamepedia.com/Demonite_Bar) | | |
-| ![](https://i.imgur.com/w5NtfkD.png) | **Crimtane Brush**  | Crafted with [Crimtane Bars](https://terraria.gamepedia.com/Crimtane_Bar) | | |
-| ![](https://i.imgur.com/b2vFao3.png) | **Skyware Brush**  | Crafted with 15 [Sunplate_Blocks](https://terraria.gamepedia.com/Sunplate_Block) and 10 [Feathers](https://terraria.gamepedia.com/Feather) | | |
-| ![](https://i.imgur.com/5JCFPi3.png) | **Forgotten Brush** | TBA | TBA | _"For The Colorblind" -Mad Dog_ |
+| ![](https://i.imgur.com/VmKbMxD.png) | **Demonite Roundbrush**  | Crafted with [Demonite Bars](https://terraria.gamepedia.com/Demonite_Bar) | | |
+| ![](https://i.imgur.com/w5NtfkD.png) | **Crimtane Roundbrush**  | Crafted with [Crimtane Bars](https://terraria.gamepedia.com/Crimtane_Bar) | | |
+| ![](https://i.imgur.com/b2vFao3.png) | **Feathered Fanbrush**  | Crafted with 15 [Sunplate Blocks](https://terraria.gamepedia.com/Sunplate_Block) and 10 [Feathers](https://terraria.gamepedia.com/Feather) | | |
+| ![](https://i.imgur.com/5JCFPi3.png) | **Forgotten Fanbrush** | TBA | TBA | _"For The Colorblind" -Mad Dog_ |
 | ![](https://i.imgur.com/rSMMn9d.png) | **Watercolor Bolt**  | Crafted with a [Water Bolt](https://terraria.gamepedia.com/Water_Bolt) | Projectile isn't slowed by [Liquids](https://terraria.gamepedia.com/Liquids) | |
-| ![](https://i.imgur.com/wxqZ9Jv.png) | **Jungle Brush** | Crafted with [Jungle Spores](https://terraria.gamepedia.com/Jungle_Spores) and [Vines](https://terraria.gamepedia.com/Vine)| | |
+| ![](https://i.imgur.com/wxqZ9Jv.png) | **Plant-Fiber Roundbrush** | Crafted with [Jungle Spores](https://terraria.gamepedia.com/Jungle_Spores) and [Vines](https://terraria.gamepedia.com/Vine)| | |
 | ![](https://i.imgur.com/CJFCJdC.png) | **Paradise Brush**  | Found in [dungeon](https://terraria.gamepedia.com/Dungeon) chests | | |
-| ![](https://i.imgur.com/Jl1o2Dk.png) | **Sweet Lacquer Roundbrush**  | Dropped by [Queen Bee](https://terraria.gamepedia.com/Queen_Bee) | Paint trail steadily releases Bees | |
+| ![](https://i.imgur.com/Jl1o2Dk.png) | **Honey Glaze Roundbrush**  | Dropped by [Queen Bee](https://terraria.gamepedia.com/Queen_Bee) | Paint trail steadily releases Bees | |
 | ![](https://i.imgur.com/grh5TFM.png) | **Great Flamebrush** | Crafted from [Hellstone Bars](https://terraria.gamepedia.com/Hellstone_Bar) | Can inflict [On Fire!](https://terraria.gamepedia.com/On_Fire!) | |
 | ![](https://i.imgur.com/HvTbujk.png) | **Night's Shade** | Crafted from Demonite/Crimtane brush, Jungle Brush, Paradise Brush, and Great Flamebrush | | |
 | ![](https://i.imgur.com/sMpVXFr.png) | **True Night's Shade** | Crafted from a Night's Shade and a [Broken Hero Sword](https://terraria.gamepedia.com/Broken_Hero_Sword) | | |
@@ -177,6 +177,15 @@ The Artist class has two main types of weapons: Scribblers and Painters. All wea
 | ![](https://i.imgur.com/hMWAKEO.png) | **True Excalibrush** | Crafted from an Excalibrush and a [Broken Hero Sword](https://terraria.gamepedia.com/Broken_Hero_Sword) | | |
 | ![](https://i.imgur.com/oPQfI5q.png) | **Fonte Gaia**  | Crafted with a True Excalibrush and a True Night's Shade | | |
 | ![](https://i.imgur.com/ADkaHL6.png) | **Van Ghost's Roundbrush**  | Dropped by [Van Ghost](https://github.com/Technotoad64/Jon-gedel-Nu-telkoltak-Mod/wiki/Bosses#van-ghost) | Projectile passes through solid blocks | |
+
+### Pastel-Based
+<details>
+
+| Image  | Name | Obtaining | Other | Tooltip | Projectile | Fluidity | Permanence | Setting Time |
+| :----: | :--: | --------- | :---: | ------- | :--------: | -------- | ---------- | ------------ |
+| ![]() | **Beeswax Crayon**  | TBA | | | | Low | Medium | Medium |
+
+</details>
 </details>
 </details>
 
@@ -195,7 +204,6 @@ The Artist class has two main types of weapons: Scribblers and Painters. All wea
 | :----: | :--: | ------ | --------- | ----- |
 | ![]() | **Blending Stump** | Scribbler projectiles "overshoot" the cursor, reducing the need for scribbling motions, but giving the player a small damage penalty | TBA |  |
 | ![]() | **Tortillon** | Effects of Blending Stump, but without damage penalty | Blending Stump and [TBA] at a hardmode anvil |  |
-| ![]() | **Glaze** | TBA | TBA |  |
 | ![]() | **Inkwell** | Ink-based weapons gain autoswing | TBA |  |
 | ![]() | **Flex Nib** | Increased fluidity for ink-based painters;  | TBA |  |
 | ![]() | **Calligraphic Pounce** | When a painter's projectile touches a solid tile, instead of dissipating, it will break free of the cursor's control and ricochet from all tiles for the remaining duration of its setting time, draining 66% Inspiration | 30 Bones |  |
