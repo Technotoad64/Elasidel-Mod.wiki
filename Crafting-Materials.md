@@ -2,6 +2,7 @@ Below is a list of every crafting material added in the Elasidel mod.
 
 A crafting material is an item used to make one or more other items. Only items whose main purpose is to craft other items will be shown.
 
+## Pre-Hardmode
 <details>
 
 | Image  | Name | Obtaining | Used to Craft | Other |
@@ -16,6 +17,13 @@ A crafting material is an item used to make one or more other items. Only items 
 | ![](https://i.imgur.com/VkhsyrJ.png) | **Red Thread** | Crafted with 3 [Crimson Seeds](https://terraria.gamepedia.com/Crimson_Seeds) at a [Loom](https://terraria.gamepedia.com/Loom) | TBA |  |
 | ![](https://i.imgur.com/0I73WJw.png) | **Ancient Cobalt Bar** | Crafted from any [Dungeon](https://terraria.gamepedia.com/Dungeon) Chest item at a [Hellforge](https://terraria.gamepedia.com/Hellforge) | [Aqua Scepter](https://terraria.gamepedia.com/Aqua_Scepter), [Magic Missile](https://terraria.gamepedia.com/Magic_Missile), [Blue Moon](https://terraria.gamepedia.com/Blue_Moon), [Cobalt Shield](https://terraria.gamepedia.com/Cobalt_Shield), [Muramasa](https://terraria.gamepedia.com/Muramasa), [Paradise Brush](https://github.com/Technotoad64/Elasidel-Mod/wiki/Artist-Class#painters), [Lion Staff](https://github.com/Technotoad64/Elasidel-Mod/wiki/Others), and [Heraldic Wand](https://github.com/Technotoad64/Elasidel-Mod/wiki/Hermeticist-class#wands) |  |
 | ![](https://i.imgur.com/reJcIUp.png) | **Ligninium Bar** | Crafted from one [Rich Mahogany](https://terraria.gamepedia.com/Rich_Mahogany), one [Boreal Wood](https://terraria.gamepedia.com/Boreal_Wood), one [Palm Wood](https://terraria.gamepedia.com/Palm_Wood), and one [Ebonwood](https://terraria.gamepedia.com/Ebonwood) or [Shadewood](https://terraria.gamepedia.com/Shadewood) | TBA |  |
+</details>
+
+## Early Hardmode
+<details>
+
+| Image  | Name | Obtaining | Used to Craft | Other |
+| :----: | :--: | --------- | :-----------: | :---: |
 | ![](https://i.imgur.com/HOEw4ht.png) | **Blank Emblem** | Crafted from any Emblem at a [Hardmode Anvil](https://terraria.gamepedia.com/Hardmode_Anvils) | Any Emblem |  |
 | ![](https://i.imgur.com/9wnsXtz.png) | **Lavendrite Bar** | Crafted from a [Demonite Bar](https://terraria.gamepedia.com/Demonite_Bar), [Crimtane Bar](https://terraria.gamepedia.com/Crimtane_Bar), and [Hallowed Bar](https://terraria.gamepedia.com/Hallowed_Bar) | [Hywelbane](https://github.com/Technotoad64/Elasidel-Mod/wiki/Others)
 | ![](https://i.imgur.com/9Szcd6W.png) | **Blue Thread** | Crafted with 3 [Hallowed Seeds](https://terraria.gamepedia.com/Hallowed_Seeds) at a [Loom](https://terraria.gamepedia.com/Loom) | TBA |  |
@@ -23,6 +31,14 @@ A crafting material is an item used to make one or more other items. Only items 
 | ![](https://i.imgur.com/bOMd08F.png) | **Frigid Memorium** | TBA | TBA |  |
 | ![](https://i.imgur.com/p7eDr6o.png) | **Verdant Memorium** | TBA | TBA |  |
 | ![](https://i.imgur.com/ojHOHOv.png) | **Macabre Memorium** | TBA | TBA |  |
+
+</details>
+
+## Post-Plantera
+<details>
+
+| Image  | Name | Obtaining | Used to Craft | Other |
+| :----: | :--: | --------- | :-----------: | :---: |
 | ![](https://i.imgur.com/LovJt4u.png) | **Black Blood** | Bought from Kishin or Maniac post-Plantera | [Vajra](https://github.com/Technotoad64/Elasidel-Mod/wiki/Throwing-Class-Expanded), [Uncanny Sword](https://github.com/Technotoad64/Elasidel-Mod/wiki/Others), [Rose Thorn Storm](https://github.com/Technotoad64/Elasidel-Mod/wiki/Others), and [Arachne Head](https://github.com/Technotoad64/Elasidel-Mod/wiki/Others) |  |
 | ![](https://i.imgur.com/ul4cfzI.png) | **Cursed Cloth** | Crafted with 5 [Ectoplasm](https://terraria.gamepedia.com/Ectoplasm) and 3 [Silk](https://terraria.gamepedia.com/Silk) at a [Loom](https://terraria.gamepedia.com/Loom) | TBA | Can be used on the [Cursed Painting](https://github.com/Technotoad64/Elasidel-Mod/wiki/Cursed-Painting) to summon the [Van Ghost](https://github.com/Technotoad64/Elasidel-Mod/wiki/Bosses) Boss |
 | ![](https://i.imgur.com/HdZ8pPd.png) | **Spectoplasm** | 15-25 dropped by [Van Ghost](https://github.com/Technotoad64/Elasidel-Mod/wiki/Bosses) |
@@ -33,4 +49,12 @@ A crafting material is an item used to make one or more other items. Only items 
 | ![](https://i.imgur.com/kfGdkqW.png) | **Gas Giant Fragment¹** | Dropped by Gas Giant Pillar; crafted from three of any fragment | [TBA] | Angler |
 
 ¹This item is dependant on [Battle Rods](https://github.com/JPANv2/UnuBattleRods/wiki) Mod
+</details>
+
+## Post-Moon Lord
+<details>
+
+| Image  | Name | Obtaining | Used to Craft | Other |
+| :----: | :--: | --------- | :-----------: | :---: |
+| ![]() | **TBA** | TBA | TBA | |
 </details>
