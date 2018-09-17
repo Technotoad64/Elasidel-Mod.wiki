@@ -206,7 +206,7 @@ The Artist class has two main types of weapons: Scribblers and Painters. All wea
 | ![]() | **Tortillon** | Effects of Blending Stump, but without damage penalty | Blending Stump and [TBA] at a hardmode anvil |  |
 | ![]() | **Inkwell** | Ink-based weapons gain autoswing | TBA |  |
 | ![]() | **Flex Nib** | Increased fluidity for ink-based painters;  | TBA |  |
-| ![]() | **Calligraphic Pounce** | When a painter's projectile touches a solid tile, instead of dissipating, it will break free of the cursor's control and ricochet from all tiles for the remaining duration of its setting time, draining 66% Inspiration | 30 Bones |  |
+| ![]() | **Calligraphic Pounce** | When a painter's projectile touches a solid tile, instead of dissipating, it will break free of the cursor's control and ricochet from all tiles for the remaining duration of its setting time, draining 66% Imagination | 30 Bones |  |
 | ![]() | **Blotting Paper** | Ink-based weapons' projectiles are "mirrored" in relation to the player, but their Setting Time and Stroke Length is halved | TBA |  |
 </details>
 
@@ -215,5 +215,5 @@ The Artist class has two main types of weapons: Scribblers and Painters. All wea
 
 | Image | Name | Defense | Obtaining | Set Bonus |
 | :---: | :--: | :-----: | --------- | --------- |
-| ![]() | **Landscape Armor** | TBA | TBA | Double tap [▼ Down/▲ Up] to switch between illusion-of-depth techniques; Increased Artistic damage scaling on Inspiration regen rate |
-| ![]() | **Stijlmeester Armor** | TBA | 30 Spectoplasm and 10 Cursed Cloth | Double tap [▼ Down/▲ Up] to switch between artistic styles; Increased Artistic damage scaling on Inspiration regen rate |
+| ![]() | **Landscape Armor** | TBA | TBA | Double tap [▼ Down/▲ Up] to switch between illusion-of-depth techniques; Increased Artistic damage scaling on Imagination regen rate |
+| ![]() | **Stijlmeester Armor** | TBA | 30 Spectoplasm and 10 Cursed Cloth | Double tap [▼ Down/▲ Up] to switch between artistic styles; Increased Artistic damage scaling on Imagination regen rate |
