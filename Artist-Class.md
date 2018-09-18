@@ -95,7 +95,7 @@ The Artist class has two main types of weapons: Scribblers and Painters. All wea
 | :----: | :--: | --------- | ------- | ----- | :--------: |
 | ![]() | **Basic Black Ballpoint**  | 10 [Glass](https://terraria.gamepedia.com/Glass) and 1 [Black Ink](https://terraria.gamepedia.com/Black_Ink) | _A good start, but it could use improvements..._ |
 | ![]() | **Reflective Pen**  | A Basic Black Ballpoint and 8 [Diamonds](https://terraria.gamepedia.com/Diamond) | _Not as dark, but has a nice sheen_ |
-| ![]() | **Shadow Pen**  | A Basic Black Ballpoint and 8 Graphite | _Still a normal black pen, but much darker_ |  | ![](https://i.imgur.com/kWgNHKG.png)
+| ![]() | **Shadow Pen**  | A Basic Black Ballpoint and 8 Graphite | _Much darker than a normal pen_ |  | ![](https://i.imgur.com/kWgNHKG.png)
 | ![]() | **Negative Pen**  | A Reflective Pen and a Shadow Pen | _Reading may be difficult_ | 33% chance to inflict [Inverted](https://github.com/Technotoad64/Elasidel-Mod/wiki/Buffs-and-Debuffs#debuffs) for 1 second
 | ![]() | **Reflective Copper Pen**  | A Reflective Pen and 10 [Copper](https://terraria.gamepedia.com/Copper_Bar)/[Tin](https://terraria.gamepedia.com/Tin_Bar) Bars | _"Strut my stuff, my stuff is so shiny!"_ | 2% Chance to inflict [Stoned](https://terraria.gamepedia.com/Stoned) for 1 second on hit | ![](https://i.imgur.com/J0Q5qKC.png)
 | ![]() | **Reflective Metal Pen**  | A Reflective Copper Pen and 10 [Iron](https://terraria.gamepedia.com/Iron_Bar)/[Lead](https://terraria.gamepedia.com/Lead_Bar) Bars | _"Strut my stuff, my stuff is so shiny!"_ | 3% Chance to inflict [Stoned](https://terraria.gamepedia.com/Stoned) for 1 second on hit | ![](https://i.imgur.com/rYxBuG6.png)
@@ -118,9 +118,8 @@ The Artist class has two main types of weapons: Scribblers and Painters. All wea
 | ![]() | **Chlorophyte Pen**  | 12 [Chlorophyte Bars](https://terraria.gamepedia.com/Chlorophyte_Bar) at a Hardmode anvil | _"Reacts to the light"_ | Critical hits release a Spore Cloud projectile
 | ![]() | **Glowing Mushroom Pen**  | A Chlorophyte Pen and 20 [Glowing Mushroom](https://terraria.gamepedia.com/Glowing_Mushroom)s at a Pre-Hardmode anvil | _Perfect for low-light conditions_ | Critical hits release a Spore Cloud projectile, having the weapon selected and standing still puts the player in stealth, increasing critical chance and artistic damage, glows dimly
 | ![]() | **Wisp Pen**  | A Chlorophyte Pen and 9 Ectoplasm | _Grim grinning (glowing) ghosts_ | Glows brightly, critical hits release Spectre Orb projectiles
-| ![]() | **Twilight Pen**  | A Shadow Pen and a Wisp Pen | _"You've just crossed over into... the Twilight Zone."_ | 
-| ![]() | **Unicorn Wisp Pen**  | A Wisp Pen and a Shifting Pearlsands Pen | _Grim grinning (glowing) ghosts_ | Glows brightly, 25% chance to inflict [Confused](https://terraria.gamepedia.com/Confused), killing 10 enemies grants [Prepare The Woosh!](https://github.com/Technotoad64/Elasidel-Mod/wiki/Buffs-and-Debuffs#buffs-from-other-sources), critical hits release Crystal Shard projectiles and Spectre Orb projectiles, Spectre Orb projectiles have a 33% chance to release a Spectre Life Orb projectile on hit, which heal players on contact
-| ![]() | **Pixie Pen**  | A Unicorn Wisp Pen and 10 [Pixie Dust](https://terraria.gamepedia.com/Pixie_Dust) | _Clap your hands if you believe!_ | Glows brightly, 25% chance to inflict [Confused](https://terraria.gamepedia.com/Confused), killing 10 enemies grants [Prepare The Woosh!](https://github.com/Technotoad64/Elasidel-Mod/wiki/Buffs-and-Debuffs#buffs-from-other-sources), critical hits release Crystal Shard projectiles and Spectre Orb projectiles, Spectre Orb projectiles have a 33% chance to release a Spectre Life Orb projectile on hit, which heal players on contact
+| ![]() | **Twilight Pen**  | A Shadow Pen and a Wisp Pen | _"You've just crossed over into... the Twilight Zone."_ | Critical hits release Twilight Orb projectiles, which have a 50% chance to release two Spectre Orb projectiles upon dissipating
+| ![]() | **Unicorn Wisp Pen**  | A Wisp Pen and a Shifting Pearlsands Pen | _Grim grinning (glowing) ghosts_ | Glows brightly, 25% chance to inflict [Confused](https://terraria.gamepedia.com/Confused), killing 10 enemies grants [Prepare The Woosh!](https://github.com/Technotoad64/Elasidel-Mod/wiki/Buffs-and-Debuffs#buffs-from-other-sources), critical hits release Crystal Shard projectiles and Spectre Orb projectiles | ![]() | **Pixie Pen**  | A Unicorn Wisp Pen and 10 [Pixie Dust](https://terraria.gamepedia.com/Pixie_Dust) | _Clap your hands if you believe!_ | Glows brightly, 25% chance to inflict [Confused](https://terraria.gamepedia.com/Confused), killing 10 enemies grants [Prepare The Woosh!](https://github.com/Technotoad64/Elasidel-Mod/wiki/Buffs-and-Debuffs#buffs-from-other-sources), critical hits release Crystal Shard projectiles and Hallowed Orb projectiles, Hallowed Orb projectiles have a 33% chance to release a Hallowed Life Orb projectile on hit, which heals players on contact
 | ![]() | **Martian Pen**  | Dropped by [Martian Saucers](https://terraria.gamepedia.com/Martian_Saucer) | _Write your own "Holobook"_ |
 | ![]() | **Phase Pen**  | A Martian Pen, a Shadow Pen, and 20 [Meteorite Bars](https://terraria.gamepedia.com/Meteorite_Bar) | _Beam me up, Scotty_ |
 | ![]() | **Living Ocean Pen**  | Dropped by [Duke Fishron](https://terraria.gamepedia.com/Duke_Fishron) | _Watch those ripples..._ |
@@ -158,32 +157,32 @@ The Artist class has two main types of weapons: Scribblers and Painters. All wea
 
 | Image  | Name | Obtaining | Other | Tooltip | Projectile | Fluidity | Permanence | Setting Time |
 | :----: | :--: | --------- | :---: | ------- | :--------: | -------- | ---------- | ------------ |
-| ![]() | **Ochre Emulsion Flatbrush**  | Crafted with [Topaz](https://terraria.gamepedia.com/Topaz), [Amber](https://terraria.gamepedia.com/Amber), Citrine, and [Tin](https://terraria.gamepedia.com/Tin_Bar)/[Copper](https://terraria.gamepedia.com/Copper_Bar) Bars | | |
-| ![]() | **Navy Emulsion Flatbrush**  | Crafted with [Sapphire](https://terraria.gamepedia.com/Sapphire), [Amethyst](https://terraria.gamepedia.com/Amethyst), and [Lead](https://terraria.gamepedia.com/Lead_Bar)/[Iron](https://terraria.gamepedia.com/Iron_Bar) Bars | | |
-| ![]() | **Viridian Emulsion Flatbrush**  | Crafted with Aquamarine, [Emerald](https://terraria.gamepedia.com/Emerald), Limestone, and [Tungsten](https://terraria.gamepedia.com/Tungsten_Bar)/[Silver](https://terraria.gamepedia.com/Silver_Bar) Bars | | |
-| ![]() | **Mottled Emulsion Flatbrush**  | Crafted with [Diamond](https://terraria.gamepedia.com/Diamond), Graphite, Pyrope, and [Platinum](https://terraria.gamepedia.com/Platinum_Bar)/[Gold](https://terraria.gamepedia.com/Gold_Bar) Bars | | |
-| ![](https://i.imgur.com/VmKbMxD.png) | **Demonite Roundbrush**  | Crafted with [Demonite Bars](https://terraria.gamepedia.com/Demonite_Bar) | | |
-| ![](https://i.imgur.com/w5NtfkD.png) | **Crimtane Roundbrush**  | Crafted with [Crimtane Bars](https://terraria.gamepedia.com/Crimtane_Bar) | | |
-| ![](https://i.imgur.com/b2vFao3.png) | **Feathered Fanbrush**  | Crafted with 15 [Sunplate Blocks](https://terraria.gamepedia.com/Sunplate_Block) and 10 [Feathers](https://terraria.gamepedia.com/Feather) | | |
-| ![](https://i.imgur.com/5JCFPi3.png) | **Forgotten Fanbrush** | TBA | TBA | _"For The Colorblind" -Mad Dog_ |
+| ![]() | **Ochre Emulsion Flatbrush**  | Crafted with [Topaz](https://terraria.gamepedia.com/Topaz), [Amber](https://terraria.gamepedia.com/Amber), Citrine, and [Tin](https://terraria.gamepedia.com/Tin_Bar)/[Copper](https://terraria.gamepedia.com/Copper_Bar) Bars | | | | Medium | Medium | Medium
+| ![]() | **Navy Emulsion Flatbrush**  | Crafted with [Sapphire](https://terraria.gamepedia.com/Sapphire), [Amethyst](https://terraria.gamepedia.com/Amethyst), and [Lead](https://terraria.gamepedia.com/Lead_Bar)/[Iron](https://terraria.gamepedia.com/Iron_Bar) Bars | | | | Medium | Medium | Medium
+| ![]() | **Viridian Emulsion Flatbrush**  | Crafted with Aquamarine, [Emerald](https://terraria.gamepedia.com/Emerald), Limestone, and [Tungsten](https://terraria.gamepedia.com/Tungsten_Bar)/[Silver](https://terraria.gamepedia.com/Silver_Bar) Bars | | | | Medium | Medium | Medium
+| ![]() | **Mottled Emulsion Flatbrush**  | Crafted with [Diamond](https://terraria.gamepedia.com/Diamond), Graphite, Pyrope, and [Platinum](https://terraria.gamepedia.com/Platinum_Bar)/[Gold](https://terraria.gamepedia.com/Gold_Bar) Bars | | | | Medium | Medium | Medium
+| ![](https://i.imgur.com/VmKbMxD.png) | **Demonite Anglebrush**  | Crafted with [Demonite Bars](https://terraria.gamepedia.com/Demonite_Bar) | | |
+| ![](https://i.imgur.com/w5NtfkD.png) | **Crimtane Anglebrush**  | Crafted with [Crimtane Bars](https://terraria.gamepedia.com/Crimtane_Bar) | | |
+| ![](https://i.imgur.com/b2vFao3.png) | **Feathered Fanbrush**  | Crafted with 15 [Sunplate Blocks](https://terraria.gamepedia.com/Sunplate_Block) and 10 [Feathers](https://terraria.gamepedia.com/Feather) | | | | High | Medium | Low
+| ![](https://i.imgur.com/5JCFPi3.png) | **Forgotten Fanbrush** | TBA | TBA | _"For the colorblind"_ | | High | Medium | Low
 | ![](https://i.imgur.com/rSMMn9d.png) | **Watercolor Bolt**  | Crafted with a [Water Bolt](https://terraria.gamepedia.com/Water_Bolt) | Projectile isn't slowed by [Liquids](https://terraria.gamepedia.com/Liquids) | |
 | ![](https://i.imgur.com/wxqZ9Jv.png) | **Plant-Fiber Roundbrush** | Crafted with [Jungle Spores](https://terraria.gamepedia.com/Jungle_Spores) and [Vines](https://terraria.gamepedia.com/Vine)| | |
-| ![](https://i.imgur.com/CJFCJdC.png) | **Paradise Brush**  | Found in [dungeon](https://terraria.gamepedia.com/Dungeon) chests | | |
-| ![](https://i.imgur.com/Jl1o2Dk.png) | **Honey Glaze Roundbrush**  | Dropped by [Queen Bee](https://terraria.gamepedia.com/Queen_Bee) | Paint trail steadily releases Bees | |
-| ![](https://i.imgur.com/grh5TFM.png) | **Great Flamebrush** | Crafted from [Hellstone Bars](https://terraria.gamepedia.com/Hellstone_Bar) | Can inflict [On Fire!](https://terraria.gamepedia.com/On_Fire!) | |
-| ![](https://i.imgur.com/HvTbujk.png) | **Night's Shade** | Crafted from Demonite/Crimtane brush, Jungle Brush, Paradise Brush, and Great Flamebrush | | |
-| ![](https://i.imgur.com/sMpVXFr.png) | **True Night's Shade** | Crafted from a Night's Shade and a [Broken Hero Sword](https://terraria.gamepedia.com/Broken_Hero_Sword) | | |
-| ![](https://i.imgur.com/Qqsadsd.png) | **Excalibrush** | Crafted from [Hallowed Bars](https://terraria.gamepedia.com/Hallowed_Bar) | | |
-| ![](https://i.imgur.com/hMWAKEO.png) | **True Excalibrush** | Crafted from an Excalibrush and a [Broken Hero Sword](https://terraria.gamepedia.com/Broken_Hero_Sword) | | |
-| ![](https://i.imgur.com/oPQfI5q.png) | **Fonte Gaia**  | Crafted with a True Excalibrush and a True Night's Shade | | |
-| ![](https://i.imgur.com/ADkaHL6.png) | **Van Ghost's Roundbrush**  | Dropped by [Van Ghost](https://github.com/Technotoad64/Jon-gedel-Nu-telkoltak-Mod/wiki/Bosses#van-ghost) | Projectile passes through solid blocks | |
+| ![](https://i.imgur.com/CJFCJdC.png) | **Paradise Brush**  | Found in [dungeon](https://terraria.gamepedia.com/Dungeon) chests | | | | Medium | Medium | High
+| ![](https://i.imgur.com/Jl1o2Dk.png) | **Honey Glaze Roundbrush**  | Dropped by [Queen Bee](https://terraria.gamepedia.com/Queen_Bee) | Paint trail inflicts Slow for 0.1 seconds | |
+| ![](https://i.imgur.com/grh5TFM.png) | **Great Flamebrush** | Crafted from [Hellstone Bars](https://terraria.gamepedia.com/Hellstone_Bar) | Paint trail inflicts [On Fire!](https://terraria.gamepedia.com/On_Fire!) for 1 second | |
+| ![](https://i.imgur.com/HvTbujk.png) | **Night's Shade** | Crafted from Demonite/Crimtane brush, Jungle Brush, Paradise Brush, and Great Flamebrush | | | ![]() | Medium | High | Low
+| ![](https://i.imgur.com/sMpVXFr.png) | **True Night's Shade** | Crafted from a Night's Shade and a [Broken Hero Sword](https://terraria.gamepedia.com/Broken_Hero_Sword) | | | ![]() | High | High | Low
+| ![](https://i.imgur.com/Qqsadsd.png) | **Excalibrush** | Crafted from [Hallowed Bars](https://terraria.gamepedia.com/Hallowed_Bar) | | | ![]() | Medium | Low | High
+| ![](https://i.imgur.com/hMWAKEO.png) | **True Excalibrush** | Crafted from an Excalibrush and a [Broken Hero Sword](https://terraria.gamepedia.com/Broken_Hero_Sword) | | | ![]() | High | Low | High
+| ![](https://i.imgur.com/oPQfI5q.png) | **Fonte Gaia**  | Crafted with a True Excalibrush and a True Night's Shade | | | ![]() | High | High | High
+| ![](https://i.imgur.com/ADkaHL6.png) | **Van Ghost's Roundbrush**  | Dropped by [Van Ghost](https://github.com/Technotoad64/Jon-gedel-Nu-telkoltak-Mod/wiki/Bosses#van-ghost) | Projectile passes through solid blocks | | ![]() | High | Low | Medium
 
 ### Pastel-Based
 <details>
 
 | Image  | Name | Obtaining | Other | Tooltip | Projectile | Fluidity | Permanence | Setting Time |
 | :----: | :--: | --------- | :---: | ------- | :--------: | -------- | ---------- | ------------ |
-| ![]() | **Beeswax Crayon**  | TBA | | | | Low | Medium | Medium |
+| ![]() | **Beeswax Crayon**  | TBA | Trail steadily releases Bees | | | Low | Medium | Medium |
 
 </details>
 </details>
