@@ -54,16 +54,11 @@ The Artist class has two main types of weapons: Scribblers and Painters. All wea
 | ![]() | **Penumbrawood Pencil**  | Crafted with 12 [Penumbrawood](https://github.com/Technotoad64/Elasidel-Mod/wiki/Carnage) and 5 [Iron](https://terraria.gamepedia.com/Iron_Bar)/[Lead](https://terraria.gamepedia.com/Lead_Bar) Bars  |  | _2B, great for shading_ | ![](https://i.imgur.com/y73A7VW.png)
 | ![](https://cdn.discordapp.com/attachments/414091742841798666/422183716253728778/ShadewoodPencil.png) | **Shadewood Pencil**  | Crafted with 12 [Shadewood](https://terraria.gamepedia.com/Shadewood) and 5 [Iron](https://terraria.gamepedia.com/Iron_Bar)/[Lead](https://terraria.gamepedia.com/Lead_Bar) Bars  |  | _7B, specialized for shading_ | ![](https://i.imgur.com/PSfsfqC.png)
 | ![](https://i.imgur.com/8m8CkhR.png) | **Dynasty Pencil**  | Crafted with 12 [Dynasty Wood](https://terraria.gamepedia.com/Dynasty_Wood) and 5 [Iron](https://terraria.gamepedia.com/Iron_Bar)/[Lead](https://terraria.gamepedia.com/Lead_Bar) Bars  |  | _"Only the fanciest"_ |
-| ![]() | **Feather Pencil**  | Crafted with 10 [Wood](https://terraria.gamepedia.com/Wood), 5 [Iron](https://terraria.gamepedia.com/Iron_Bar)/[Lead](https://terraria.gamepedia.com/Lead_Bar) Bars, and 5 [Feathers](https://terraria.gamepedia.com/Feathers) |  | _"Yes, the feather IS necessary"_ | ![]() ![]() |
 | ![](https://i.imgur.com/Zz1mC5m.png) | **Pearlwood Pencil** | Crafted with 12 [Pearlwood](https://terraria.gamepedia.com/Pearlwood) and 5 [Iron](https://terraria.gamepedia.com/Iron_Bar)/[Lead](https://terraria.gamepedia.com/Lead_Bar) Bars |  | _If only it came with a Pearl eraser..._ | ![](https://i.imgur.com/YsfpSsG.png)
 | ![]() | **Charowood Pencil**  | Crafted with 12 [Charowood](https://github.com/Technotoad64/Elasidel-Mod/wiki/Lavender) and 5 [Iron](https://terraria.gamepedia.com/Iron_Bar)/[Lead](https://terraria.gamepedia.com/Lead_Bar) Bars  |  | _Great for writing in cursive_ | ![](https://i.imgur.com/AXJFgVJ.png)
 | ![]() | **Olive-Wood Pencil**  | Dropped by [Athena](https://github.com/Technotoad64/Elasidel-Mod/wiki/Olympian-Invasion)  |  | _Sketch out a battle plan!_ |
 | ![](https://i.imgur.com/BGeS1Hf.png) | **Spooky Pencil**  | Crafted with 12 [Spooky Wood](https://terraria.gamepedia.com/Spooky_Wood) and 5 [Iron](https://terraria.gamepedia.com/Iron_Bar)/[Lead](https://terraria.gamepedia.com/Lead_Bar) Bars  |  | _Words are the scariest thing_ | ![](https://i.imgur.com/3pG5G15.png)
-| ![]() | **Faber-Castell Pencil**  | Dropped by [Van Ghost](https://github.com/Technotoad64/Jon-gedel-Nu-telkoltak-Mod/wiki/Bosses#van-ghost) | Projectile passes through solid blocks | _"A capital black and most agreeable"_ |
 | ![]() | **Iþpuφob Pencil**  | Crafted with 12 [Iþpuφob Wood](https://github.com/Technotoad64/Elasidel-Mod/wiki/Lunar-Colony) and 5 [Iron](https://terraria.gamepedia.com/Iron_Bar)/[Lead](https://terraria.gamepedia.com/Lead_Bar) Bars  |  | _Great for writing in Zaphuthian!_ | ![]()
-| ![]() | **Blackwing 602**  | TBA |  | _"Half the Pressure, Twice the Speed"_ |
-| ![]() | **IKEA Pencil**  | TBA |  | _It's free!_ |
-| ![]() | **Iþpuφob Pencil**  | Crafted with 12 [Iþpuφob Wood](https://github.com/Technotoad64/Elasidel-Mod/wiki/Lunar-Colony) and 5 [Iron](https://terraria.gamepedia.com/Iron_Bar)/[Lead](https://terraria.gamepedia.com/Lead_Bar) Bars  |  | _Great for writing in Zaphuthian_ | ![]()
 | ![]() | **Yew-Wood Pencil¹**  | Crafted with 12 [Yew-Wood](https://thoriummod.gamepedia.com/Yew-Wood) and 5 [Unholy Shards](https://thoriummod.gamepedia.com/Unholy_Shards) |  | _Seldom-used, as goblins are normally illiterate_ | ![]()
 | ![]() | **Elderbark Pencil²**  | Crafted with 12 [Elderbark](https://spiritmod.gamepedia.com/Elderbark) and 5 [Enchanted Leaves](https://spiritmod.gamepedia.com/Enchanted_Leaf) |  | _From ancient times, when druids wrote everything by hand_ | ![]()
 | ![]() | **Duskwood Pencil²**  | Crafted with 12 [Duskwood](https://spiritmod.gamepedia.com/Duskwood) and 5 [Spirit Bars](https://spiritmod.gamepedia.com/Spirit_Bar) |  | _For those who pour their heart and soul into their work_ | ![]()
@@ -97,6 +92,9 @@ The Artist class has two main types of weapons: Scribblers and Painters. All wea
 
 | Image  | Name | Obtaining | Tooltip | Projectile |
 | :----: | :--: | --------- | ------- | :--------: |
+| ![]() | **Feather Pencil**  | Crafted with 10 [Wood](https://terraria.gamepedia.com/Wood), 5 [Iron](https://terraria.gamepedia.com/Iron_Bar)/[Lead](https://terraria.gamepedia.com/Lead_Bar) Bars, and 5 [Feathers](https://terraria.gamepedia.com/Feathers) |  | _"Yes, the feather IS necessary"_ | ![]() ![]() |
+| ![]() | **Faber-Castell Pencil**  | Dropped by [Van Ghost](https://github.com/Technotoad64/Jon-gedel-Nu-telkoltak-Mod/wiki/Bosses#van-ghost) | Projectile passes through solid blocks | _"A capital black and most agreeable"_ |
+| ![]() | **Blackwing 602**  | TBA |  | _"Half the Pressure, Twice the Speed"_ |
 | ![]() | **Full-Graphite Pencil**  | TBA | |
 | ![]() | **Chinagraph Pencil**  | TBA | |
 | ![]() | **Liquid Pencil**  | TBA | |
