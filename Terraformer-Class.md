@@ -9,7 +9,7 @@ Weapons that deal Null damage include the [Flare Gun](https://terraria.gamepedia
 
 | Image  | Name | Obtaining | Behaviour |
 | :----: | :--: | --------- | --------- |
-| ![]() | ** ** |  |  |
+| ![]() | **Pink-Noise Pick** | Noise Box (Pink) at a pre-hardmode anvil |  |
 </details>
 
 
