@@ -56,6 +56,7 @@ Below is a list of all throwing-related content added in the Elasidel mod.
 
 | Image  | Name | Obtaining | Notes |
 | :----: | :--: | --------- | ----- |
+| ![]() | Orange-Noise Orb | Noise Box (Orange) at a [Pre-Hardmode Anvil](https://terraria.gamepedia.com/Pre-Hardmode_Anvils) | Explosion releases secondary bombs |
 | ![](https://i.imgur.com/ixY2mxL.png) | Jack 'O 'Nade | One from one [Explosive Jack 'O Lantern](https://terraria.gamepedia.com/Explosive_Jack_%27O_Lantern) By Hand |
 | ![]() | Pomegrenade | 75-100 dropped by [Hades](https://github.com/Technotoad64/Elasidel-Mod/wiki/Olympian-Invasion) | Explodes, releasing explosive pomegranate seeds |
 </details>
