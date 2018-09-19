@@ -26,6 +26,7 @@ The Artist class has two main types of weapons: Scribblers and Painters. All wea
 
 | Image  | Name | Obtaining | Applies | Projectile |
 | :----: | :--: | --------- | :-----: | :--------: |
+| ![]() | **Silver-Noise Spray**  | Noise Box (Gray) at a Pre-Hardmode anvil | [Slow](https://terraria.gamepedia.com/Slow) |
 | ![]() | **Electrostatic**  | TBA | [TBA](https://github.com/Technotoad64/Jon-gedel-Nu-telkoltak-Mod/wiki/Buffs-and-Debuffs#debuffs) |
 | ![](https://i.imgur.com/AhmWZ7o.png) | **Whiteout**  | Has a 23.75% chance of being dropped by [Ice Mimics](https://terraria.gamepedia.com/Mimic) | [Blinding Blizzard](https://github.com/Technotoad64/Jon-gedel-Nu-telkoltak-Mod/wiki/Buffs-and-Debuffs#debuffs) |
 | ![](https://i.imgur.com/PiTz7oK.png) | **Skeletron Primer**  | 20 [Souls of Fright](https://terraria.gamepedia.com/Soul_of_Fright), 18 [Hallowed Bars](https://terraria.gamepedia.com/Hallowed_Bar), and 15 [Wire](https://terraria.gamepedia.com/Wire) | [Primer](https://github.com/Technotoad64/Jon-gedel-Nu-telkoltak-Mod/wiki/Buffs-and-Debuffs#debuffs) |
