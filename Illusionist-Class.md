@@ -102,9 +102,9 @@ For reference, [HERE](https://d1u5p3l4wpay3k.cloudfront.net/terraria_gamepedia/t
 ### Auditory Barriers
 <details>
 
-| Image | Name | Type | Obtaining | Other |
-| :---: | :--: | :--: | --------- | :---: |
-| ![]() | ** ** |  |  |  |
+| Image | Name | Obtaining | Other |
+| :---: | :--: | --------- | :---: |
+| ![]() | **Yellow-Noise Yell** | Noise Box (Yellow) at a pre-hardmode anvil |  |  |
 </details>
 
 ### Tactile Barriers
