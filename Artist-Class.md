@@ -159,12 +159,25 @@ The Artist class has two main types of weapons: Scribblers and Painters. All wea
 | ![]() | **Octobrush**  | TBA | | _"Veemo!"_ | | Medium | Low | Medium |
 | ![]() | **Fude Pen** | TBA | | _A strange hybrid of pen and brush_ | | High | High | High |
 | ![]() | **Dip Pen**  | TBA | | | | High | Medium | High |
-| ![]() | **Quill Pen**  | TBA | | | | High | Medium | High |
+| ![]() | **Flaming Quill**  | A [Fire Feather](https://terraria.gamepedia.com/Fire_Feather) and TBA | | | | High | Medium | High |
+| ![]() | **Harpy Quill**  | A [Giant Harpy Feather](https://terraria.gamepedia.com/Giant_Harpy_Feather) and TBA | | | | High | Medium | High |
+| ![]() | **Bony Quill**  | A [Bone Feather](https://terraria.gamepedia.com/Bone_Feather) and TBA | | | | High | Medium | High |
+| ![]() | **Frozen Quill**  | An [Ice Feather](https://terraria.gamepedia.com/Ice_Feather) and TBA | | | | High | Medium | High |
+| ![]() | **Beeline Quill**  | A [Tattered Bee Wing](https://terraria.gamepedia.com/Tattered_Bee_Wing) and TBA | | | | High | Medium | High |
+| ![]() | **Black Fairy Quill**  | [Black Fairy Dust](https://terraria.gamepedia.com/Black_Fairy_Dust) and TBA | | | | High | Medium | High |
+| ![]() | **Vampiric Quill**  | A [Broken Bat Wing](https://terraria.gamepedia.com/Broken_Bat_Wing) and TBA | | | | High | Medium | High |
+| ![]() | **Butterfly Quill**  | [Butterfly Dust](https://terraria.gamepedia.com/Butterfly_Dust) and TBA | | | | High | Medium | High |
+| ![]() | **Spooky Quill**  | A [Spooky Twig](https://terraria.gamepedia.com/Spooky_Twig) and TBA | | | | High | Medium | High |
 | ![]() | **Dry-Erase Marker**  | TBA | | | | Medium | Low | Low |
-| ![]() | **Highlighting Marker**  | TBA | | | | Medium | Medium | Low |
+| ![]() | **Cursed Highlighter**  | A Porous Nib, 20 [Cursed Flame](https://terraria.gamepedia.com/Cursed_Flame), and 15 [Souls of Night](https://terraria.gamepedia.com/Soul_of_Night) | | | | Medium | Medium | Low |
+| ![]() | **Ichor Highlighter**  | A Porous Nib, 20 [Ichor](https://terraria.gamepedia.com/Ichor), and 15 [Souls of Night](https://terraria.gamepedia.com/Soul_of_Night) | | | | Medium | Medium | Low |
 | ![]() | **Permanent Marker**  | TBA | | | | Medium | High | Low |
 | ![]() | **Alizarin Pen**  | TBA | _Alizarin adds attractive crimson coloration_ | | | High | Medium | High |
 | ![]() | **Stark's Pen**  | TBA | _Sufficient sulfate of indigo is iridescent_ | | | High | Medium | High |
+| ![]() | **Allicin Highlighter**  | A Porous Nib and 15 Concentrated Allicin | | | | Medium | Medium | Low |
+| ![]() | **Ferrous Highlighter**  | A Porous Nib and 15 Ferrous Sulfate | | | | Medium | Medium | Low |
+| ![]() | **Subzero Highlighter**  | A Porous Nib and 15 Liquid Air | | | | Medium | Medium | Low |
+| ![]() | **Hydrochloric Highlighter**  | A Porous Nib and 15 Hydrochloric Acid | | | | Medium | Medium | Low |
 </details>
 
 ### Paint-Based
@@ -216,11 +229,10 @@ The Artist class has two main types of weapons: Scribblers and Painters. All wea
 
 | Image  | Name | Effect | Obtaining | Notes |
 | :----: | :--: | ------ | --------- | ----- |
-| ![]() | **Blending Stump** | Scribbler projectiles "overshoot" the cursor, reducing the need for scribbling motions, but giving the player a small damage penalty | TBA |  |
-| ![]() | **Tortillon** | Effects of Blending Stump, but without damage penalty | Blending Stump and [TBA] at a hardmode anvil |  |
+| ![]() | **Blending Stump** | Pencil projectiles "overshoot" the cursor, reducing the need for scribbling motions | TBA |  |
 | ![]() | **Inkwell** | Ink-based weapons gain autoswing | TBA |  |
-| ![]() | **Flex Nib** | Increased fluidity for ink-based painters;  | TBA |  |
-| ![]() | **Calligraphic Pounce** | When a painter's projectile touches a solid tile, instead of dissipating, it will break free of the cursor's control and ricochet from all tiles for the remaining duration of its setting time, draining 66% Imagination | 30 Bones |  |
+| ![]() | **Paint Pots** | Paint-based weapons gain autoswing | TBA |  |
+| ![]() | **Calligraphic Pounce** | When a painter's projectile touches a solid tile, instead of dissipating, it will break free of the cursor's control and ricochet from all tiles for the remaining duration of its setting time, continuing to drain Imagination | 30 [Bones](https://terraria.gamepedia.com/Bone), 15 [Coral](https://terraria.gamepedia.com/Coral), and 10 [Seashell](https://terraria.gamepedia.com/Seashell) |  |
 | ![]() | **Blotting Paper** | Ink-based weapons' projectiles are "mirrored" in relation to the player, but their Setting Time and Stroke Length is halved | TBA |  |
 </details>
 
