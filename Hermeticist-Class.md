@@ -71,24 +71,24 @@ The bane that wands and rods apply depend on which payload the player is using. 
 
 | Image  | Name | Crafting Ingredients |
 | :---: | :---: | --- |
-| ![](https://i.imgur.com/gd1u3r0.png) | **Aqueous Payload** | 15 Distilled Waters |
-| ![](https://i.imgur.com/VzYCROK.png) | **Desiccant Payload** | 15 Fast-Acting Desiccants |
-| ![](https://i.imgur.com/SFzEIkR.png) | **Thermite Payload** | 15 Thermites |
-| ![](https://i.imgur.com/I3jSrVO.png) | **Ultraviolet Payload** | 15 Ultraviolet Lights |
-| ![](https://i.imgur.com/6eGtJnE.png) | **Silver Payload** | 15 Purified Silvers |
-| ![](https://i.imgur.com/ZdnibKe.png) | **Electrum Payload** | 15 Electrums |
-| ![](https://i.imgur.com/ZPuizf5.png) | **Osmium Payload** | 15 Osmiums |
-| ![](https://i.imgur.com/g6S0rUq.png) | **Allicin Payload** | 15 Concentrated Allicins |
-| ![](https://i.imgur.com/u3OYQBW.png) | **Ferrous Payload** | 15 Ferrous Sulfates |
-| ![](https://i.imgur.com/X3ExtdA.png) | **Diatomaceous Payload** | 15 Diatomaceous earths |
-| ![](https://i.imgur.com/0b5eWmb.png) | **Cadmium Payload** | 15 Cadmiums |
-| ![](https://i.imgur.com/ioYPkMR.png) | **Subzero Payload** | 15 Liquid Airs |
-| ![](https://i.imgur.com/nNKI4hZ.png) | **Cold-Wrought Payload** | 15 Cold-Wrought Irons |
-| ![](https://i.imgur.com/bDMQbl0.png) | **Infrared Payload** | 15 Infrared Radiations |
+| ![](https://i.imgur.com/gd1u3r0.png) | **Aqueous Payload** | 15 Distilled Water |
+| ![](https://i.imgur.com/VzYCROK.png) | **Desiccant Payload** | 15 Fast-Acting Desiccant |
+| ![](https://i.imgur.com/SFzEIkR.png) | **Thermite Payload** | 15 Thermite |
+| ![](https://i.imgur.com/I3jSrVO.png) | **Ultraviolet Payload** | 15 Ultraviolet Light |
+| ![](https://i.imgur.com/6eGtJnE.png) | **Silver Payload** | 15 Purified Silver |
+| ![](https://i.imgur.com/ZdnibKe.png) | **Electrum Payload** | 15 Electrum |
+| ![](https://i.imgur.com/ZPuizf5.png) | **Osmium Payload** | 15 Osmium |
+| ![](https://i.imgur.com/g6S0rUq.png) | **Allicin Payload** | 15 Concentrated Allicin |
+| ![](https://i.imgur.com/u3OYQBW.png) | **Ferrous Payload** | 15 Ferrous Sulfate |
+| ![](https://i.imgur.com/X3ExtdA.png) | **Diatomaceous Payload** | 15 Diatomaceous Earth |
+| ![](https://i.imgur.com/0b5eWmb.png) | **Cadmium Payload** | 15 Cadmium |
+| ![](https://i.imgur.com/ioYPkMR.png) | **Subzero Payload** | 15 Liquid Air |
+| ![](https://i.imgur.com/nNKI4hZ.png) | **Cold-Wrought Payload** | 15 Cold-Wrought Iron |
+| ![](https://i.imgur.com/bDMQbl0.png) | **Infrared Payload** | 15 Infrared Radiation |
 | ![](https://i.imgur.com/1R6UMYR.png) | **Uranium Payload** | 15 Enriched Uranium |
-| ![](https://i.imgur.com/Ck6kiRz.png) | **Hydrochloric Payload** | 15 Hydrochloric Acids |
-| ![](https://i.imgur.com/L8yM83g.png) | **Himalayan Payload** | 15 Himalayan Salts |
-| ![](https://i.imgur.com/oz9ojDi.png) | **Somniferum Payload** | 15 Incenses of Somniferum |
+| ![](https://i.imgur.com/Ck6kiRz.png) | **Hydrochloric Payload** | 15 Hydrochloric Acis |
+| ![](https://i.imgur.com/L8yM83g.png) | **Himalayan Payload** | 15 Himalayan Salt |
+| ![](https://i.imgur.com/oz9ojDi.png) | **Somniferum Payload** | 15 Incense of Somniferum |
 
 </details>
 
