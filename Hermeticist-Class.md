@@ -86,7 +86,7 @@ The bane that wands and rods apply depend on which payload the player is using. 
 | ![](https://i.imgur.com/nNKI4hZ.png) | **Cold-Wrought Payload** | 15 Cold-Wrought Iron |
 | ![](https://i.imgur.com/bDMQbl0.png) | **Infrared Payload** | 15 Infrared Radiation |
 | ![](https://i.imgur.com/1R6UMYR.png) | **Uranium Payload** | 15 Enriched Uranium |
-| ![](https://i.imgur.com/Ck6kiRz.png) | **Hydrochloric Payload** | 15 Hydrochloric Acis |
+| ![](https://i.imgur.com/Ck6kiRz.png) | **Hydrochloric Payload** | 15 Hydrochloric Acid |
 | ![](https://i.imgur.com/L8yM83g.png) | **Himalayan Payload** | 15 Himalayan Salt |
 | ![](https://i.imgur.com/oz9ojDi.png) | **Somniferum Payload** | 15 Incense of Somniferum |
 
