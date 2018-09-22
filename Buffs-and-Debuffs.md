@@ -9,6 +9,7 @@ Below is the list of all buffs and debuffs added in the Elasidel mod.
 | Icon | Name | Description | Tooltip |
 | :--: | :--: | ----------- | :-----: |
 | ![]()  | **Strongarm** | Projectile velocity and damage from consumable throwing weapons is increased by 20% | _20% increased throwing damage and velocity_ |
+</details>
 
 ### Buffs from Hermeticist wands
 <details>
