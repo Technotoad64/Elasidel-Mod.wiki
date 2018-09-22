@@ -236,10 +236,10 @@ The Artist class has two main types of weapons: Scribblers and Painters. All wea
 | ![]() | **Blotting Paper** | Ink-based weapons' projectiles are "mirrored" in relation to the player, but their Setting Time and Stroke Length is halved | TBA |  |
 </details>
 
-## Armor sets
+## Armor
 <details>
 
-| Image | Name | Defense | Obtaining | Set Bonus |
-| :---: | :--: | :-----: | --------- | --------- |
+| Image | Worn | Name | Obtaining | Head | Chest | Legs | Set Bonus |
+| :---: | :--: | :--: | --------- | ---- | ----- | ---- | --------- |
 | ![]() | **Landscape Armor** | TBA | TBA | Double tap [▼ Down/▲ Up] to switch between illusion-of-depth techniques; Increased Artistic damage scaling on Imagination regen rate |
 | ![]() | **Stijlmeester Armor** | TBA | 30 Spectoplasm and 10 Cursed Cloth | Double tap [▼ Down/▲ Up] to switch between artistic styles; Increased Artistic damage scaling on Imagination regen rate |
