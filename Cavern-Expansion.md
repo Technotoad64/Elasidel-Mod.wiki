@@ -29,3 +29,14 @@ Below is a list of content added to Cavern-level environments by the Elasidel mo
 | ![]() | **Granite King** | Fighter AI, does not attack; death triggers death of associated Marble Queen | [Granite Cave](https://terraria.gamepedia.com/Granite_Cave)| [Granite Blocks](https://terraria.gamepedia.com/Granite_Block), [Night Vision Helmet](https://terraria.gamepedia.com/Night_Vision_Helmet) (rarely) |
 </details>
 </details>
+
+## Fishing Catches
+<details>
+
+### Pre-Hardmode
+<details>
+| Image | Name | Value | Location | Chance | Notes |
+| :---: | :--: | :---: | :------: | :----: | ----- |
+| ![](https://i.imgur.com/hiWqoIZ.png) | **Coelacanth** | 15 ![](https://d1u5p3l4wpay3k.cloudfront.net/terraria_gamepedia/4/4e/Silver_Coin.png?version=ef6f4e800d43064edf4b37feb40e8fe7) | Underground Desert | 1:7 | Used in Strongarm Potion
+</details>
+</details>
