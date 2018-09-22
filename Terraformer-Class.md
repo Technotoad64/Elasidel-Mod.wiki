@@ -120,3 +120,9 @@ Weapons that deal Null damage include the [Flare Gun](https://terraria.gamepedia
 | :----: | :--: | ------ | --------- | ----- |
 | ![](https://i.imgur.com/of3bZA2.png) | **Terraformer Emblem** | All Null damage sources deal 30 additional damage per hit | Dropped by Wall of Flesh; Crafted from a Blank Emblem | _Null damage is never increased by a percentage, except by things that affect all weapon damage, such as Avenger Emblem or Wrath Potion_ |
 </details>
+
+## Armor
+<details>
+
+| Image | Worn | Name | Obtaining | Head | Chest | Legs | Set Bonus |
+| :---: | :--: | :--: | --------- | ---- | ----- | ---- | --------- |
