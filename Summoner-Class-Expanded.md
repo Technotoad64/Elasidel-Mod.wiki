@@ -15,9 +15,9 @@ Below is a list of all summoner-related content added in the Elasidel mod.
 ### [Fighter](https://terraria.gamepedia.com/Fighter_AI) AI (ID 3) minions
 <details>
 
-| Image  | Name | Obtaining | Summons | Minion Image | Notes |
-| :----: | :--: | --------- | ------- | :----------: | ----- |
-| ![]() | Purple-Noise Populace | Noise Box (Purple) at a [Pre-Hardmode Anvil](https://terraria.gamepedia.com/Pre-Hardmode_Anvils) | Purple People | ![](https://i.imgur.com/c9J2xjg.png) | Each minion takes up 0.25 minion slots
+| Image  | Name | Obtaining | Summons | Minion Image | Notes | Walking | Attacking |
+| :----: | :--: | --------- | ------- | :----------: | ----- | :-----: | :-------: |
+| ![]() | Purple-Noise Populace | Noise Box (Purple) at a [Pre-Hardmode Anvil](https://terraria.gamepedia.com/Pre-Hardmode_Anvils) | Purple People | ![](https://i.imgur.com/NrRHBxR.png) | Each minion takes up 0.25 minion slots | ![](https://i.imgur.com/zAE2rFg.gif)
 | ![](https://i.imgur.com/qNnyiIH.png) | Unholy Goat Staff | 9 [Demonite Bar](https://terraria.gamepedia.com/Demonite_Bar)s at an [Anvil](https://terraria.gamepedia.com/Pre-Hardmode_Anvils) | Demonite Goat | 
 | ![](https://i.imgur.com/teg78GF.png) | Bloody Goat Staff | 9 [Crimtane Bar](https://terraria.gamepedia.com/Crimtane_Bar)s at an [Anvil](https://terraria.gamepedia.com/Pre-Hardmode_Anvils) | Crimtane Goat | ![](https://i.imgur.com/f1UTl0F.png)
 | ![](https://i.imgur.com/R6maj4y.png) | Serpent Staff | 8 [Jungle Spore](https://terraria.gamepedia.com/Jungle_Spores)s, 5 [Stinger](https://terraria.gamepedia.com/Stinger)s, and 1 [Vine](https://terraria.gamepedia.com/Vine) at an [Anvil](https://terraria.gamepedia.com/Pre-Hardmode_Anvils) | Mahogany Snake | ![](https://i.imgur.com/c3h8kaC.png) | Attacks inflict Poisoned
@@ -26,9 +26,9 @@ Below is a list of all summoner-related content added in the Elasidel mod.
 ### Unicorn [AI](https://terraria.gamepedia.com/AI) (ID 26) minions
 <details>
 
-| Image  | Name | Obtaining | Summons | Minion Image |
-| :----: | :--: | --------- | ------- | :----------: |
-| ![](https://i.imgur.com/8a6x74q.png) | Lion Staff | 10 [Ancient Cobalt Bar](https://github.com/Technotoad64/Elasidel-Mod/wiki/Crafting-Materials)s at an [Anvil](https://terraria.gamepedia.com/Pre-Hardmode_Anvils) or found in a [Dungeon](https://terraria.gamepedia.com/Dungeon) chest | Ancient Lion | ![](https://i.imgur.com/AQhvNOE.png)
+| Image  | Name | Obtaining | Summons | Minion Image | Notes | Walking | Charging |
+| :----: | :--: | --------- | ------- | :----------: | ----- | :-----: | :------: |
+| ![](https://i.imgur.com/8a6x74q.png) | Lion Staff | 10 [Ancient Cobalt Bar](https://github.com/Technotoad64/Elasidel-Mod/wiki/Crafting-Materials)s at an [Anvil](https://terraria.gamepedia.com/Pre-Hardmode_Anvils) or found in a [Dungeon](https://terraria.gamepedia.com/Dungeon) chest | Ancient Lion | ![](https://i.imgur.com/AQhvNOE.png) |  | ![](https://i.imgur.com/KsjHbtZ.gif) | ![](https://i.imgur.com/73fkucB.gif) |
 | ![](https://i.imgur.com/RrFOZsZ.png) | Night's Beast | A Bloody/Unholy Goat Staff, a Serpent Staff, a Lion Staff, and an [Imp Staff](https://terraria.gamepedia.com/Imp_Staff) at a [Crimson/Demon Altar](https://terraria.gamepedia.com/Altar) | Chimera
 | ![](https://i.imgur.com/7q4aMAd.png) | Light's Steed | 12 [Hallowed Bar](https://terraria.gamepedia.com/Hallowed_Bar)s at a [Hardmode Anvil](https://terraria.gamepedia.com/Hardmode_Anvils) | Unicorn | ![](https://i.imgur.com/i1gOlEJ.png)
 | ![]() | Kyrkogrim Staff | 12 [Lavendrite Bar](https://github.com/Technotoad64/Elasidel-Mod/wiki/Crafting-Materials)s at a [Hardmode Anvil](https://terraria.gamepedia.com/Hardmode_Anvils) | Church Grim | ![]()
@@ -37,8 +37,8 @@ Below is a list of all summoner-related content added in the Elasidel mod.
 ### Flying Fish [AI](https://terraria.gamepedia.com/AI) (ID 44) minions
 <details>
 
-| Image  | Name | Obtaining | Summons | Minion Image |
-| :----: | :--: | --------- | ------- | :----------: |
+| Image  | Name | Obtaining | Summons | Minion Image | Moving |
+| :----: | :--: | --------- | ------- | :----------: | :----: |
 | ![]() | Lovely Staff | Dropped by [Aphrodite](https://github.com/Technotoad64/Elasidel-Mod/wiki/Olympian-Invasion) | Dove
 | ![]() | Shadowflame Staff | Dropped by [Goblin Summoner](https://terraria.gamepedia.com/Goblin_Summoner) | Shadowflame Apparition | ![](https://i.imgur.com/wfu7mPt.png)
 </details>
