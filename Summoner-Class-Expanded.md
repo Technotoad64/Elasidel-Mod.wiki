@@ -60,7 +60,7 @@ Below is a list of all summoner-related content added in the Elasidel mod.
 
 | Image | Worn | Name | Obtaining | Head | Chest | Legs | Set Bonus |
 | :---: | :--: | :--: | --------- | ---- | ----- | ---- | --------- |
-| ![](https://i.imgur.com/tZFNsj5.png) |  | **Cobalt Crown** | 10 [Cobalt Bar](https://terraria.gamepedia.com/Cobalt_Bar)s at a [Pre-Hardmode Anvil](https://terraria.gamepedia.com/Pre-Hardmode_Anvils) | TBA |  |  | TBA
+| ![](https://i.imgur.com/tZFNsj5.png) | ![](https://i.imgur.com/yfGK5Xp.png) | **Cobalt Crown** | 10 [Cobalt Bar](https://terraria.gamepedia.com/Cobalt_Bar)s at a [Pre-Hardmode Anvil](https://terraria.gamepedia.com/Pre-Hardmode_Anvils) | TBA |  |  | TBA
 | ![](https://i.imgur.com/JL7Wba9.png)  |  | **Palladium Crown** | 12 [Palladium Bar](https://terraria.gamepedia.com/Palladium_Bar)s at a [Pre-Hardmode Anvil](https://terraria.gamepedia.com/Pre-Hardmode_Anvils) | TBA |  |  | Greatly increases life regeneration after striking an enemy
 | ![](https://i.imgur.com/6Nz8fBo.png)  |  | **Mythril Crown** | 10 [Mythril Bar](https://terraria.gamepedia.com/Mythril_Bar)s at a [Hardmode Anvil](https://terraria.gamepedia.com/Hardmode_Anvils) | TBA |  |  | TBA
 | ![](https://i.imgur.com/fWnXq1t.png)  |  | **Orichalcum Crown** | 12 [Orichalcum Bar](https://terraria.gamepedia.com/Orichalcum_Bar)s at a [Hardmode Anvil](https://terraria.gamepedia.com/Hardmode_Anvils) | TBA |  |  | Flower petals will fall on your target for extra damage
