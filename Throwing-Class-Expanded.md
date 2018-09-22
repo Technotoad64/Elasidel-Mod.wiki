@@ -65,8 +65,8 @@ Below is a list of all throwing-related content added in the Elasidel mod.
 ## Armor
 <details>
 
-| Image | Name | Defense | Obtaining | Bonus | Set Bonus |
-| :---: | :--: | :-----: | --------- | ----- | --------- |
+| Image | Worn | Name | Obtaining | Head | Chest | Legs | Set Bonus |
+| :---: | :--: | :--: | --------- | ---- | ----- | ---- | --------- |
 | ![](https://i.imgur.com/5xt4yGH.png) | Cobalt Cowl | 5 | 10 [Cobalt Bar](https://terraria.gamepedia.com/Cobalt_Bar)s at a [Pre-Hardmode Anvil](https://terraria.gamepedia.com/Pre-Hardmode_Anvils) | 25% increased throwing velocity, 15% increased throwing damage, and 20% increased throwing critical strike chance | 50% chance to not consume thrown item
 | ![](https://i.imgur.com/OjEYiVE.png) | Palladium Cowl | 6 | 12 [Palladium Bar](https://terraria.gamepedia.com/Palladium_Bar)s at a [Pre-Hardmode Anvil](https://terraria.gamepedia.com/Pre-Hardmode_Anvils) | TBA | Greatly increases life regeneration after striking an enemy
 | ![](https://i.imgur.com/HDq6eIa.png) | Mythril Cowl | 7 | 10 [Mythril Bar](https://terraria.gamepedia.com/Mythril_Bar)s at a [Hardmode Anvil](https://terraria.gamepedia.com/Hardmode_Anvils) | TBA | 50% chance to not consume thrown item
