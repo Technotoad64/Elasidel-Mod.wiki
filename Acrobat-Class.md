@@ -107,3 +107,11 @@ The yoyos on the table below are all crafted with a [bane](https://github.com/Te
 | :----: | :--: | ------ | --------- | ----- |
 | ![]() | **TBA** | TBA | TBA | TBA |
 </details>
+
+## Armor
+<details>
+
+| Image | Worn | Name | Obtaining | Head | Chest | Legs | Set Bonus |
+| :---: | :--: | :--: | --------- | ---- | ----- | ---- | --------- |
+| ![]() | ![]() | **** | X |  |  |
+</details>
