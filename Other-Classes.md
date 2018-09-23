@@ -61,3 +61,10 @@ Below is a list of class-specific content added in the Elasidel mod that is not 
 | :----: | :--: | ------ | --------- | ----- |
 | ![]() | **Disco Necklace** | 7 added Defense, absorbs 25% of damage done to players on your team (only active above 25% life), increases movement speed after being struck, causes stars to fall and increases length of invincibility after taking damage, and gives a 10% chance to ignore fatal damage (if his happens, the player is healed by 200 health) | Paladin's Shield, Panic Necklace, Star Veil, and Disco Ball at a Tinkerer's Workshop | _"I write sins, not tragedies"_ |
 </details>
+
+## Armor
+<details>
+
+| Image | Worn | Name | Obtaining | Head | Chest | Legs | Set Bonus |
+| :---: | :--: | :--: | --------- | ---- | ----- | ---- | --------- |
+| ![]() | ![](https://i.imgur.com/lGyjolM.png) | **Pine Tree Armor** | 75 [Pine Tree Blocks](https://terraria.gamepedia.com/Pine_Tree_Block) (Helmet: 20, Breastplate: 30, Greaves: 25) at a [Pre-Hardmode Anvil](https://terraria.gamepedia.com/Pre-Hardmode_Anvils) | 1 Defense | 2 Defense | 1 Defense | 1 Defense
