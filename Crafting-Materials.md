@@ -7,9 +7,9 @@ A crafting material is an item used to make one or more other items. Only items 
 
 | Image  | Name | Obtaining | Used to Craft | Other |
 | :----: | :--: | --------- | :-----------: | :---: |
-| ![]() | **Silver Nib** | TBA | TBA |  |
-| ![]() | **Tungsten Nib** | TBA | TBA |  |
-| ![]() | **Porous Nib** | TBA | TBA |  |
+| ![]() | **Silver Nib** | 8 [Silver Bars](https://terraria.gamepedia.com/Silver_Bar) at a Pre-Hardmode Anvil | TBA |  |
+| ![]() | **Tungsten Nib** | 8 [Tungsten Bars](https://terraria.gamepedia.com/Tungsten_Bar) at a Pre-Hardmode Anvil | TBA |  |
+| ![]() | **Porous Nib** | 12 [Clay Blocks](https://terraria.gamepedia.com/Clay_Block) at a [Furnace](https://terraria.gamepedia.com/Furnace) | TBA |  |
 | ![]() | **Ballpoint Nib** | TBA | TBA |  |
 | ![]() | **Tallow** | TBA | TBA |  |
 | ![]() | **Ivory** | TBA | TBA |  |
