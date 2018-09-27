@@ -10,7 +10,7 @@ A crafting material is an item used to make one or more other items. Only items 
 | ![]() | **Silver Nib** | 8 [Silver Bars](https://terraria.gamepedia.com/Silver_Bar) at a Pre-Hardmode Anvil | TBA |  |
 | ![]() | **Tungsten Nib** | 8 [Tungsten Bars](https://terraria.gamepedia.com/Tungsten_Bar) at a Pre-Hardmode Anvil | TBA |  |
 | ![]() | **Porous Nib** | 12 [Clay Blocks](https://terraria.gamepedia.com/Clay_Block) at a [Furnace](https://terraria.gamepedia.com/Furnace) | TBA |  |
-| ![]() | **Ballpoint Nib** | 9 Silver/Tungsten bars and  | TBA |  |
+| ![]() | **Ballpoint Nib** | A Silver nib and a Silver Bullet or a Tungsten nib and a [Tungsten Bullet](https://github.com/Technotoad64/Elasidel-Mod/wiki/Other-Classes#ranged) | TBA |  |
 | ![]() | **Tallow** | TBA | TBA |  |
 | ![]() | **Ivory** | TBA | TBA |  |
 | ![]() | **Pyrope** | Mined underground or from silt/slush/desert fossil in an Extractinator | Brown Torch, Brown Stained Glass, Pyrope Robe, [Pyrope Staff](https://github.com/Technotoad64/Elasidel-Mod/wiki/Other-Classes#magic), Pyrope Hook, Large Pyrope, [Brown Phaseblade](https://github.com/Technotoad64/Elasidel-Mod/wiki/Other-Classes#melee), Pyrope Gem Lock, Pyrope Gemspark Block
