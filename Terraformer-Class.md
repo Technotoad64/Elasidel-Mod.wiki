@@ -49,12 +49,13 @@ Weapons that deal Null damage include the [Flare Gun](https://terraria.gamepedia
 </details>
 
 
-### Sandguns and Flare Guns
+### Launchers
 <details>
 
 | Image  | Name | Obtaining | Behaviour |
 | :----: | :--: | --------- | --------- |
-| ![]() | ** ** |  |  |
+| ![]() | **Slush Gun** | [Illegal Gun Parts](https://terraria.gamepedia.com/Illegal_Gun_Parts), 10 [Antlion Mandibles](https://terraria.gamepedia.com/Antlion_Mandible) and 5 [Sapphires] at a [Furnace](https://terraria.gamepedia.com/Furnace) |  |
+| ![]() | **Silt Gun** | [Illegal Gun Parts](https://terraria.gamepedia.com/Illegal_Gun_Parts), 10 [Antlion Mandibles](https://terraria.gamepedia.com/Antlion_Mandible) and 5 [Diamonds] at a [Furnace](https://terraria.gamepedia.com/Furnace) |  |
 </details>
 
 
