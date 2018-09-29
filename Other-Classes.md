@@ -5,12 +5,25 @@ Below is a list of class-specific content added in the Elasidel mod that is not 
 
 | Image  | Name | Obtaining | Projectile (if any) |
 | :----: | :--: | --------- | :-----------------: |
+| ![](https://i.imgur.com/glA9VW9.png) | Orange Phaseblade | 15 [Meteorite Bars](https://terraria.gamepedia.com/Meteorite_Bar) and 10 [Amber](https://terraria.gamepedia.com/Amber) at a [Pre-Hardmode Anvil](https://terraria.gamepedia.com/Pre-Hardmode_Anvils) |
+| ![](https://i.imgur.com/3KPIigm.png) | Ochre Phaseblade | 15 [Meteorite Bars](https://terraria.gamepedia.com/Meteorite_Bar) and 10 [Citrine]() at a [Pre-Hardmode Anvil](https://terraria.gamepedia.com/Pre-Hardmode_Anvils) |
+| ![](https://i.imgur.com/i6RFqDW.png) | Lime Phaseblade | 15 [Meteorite Bars](https://terraria.gamepedia.com/Meteorite_Bar) and 10 [Limestone]() at a [Pre-Hardmode Anvil](https://terraria.gamepedia.com/Pre-Hardmode_Anvils) |
+| ![](https://i.imgur.com/rjejDlY.png) | Teal Phaseblade | 15 [Meteorite Bars](https://terraria.gamepedia.com/Meteorite_Bar) and 10 [Aquamarine]() at a [Pre-Hardmode Anvil](https://terraria.gamepedia.com/Pre-Hardmode_Anvils) |
+| ![](https://i.imgur.com/EW8ZpCU.png) | Grey Phaseblade | 15 [Meteorite Bars](https://terraria.gamepedia.com/Meteorite_Bar) and 10 [Graphite]() at a [Pre-Hardmode Anvil](https://terraria.gamepedia.com/Pre-Hardmode_Anvils) |
+| ![](https://i.imgur.com/UsRoakJ.png) | Brown Phaseblade | 15 [Meteorite Bars](https://terraria.gamepedia.com/Meteorite_Bar) and 10 [Pyrope]() at a [Pre-Hardmode Anvil](https://terraria.gamepedia.com/Pre-Hardmode_Anvils) |
+| ![](https://i.imgur.com/vaO4gY3.png) | Spectrum Phaseblade | A [Red Phaseblade](https://terraria.gamepedia.com/Phaseblade), an Orange Phaseblade, an Ochre Phaseblade, a [Yellow Phaseblade](https://terraria.gamepedia.com/Phaseblade), a Lime Phaseblade, a [Green Phaseblade](https://terraria.gamepedia.com/Phaseblade), a Teal Phaseblade, a [Blue Phaseblade](https://terraria.gamepedia.com/Phaseblade), and a Purple Phaseblade at a [Pre-Hardmode Anvil](https://terraria.gamepedia.com/Pre-Hardmode_Anvils) |
+| ![](https://i.imgur.com/fINDN8w.png) | Black Phaseblade¹ | 15 [Meteorite Bars](https://terraria.gamepedia.com/Meteorite_Bar) and 10 [Onyx](https://thoriummod.gamepedia.com/Onyx) at a [Pre-Hardmode Anvil](https://terraria.gamepedia.com/Pre-Hardmode_Anvils) |
+| ![](https://i.imgur.com/z7UYoQu.png) | Pink Phaseblade¹ | 15 [Meteorite Bars](https://terraria.gamepedia.com/Meteorite_Bar) and 10 [Opal](https://thoriummod.gamepedia.com/Opal) at a [Pre-Hardmode Anvil](https://terraria.gamepedia.com/Pre-Hardmode_Anvils) |
+| ![](https://i.imgur.com/tPKXIFm.png) | Silver Phaseblade¹ | 15 [Meteorite Bars](https://terraria.gamepedia.com/Meteorite_Bar) and 10 [Pearls](https://thoriummod.gamepedia.com/Pearl) at a [Pre-Hardmode Anvil](https://terraria.gamepedia.com/Pre-Hardmode_Anvils) |
+| ![](https://i.imgur.com/DeIH9bY.png) | Neopolitan Phaseblade¹ | A Grey Phaseblade, a Brown Phaseblade, a Black Phaseblade, a Pink Phaseblade, a Silver Phaseblade, and a [White Phaseblade](https://terraria.gamepedia.com/Phaseblade) at a [Pre-Hardmode Anvil](https://terraria.gamepedia.com/Pre-Hardmode_Anvils) |
 | ![]() | Red-Noise Razor | Noise Box (Red) at a [Pre-Hardmode Anvil](https://terraria.gamepedia.com/Pre-Hardmode_Anvils) |
 | ![](https://i.imgur.com/w7WcwV2.png) | Hywelbane | 12 Lavendrite Bars at a [Hardmode Anvil](https://terraria.gamepedia.com/Hardmode_Anvils) |
 | ![]() | Shackle Spear | Dropped by [Ares](https://github.com/Technotoad64/Elasidel-Mod/wiki/Olympian-Invasion) |
 | ![](https://i.imgur.com/vvaLuXD.png) | Uncanny Sword | 5 Black Blood and a [Muramasa](https://terraria.gamepedia.com/Muramasa) at a [Hardmode Anvil](https://terraria.gamepedia.com/Hardmode_Anvils) | ![](https://i.imgur.com/PYFiAwo.gif) 
 | ![]() | Earthen Claymore | Found in Caverns biome chest in the Dungeon |
 | ![](https://i.imgur.com/VqKK7Mp.png) | Phosphorous | TBA | ![](https://i.imgur.com/wZakus0.png) |
+
+¹This item is dependant on [Thorium Mod](https://thoriummod.gamepedia.com)
 </details>
 
 ## Ranged
