@@ -105,3 +105,12 @@ Below is a list of class-specific content added in the Elasidel mod that is not 
 | Image | Worn | Name | Obtaining | Head | Chest | Legs | Set Bonus |
 | :---: | :--: | :--: | --------- | ---- | ----- | ---- | --------- |
 | ![]() | ![](https://i.imgur.com/lGyjolM.png) | **Pine Tree Armor** | 75 [Pine Tree Blocks](https://terraria.gamepedia.com/Pine_Tree_Block) (Helmet: 20, Breastplate: 30, Greaves: 25) at a [Pre-Hardmode Anvil](https://terraria.gamepedia.com/Pre-Hardmode_Anvils) | 1 Defense | 2 Defense | 1 Defense | 1 Defense
+| ![]() | ![](https://i.imgur.com/PaGXChR.png) | **Cobalt Visor** | 10 [Cobalt Bar](https://terraria.gamepedia.com/Cobalt_Bar)s at a [Pre-Hardmode Anvil](https://terraria.gamepedia.com/Pre-Hardmode_Anvils) | TBA |  |  | TBA
+| ![]()  | ![](https://i.imgur.com/DO8uaCq.png) | **Palladium Visor** | 12 [Palladium Bar](https://terraria.gamepedia.com/Palladium_Bar)s at a [Pre-Hardmode Anvil](https://terraria.gamepedia.com/Pre-Hardmode_Anvils) | TBA |  |  | Greatly increases life regeneration after striking an enemy
+| ![]()  | ![](https://i.imgur.com/9ltTuhH.png) | **Mythril Visor** | 10 [Mythril Bar](https://terraria.gamepedia.com/Mythril_Bar)s at a [Hardmode Anvil](https://terraria.gamepedia.com/Hardmode_Anvils) | TBA |  |  | TBA
+| ![]()  | ![]() | **Orichalcum Visor** | 12 [Orichalcum Bar](https://terraria.gamepedia.com/Orichalcum_Bar)s at a [Hardmode Anvil](https://terraria.gamepedia.com/Hardmode_Anvils) | TBA |  |  | Flower petals will fall on your target for extra damage
+| ![]()  | ![]() | **Adamantite Visor** | 12 [Adamantite Bar](https://terraria.gamepedia.com/Adamantite_Bar)s at a [Hardmode Anvil](https://terraria.gamepedia.com/Hardmode_Anvils) | TBA |  |  | TBA
+| ![]()  | ![]() | **Titanium Visor** | 13 [Titanium Bar](https://terraria.gamepedia.com/Titanium_Bar)s at a [Hardmode Anvil](https://terraria.gamepedia.com/Hardmode_Anvils) | TBA |  |  | Briefly become invulnerable after striking an enemy
+| ![]()  | ![]() | **Hallowed Visor** | 12 [Hallowed Bar](https://terraria.gamepedia.com/Hallowed_Bar)s at a [Hardmode Anvil](https://terraria.gamepedia.com/Hardmode_Anvils) | TBA |  |  | TBA
+| ![]()  | ![]() | **Chlorophyte Visor** | 12 [Chlorophyte Bar](https://terraria.gamepedia.com/Chlorophyte_Bar)s at a [Hardmode Anvil](https://terraria.gamepedia.com/Hardmode_Anvils) | TBA |  |  | Summons a powerful leaf crystal to shoot at nearby enemies
+</details>
