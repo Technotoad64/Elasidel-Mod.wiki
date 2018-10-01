@@ -77,12 +77,12 @@ Below is the list of all buffs and debuffs added in the Elasidel mod.
 | ![](https://i.imgur.com/e2jAcsA.png) | **Divine Limitation** | Cannot use hermetic wands to buff players | _Your buffing capabilities are on cooldown_
 | ![](https://i.imgur.com/YZPk3v5.png) | **Smoky** | Emit cosmetic smoke particles | _You feel like sneezing_
 | ![](https://i.imgur.com/DEiXYpW.png) | **Sickly** | Lose 1HP per second, cannot regen HP | _Slowly losing life_
-| ![](https://i.imgur.com/CTWXUs0.png) | **Inverted** | Similar to [Gravitation](https://terraria.gamepedia.com/Gravitation), but gravity stays inverted and cannot be returned to normal until the debuff runs out | _Falling towards the sky_
+| ![](https://i.imgur.com/CTWXUs0.png) | **Inverted** | Similar to [Gravitation](https://terraria.gamepedia.com/Gravitation), but gravity stays inverted and can't return to normal until the debuff runs out | _Falling towards the sky_
 | ![](https://i.imgur.com/JXlXKDL.png) | **Bees!** | Any enemy or player that dies with this debuff active will release Bee projectiles | _Infested with Bees!_
 | ![]()  | **Obsidified** | Combination of [Stoned](https://terraria.gamepedia.com/Stoned) and [On Fire!](https://terraria.gamepedia.com/On_Fire!) | _Enveloped by obsidian_ |
 | ![](https://i.imgur.com/OEGeEYD.png)  | **Blinding Blizzard** | Combination of [Chilled](https://terraria.gamepedia.com/Chilled) and [Frostburn](https://terraria.gamepedia.com/Frostburn) | _Enveloped by frost_ |
 | ![](https://i.imgur.com/WIlvjNl.png)  | **Primer**  | Enemies affected take 15% increased damage from Artist weapons | _Vulnerable to Artistic damage_ |
-| ![](https://i.imgur.com/fvnkBGA.png)  | **Hellenic Flames**  | Defense reduced by 15 and -7 hp per second | _Reduced defence and losing life_ |
+| ![](https://i.imgur.com/fvnkBGA.png)  | **Hellenic Flames**  | Defense reduced by 15 and -5 hp per second | _Reduced defence and losing life_ |
 | ![]()  | **Salty**  | Bane potency reduced to 0 seconds | _Hermeticist weapons can't apply banes_ |
 | ![](https://i.imgur.com/GQLlPOb.png)  | **Disillusioned**  | +20% Decay and dissipation speed, -10% magnification, and -3 reach | _Illusory abilities are decreased_ |
 | ![](https://forums.terraria.org/index.php?attachments/magnetized-png.193705/) | **Magnetized** | Combination of [Electrified](https://terraria.gamepedia.com/Electrified) and [Slow](https://terraria.gamepedia.com/Slow) | _Iron is being pulled from your blood_ 
