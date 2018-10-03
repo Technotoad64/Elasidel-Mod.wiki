@@ -142,9 +142,9 @@ The Artist class has two main types of weapons: Scribblers and Painters. All wea
 | ![]() | **Living Ocean Pen**  | Dropped by [Duke Fishron](https://terraria.gamepedia.com/Duke_Fishron) | _Watch those ripples..._ | Critical hits release homing [Bubbles](https://terraria.gamepedia.com/Flairon)
 | ![]() | **Living Rainbow Pen**  | A Living Ocean Pen and 40 [Rainbow Brick](https://terraria.gamepedia.com/Rainbow_Brick) | _Watch those ripples..._ | Critical hits release homing [Bubbles](https://terraria.gamepedia.com/Flairon) and have a 50% chance to release a falling [Star](https://terraria.gamepedia.com/Holy_Arrow)
 | ![]() | **Midnight Rainbow Pen**  | A Living Rainbow Pen and a Shadow Pen | _"Like a rainbow in the dark!"_ | Critical hits release homing [Bubbles](https://terraria.gamepedia.com/Flairon) and falling [Stars](https://terraria.gamepedia.com/Holy_Arrow);
-| ![]() | **Living Flame Pen**  | A Living Ocean Pen, 20 [Living Fire Block](https://terraria.gamepedia.com/Living_Fire_Block), and 15 [Hellstone Bars](https://terraria.gamepedia.com/Hellstone_Bar) | _Watch those ripples..._ | Critical hits release homing
-| ![]() | **Infernal Wisp Pen**  | A Wisp Pen and a Living Flame Pen | _[insert Ghost Rider reference]_ | Critical hits release homing
-| ![]() | **Burning Hades Pen**  | A Hades Pen and a Living Flame Pen | _"...And you are wearing his MERCHANDISE?!"_ | Critical hits release homing
+| ![]() | **Living Flame Pen**  | A Living Ocean Pen, 20 [Living Fire Block](https://terraria.gamepedia.com/Living_Fire_Block), and 15 [Hellstone Bars](https://terraria.gamepedia.com/Hellstone_Bar) | _Watch those ripples..._ | Critical hits release homing Lava Bubbles, which behave like normal Bubbles but inflict On Fire!
+| ![]() | **Infernal Wisp Pen**  | A Wisp Pen and a Living Flame Pen | _[insert Ghost Rider reference]_ | Critical hits release Lava Bubbles and Spectre Homing Orbs; player constantly releases homing [Flaming Skulls](https://terraria.gamepedia.com/Book_of_Skulls) while weapon is active
+| ![]() | **Burning Hades Pen**  | A Hades Pen and a Living Flame Pen | _"...And you are wearing his MERCHANDISE?!"_ | Critical hits release homing Stygian Bubbles, which behave like normal Bubbles but inflict Hellenic Flames
 </details>
 </details>
 
@@ -159,7 +159,7 @@ The Artist class has two main types of weapons: Scribblers and Painters. All wea
 | ![]() | **India Ink Brush**  | TBA | | | | High | High | High |
 | ![]() | **Squid-Ink Brush**  | TBA | | _"Woomy!"_ | | Medium | Low | High |
 | ![]() | **Octobrush**  | TBA | | _"Veemo!"_ | | Medium | Low | Medium |
-| ![]() | **Fude Pen** | TBA | | _A strange hybrid of pen and brush_ | | High | High | High |
+| ![]() | **Fude Pen** | Rarely sold by Traveling Merchant | | _A strange hybrid of pen and brush_ | | High | High | High |
 | ![]() | **Dip Pen**  | TBA | | | | High | Medium | High |
 | ![]() | **Flaming Quill**  | A [Fire Feather](https://terraria.gamepedia.com/Fire_Feather) and a [Silver or Tungsten Nib](https://github.com/Technotoad64/Elasidel-Mod/wiki/Crafting-Materials#pre-hardmode) | | | | High | Medium | High |
 | ![]() | **Harpy Quill**  | A [Giant Harpy Feather](https://terraria.gamepedia.com/Giant_Harpy_Feather) and a [Silver or Tungsten Nib](https://github.com/Technotoad64/Elasidel-Mod/wiki/Crafting-Materials#pre-hardmode) | | | | High | Medium | High |
@@ -232,8 +232,8 @@ The Artist class has two main types of weapons: Scribblers and Painters. All wea
 | Image  | Name | Effect | Obtaining | Notes |
 | :----: | :--: | ------ | --------- | ----- |
 | ![]() | **Blending Stump** | Pencil projectiles "overshoot" the cursor, reducing the need for scribbling motions | TBA |  |
-| ![]() | **Inkwell** | Ink-based weapons gain autoswing | TBA |  |
-| ![]() | **Paint Pots** | Paint-based weapons gain autoswing | 6 [Clay Pots](https://terraria.gamepedia.com/Clay_Block) at a pre-hardmode anvil |  |
+| ![]() | **Inkwell** | Ink-based weapons [TBA] | TBA |  |
+| ![]() | **Paint Pot Set** | Paint-based Painters' trails randomly "drip" [Paint](https://terraria.gamepedia.com/Paintball_Gun) projectiles | 6 [Clay Pots](https://terraria.gamepedia.com/Clay_Pot) and a Red, Orange, Yellow, Green, Blue, and Violet [Paint](https://terraria.gamepedia.com/Paint) at a pre-hardmode anvil |  |
 | ![]() | **Calligraphic Pounce** | When a painter's projectile touches a solid tile, instead of dissipating, it will break free of the cursor's control and ricochet from all tiles for the remaining duration of its setting time, continuing to drain Imagination | 30 [Bones](https://terraria.gamepedia.com/Bone), 15 [Coral](https://terraria.gamepedia.com/Coral), and 10 [Seashell](https://terraria.gamepedia.com/Seashell) |  |
 | ![]() | **Blotting Paper** | Ink-based weapons' projectiles are "mirrored" in relation to the player, but their Setting Time and Stroke Length is halved | TBA |  |
 </details>
