@@ -142,9 +142,9 @@ The Artist class has two main types of weapons: Scribblers and Painters. All wea
 | ![]() | **Living Ocean Pen**  | Dropped by [Duke Fishron](https://terraria.gamepedia.com/Duke_Fishron) | _Watch those ripples..._ | Critical hits release homing [Bubbles](https://terraria.gamepedia.com/Flairon)
 | ![]() | **Living Rainbow Pen**  | A Living Ocean Pen and 40 [Rainbow Brick](https://terraria.gamepedia.com/Rainbow_Brick) | _Watch those ripples..._ | Critical hits release homing [Bubbles](https://terraria.gamepedia.com/Flairon) and have a 50% chance to release a falling [Star](https://terraria.gamepedia.com/Holy_Arrow)
 | ![]() | **Midnight Rainbow Pen**  | A Living Rainbow Pen and a Shadow Pen | _"Like a rainbow in the dark!"_ | Critical hits release homing [Bubbles](https://terraria.gamepedia.com/Flairon) and falling [Stars](https://terraria.gamepedia.com/Holy_Arrow);
-| ![]() | **Living Flame Pen**  | A Living Ocean Pen, 20 [Living Fire Block](https://terraria.gamepedia.com/Living_Fire_Block), and 15 [Hellstone Bars](https://terraria.gamepedia.com/Hellstone_Bar) | _Watch those ripples..._ |
-| ![]() | **Infernal Wisp Pen**  | A Wisp Pen and a Living Flame Pen | _[insert Ghost Rider reference]_ |
-| ![]() | **Burning Hades Pen**  | A Hades Pen and a Living Flame Pen | _"...And you are wearing his MERCHANDISE?!"_ |
+| ![]() | **Living Flame Pen**  | A Living Ocean Pen, 20 [Living Fire Block](https://terraria.gamepedia.com/Living_Fire_Block), and 15 [Hellstone Bars](https://terraria.gamepedia.com/Hellstone_Bar) | _Watch those ripples..._ | Critical hits release homing
+| ![]() | **Infernal Wisp Pen**  | A Wisp Pen and a Living Flame Pen | _[insert Ghost Rider reference]_ | Critical hits release homing
+| ![]() | **Burning Hades Pen**  | A Hades Pen and a Living Flame Pen | _"...And you are wearing his MERCHANDISE?!"_ | Critical hits release homing
 </details>
 </details>
 
@@ -161,15 +161,15 @@ The Artist class has two main types of weapons: Scribblers and Painters. All wea
 | ![]() | **Octobrush**  | TBA | | _"Veemo!"_ | | Medium | Low | Medium |
 | ![]() | **Fude Pen** | TBA | | _A strange hybrid of pen and brush_ | | High | High | High |
 | ![]() | **Dip Pen**  | TBA | | | | High | Medium | High |
-| ![]() | **Flaming Quill**  | A [Fire Feather](https://terraria.gamepedia.com/Fire_Feather) and TBA | | | | High | Medium | High |
-| ![]() | **Harpy Quill**  | A [Giant Harpy Feather](https://terraria.gamepedia.com/Giant_Harpy_Feather) and TBA | | | | High | Medium | High |
-| ![]() | **Bony Quill**  | A [Bone Feather](https://terraria.gamepedia.com/Bone_Feather) and TBA | | | | High | Medium | High |
-| ![]() | **Frozen Quill**  | An [Ice Feather](https://terraria.gamepedia.com/Ice_Feather) and TBA | | | | High | Medium | High |
-| ![]() | **Beeline Quill**  | A [Tattered Bee Wing](https://terraria.gamepedia.com/Tattered_Bee_Wing) and TBA | | | | High | Medium | High |
-| ![]() | **Black Fairy Quill**  | [Black Fairy Dust](https://terraria.gamepedia.com/Black_Fairy_Dust) and TBA | | | | High | Medium | High |
-| ![]() | **Vampiric Quill**  | A [Broken Bat Wing](https://terraria.gamepedia.com/Broken_Bat_Wing) and TBA | | | | High | Medium | High |
-| ![]() | **Butterfly Quill**  | [Butterfly Dust](https://terraria.gamepedia.com/Butterfly_Dust) and TBA | | | | High | Medium | High |
-| ![]() | **Spooky Quill**  | A [Spooky Twig](https://terraria.gamepedia.com/Spooky_Twig) and TBA | | | | High | Medium | High |
+| ![]() | **Flaming Quill**  | A [Fire Feather](https://terraria.gamepedia.com/Fire_Feather) and a [Silver or Tungsten Nib](https://github.com/Technotoad64/Elasidel-Mod/wiki/Crafting-Materials#pre-hardmode) | | | | High | Medium | High |
+| ![]() | **Harpy Quill**  | A [Giant Harpy Feather](https://terraria.gamepedia.com/Giant_Harpy_Feather) and a [Silver or Tungsten Nib](https://github.com/Technotoad64/Elasidel-Mod/wiki/Crafting-Materials#pre-hardmode) | | | | High | Medium | High |
+| ![]() | **Bony Quill**  | A [Bone Feather](https://terraria.gamepedia.com/Bone_Feather) and a [Silver or Tungsten Nib](https://github.com/Technotoad64/Elasidel-Mod/wiki/Crafting-Materials#pre-hardmode) | | | | High | Medium | High |
+| ![]() | **Frozen Quill**  | An [Ice Feather](https://terraria.gamepedia.com/Ice_Feather) and a [Silver or Tungsten Nib](https://github.com/Technotoad64/Elasidel-Mod/wiki/Crafting-Materials#pre-hardmode) | | | | High | Medium | High |
+| ![]() | **Bee-Wing Quill**  | A [Tattered Bee Wing](https://terraria.gamepedia.com/Tattered_Bee_Wing) and a [Silver or Tungsten Nib](https://github.com/Technotoad64/Elasidel-Mod/wiki/Crafting-Materials#pre-hardmode) | | | | High | Medium | High |
+| ![]() | **Black Fairy Quill**  | [Black Fairy Dust](https://terraria.gamepedia.com/Black_Fairy_Dust) and a [Silver or Tungsten Nib](https://github.com/Technotoad64/Elasidel-Mod/wiki/Crafting-Materials#pre-hardmode) | | | | High | Medium | High |
+| ![]() | **Vampiric Quill**  | A [Broken Bat Wing](https://terraria.gamepedia.com/Broken_Bat_Wing) and a [Silver or Tungsten Nib](https://github.com/Technotoad64/Elasidel-Mod/wiki/Crafting-Materials#pre-hardmode) | | | | High | Medium | High |
+| ![]() | **Butterfly Quill**  | [Butterfly Dust](https://terraria.gamepedia.com/Butterfly_Dust) and a [Silver or Tungsten Nib](https://github.com/Technotoad64/Elasidel-Mod/wiki/Crafting-Materials#pre-hardmode) | | | | High | Medium | High |
+| ![]() | **Spooky Quill**  | A [Spooky Twig](https://terraria.gamepedia.com/Spooky_Twig) and a [Silver or Tungsten Nib](https://github.com/Technotoad64/Elasidel-Mod/wiki/Crafting-Materials#pre-hardmode) | | | | High | Medium | High |
 | ![]() | **Dry-Erase Marker**  | TBA | | | | Medium | Low | Low |
 | ![]() | **Cursed Highlighter**  | A Porous Nib, 20 [Cursed Flame](https://terraria.gamepedia.com/Cursed_Flame), and 15 [Souls of Night](https://terraria.gamepedia.com/Soul_of_Night) | | | | Medium | Medium | Low |
 | ![]() | **Ichor Highlighter**  | A Porous Nib, 20 [Ichor](https://terraria.gamepedia.com/Ichor), and 15 [Souls of Night](https://terraria.gamepedia.com/Soul_of_Night) | | | | Medium | Medium | Low |
@@ -212,7 +212,7 @@ The Artist class has two main types of weapons: Scribblers and Painters. All wea
 
 | Image  | Name | Obtaining | Other | Tooltip | Projectile | Fluidity | Permanence | Setting Time |
 | :----: | :--: | --------- | :---: | ------- | :--------: | -------- | ---------- | ------------ |
-| ![]() | **Beeswax Crayon**  | TBA | Trail steadily releases Bees | | | Low | Medium | Medium |
+| ![]() | **Beeswax Crayon**  | 14 [Bee Wax](https://terraria.gamepedia.com/Bee_Wax) and TBA | Trail steadily releases Bees | | | Low | Medium | Medium |
 
 </details>
 </details>
@@ -233,7 +233,7 @@ The Artist class has two main types of weapons: Scribblers and Painters. All wea
 | :----: | :--: | ------ | --------- | ----- |
 | ![]() | **Blending Stump** | Pencil projectiles "overshoot" the cursor, reducing the need for scribbling motions | TBA |  |
 | ![]() | **Inkwell** | Ink-based weapons gain autoswing | TBA |  |
-| ![]() | **Paint Pots** | Paint-based weapons gain autoswing | TBA |  |
+| ![]() | **Paint Pots** | Paint-based weapons gain autoswing | 6 [Clay Pots](https://terraria.gamepedia.com/Clay_Block) at a pre-hardmode anvil |  |
 | ![]() | **Calligraphic Pounce** | When a painter's projectile touches a solid tile, instead of dissipating, it will break free of the cursor's control and ricochet from all tiles for the remaining duration of its setting time, continuing to drain Imagination | 30 [Bones](https://terraria.gamepedia.com/Bone), 15 [Coral](https://terraria.gamepedia.com/Coral), and 10 [Seashell](https://terraria.gamepedia.com/Seashell) |  |
 | ![]() | **Blotting Paper** | Ink-based weapons' projectiles are "mirrored" in relation to the player, but their Setting Time and Stroke Length is halved | TBA |  |
 </details>
