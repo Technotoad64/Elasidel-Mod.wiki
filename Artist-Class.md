@@ -160,6 +160,7 @@ The Artist class has two main types of weapons: Scribblers and Painters. All wea
 | ![]() | **Squid-Ink Brush**  | TBA | | _"Woomy!"_ | | Medium | Low | High |
 | ![]() | **Octobrush**  | TBA | | _"Veemo!"_ | | Medium | Low | Medium |
 | ![]() | **Fude Pen** | Rarely sold by Traveling Merchant | | _A strange hybrid of pen and brush_ | | High | High | High |
+| ![]() | **SCP-067** | TBA | Independently seeks out furthest enemy within 100 tiles, returns to player, and repeats the process until Setting Time or Imagination runs out | _Just needs to borrow control of your arm for a bit..._ | | High | High | High |
 | ![]() | **Dip Pen**  | TBA | | | | High | Medium | High |
 | ![]() | **Flaming Quill**  | A [Fire Feather](https://terraria.gamepedia.com/Fire_Feather) and a [Silver or Tungsten Nib](https://github.com/Technotoad64/Elasidel-Mod/wiki/Crafting-Materials#pre-hardmode) | | | | High | Medium | High |
 | ![]() | **Harpy Quill**  | A [Giant Harpy Feather](https://terraria.gamepedia.com/Giant_Harpy_Feather) and a [Silver or Tungsten Nib](https://github.com/Technotoad64/Elasidel-Mod/wiki/Crafting-Materials#pre-hardmode) | | | | High | Medium | High |
@@ -213,7 +214,7 @@ The Artist class has two main types of weapons: Scribblers and Painters. All wea
 
 | Image  | Name | Obtaining | Other | Tooltip | Projectile | Fluidity | Permanence | Setting Time |
 | :----: | :--: | --------- | :---: | ------- | :--------: | -------- | ---------- | ------------ |
-| ![]() | **Beeswax Crayon**  | 14 [Bee Wax](https://terraria.gamepedia.com/Bee_Wax) and TBA | Trail steadily releases Bees | | | Low | Medium | Medium |
+| ![]() | **Beeswax Crayon**  | 14 [Bee Wax](https://terraria.gamepedia.com/Bee_Wax) and a Yellow Dye | Trail steadily releases Bees | | | Low | Medium | Medium |
 </details>
 </details>
 </details>
