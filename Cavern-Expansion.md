@@ -38,6 +38,31 @@ Below is a list of content added to Cavern-level environments by the Elasidel mo
 
 | Image | Name | Value | Location | Chance | Notes |
 | :---: | :--: | :---: | :------: | :----: | ----- |
-| ![](https://i.imgur.com/hiWqoIZ.png) | **Coelacanth** | 15 ![](https://d1u5p3l4wpay3k.cloudfront.net/terraria_gamepedia/4/4e/Silver_Coin.png?version=ef6f4e800d43064edf4b37feb40e8fe7) | Underground Desert | 1:7 | Used in Strongarm Potion
+| ![](https://i.imgur.com/hiWqoIZ.png) | **Coelacanth** | 15 ![](https://d1u5p3l4wpay3k.cloudfront.net/terraria_gamepedia/4/4e/Silver_Coin.png?version=ef6f4e800d43064edf4b37feb40e8fe7) | Underground Desert | 1:7 | Used in [Strongarm Potion](https://github.com/Technotoad64/Elasidel-Mod/wiki/Throwing-Class-Expanded#potions)
+</details>
+</details>
+
+## Vegetation
+<details>
+
+### Pre-Hardmode
+<details>
+
+| Image | Name | Block | Location | Drops | Notes |
+| :---: | :--: | :---: | :------: | :---: | ----- |
+| ![]() | **Cave Flower** | [Mossy Stone](https://terraria.gamepedia.com/Moss) | Underground Purity | Earth's Gift (5% chance) | Glows dim white
+| ![]() | **Shadow Moss** | [Ebonstone](https://terraria.gamepedia.com/Ebonstone_Block) | Underground Corruption | None |
+| ![]() | **Blood Moss** | [Crimstone](https://terraria.gamepedia.com/Crimstone_Block) | Underground Crimson | None |
+| ![]() | **Vile Cave Flower** | Shadow Moss | Underground Corruption | [Cursed Flame](https://terraria.gamepedia.com/Cursed_Flame) (30% chance) | Glows dim green
+| ![]() | **Vicious Cave Flower** | Blood Moss | Underground Crimson | [Ichor](https://terraria.gamepedia.com/Ichor) (30% chance) | Glows dim yellow
+</details>
+
+### Hardmode
+<details>
+
+| Image | Name | Block | Location | Drops | Notes |
+| :---: | :--: | :---: | :------: | :---: | ----- |
+| ![]() | **Holy Moss** | [Pearlstone](https://terraria.gamepedia.com/Pearlstone_Block) | Underground Hallow | None |
+| ![]() | **Crystal Cave Flower** | Holy Moss | Underground Corruption | [Crystal Shard](https://terraria.gamepedia.com/Crystal_Shard) (always) | Glows dim pink
 </details>
 </details>
