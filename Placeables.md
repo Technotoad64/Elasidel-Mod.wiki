@@ -74,6 +74,7 @@ Crafted from 15 [**Wood**](Terraria.gamepedia.com/Wood) (any), 15 [**Wire**](htt
 
 ## House Furniture
 <details>
+
 | Icon | Placed | Name | Dimensions | Other |
 | :--: | :----: | :--: | :--------: | ----- |
 | ![]() | ![]() | Taupewood Bathtub | 4 wide × 2 high |
