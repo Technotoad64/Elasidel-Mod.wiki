@@ -95,8 +95,8 @@ The bane that wands and rods apply depend on which payload the player is using. 
 
 | Image | Worn | Name | Obtaining | Head | Chest | Legs | Set Bonus |
 | :---: | :--: | :--: | --------- | ---- | ----- | ---- | --------- |
-| ![]() | **Ligninium Armor** | TBA | Crafted with [Ligninium Bar](https://github.com/Technotoad64/Elasidel-Mod/wiki/Crafting-Materials)s at a Pre-Hardmode Anvil | TBA |
-| ![]() | **Hazardous Armor** | TBA | Crafted with 48 [Boulder](https://terraria.gamepedia.com/Boulder)s, 48 [Spike](https://terraria.gamepedia.com/Spike)s and 3 [Dart Trap](https://terraria.gamepedia.com/Dart_Trap)s at a Pre-Hardmode Anvil | TBA |
+| ![]() | ![]() | **Ligninium Armor** | Crafted with [Ligninium Bar](https://github.com/Technotoad64/Elasidel-Mod/wiki/Crafting-Materials)s at a Pre-Hardmode Anvil | TBA |  |  | TBA
+| ![]() | ![]() | **Hazardous Armor** | Crafted with 48 [Boulder](https://terraria.gamepedia.com/Boulder)s, 48 [Spike](https://terraria.gamepedia.com/Spike)s and 3 [Dart Trap](https://terraria.gamepedia.com/Dart_Trap)s at a Pre-Hardmode Anvil | TBA |  |  | TBA
 | ![]() | **Rook Armor** | TBA | Crafted with 288 [Granite Block](https://terraria.gamepedia.com/Granite_Block)s and a [Gladiator Set](https://terraria.gamepedia.com/Gladiator_armor) at a Pre-Hardmode Anvil | TBA |
 | ![]() | ![]() | **Cobalt Circlet** | 10 [Cobalt Bar](https://terraria.gamepedia.com/Cobalt_Bar)s at a [Pre-Hardmode Anvil](https://terraria.gamepedia.com/Pre-Hardmode_Anvils) | TBA |  |  | TBA
 | ![]()  | ![]() | **Palladium Circlet** | 12 [Palladium Bar](https://terraria.gamepedia.com/Palladium_Bar)s at a [Pre-Hardmode Anvil](https://terraria.gamepedia.com/Pre-Hardmode_Anvils) | TBA |  |  | Greatly increases life regeneration after striking an enemy
