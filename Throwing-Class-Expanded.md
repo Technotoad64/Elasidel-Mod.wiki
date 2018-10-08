@@ -62,6 +62,14 @@ Below is a list of all throwing-related content added in the Elasidel mod.
 </details>
 </details>
 
+## Potions
+<details>
+
+| Image  | Name | Effect | Obtaining | Buff Name |
+| :----: | :--: | ------ | --------- | :-------: |
+| ![]() | **Strongarm Potion** | 20% increased throwing velocity and 10% increased mining speed  | A [Coelacanth](https://github.com/Technotoad64/Elasidel-Mod/wiki/Cavern-Expansion#pre-hardmode-1), a [Waterleaf](https://terraria.gamepedia.com/Waterleaf), and a [Bottled Water](https://terraria.gamepedia.com/Bottled_Water) | Strongarm |
+</details>
+
 ## Armor
 <details>
 
