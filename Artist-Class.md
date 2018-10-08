@@ -18,10 +18,10 @@ The Artist class has two main types of weapons: Scribblers and Painters. All wea
 
 * Imagination: a resource that allows painters to be used, similar in function to mana. Imagination drains while extending the line of a painter, and regenerates naturally. Imagination regeneration rate decreases from taking damage, and will increase or decrease depending on the biome the player is currently in.
 
+## Weapons
+<details>
 
-**Hat**: Beret
-
-## Sprayers
+### Sprayers
 <details>
 
 | Image  | Name | Obtaining | Applies | Projectile |
@@ -32,10 +32,10 @@ The Artist class has two main types of weapons: Scribblers and Painters. All wea
 | ![](https://i.imgur.com/PiTz7oK.png) | **Skeletron Primer**  | 20 [Souls of Fright](https://terraria.gamepedia.com/Soul_of_Fright), 18 [Hallowed Bars](https://terraria.gamepedia.com/Hallowed_Bar), and 15 [Wire](https://terraria.gamepedia.com/Wire) | [Primer](https://github.com/Technotoad64/Jon-gedel-Nu-telkoltak-Mod/wiki/Buffs-and-Debuffs#debuffs) |
 </details>
 
-## Scribblers
+### Scribblers
 <details>
 
-### Wood Pencils
+#### Wood Pencils
 <details>
 
 | Image  | Name | Obtaining | Notes | Tooltip | Projectile |
@@ -71,7 +71,7 @@ The Artist class has two main types of weapons: Scribblers and Painters. All wea
 ³This item is dependant on [SacredTools](http://sacredtools.gamepedia.com) Mod
 </details>
 
-### Mechanical Pencils
+#### Mechanical Pencils
 <details>
 
 | Image  | Name | Obtaining | Tooltip | Projectile |
@@ -79,7 +79,7 @@ The Artist class has two main types of weapons: Scribblers and Painters. All wea
 | ![]() | **TBA**  | TBA | |
 </details>
 
-### Colored Pencils
+#### Colored Pencils
 <details>
 
 | Image  | Name | Obtaining | Tooltip | Projectile |
@@ -87,7 +87,7 @@ The Artist class has two main types of weapons: Scribblers and Painters. All wea
 | ![]() | **TBA**  | TBA | |
 </details>
 
-### Other Pencils
+#### Other Pencils
 <details>
 
 | Image  | Name | Obtaining | Tooltip | Projectile |
@@ -103,7 +103,7 @@ The Artist class has two main types of weapons: Scribblers and Painters. All wea
 | ![]() | **Watercolour Pencil**  | TBA | |
 </details>
 
-### Ballpoint Pens
+#### Ballpoint Pens
 <details>
 
 | Image  | Name | Obtaining | Tooltip | Notes | Projectile |
@@ -148,10 +148,10 @@ The Artist class has two main types of weapons: Scribblers and Painters. All wea
 </details>
 </details>
 
-## Painters
+### Painters
 <details>
 
-### Ink-Based
+#### Ink-Based
 <details>
 
 | Image  | Name | Obtaining | Other | Tooltip | Projectile | Fluidity | Permanence | Setting Time |
@@ -183,7 +183,7 @@ The Artist class has two main types of weapons: Scribblers and Painters. All wea
 | ![]() | **Hydrochloric Highlighter**  | A Porous Nib and 15 Hydrochloric Acid | | | | Medium | Medium | Low |
 </details>
 
-### Paint-Based
+#### Paint-Based
 <details>
 
 | Image  | Name | Obtaining | Other | Tooltip | Projectile | Fluidity | Permanence | Setting Time |
@@ -209,12 +209,13 @@ The Artist class has two main types of weapons: Scribblers and Painters. All wea
 | ![](https://i.imgur.com/ADkaHL6.png) | **Van Ghost's Roundbrush**  | Dropped by [Van Ghost](https://github.com/Technotoad64/Jon-gedel-Nu-telkoltak-Mod/wiki/Bosses#van-ghost) | Projectile passes through solid blocks | | ![]() | High | Low | Medium
 </details>
 
-### Pastel-Based
+#### Pastel-Based
 <details>
 
 | Image  | Name | Obtaining | Other | Tooltip | Projectile | Fluidity | Permanence | Setting Time |
 | :----: | :--: | --------- | :---: | ------- | :--------: | -------- | ---------- | ------------ |
 | ![]() | **Beeswax Crayon**  | 14 [Bee Wax](https://terraria.gamepedia.com/Bee_Wax) and a Yellow Dye | Trail steadily releases Bees | | | Low | Medium | Medium |
+</details>
 </details>
 </details>
 </details>
@@ -234,7 +235,7 @@ The Artist class has two main types of weapons: Scribblers and Painters. All wea
 | Image  | Name | Effect | Obtaining | Notes |
 | :----: | :--: | ------ | --------- | ----- |
 | ![]() | **Blending Stump** | Pencil projectiles "overshoot" the cursor, reducing the need for scribbling motions | TBA |  |
-| ![]() | **Inkwell** | Ink-based weapons [TBA] | TBA |  |
+| ![]() | **Inkwell** | Ink-based Painters' trails randomly "drip" ink projectiles | 6 [Clay Pots](https://terraria.gamepedia.com/Clay_Pot) and a Brown, Black, Blue, Red, Purple, and Silver [Dye](https://terraria.gamepedia.com/Dyes) at a pre-hardmode anvil |  |
 | ![]() | **Earth's Gift** | 8% reduced Imagination consumption | Harvested from [Cave Flowers](https://github.com/Technotoad64/Elasidel-Mod/wiki/Cavern-Expansion#pre-hardmode-2) |  |
 | ![]() | **Paint Pot Set** | Paint-based Painters' trails randomly "drip" [Paint](https://terraria.gamepedia.com/Paintball_Gun) projectiles | 6 [Clay Pots](https://terraria.gamepedia.com/Clay_Pot) and a Red, Orange, Yellow, Green, Blue, and Violet [Paint](https://terraria.gamepedia.com/Paint) at a pre-hardmode anvil |  |
 | ![]() | **Calligraphic Pounce** | When a painter's projectile touches a solid tile, instead of dissipating, it will break free of the cursor's control and ricochet from all tiles for the remaining duration of its setting time, continuing to drain Imagination | 30 [Bones](https://terraria.gamepedia.com/Bone), 15 [Coral](https://terraria.gamepedia.com/Coral), and 10 [Seashell](https://terraria.gamepedia.com/Seashell) |  |
@@ -247,4 +248,12 @@ The Artist class has two main types of weapons: Scribblers and Painters. All wea
 | Image | Worn | Name | Obtaining | Head | Chest | Legs | Set Bonus |
 | :---: | :--: | :--: | --------- | ---- | ----- | ---- | --------- |
 | ![]() | **Landscape Armor** | TBA | TBA | Double tap [▼ Down/▲ Up] to switch between illusion-of-depth techniques; Increased Artistic damage scaling on Imagination regen rate |
+| ![]() | ![]() | **Cobalt Beret** | 10 [Cobalt Bar](https://terraria.gamepedia.com/Cobalt_Bar)s at a [Pre-Hardmode Anvil](https://terraria.gamepedia.com/Pre-Hardmode_Anvils) | TBA |  |  | TBA
+| ![]()  | ![]() | **Palladium Beret** | 12 [Palladium Bar](https://terraria.gamepedia.com/Palladium_Bar)s at a [Pre-Hardmode Anvil](https://terraria.gamepedia.com/Pre-Hardmode_Anvils) | TBA |  |  | Greatly increases life regeneration after striking an enemy
+| ![]()  | ![]() | **Mythril Beret** | 10 [Mythril Bar](https://terraria.gamepedia.com/Mythril_Bar)s at a [Hardmode Anvil](https://terraria.gamepedia.com/Hardmode_Anvils) | TBA |  |  | TBA
+| ![]()  | ![]() | **Orichalcum Beret** | 12 [Orichalcum Bar](https://terraria.gamepedia.com/Orichalcum_Bar)s at a [Hardmode Anvil](https://terraria.gamepedia.com/Hardmode_Anvils) | TBA |  |  | Flower petals will fall on your target for extra damage
+| ![]()  | ![]() | **Adamantite Beret** | 12 [Adamantite Bar](https://terraria.gamepedia.com/Adamantite_Bar)s at a [Hardmode Anvil](https://terraria.gamepedia.com/Hardmode_Anvils) | TBA |  |  | TBA
+| ![]()  | ![]() | **Titanium Beret** | 13 [Titanium Bar](https://terraria.gamepedia.com/Titanium_Bar)s at a [Hardmode Anvil](https://terraria.gamepedia.com/Hardmode_Anvils) | TBA |  |  | Briefly become invulnerable after striking an enemy
+| ![]()  | ![]() | **Hallowed Beret** | 12 [Hallowed Bar](https://terraria.gamepedia.com/Hallowed_Bar)s at a [Hardmode Anvil](https://terraria.gamepedia.com/Hardmode_Anvils) | TBA |  |  | TBA
+| ![]()  | ![]() | **Chlorophyte Beret** | 12 [Chlorophyte Bar](https://terraria.gamepedia.com/Chlorophyte_Bar)s at a [Hardmode Anvil](https://terraria.gamepedia.com/Hardmode_Anvils) | TBA |  |  | Summons a powerful leaf crystal to shoot at nearby enemies
 | ![]() | **Stijlmeester Armor** | TBA | 30 Spectoplasm and 10 Cursed Cloth | Double tap [▼ Down/▲ Up] to switch between artistic styles; Increased Artistic damage scaling on Imagination regen rate |
