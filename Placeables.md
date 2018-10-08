@@ -74,13 +74,53 @@ Crafted from 15 [**Wood**](Terraria.gamepedia.com/Wood) (any), 15 [**Wire**](htt
 
 ## House Furniture
 <details>
+| Icon | Placed | Name | Dimensions | Other |
+| :--: | :----: | :--: | :--------: | ----- |
+| ![]() | ![]() | Taupewood Bathtub | 4 wide × 2 high |
+| ![]() | ![]() | Taupewood Bed | 4 wide × 2 high |
+| ![]() | ![]() | Taupewood Bookcase | 3 wide × 4 high |
+| ![]() | ![]() | Taupewood Candelabra | 2 wide × 2 high |
+| ![]() | ![]() | Taupewood Candle | 1 wide × 1 high |
+| ![]() | ![]() | Taupewood Chandelier | 3 wide × 3 high |
+| ![]() | ![]() | Taupewood Chair | 1 wide × 2 high |
+| ![]() | ![]() | Taupewood Chest | 2 wide × 2 high |
+| ![]() | ![]() | Taupewood Clock | 2 wide × 5 high |
+| ![]() | ![]() | Taupewood Door | 2 wide × 3 high |
+| ![]() | ![]() | Taupewood Dresser | 3 wide × 2 high |
+| ![]() | ![]() | Taupewood Lamp | 1 wide × 3 high |
+| ![]() | ![]() | Taupewood Lantern | 1 wide × 2 high |
+| ![]() | ![]() | Taupewood Piano | 3 wide × 2 high |
+| ![]() | ![]() | Taupewood Platform | 1 wide × 1 high |
+| ![]() | ![]() | Taupewood Sink | 2 wide × 2 high |
+| ![]() | ![]() | Taupewood Sofa | 3 wide × 2 high |
+| ![]() | ![]() | Taupewood Table | 2 wide × 2 high |
+| ![]() | ![]() | Taupewood Work Bench | 2 wide × 1 high |
+| ![]() | ![]() | Penumbrawood Bathtub | 4 wide × 2 high |
+| ![]() | ![]() | Penumbrawood Bed | 4 wide × 2 high |
+| ![]() | ![]() | Penumbrawood Bookcase | 3 wide × 4 high |
+| ![]() | ![]() | Penumbrawood Candelabra | 2 wide × 2 high |
+| ![]() | ![]() | Penumbrawood Candle | 1 wide × 1 high |
+| ![]() | ![]() | Penumbrawood Chandelier | 3 wide × 3 high |
+| ![]() | ![]() | Penumbrawood Chair | 1 wide × 2 high |
+| ![]() | ![]() | Penumbrawood Chest | 2 wide × 2 high |
+| ![]() | ![]() | Penumbrawood Clock | 2 wide × 5 high |
+| ![]() | ![]() | Penumbrawood Door | 2 wide × 3 high |
+| ![]() | ![]() | Penumbrawood Dresser | 3 wide × 2 high |
+| ![]() | ![]() | Penumbrawood Lamp | 1 wide × 3 high |
+| ![]() | ![]() | Penumbrawood Lantern | 1 wide × 2 high |
+| ![]() | ![]() | Penumbrawood Piano | 3 wide × 2 high |
+| ![]() | ![]() | Penumbrawood Platform | 1 wide × 1 high |
+| ![]() | ![]() | Penumbrawood Sink | 2 wide × 2 high |
+| ![]() | ![]() | Penumbrawood Sofa | 3 wide × 2 high |
+| ![]() | ![]() | Penumbrawood Table | 2 wide × 2 high |
+| ![]() | ![]() | Penumbrawood Work Bench | 2 wide × 1 high |
 </details>
 
 ## Miscellaneous 
 <details>
 
-| Icon | Placed | Name | Dimensions | Tooltip |
-| :--: | :----: | :--: | :--------: | ------- |
+| Icon | Placed | Name | Dimensions | Other |
+| :--: | :----: | :--: | :--------: | ----- |
 | ![](https://i.imgur.com/BY8yGZ3.png) | ![](https://i.imgur.com/eWLfdLH.png) | Pink Banner | 1 wide × 3 high |
 | ![](https://i.imgur.com/1knMdSZ.png) | ![]() | Hellenic Torch | 1 wide × 1 high |
 </details>
