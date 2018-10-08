@@ -10,8 +10,6 @@
 
 * Reach: a bonus to how far away from the player barriers can be placed, in tiles. Reach caps at +10.
 
-**Hat**: Top Hat
-
 ## Fields
 
 **Fields** appear as areas that persist and follow the player, with the player always at the area's center. Fields "decay" (shrink) over time, meaning that they have to be refreshed, some more frequently than others. Fields deal no damage to projectiles.
@@ -118,8 +116,16 @@ For reference, [HERE](https://d1u5p3l4wpay3k.cloudfront.net/terraria_gamepedia/t
 ## Armor sets
 <details>
 
-| Image | Worn | Name | Defense | Obtaining | Set Bonus |
-| :---: | :--: | :--: | :-----: | --------- | --------- |
-| ![](https://i.imgur.com/EGBZP1W.png) | ![](https://i.imgur.com/wPzZGOt.png) | **Corporate Armor** | 18 | Crafted with [Shadow Scales](https://terraria.gamepedia.com/Shadow_Scale), [Silk](https://terraria.gamepedia.com/Silk), and Violet Thread | Increased Illusory damage and reduced dissipation and decay speed. Set Bonus: Further decay speed reduction for Auditory weapons | 
-| ![](https://i.imgur.com/RirRa4c.png) | ![](https://i.imgur.com/Hgmz3Zj.png) | **Karmazyni Armor** | 18 | Crafted with [Tissue Samples](https://terraria.gamepedia.com/Tissue_Sample), [Silk](https://terraria.gamepedia.com/Silk), and Red Thread | Boosts Illusory damage, and slows dissipation and decay speed. Set Bonus: Optical Magnification |
+| Image | Worn | Name | Obtaining | Head | Chest | Legs | Set Bonus |
+| :---: | :--: | :--: | --------- | ---- | ----- | ---- | --------- |
+| ![](https://i.imgur.com/EGBZP1W.png) | ![](https://i.imgur.com/wPzZGOt.png) | **Corporate Armor** | Crafted with [Shadow Scales](https://terraria.gamepedia.com/Shadow_Scale), [Silk](https://terraria.gamepedia.com/Silk), and Violet Thread | 4 Defense, 5% increased Illusory damage, 15% reduced dissipation and decay speed | 7 Defense, 5% increased Illusory damage | 6 Defense, 5% increased Illusory damage | 30% reduced Auditory decay speed | 
+| ![](https://i.imgur.com/RirRa4c.png) | ![](https://i.imgur.com/Hgmz3Zj.png) | **Karmazyni Armor** | Crafted with [Tissue Samples](https://terraria.gamepedia.com/Tissue_Sample), [Silk](https://terraria.gamepedia.com/Silk), and Red Thread | 4 Defense, 5% increased Illusory damage, 15% reduced dissipation and decay speed | 7 Defense, 5% increased Illusory damage | 6 Defense, 5% increased Illusory damage | 30% increased damage for barriers |
+| ![]() | ![]() | **Cobalt Top Hat** | 10 [Cobalt Bar](https://terraria.gamepedia.com/Cobalt_Bar)s at a [Pre-Hardmode Anvil](https://terraria.gamepedia.com/Pre-Hardmode_Anvils) | TBA |  |  | TBA
+| ![]()  | ![]() | **Palladium Top Hat** | 12 [Palladium Bar](https://terraria.gamepedia.com/Palladium_Bar)s at a [Pre-Hardmode Anvil](https://terraria.gamepedia.com/Pre-Hardmode_Anvils) | TBA |  |  | Greatly increases life regeneration after striking an enemy
+| ![]()  | ![]() | **Mythril Top Hat** | 10 [Mythril Bar](https://terraria.gamepedia.com/Mythril_Bar)s at a [Hardmode Anvil](https://terraria.gamepedia.com/Hardmode_Anvils) | TBA |  |  | TBA
+| ![]()  | ![]() | **Orichalcum Top Hat** | 12 [Orichalcum Bar](https://terraria.gamepedia.com/Orichalcum_Bar)s at a [Hardmode Anvil](https://terraria.gamepedia.com/Hardmode_Anvils) | TBA |  |  | Flower petals will fall on your target for extra damage
+| ![]()  | ![]() | **Adamantite Top Hat** | 12 [Adamantite Bar](https://terraria.gamepedia.com/Adamantite_Bar)s at a [Hardmode Anvil](https://terraria.gamepedia.com/Hardmode_Anvils) | TBA |  |  | TBA
+| ![]()  | ![]() | **Titanium Top Hat** | 13 [Titanium Bar](https://terraria.gamepedia.com/Titanium_Bar)s at a [Hardmode Anvil](https://terraria.gamepedia.com/Hardmode_Anvils) | TBA |  |  | Briefly become invulnerable after striking an enemy
+| ![]()  | ![]() | **Hallowed Top Hat** | 12 [Hallowed Bar](https://terraria.gamepedia.com/Hallowed_Bar)s at a [Hardmode Anvil](https://terraria.gamepedia.com/Hardmode_Anvils) | TBA |  |  | TBA
+| ![]()  | ![]() | **Chlorophyte Top Hat** | 12 [Chlorophyte Bar](https://terraria.gamepedia.com/Chlorophyte_Bar)s at a [Hardmode Anvil](https://terraria.gamepedia.com/Hardmode_Anvils) | TBA |  |  | Summons a powerful leaf crystal to shoot at nearby enemies
 </details>
