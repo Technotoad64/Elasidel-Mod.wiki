@@ -50,7 +50,7 @@ Below is a list of content added to Cavern-level environments by the Elasidel mo
 
 | Image | Name | Block | Location | Drops | Notes |
 | :---: | :--: | :---: | :------: | :---: | ----- |
-| ![]() | **Cave Flower** | [Mossy Stone](https://terraria.gamepedia.com/Moss) | Underground Purity | Earth's Gift (5% chance) | Glows dim white
+| ![]() | **Cave Flower** | [Mossy Stone](https://terraria.gamepedia.com/Moss) | Underground Purity | [Earth's Gift](https://github.com/Technotoad64/Elasidel-Mod/wiki/Artist-Class#accessories) (5% chance) | Glows dim white
 | ![]() | **Shadow Moss** | [Ebonstone](https://terraria.gamepedia.com/Ebonstone_Block) | Underground Corruption | None |
 | ![]() | **Blood Moss** | [Crimstone](https://terraria.gamepedia.com/Crimstone_Block) | Underground Crimson | None |
 | ![]() | **Vile Cave Flower** | Shadow Moss | Underground Corruption | [Cursed Flame](https://terraria.gamepedia.com/Cursed_Flame) (30% chance) | Glows dim green
