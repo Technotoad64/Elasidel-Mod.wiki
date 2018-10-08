@@ -8,8 +8,8 @@ Below is a list of content added to Cavern-level environments by the Elasidel mo
 
 | Image | Name | Behaviour | Location | Drops |
 | :---: | :--: | :-------: | :------: | ----- |
-| ![]() | **Marble Pawn** | [Slime AI](https://terraria.gamepedia.com/Slime_AI) | [Marble Cave](https://terraria.gamepedia.com/Marble_Cave)| [Marble Blocks](https://terraria.gamepedia.com/Marble_Block), piece of [Gladiator Set](https://terraria.gamepedia.com/Gladiator_armor) (rarely) |
-| ![]() | **Granite Pawn** | [Slime AI](https://terraria.gamepedia.com/Slime_AI) | [Granite Cave](https://terraria.gamepedia.com/Granite_Cave)| [Granite Blocks](https://terraria.gamepedia.com/Granite_Block), [Night Vision Helmet](https://terraria.gamepedia.com/Night_Vision_Helmet) (rarely) |
+| ![]() | **Marble Pawn** | [Slime AI](https://terraria.gamepedia.com/Slime_AI) | [Marble Cave](https://terraria.gamepedia.com/Marble_Cave) | [Chiseled Marble Chunk](https://github.com/Technotoad64/Elasidel-Mod/wiki/Crafting-Materials#pre-hardmode), [Marble Blocks](https://terraria.gamepedia.com/Marble_Block), piece of [Gladiator Set](https://terraria.gamepedia.com/Gladiator_armor) (rarely) |
+| ![]() | **Granite Pawn** | [Slime AI](https://terraria.gamepedia.com/Slime_AI) | [Granite Cave](https://terraria.gamepedia.com/Granite_Cave) | [Chiseled Granite Chunk](https://github.com/Technotoad64/Elasidel-Mod/wiki/Crafting-Materials#pre-hardmode), [Granite Blocks](https://terraria.gamepedia.com/Granite_Block), [Night Vision Helmet](https://terraria.gamepedia.com/Night_Vision_Helmet) (rarely) |
 </details>
 
 ### Hardmode
