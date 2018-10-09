@@ -103,7 +103,12 @@ The yoyos on the table below are all crafted with a [bane](https://github.com/Te
 
 | Image  | Name | Effect | Obtaining | Other |
 | :----: | :--: | ------ | --------- | ----- |
-| ![]() | **TBA** | TBA | TBA | TBA |
+| ![]() | **Blue Counterweight Balloon** | TBA | A Blue [Counterweight](https://terraria.gamepedia.com/Counterweight) and a [Cloud in a Balloon](https://terraria.gamepedia.com/Cloud_in_a_Balloon) | TBA |
+| ![]() | **Red Counterweight Balloon** | TBA | A Red [Counterweight](https://terraria.gamepedia.com/Counterweight) and a [Blizzard in a Balloon](https://terraria.gamepedia.com/Blizzard_in_a_Balloon) | TBA |
+| ![]() | **Yellow Counterweight Balloon** | TBA | A Yellow [Counterweight](https://terraria.gamepedia.com/Counterweight) and a [Sandstorm in a Balloon](https://terraria.gamepedia.com/Sandstorm_in_a_Balloon) | TBA |
+| ![]() | **Green Counterweight Balloon** | TBA | A Green [Counterweight](https://terraria.gamepedia.com/Counterweight) and a [Fart in a Balloon](https://terraria.gamepedia.com/Fart_in_a_Balloon) | TBA |
+| ![]() | **Purple Counterweight Balloon** | TBA | A Purple [Counterweight](https://terraria.gamepedia.com/Counterweight) and a [Sharkron Balloon](https://terraria.gamepedia.com/Sharkron_Balloon) | TBA |
+| ![]() | **Bundle of Counterweight Balloons** | TBA | A Blue Counterweight Balloon, a Red Counterweight Balloon, and a Yellow Counterweight Balloon | TBA |
 </details>
 
 ## Armor
