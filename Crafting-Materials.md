@@ -7,10 +7,10 @@ A crafting material is an item used to make one or more other items. Only items 
 
 | Image  | Name | Obtaining | Used to Craft | Other |
 | :----: | :--: | --------- | :-----------: | :---: |
-| ![]() | **Silver Nib** | 8 [Silver Bars](https://terraria.gamepedia.com/Silver_Bar) at a Pre-Hardmode Anvil | TBA |  |
-| ![]() | **Tungsten Nib** | 8 [Tungsten Bars](https://terraria.gamepedia.com/Tungsten_Bar) at a Pre-Hardmode Anvil | TBA |  |
-| ![]() | **Porous Nib** | 12 [Clay Blocks](https://terraria.gamepedia.com/Clay_Block) at a [Furnace](https://terraria.gamepedia.com/Furnace) | TBA |  |
-| ![]() | **Ballpoint Nib** | A Silver nib and a [](https://terraria.gamepedia.com/Silver_Bullet) or a Tungsten nib and a [Tungsten Bullet](https://github.com/Technotoad64/Elasidel-Mod/wiki/Other-Classes#ammo) | Basic Black Ballpoint, Green Acid Pen, Chlorophyte Pen |  |
+| ![]() | **Silver Nib** | 8 [Silver Bars](https://terraria.gamepedia.com/Silver_Bar) at a Pre-Hardmode Anvil | Flaming Quill, Harpy Quill, Bony Quill, Frozen Quill, Bee-Wing Quill, Black Fairy Quill, Vampiric Quill, Butterfly Quill, Spooky Quill |  |
+| ![]() | **Tungsten Nib** | 8 [Tungsten Bars](https://terraria.gamepedia.com/Tungsten_Bar) at a Pre-Hardmode Anvil | Flaming Quill, Harpy Quill, Bony Quill, Frozen Quill, Bee-Wing Quill, Black Fairy Quill, Vampiric Quill, Butterfly Quill, Spooky Quill |  |
+| ![]() | **Porous Nib** | 12 [Clay Blocks](https://terraria.gamepedia.com/Clay_Block) at a [Furnace](https://terraria.gamepedia.com/Furnace) | Cursed Highlighter, Ichor Highlighter, Allicin Highlighter, Ferrous Highlighter, Subzero Highlighter, Hydrochloric Highlighter |  |
+| ![]() | **Ballpoint Nib** | A Silver nib and a [Silver Bullet](https://terraria.gamepedia.com/Silver_Bullet) or a Tungsten nib and a [Tungsten Bullet](https://github.com/Technotoad64/Elasidel-Mod/wiki/Other-Classes#ammo) | Basic Black Ballpoint, Green Acid Pen, Chlorophyte Pen |  |
 | ![]() | **Chiseled Marble Chunk** | Dropped by [Marble Pawns](https://github.com/Technotoad64/Elasidel-Mod/wiki/Cavern-Expansion#pre-hardmode) | Chessmaster Armor |  |
 | ![]() | **Chiseled Granite Chunk** | Dropped by [Granite Pawns](https://github.com/Technotoad64/Elasidel-Mod/wiki/Cavern-Expansion#pre-hardmode) | Chessmaster Armor |  |
 | ![]() | **Tallow** | TBA | TBA |  |
@@ -50,8 +50,8 @@ A crafting material is an item used to make one or more other items. Only items 
 | Image  | Name | Obtaining | Used to Craft | Other |
 | :----: | :--: | --------- | :-----------: | :---: |
 | ![](https://i.imgur.com/LovJt4u.png) | **Black Blood** | Bought from Kishin or Maniac post-Plantera | [Vajra](https://github.com/Technotoad64/Elasidel-Mod/wiki/Throwing-Class-Expanded), [Uncanny Sword](https://github.com/Technotoad64/Elasidel-Mod/wiki/Others), [Rose Thorn Storm](https://github.com/Technotoad64/Elasidel-Mod/wiki/Others), and [Arachne Head](https://github.com/Technotoad64/Elasidel-Mod/wiki/Others) |  |
-| ![](https://i.imgur.com/ul4cfzI.png) | **Cursed Cloth** | Crafted with 5 [Ectoplasm](https://terraria.gamepedia.com/Ectoplasm) and 3 [Silk](https://terraria.gamepedia.com/Silk) at a [Loom](https://terraria.gamepedia.com/Loom) | TBA | Can be used on the [Cursed Painting](https://github.com/Technotoad64/Elasidel-Mod/wiki/Cursed-Painting) to summon the [Van Ghost](https://github.com/Technotoad64/Elasidel-Mod/wiki/Bosses) Boss |
-| ![](https://i.imgur.com/HdZ8pPd.png) | **Spectoplasm** | 15-25 dropped by [Van Ghost](https://github.com/Technotoad64/Elasidel-Mod/wiki/Bosses) |
+| ![](https://i.imgur.com/ul4cfzI.png) | **Cursed Cloth** | Crafted with 5 [Ectoplasm](https://terraria.gamepedia.com/Ectoplasm) and 3 [Silk](https://terraria.gamepedia.com/Silk) at a [Loom](https://terraria.gamepedia.com/Loom) | [Stijlmeester Armor](https://github.com/Technotoad64/Elasidel-Mod/wiki/Artist-Class#armor) | Can be used on the [Cursed Painting](https://github.com/Technotoad64/Elasidel-Mod/wiki/Cursed-Painting) to summon the [Van Ghost](https://github.com/Technotoad64/Elasidel-Mod/wiki/Bosses) Boss |
+| ![](https://i.imgur.com/HdZ8pPd.png) | **Spectoplasm** | 15-25 dropped by [Van Ghost](https://github.com/Technotoad64/Elasidel-Mod/wiki/Bosses) | [Stijlmeester Armor](https://github.com/Technotoad64/Elasidel-Mod/wiki/Artist-Class#armor)
 | ![](https://forums.terraria.org/index.php?attachments/mercurial-fragment-ex-low-res-png.193444/) | **Mercurial Fragment**  | Dropped by Mercurial Pillar; crafted from three of any fragment | [Mercurial](https://github.com/Technotoad64/Elasidel-Mod/wiki/Acrobat-Class) | Acrobat |
 | ![](https://i.imgur.com/k9h9Z4m.png) | **Tesseract Fragment** | Dropped by Tesseract Pillar; crafted from three of any fragment | [Delirium](https://github.com/Technotoad64/Elasidel-Mod/wiki/Illusionist-Class) | Illusionist |
 | ![](https://i.imgur.com/o4m9aU1.png) | **Comet Fragment** | Dropped by Comet Pillar; crafted from three of any fragment | [TBA] | Artist |
