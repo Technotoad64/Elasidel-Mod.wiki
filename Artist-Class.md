@@ -159,9 +159,8 @@ The Artist class has two main types of weapons: Scribblers and Painters. All wea
 | ![]() | **India Ink Brush**  | TBA | | | | High | High | High |
 | ![]() | **Squid-Ink Brush**  | TBA | | _"Woomy!"_ | | Medium | Low | High |
 | ![]() | **Octobrush**  | TBA | | _"Veemo!"_ | | Medium | Low | Medium |
-| ![]() | **Fude Pen** | Rarely sold by Traveling Merchant | | _A strange hybrid of pen and brush_ | | High | High | High |
+| ![]() | **Fude Pen** | Sold by Traveling Merchant | | _A strange hybrid of pen and brush_ | | High | High | High |
 | ![]() | **SCP-067** | TBA | Independently seeks out furthest enemy within 100 tiles, returns to player, and repeats the process until Setting Time or Imagination runs out | _Just needs to borrow control of your arm for a bit..._ | | High | High | High |
-| ![]() | **Dip Pen**  | TBA | | | | High | Medium | High |
 | ![]() | **Flaming Quill**  | A [Fire Feather](https://terraria.gamepedia.com/Fire_Feather) and a [Silver or Tungsten Nib](https://github.com/Technotoad64/Elasidel-Mod/wiki/Crafting-Materials#pre-hardmode) | | | | High | Medium | High |
 | ![]() | **Harpy Quill**  | A [Giant Harpy Feather](https://terraria.gamepedia.com/Giant_Harpy_Feather) and a [Silver or Tungsten Nib](https://github.com/Technotoad64/Elasidel-Mod/wiki/Crafting-Materials#pre-hardmode) | | | | High | Medium | High |
 | ![]() | **Bony Quill**  | A [Bone Feather](https://terraria.gamepedia.com/Bone_Feather) and a [Silver or Tungsten Nib](https://github.com/Technotoad64/Elasidel-Mod/wiki/Crafting-Materials#pre-hardmode) | | | | High | Medium | High |
@@ -171,7 +170,6 @@ The Artist class has two main types of weapons: Scribblers and Painters. All wea
 | ![]() | **Vampiric Quill**  | A [Broken Bat Wing](https://terraria.gamepedia.com/Broken_Bat_Wing) and a [Silver or Tungsten Nib](https://github.com/Technotoad64/Elasidel-Mod/wiki/Crafting-Materials#pre-hardmode) | | | | High | Medium | High |
 | ![]() | **Butterfly Quill**  | [Butterfly Dust](https://terraria.gamepedia.com/Butterfly_Dust) and a [Silver or Tungsten Nib](https://github.com/Technotoad64/Elasidel-Mod/wiki/Crafting-Materials#pre-hardmode) | | | | High | Medium | High |
 | ![]() | **Spooky Quill**  | A [Spooky Twig](https://terraria.gamepedia.com/Spooky_Twig) and a [Silver or Tungsten Nib](https://github.com/Technotoad64/Elasidel-Mod/wiki/Crafting-Materials#pre-hardmode) | | | | High | Medium | High |
-| ![]() | **Dry-Erase Marker**  | TBA | | | | Medium | Low | Low |
 | ![]() | **Cursed Highlighter**  | A Porous Nib, 20 [Cursed Flame](https://terraria.gamepedia.com/Cursed_Flame), and 15 [Souls of Night](https://terraria.gamepedia.com/Soul_of_Night) | | | | Medium | Medium | Low |
 | ![]() | **Ichor Highlighter**  | A Porous Nib, 20 [Ichor](https://terraria.gamepedia.com/Ichor), and 15 [Souls of Night](https://terraria.gamepedia.com/Soul_of_Night) | | | | Medium | Medium | Low |
 | ![]() | **Permanent Marker**  | TBA | | | | Medium | High | Low |
@@ -256,4 +254,4 @@ The Artist class has two main types of weapons: Scribblers and Painters. All wea
 | ![]()  | ![]() | **Titanium Beret** | 13 [Titanium Bar](https://terraria.gamepedia.com/Titanium_Bar)s at a [Hardmode Anvil](https://terraria.gamepedia.com/Hardmode_Anvils) | TBA |  |  | Briefly become invulnerable after striking an enemy
 | ![]()  | ![]() | **Hallowed Beret** | 12 [Hallowed Bar](https://terraria.gamepedia.com/Hallowed_Bar)s at a [Hardmode Anvil](https://terraria.gamepedia.com/Hardmode_Anvils) | TBA |  |  | TBA
 | ![]()  | ![]() | **Chlorophyte Beret** | 12 [Chlorophyte Bar](https://terraria.gamepedia.com/Chlorophyte_Bar)s at a [Hardmode Anvil](https://terraria.gamepedia.com/Hardmode_Anvils) | TBA |  |  | Summons a powerful leaf crystal to shoot at nearby enemies
-| ![]() | ![]() | **Stijlmeester Armor** | 30 Spectoplasm and 10 Cursed Cloth | TBA |  |  | Double tap [▼ Down/▲ Up] to switch between artistic styles; Increased Artistic damage scaling on Imagination regen rate |
+| ![]() | ![]() | **Stijlmeester Armor** | 30 [Spectoplasm](https://github.com/Technotoad64/Elasidel-Mod/wiki/Crafting-Materials#post-plantera) and 10 [Cursed Cloth](https://github.com/Technotoad64/Elasidel-Mod/wiki/Crafting-Materials#post-plantera) | TBA |  |  | Double tap [▼ Down/▲ Up] to switch between artistic styles; Increased Artistic damage scaling on Imagination regen rate |
