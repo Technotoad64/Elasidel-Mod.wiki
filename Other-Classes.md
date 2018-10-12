@@ -5,6 +5,7 @@ Below is a list of class-specific content added in the Elasidel mod that is not 
 
 | Image  | Name | Obtaining | Projectile (if any) |
 | :----: | :--: | --------- | :-----------------: |
+| ![](https://i.imgur.com/VqKK7Mp.png) | Phosphorous | 3 Light Bulbs at a Pre-Hardmode Anvil | ![](https://i.imgur.com/wZakus0.png) |
 | ![](https://i.imgur.com/glA9VW9.png) | Orange Phaseblade | 15 [Meteorite Bars](https://terraria.gamepedia.com/Meteorite_Bar) and 10 [Amber](https://terraria.gamepedia.com/Amber) at a [Pre-Hardmode Anvil](https://terraria.gamepedia.com/Pre-Hardmode_Anvils) |
 | ![](https://i.imgur.com/3KPIigm.png) | Ochre Phaseblade | 15 [Meteorite Bars](https://terraria.gamepedia.com/Meteorite_Bar) and 10 [Citrine]() at a [Pre-Hardmode Anvil](https://terraria.gamepedia.com/Pre-Hardmode_Anvils) |
 | ![](https://i.imgur.com/i6RFqDW.png) | Lime Phaseblade | 15 [Meteorite Bars](https://terraria.gamepedia.com/Meteorite_Bar) and 10 [Limestone]() at a [Pre-Hardmode Anvil](https://terraria.gamepedia.com/Pre-Hardmode_Anvils) |
@@ -32,7 +33,6 @@ Below is a list of class-specific content added in the Elasidel mod that is not 
 | ![]() | Shackle Spear | Dropped by [Ares](https://github.com/Technotoad64/Elasidel-Mod/wiki/Olympian-Invasion) |
 | ![](https://i.imgur.com/vvaLuXD.png) | Uncanny Sword | 5 Black Blood and a [Muramasa](https://terraria.gamepedia.com/Muramasa) at a [Hardmode Anvil](https://terraria.gamepedia.com/Hardmode_Anvils) | ![](https://i.imgur.com/PYFiAwo.gif) 
 | ![]() | Earthen Claymore | Found in Caverns biome chest in the Dungeon |
-| ![](https://i.imgur.com/VqKK7Mp.png) | Phosphorous | TBA | ![](https://i.imgur.com/wZakus0.png) |
 
 ¹This item is dependant on [Thorium Mod](https://thoriummod.gamepedia.com)
 </details>
@@ -96,7 +96,12 @@ Below is a list of class-specific content added in the Elasidel mod that is not 
 
 | Image  | Name | Effect | Obtaining | Notes |
 | :----: | :--: | ------ | --------- | ----- |
-| ![]() | **Disco Necklace** | 7 added Defense, absorbs 25% of damage done to players on your team (only active above 25% life), increases movement speed after being struck, causes stars to fall and increases length of invincibility after taking damage, and gives a 10% chance to ignore fatal damage (if his happens, the player is healed by 200 health) | Paladin's Shield, Panic Necklace, Star Veil, and Disco Ball at a Tinkerer's Workshop | _"I write sins, not tragedies"_ |
+| ![]() | **Heavy Horseshoe** | 2 Defense, negates fall damage, grants immunity to fire blocks, and provides normal movement underwater and in space | [Obsidian Horseshoe](https://terraria.gamepedia.com/Obsidian_Horseshoe) and 8 [Iron](https://terraria.gamepedia.com/Iron_Bar)/[Lead](https://terraria.gamepedia.com/Lead_Bar) Bars at a Tinkerer's Workshop | |
+| ![]() | **Spiked Choker** | 1 Defense, increases armor penetration by 5, and allows the ability to climb walls | [Shackle](https://terraria.gamepedia.com/Shackle), [Shark Tooth Necklace](https://terraria.gamepedia.com/Shark_Tooth_Necklace), and [Tiger Climbing Gear](https://terraria.gamepedia.com/Tiger_Climbing_Gear) at a Tinkerer's Workshop | |
+| ![]() | **Obsidian Bracelets** | 1 Defense, grants immunity to fire blocks, reduces damage from touching lava, and inflicts fire damage on attack | [Obsidian Skull](https://terraria.gamepedia.com/Obsidian_Skull), [Obsidian Rose](https://terraria.gamepedia.com/Obsidian_Rose), and [Magma Stone](https://terraria.gamepedia.com/Magma_Stone) at a Tinkerer's Workshop | |
+| ![]() | **Obsidian Bracing** | 2 Defense, increases armor penetration by 5, allows the ability to climb walls, grants immunity to fire blocks, reduces damage from touching lava, and inflicts fire damage on attack | Spiked Choker and Obsidian Bracelets at a Tinkerer's Workshop | _"Gwah ha ha ha!"_ |
+| ![]() | **Subsurface Exploration Gear** | 3 Defense, grants the ability to swim, greatly extends underwater breathing, provides light (bright as held torch) and extra mobility on ice | [Arctic Diving Gear](https://terraria.gamepedia.com/Arctic_Diving_Gear) and Spelunking Helmet at a Tinkerer's Workshop |  |
+| ![]() | **Disco Necklace** | 7 Defense, absorbs 25% of damage done to players on your team (only active above 25% life), increases movement speed after being struck, causes stars to fall and increases length of invincibility after taking damage, and gives a 10% chance to ignore fatal damage (if his happens, the player is healed by 200 health) | Paladin's Shield, Panic Necklace, Star Veil, and Disco Ball at a Tinkerer's Workshop | _"I write sins, not tragedies"_ |
 </details>
 
 ## Armor
@@ -105,6 +110,7 @@ Below is a list of class-specific content added in the Elasidel mod that is not 
 | Image | Worn | Name | Obtaining | Head | Chest | Legs | Set Bonus |
 | :---: | :--: | :--: | --------- | ---- | ----- | ---- | --------- |
 | ![]() | ![](https://i.imgur.com/lGyjolM.png) | **Pine Tree Armor** | 75 [Pine Tree Blocks](https://terraria.gamepedia.com/Pine_Tree_Block) (Helmet: 20, Breastplate: 30, Greaves: 25) at a [Pre-Hardmode Anvil](https://terraria.gamepedia.com/Pre-Hardmode_Anvils) | 1 Defense | 2 Defense | 1 Defense | 1 Defense
+| ![]()  | ![]() | **Spelunking Helmet** | A [Mining Helmet](https://terraria.gamepedia.com/Mining_armor) and 2 Light Bulbs at a [Pre-Hardmode Anvil](https://terraria.gamepedia.com/Pre-Hardmode_Anvils) | 1 Defense, provides light when worn (brighter than Mining Helmet) _"Light up the night with your noggin."_ | 1 Defense | 1 Defense | (With [Mining Shirt](https://terraria.gamepedia.com/Mining_armor) and [Mining Pants](https://terraria.gamepedia.com/Mining_armor)) 30% increased mining speed
 | ![](https://i.imgur.com/DPxEBFB.png) | ![](https://i.imgur.com/UH7IgML.png) | **Cobalt Visor** | 10 [Cobalt Bar](https://terraria.gamepedia.com/Cobalt_Bar)s at a [Pre-Hardmode Anvil](https://terraria.gamepedia.com/Pre-Hardmode_Anvils) | TBA |  |  | TBA
 | ![](https://i.imgur.com/qYaZVZt.png)  | ![](https://i.imgur.com/tAHYkK7.png) | **Palladium Visor** | 12 [Palladium Bar](https://terraria.gamepedia.com/Palladium_Bar)s at a [Pre-Hardmode Anvil](https://terraria.gamepedia.com/Pre-Hardmode_Anvils) | TBA |  |  | Greatly increases life regeneration after striking an enemy
 | ![](https://i.imgur.com/lzXZ9nf.png)  | ![](https://i.imgur.com/RJPqOUo.png) | **Mythril Visor** | 10 [Mythril Bar](https://terraria.gamepedia.com/Mythril_Bar)s at a [Hardmode Anvil](https://terraria.gamepedia.com/Hardmode_Anvils) | TBA |  |  | TBA
