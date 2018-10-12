@@ -1,32 +1,48 @@
 Below is a list of all NPCs added in the Elasidel mod.
 
 ## ![]() Folklorist
-
 <details>
 
 The **Folklorist** is an NPC that moves into any available housing after the [TBA] is defeated. Selecting the "Story" option in the dialogue window will have the Folklorist say a piece of lore from the Elasidel mod. If the player has a [Lore Item](https://calamitymod.gamepedia.com/Lore#Lore_Items)¹, the Folklorist will trade it for the Treasure Bag of the boss that drops it, even in normal mode. The Folklorist will attack nearby enemies with a [Water Bolt](https://terraria.gamepedia.com/Water_Bolt) to defend herself. In Hardmode, she will upgrade to a [Crystal Storm](https://terraria.gamepedia.com/Crystal_Storm).
 
+### Possible Names
+<details>
+* 
+</details>
 
+### Quotes
+<details>
+* 
+</details>
 
 ### Items sold
+<details>
 
 | Image  | Name | Cost | Availability |
 | :----: | :--: | :--: | ------------ |
 | ![]() | **Ancient Pillar** | TBA | Hardmode |
 
 ¹This item is dependant on [Calamity](https://calamitymod.gamepedia.com) Mod
-
+</details>
 </details>
 
 ## ![]() Broker
-
 <details>
 
 The **Broker** is an NPC that moves into any available housing if the player has a [Defender Medal](https://terraria.gamepedia.com/Defender_Medal), [Vanquisher Medal¹](https://thoriummod.gamepedia.com/Vanquisher_Medal), [Blank Glyph²](https://spiritmod.gamepedia.com/Blank_Glyph), or [Lunar Coin³](https://sacredtools.gamepedia.com/Lunar_Coin), and there are at least 3 NPCs in the world. The Broker will attack nearby enemies with his Iodine Pen to defend himself.
 
+### Possible Names
+<details>
+* 
+</details>
 
+### Quotes
+<details>
+* 
+</details>
 
 ### Items sold
+<details>
 
 | Image  | Name | Cost | Availability |
 | :----: | :--: | :--: | ------------ |
@@ -53,16 +69,26 @@ The **Broker** is an NPC that moves into any available housing if the player has
 ²This item is dependant on [Spirit](http://spiritmod.gamepedia.com) Mod
 
 ³This item is dependant on [SacredTools](http://sacredtools.gamepedia.com) Mod
-
+</details>
 </details>
 
 ## ![](https://i.imgur.com/FNxHsPj.png) Traveling Chemist
-
 <details>
 
 The **Traveling Chemist** is an NPC that randomly spawns on the Overworld. The Traveling Chemist will attack nearby enemies with a Scarlet Tallow Wand (with Thermite Payload) to defend himself. In Hardmode, he will upgrade to a Scarlet Ivory Wand (with Infrared Payload).
 
+### Possible Names
+<details>
+* 
+</details>
+
+### Quotes
+<details>
+* 
+</details>
+
 ### Items sold
+<details>
 
 | Image  | Name | Cost | Availability |
 | :----: | :--: | :--: | ------------ |
@@ -102,13 +128,25 @@ The **Traveling Chemist** is an NPC that randomly spawns on the Overworld. The T
 | ![](https://d1u5p3l4wpay3k.cloudfront.net/terraria_gamepedia/2/2b/White_Torch.png?version=95b92fc678dafc76625ea5c44a3a21df) | **White Torch** | 1 ![](https://d1u5p3l4wpay3k.cloudfront.net/terraria_gamepedia/4/4e/Silver_Coin.png?version=ef6f4e800d43064edf4b37feb40e8fe7)| During a Full Moon or a Blood Moon |
 | ![]() | **Gray Torch** | 1 ![](https://d1u5p3l4wpay3k.cloudfront.net/terraria_gamepedia/4/4e/Silver_Coin.png?version=ef6f4e800d43064edf4b37feb40e8fe7)| During a New Moon or an Eclipse |
 </details>
+</details>
 
 ## ![](https://i.imgur.com/KHyNZXu.png) Traveling Painter
-
 <details>
 
 The **Traveling Painter** is an NPC that randomly spawns on the Overworld. The Traveling Painter will attack nearby enemies with a Foreground Filbert to defend herself.
+
+### Possible Names
+<details>
+* 
+</details>
+
+### Quotes
+<details>
+* 
+</details>
+
 ### Items sold
+<details>
 
 | Image  | Name | Cost | Availability | Notes |
 | :----: | :--: | ---: | ------------ | ----- |
@@ -141,16 +179,27 @@ The **Traveling Painter** is an NPC that randomly spawns on the Overworld. The T
 | ![]() | **Neverending Storm** | 1 ![](https://d1u5p3l4wpay3k.cloudfront.net/terraria_gamepedia/1/1f/Gold_Coin.png) | While in the [Ozone](https://github.com/Technotoad64/Elasidel-Mod/wiki/Ozone) |
 | ![]() | **Lightning Strikes** | 1 ![](https://d1u5p3l4wpay3k.cloudfront.net/terraria_gamepedia/1/1f/Gold_Coin.png) | While in the [Ozone](https://github.com/Technotoad64/Elasidel-Mod/wiki/Ozone) during [Hardmode](https://terraria.gamepedia.com/Hardmode) |
 | ![]() | **Venomous Hatred** | 1 ![](https://d1u5p3l4wpay3k.cloudfront.net/terraria_gamepedia/1/1f/Gold_Coin.png) | While in the [Lavender](https://github.com/Technotoad64/Elasidel-Mod/wiki/Lavender) during [Hardmode](https://terraria.gamepedia.com/Hardmode) |
-| ![]() | **Refugee of an Interstellar War** | 1 ![](https://d1u5p3l4wpay3k.cloudfront.net/terraria_gamepedia/1/1f/Gold_Coin.png) | While in the [Lunar Colony](https://github.com/Technotoad64/Elasidel-Mod/wiki/Lunar-Colony) after defeating [Moon Lord](https://terraria.gamepedia.com/Moon_Lord) |
+| ![]() | **Interstellar Refugee** | 1 ![](https://d1u5p3l4wpay3k.cloudfront.net/terraria_gamepedia/1/1f/Gold_Coin.png) | While in the [Lunar Colony](https://github.com/Technotoad64/Elasidel-Mod/wiki/Lunar-Colony) after defeating [Moon Lord](https://terraria.gamepedia.com/Moon_Lord) |
+</details>
 </details>
 
 ## ![](https://cdn.discordapp.com/attachments/414226376674115595/458841486767816707/Kishin_v2.png) Kishin
-
 <details>
 
 The **Kishin** is an NPC that moves into a vacant house built in the Ebony biome. The Kishin will attack nearby enemies with [Poisoned Knives](https://terraria.gamepedia.com/Poisoned_Knife) to defend himself. In Hardmode, he will upgrade to a Vajra.
 
+### Possible Names
+<details>
+* 
+</details>
+
+### Quotes
+<details>
+* 
+</details>
+
 ### Items sold
+<details>
 
 | Image  | Name | Cost | Availability |
 | :----: | :--: | :--: | ------------ |
@@ -180,14 +229,25 @@ The **Kishin** is an NPC that moves into a vacant house built in the Ebony biome
 | ![](https://i.imgur.com/14t8zlU.png) | **Diluted Purple Solution** | 12 ![](https://d1u5p3l4wpay3k.cloudfront.net/terraria_gamepedia/4/4e/Silver_Coin.png) | After any [Mechanical Boss](https://terraria.gamepedia.com/Mechanical_Bosses) has been defeated |
 | ![](https://i.imgur.com/LovJt4u.png) | **Black Blood** | 2 ![](https://d1u5p3l4wpay3k.cloudfront.net/terraria_gamepedia/1/1f/Gold_Coin.png) | During Hardmode, when Maniac is present and Plantera has been defeated |
 </details>
+</details>
 
 ## ![](https://i.imgur.com/ifxDdtq.png) Maniac
-
 <details>
 
 The **Maniac** is an NPC that moves into a vacant house built in the Carnage biome. The Maniac will attack nearby enemies with Crawler Throwing Darts to defend himself. In Hardmode, he will upgrade to Ichor Throwing Darts.
 
+### Possible Names
+<details>
+* 
+</details>
+
+### Quotes
+<details>
+* 
+</details>
+
 ### Items sold
+<details>
 
 | Image  | Name | Cost | Availability |
 | :---: | :---: | :---: | --- |
@@ -215,4 +275,5 @@ The **Maniac** is an NPC that moves into a vacant house built in the Carnage bio
 | ![](https://d1u5p3l4wpay3k.cloudfront.net/terraria_gamepedia/5/5d/Red_Solution.png) | **Red Solution** | 25 ![](https://d1u5p3l4wpay3k.cloudfront.net/terraria_gamepedia/4/4e/Silver_Coin.png) | After any [Mechanical Boss](https://terraria.gamepedia.com/Mechanical_Bosses) has been defeated |
 | ![](https://i.imgur.com/TVsZsBD.png) | **Diluted Red Solution** | 12 ![](https://d1u5p3l4wpay3k.cloudfront.net/terraria_gamepedia/4/4e/Silver_Coin.png) | After any [Mechanical Boss](https://terraria.gamepedia.com/Mechanical_Bosses) has been defeated |
 | ![](https://i.imgur.com/LovJt4u.png) | **Black Blood** | 2 ![](https://d1u5p3l4wpay3k.cloudfront.net/terraria_gamepedia/1/1f/Gold_Coin.png) | During Hardmode, when Kishin is present and Plantera has been defeated |
+</details>
 </details>
