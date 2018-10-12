@@ -13,6 +13,7 @@ A crafting material is an item used to make one or more other items. Only items 
 | ![]() | **Ballpoint Nib** | A Silver nib and a [Silver Bullet](https://terraria.gamepedia.com/Silver_Bullet) or a Tungsten nib and a [Tungsten Bullet](https://github.com/Technotoad64/Elasidel-Mod/wiki/Other-Classes#ammo) | Basic Black Ballpoint, Green Acid Pen, Chlorophyte Pen |  |
 | ![]() | **Chiseled Marble Chunk** | Dropped by [Marble Pawns](https://github.com/Technotoad64/Elasidel-Mod/wiki/Cavern-Expansion#pre-hardmode) | Chessmaster Armor |  |
 | ![]() | **Chiseled Granite Chunk** | Dropped by [Granite Pawns](https://github.com/Technotoad64/Elasidel-Mod/wiki/Cavern-Expansion#pre-hardmode) | Chessmaster Armor |  |
+| ![]() | **Light Bulb** | Harvested from [Light Flower](https://github.com/Technotoad64/Elasidel-Mod/wiki/Cavern-Expansion#pre-hardmode-2) | [Phosphorous](https://github.com/Technotoad64/Elasidel-Mod/wiki/Other-Classes#melee), [Spelunking Helmet](https://github.com/Technotoad64/Elasidel-Mod/wiki/Other-Classes#armor) | Glows when held or dropped |
 | ![]() | **Tallow** | TBA | TBA |  |
 | ![]() | **Ivory** | TBA | TBA |  |
 | ![]() | **Petroleum** | From silt/slush/desert fossil in an Extractinator | Plastic
