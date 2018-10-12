@@ -50,7 +50,8 @@ Below is a list of content added to Cavern-level environments by the Elasidel mo
 
 | Image | Name | Block | Location | Drops | Notes |
 | :---: | :--: | :---: | :------: | :---: | ----- |
-| ![]() | **Cave Flower** | [Mossy Stone](https://terraria.gamepedia.com/Moss) | Underground Purity | [Earth's Gift](https://github.com/Technotoad64/Elasidel-Mod/wiki/Artist-Class#accessories) (5% chance) | Glows dim white
+| ![]() | **Cave Flower** | [Stone](https://terraria.gamepedia.com/Stone_Block) (underside) | Underground Purity | [Earth's Gift](https://github.com/Technotoad64/Elasidel-Mod/wiki/Artist-Class#accessories) (5% chance) | Glows dim white
+| ![]() | **Cave Coral** | [Stone](https://terraria.gamepedia.com/Stone_Block) (underwater) | Underground Purity | [Coral](https://terraria.gamepedia.com/Coral) (always) |
 | ![]() | **Light Flower** | [Mossy Stone](https://terraria.gamepedia.com/Moss) | Underground Purity | [Light Bulb](https://github.com/Technotoad64/Elasidel-Mod/wiki/Crafting-Materials#pre-hardmode) (always) | Glows bright white
 | ![]() | **Shadow Moss** | [Ebonstone](https://terraria.gamepedia.com/Ebonstone_Block) | Underground Corruption | None |
 | ![]() | **Blood Moss** | [Crimstone](https://terraria.gamepedia.com/Crimstone_Block) | Underground Crimson | None |
