@@ -38,7 +38,8 @@ The **Broker** is an NPC that moves into any available housing if the player has
 
 ### Quotes
 <details>
-* 
+* "It's not *what* you know, but *who* you know."
+* "'One of a kind'? No such thing!"
 </details>
 
 ### Items sold
@@ -84,6 +85,7 @@ The **Traveling Chemist** is an NPC that randomly spawns on the Overworld. The T
 
 ### Quotes
 <details>
+*  “'I’ve a preparation / which you shall have, and by my soul’s salvation...' okay, I'll cut the Canterbury."
 * 
 </details>
 
