@@ -7,12 +7,29 @@ The **Folklorist** is an NPC that moves into any available housing after the [TB
 
 ### Possible Names
 <details>
-* 
+
+* Laura
 </details>
 
 ### Quotes
 <details>
-* 
+
+#### Normal
+<details>
+
+* Well, sit right down, and you'll hear a tale / a tale of a-- sorry, I have that song stuck in my head.
+* Just take a look, it's in a book / a reading-- sorry, I've had that song in my head all day.
+* Books are fun, books are great / let's sit down with a-- sorry, I'm sure you've heard how I am with catchy songs.
+* <Name of Tavernkeep> knows some very interesting legends from Etheria. <Name of Dryad> has a story to tell, too; she found herself visiting, somehow!
+* <Name of Angler> once told me that he '[has] a story about the time [he] caught a fish thiiiiis big!' Children have such active imaginations.
+* I've been trying to translate some ballads written by <Name of Witch Doctor>'s people. It's not easy keeping the rhyme and meter intact.
+</details>
+#### "Story"
+<details>
+
+* The Dungeon near the ocean has its cold, dark halls decorated with a multitude of masterfully-done paintings. The fate of the painter is a secret King Slime took to his grave. What was he covering up, I wonder? (Pre-Hardmode, after King Slime has been defeated)
+* The guild of traveling merchants was founded in the days of yore by a band of forest-traipsing yeoman bowmen. While the merchants seldom use bows anymore, they still carry the ideals of their ancestors.
+</details>
 </details>
 
 ### Items sold
@@ -33,13 +50,24 @@ The **Broker** is an NPC that moves into any available housing if the player has
 
 ### Possible Names
 <details>
-* 
+
+* Ray
 </details>
 
 ### Quotes
 <details>
-* "It's not *what* you know, but *who* you know."
-* "'One of a kind'? No such thing!"
+
+* It's not *what* you know, but *who* you know.
+* 'One of a kind'? No such thing!
+* The price is right!
+* Let's make a deal!
+* Deal or no deal?
+* Uh-oh, I think we might be in jeopardy... (During a Blood Moon)
+* I hear that, out in the desert, there's a pyramid with ten thousand coins' worth of treasure in it.
+* The way our taxes are calculated is weird. Is living here some kind of subscription service? (if Tax Collector is present)
+* I tried to buy stock from \<Name of Arms Dealer\>, but I wound up the butt of his jokes.
+* Interesting to see that, in this day and age, some people still choose to barter. (if Angler or Dye Trader is present)
+* \<Name of Cyborg\> tried to show me how he does markup; his version seems to involve a lot of brackets, slashes, and parentheses.
 </details>
 
 ### Items sold
@@ -80,13 +108,27 @@ The **Traveling Chemist** is an NPC that randomly spawns on the Overworld. The T
 
 ### Possible Names
 <details>
-* 
+
+* Al
+* Nick
+* Barry
+* Francis
+* Sam
+* Lawrence
+* Reggie
+* Vern
+* Eli
+* Marcus
+* Cal X.
+
 </details>
 
 ### Quotes
 <details>
-*  “'I’ve a preparation / which you shall have, and by my soul’s salvation...' okay, I'll cut the Canterbury."
-* 
+
+* Can I bother you for a drink? All I've had is distilled water, and this stuff tastes *awful.* (in desert)
+* Thermite burns at around two-and-a-half thousand degrees, so if that doesn't warm you up, I don't know what will. (in snow)
+* "...If any living creature eat or drink / a mouthful, ere he has the time to think / though he took less than makes a grain of wheat / you’ll see him fall down dying at your feet." (in Hallow)
 </details>
 
 ### Items sold
@@ -139,11 +181,27 @@ The **Traveling Painter** is an NPC that randomly spawns on the Overworld. The T
 
 ### Possible Names
 <details>
-* 
+
+* Olivia
+* Rose
+* Violet
+* Prim
+* Jade
+* Scarlet
+* Auburn
+* Rue
+* Silvia
+* Hazel
+* Mauve
+* Azula
+* Sienna
+* Melanie
+* Kelly
 </details>
 
 ### Quotes
 <details>
+
 * 
 </details>
 
@@ -192,12 +250,16 @@ The **Kishin** is an NPC that moves into a vacant house built in the Ebony biome
 
 ### Possible Names
 <details>
-* 
+
+* Rasputin
+* Asura
+* Crona
 </details>
 
 ### Quotes
 <details>
-* 
+
+* \*Cough, gag\* Is that *garlic* I smell? That's the most vile and putrid thing I ever... \*cough\*
 </details>
 
 ### Items sold
@@ -240,12 +302,24 @@ The **Maniac** is an NPC that moves into a vacant house built in the Carnage bio
 
 ### Possible Names
 <details>
-* 
+
+* Speckwürfel
+* Schnitzel
+* Rouladen
+* Goulash
+* Sauerbraten
+* Stroganoff 
+* Königsberger
+
 </details>
 
 ### Quotes
 <details>
-* 
+
+* Guten tag, herr bürgermeister! (day, if player is male)
+* Guten tag, frau bürgermeister! (day, if player is female)
+* Guten abend, herr bürgermeister! (night, if player is male)
+* Guten abend, frau bürgermeister! (night, if player is female)
 </details>
 
 ### Items sold
