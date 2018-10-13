@@ -24,6 +24,7 @@ The **Folklorist** is an NPC that moves into any available housing after the [TB
 * <Name of Angler> once told me that he '[has] a story about the time [he] caught a fish thiiiiis big!' Children have such active imaginations.
 * I've been trying to translate some ballads written by <Name of Witch Doctor>'s people. It's not easy keeping the rhyme and meter intact.
 </details>
+
 #### "Story"
 <details>
 
