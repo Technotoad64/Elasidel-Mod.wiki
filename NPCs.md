@@ -17,12 +17,12 @@ The **Folklorist** is an NPC that moves into any available housing after the [TB
 #### Normal
 <details>
 
-* Well, sit right down, and you'll hear a tale / a tale of a-- sorry, I have that song stuck in my head.
-* Just take a look, it's in a book / a reading-- sorry, I've had that song in my head all day.
-* Books are fun, books are great / let's sit down with a-- sorry, I'm sure you've heard how I am with catchy songs.
-* <Name of Tavernkeep> knows some very interesting legends from Etheria. <Name of Dryad> has a story to tell, too; she found herself visiting, somehow!
-* <Name of Angler> once told me that he '[has] a story about the time [he] caught a fish thiiiiis big!' Children have such active imaginations.
-* I've been trying to translate some ballads written by <Name of Witch Doctor>'s people. It's not easy keeping the rhyme and meter intact.
+* Well, sit right down, and you'll hear a tale / a tale of a -- sorry, I have that song stuck in my head.
+* Just take a look, it's in a book / a reading -- sorry, I've had that song in my head all day.
+* Books are fun, books are great / let's sit down with a- - sorry, I'm sure you've heard how I am with catchy songs.
+* \<Name of Tavernkeep\> knows some very interesting legends from Etheria. <Name of Dryad> has a story to tell, too; she found herself visiting, somehow!
+* \<Name of Angler\> once told me that he '[has] a story about the time [he] caught a fish thiiiiis big!' Children have such active imaginations.
+* I've been trying to translate some ballads written by \<Name of Witch Doctor\>'s people. It's not easy keeping the rhyme and meter intact.
 </details>
 
 #### "Story"
@@ -260,7 +260,7 @@ The **Kishin** is an NPC that moves into a vacant house built in the Ebony biome
 ### Quotes
 <details>
 
-* \*Cough, gag\* Is that *garlic* I smell? That's the most vile and putrid thing I ever... \*cough\*
+* \*Cough, gag\* Is that *garlic* I smell? That's the most vile and putrid thing I ever... \*cough\* Ugh...
 </details>
 
 ### Items sold
@@ -319,8 +319,8 @@ The **Maniac** is an NPC that moves into a vacant house built in the Carnage bio
 
 * Guten tag, herr bürgermeister! (day, if player is male)
 * Guten tag, frau bürgermeister! (day, if player is female)
-* Guten abend, herr bürgermeister! (night, if player is male)
-* Guten abend, frau bürgermeister! (night, if player is female)
+* Guten nacht, herr bürgermeister! (night, if player is male)
+* Guten nacht, frau bürgermeister! (night, if player is female)
 </details>
 
 ### Items sold
