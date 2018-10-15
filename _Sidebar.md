@@ -22,7 +22,6 @@
 
 **Events:**
 * [**Olympian Invasion**](https://github.com/Technotoad64/Elasidel-Mod/wiki/Olympian-Invasion)
-
 * [**Solar Flare**](https://github.com/Technotoad64/Elasidel-Mod/wiki/Solar-Flare)
 
 [**Banes**](https://github.com/Technotoad64/Elasidel-Mod/wiki/Banes)
