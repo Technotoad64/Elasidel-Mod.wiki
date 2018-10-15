@@ -20,13 +20,14 @@
 * [**Remembered**](https://github.com/Technotoad64/Elasidel-Mod/wiki/Remembered)
 * [**Cavern Expansion**](https://github.com/Technotoad64/Elasidel-Mod/wiki/Cavern-Expansion)
 
+**Events:**
+* [**Olympian Invasion**](https://github.com/Technotoad64/Elasidel-Mod/wiki/Olympian-Invasion)
+
+* [**Solar Flare**](https://github.com/Technotoad64/Elasidel-Mod/wiki/Solar-Flare)
+
 [**Banes**](https://github.com/Technotoad64/Elasidel-Mod/wiki/Banes)
 
 [**Bosses**](https://github.com/Technotoad64/Elasidel-Mod/wiki/Bosses)
-
-[**Olympian Invasion**](https://github.com/Technotoad64/Elasidel-Mod/wiki/Olympian-Invasion)
-
-[**Solar Flare**](https://github.com/Technotoad64/Elasidel-Mod/wiki/Solar-Flare)
 
 [**Buffs and Debuffs**](https://github.com/Technotoad64/Elasidel-Mod/wiki/Buffs-and-Debuffs)
 
