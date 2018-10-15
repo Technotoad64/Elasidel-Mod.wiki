@@ -78,6 +78,7 @@ Below is the list of all buffs and debuffs added in the Elasidel mod.
 | ![](https://i.imgur.com/YZPk3v5.png) | **Smoky** | Emit cosmetic smoke particles | _You feel like sneezing_
 | ![](https://i.imgur.com/DEiXYpW.png) | **Sickly** | Lose 1HP per second, cannot regen HP | _Slowly losing life_
 | ![](https://i.imgur.com/CTWXUs0.png) | **Inverted** | Similar to [Gravitation](https://terraria.gamepedia.com/Gravitation), but gravity stays inverted and can't return to normal until the debuff runs out | _Falling towards the sky_
+| ![]()  | **Cosmic Rays**  | -30 hp per second | _Poisoned by solar rays _ |
 | ![](https://i.imgur.com/JXlXKDL.png) | **Bees!** | Any enemy or player that dies with this debuff active will release Bee projectiles | _Infested with Bees!_
 | ![]()  | **Obsidified** | Combination of [Stoned](https://terraria.gamepedia.com/Stoned) and [On Fire!](https://terraria.gamepedia.com/On_Fire!) | _Enveloped by obsidian_ |
 | ![](https://i.imgur.com/OEGeEYD.png)  | **Blinding Blizzard** | Combination of [Chilled](https://terraria.gamepedia.com/Chilled) and [Frostburn](https://terraria.gamepedia.com/Frostburn) | _Enveloped by frost_ |
