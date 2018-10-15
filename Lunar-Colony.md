@@ -42,7 +42,7 @@ Herb:
 
 | Dropped | Placed | Name  | Replaces |
 | :-----: | :----: | :---: | -------- |
-| ![]() | ![]() | **Waþφoqaþ' Assembler** | Bone Welder
+| ![]() | ![]() | **Fragment Assembler** | Bone Welder
 | ![]() | ![]() | **Moonrock** | Stone
 | ![]() | ![]() | **[TBA]** | Pink Dungeon Brick
 | ![]() | ![]() | **[TBA]** | Blue Dungeon Brick
@@ -61,6 +61,6 @@ Herb:
 | ![]() | ![]() | **[TBA]** | Golden Key
 | ![]() | ![]() | **[TBA]** | Shadow Key
 | ![]() | ![]() | **[TBA]** | Nazar
-| ![]() | ![]() | **[Zaφuqob Translator]** | Tally Counter
+| ![]() | ![]() | **[Zaphuthian Translator]** | Tally Counter
 
 </details>
