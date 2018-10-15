@@ -122,8 +122,9 @@ Crafted from 15 [**Wood**](Terraria.gamepedia.com/Wood) (any), 15 [**Wire**](htt
 
 | Icon | Placed | Name | Dimensions | Other |
 | :--: | :----: | :--: | :--------: | ----- |
-| ![](https://i.imgur.com/1knMdSZ.png) | ![]() | Cursed Painting | 2 wide × 2 high |
-| ![](https://i.imgur.com/1knMdSZ.png) | ![]() | Cursed Painting | 2 wide × 2 high |
+| ![]() | ![](https://i.imgur.com/Tz0U4e8.png) | Cursed Painting (Pink) | 2 wide × 2 high |
+| ![]() | ![](https://i.imgur.com/sVnKBHu.png) | Cursed Painting (Green) | 2 wide × 2 high |
+| ![]() | ![](https://i.imgur.com/f856m9i.png) | Cursed Painting (Blue) | 2 wide × 2 high |
 | ![](https://i.imgur.com/BY8yGZ3.png) | ![](https://i.imgur.com/eWLfdLH.png) | Pink Banner | 1 wide × 3 high |
 | ![](https://i.imgur.com/1knMdSZ.png) | ![]() | Hellenic Torch | 1 wide × 1 high |
 </details>
