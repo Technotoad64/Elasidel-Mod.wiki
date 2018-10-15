@@ -1,1 +1,24 @@
-TBA
+In short, a Solar Flare is the opposite of a Blood Moon.
+
+A Solar Flare is a randomly occurring event that has a 1/10 chance of beginning with any sunrise once at least one player in the world has at least 200 life (ten hearts), and ends when the sun sets. Enemy spawns increase, even in towns, Zombies are able to open doors. Solar Flares are signaled by the message "A Solar Flare has struck!" and the moon, sky, and water will appear pale yellow for the duration of the event. A yellowish-white filter will also be present in all above-ground areas. Pre-hardmode, Penguins, Bunnies, Goldfish, and the Cyborg die immediately (and will not respawn until the event is over), but once hardmode has started, Penguins, Bunnies, and Goldfish will instead transform into dangerous Hallowed enemies. [Fireblossom](https://terraria.gamepedia.com/Fireblossom) blooms regardless of time of day. Most NPCs have their own unique lines commenting on the event; all male NPCs except for the Tax Collector and Angler act careless and jovial (a reference to erections, as a counterpart to the Blood Moon's references to menstruation). Solar Flares are overridden by Solar Eclipses.
+
+## Enemies
+<details>
+
+### Pre-Hardmode
+<details>
+
+| Image | Name | Behaviour | Drops | Notes |
+| :---: | :--: | --------- | ----- | ----- |
+| ![]() | **Undead Lumberjack** | Fighter AI | Bone Axe (rarely), [Hook](https://terraria.gamepedia.com/Hook) (rarely), [Wood](https://terraria.gamepedia.com/Wood) |
+| ![]() | **Skin Zombie** | Fighter AI |  |
+| ![]() | **Skin Crawler** | Fighter AI, Spider AI |  |
+
+### Hardmode
+<details>
+
+| Image | Name | Behaviour | Drops | Notes |
+| :---: | :--: | --------- | ----- | ----- |
+| ![]() | **Hallowed Bunny** | Fighter AI |  |
+| ![]() | **Hallowed Goldfish** | Swimming AI |  |
+| ![]() | **Hallowed Penguin** | Fighter AI |  |
