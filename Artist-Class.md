@@ -235,9 +235,10 @@ The Artist class has two main types of weapons: Scribblers and Painters. All wea
 | ![]() | **Octarin** | If Imagination is below current maximum, Mana will be drained to refill it | TBA |  |
 | ![]() | **Blending Stump** | Pencil projectiles "overshoot" the cursor, reducing the need for scribbling motions | TBA |  |
 | ![]() | **Inkwell** | Ink-based Painters' trails randomly "drip" ink projectiles | 6 [Clay Pots](https://terraria.gamepedia.com/Clay_Pot) and a Brown, Black, Blue, Red, Purple, and Silver [Dye](https://terraria.gamepedia.com/Dyes) at a pre-hardmode anvil |  |
-| ![]() | **Earth's Gift** | 8% reduced Imagination consumption | Harvested from [Cave Flowers](https://github.com/Technotoad64/Elasidel-Mod/wiki/Cavern-Expansion#pre-hardmode-2) |  |
+| ![]() | **Earth's Gift** | 8% reduced Imagination consumption | Harvested from [Anthodites](https://github.com/Technotoad64/Elasidel-Mod/wiki/Cavern-Expansion#pre-hardmode-2) |  |
+| ![]() | **Ink Flower** | 15% reduced Imagination consumption, ink-based Painters' trails randomly "drip" ink projectiles | Inkwell and Earth's Gift at a Tinkerer's Workshop |  |
 | ![]() | **Paint Pot Set** | Paint-based Painters' trails randomly "drip" [Paint](https://terraria.gamepedia.com/Paintball_Gun) projectiles | 6 [Clay Pots](https://terraria.gamepedia.com/Clay_Pot) and a Red, Orange, Yellow, Green, Blue, and Violet [Paint](https://terraria.gamepedia.com/Paint) at a pre-hardmode anvil |  |
-| ![]() | **Calligraphic Pounce** | When a painter's projectile touches a solid tile, instead of dissipating, it will break free of the cursor's control and ricochet from all tiles for the remaining duration of its setting time, continuing to drain Imagination | 30 [Bones](https://terraria.gamepedia.com/Bone), 15 [Coral](https://terraria.gamepedia.com/Coral), and 10 [Seashell](https://terraria.gamepedia.com/Seashell) |  |
+| ![]() | **Calligraphy Pounce** | When a painter's projectile touches a solid tile, instead of dissipating, it will break free of the cursor's control and ricochet from all tiles for the remaining duration of its setting time, continuing to drain Imagination | 30 [Bones](https://terraria.gamepedia.com/Bone), 15 [Coral](https://terraria.gamepedia.com/Coral), and 10 [Seashell](https://terraria.gamepedia.com/Seashell) |  |
 | ![]() | **Blotting Paper** | Ink-based weapons' projectiles are "mirrored" in relation to the player, but their Setting Time and Stroke Length is halved | TBA |  |
 </details>
 
