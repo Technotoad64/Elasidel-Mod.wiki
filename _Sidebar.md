@@ -34,8 +34,6 @@
 
 [**Placeables**](https://github.com/Technotoad64/Elasidel-Mod/wiki/Placeables)
 
-[**Cursed Painting**](https://github.com/Technotoad64/Elasidel-Mod/wiki/Cursed-Painting)
-
 [**NPCs**](https://github.com/Technotoad64/Elasidel-Mod/wiki/NPCs)
 
 [**Pillars**](https://github.com/Technotoad64/Elasidel-Mod/wiki/Pillars)
