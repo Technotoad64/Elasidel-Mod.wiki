@@ -55,7 +55,7 @@ Below is the list of all buffs and debuffs added in the Elasidel mod.
 
 | Icon | Name | Description | Tooltip | Sources |
 | :--: | :--: | ----------- | :-----: | ------- |
-| ![]() | **Prepare The Woosh!** | Right-clicking grants the player Woosh! | _Right-click to release The Woosh!_ | TBA |
+| ![]() | **Prepare The Woosh!** | Right-clicking grants the player The Woosh! | _Right-click to release The Woosh!_ | TBA |
 | ![]() | **The Woosh!** | Sand projectiles stream from the player towards the cursor, dealing Null damage | _Woosh!_ | Right-clicking with Prepare The Woosh! active |
 | ![](https://i.imgur.com/ydlLdYl.png) | **Cozy Hearth** | Increases health regeneration | _Life regen is significantly increased_ | Olympian Hearth, Hearthfire Wand |
 | ![]() | **Proportional Depth** | Boss presence gives an increase to Imagination regeneration as the Boss(es)' health gets lower (not past 4% increase) | _Extra Imagination regen near bosses_ | Landscape Armor set bonus |
@@ -81,6 +81,7 @@ Below is the list of all buffs and debuffs added in the Elasidel mod.
 | ![]()  | **Cosmic Rays**  | -20 hp per second, defense reduced by 30 | _Consumed by solar rays_ | Nuclear Rod, going into Space during a Solar Flare
 | ![](https://i.imgur.com/JXlXKDL.png) | **Bees!** | Any enemy or player that dies with this debuff active will release Bee projectiles | _Infested with Bees!_ | Saccharine Rod
 | ![]()  | **Obsidified** | Combination of [Stoned](https://terraria.gamepedia.com/Stoned) and [On Fire!](https://terraria.gamepedia.com/On_Fire!) | _Enveloped by obsidian_ |
+| ![]()  | **Ossifying** | Combination of [Venom](https://terraria.gamepedia.com/Venom) and [Weak](https://terraria.gamepedia.com/Weak) | _Flesh is turning to bone_ |
 | ![](https://i.imgur.com/OEGeEYD.png)  | **Blinding Blizzard** | Combination of [Chilled](https://terraria.gamepedia.com/Chilled) and [Frostburn](https://terraria.gamepedia.com/Frostburn) | _Enveloped by frost_ |
 | ![](https://i.imgur.com/WIlvjNl.png)  | **Primer**  | Enemies affected take 15% increased damage from Artist weapons | _Vulnerable to Artistic damage_ |
 | ![](https://i.imgur.com/fvnkBGA.png)  | **Hellenic Flames**  | Defense reduced by 15 and -5 hp per second | _Reduced defence and losing life_ |
