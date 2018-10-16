@@ -99,7 +99,7 @@ Below is a list of class-specific content added in the Elasidel mod that is not 
 
 | Image  | Worn | Name | Effect | Obtaining | Notes |
 | :----: | :--: | :--: | ------ | --------- | ----- |
-| ![]() | ![]() | **Rabbit's Foot** | +5% Critical Strike Chance | Dropped by Skin Zombie and Skin Crawler |
+| ![]() | ![]() | **Rabbit's Foot** | +5% Critical Strike Chance | Dropped by [Skin Zombie](https://github.com/Technotoad64/Elasidel-Mod/wiki/Solar-Flare#pre-hardmode) and [Skin Crawler](https://github.com/Technotoad64/Elasidel-Mod/wiki/Solar-Flare#pre-hardmode) |
 | ![]() | ![]() | **Four-Leaf Clover** | 5% chance to dodge damage | Harvested from Grass (extremely rarely) |
 | ![]() | ![]() | **Preserved Paws** | +5% Critical Strike Chance, increased jump speed, and autojump | Rabbit's Foot and [Frog Leg](https://terraria.gamepedia.com/Frog_Leg) at a Tinkerer's Workshop |
 | ![]() | ![]() | **String of Knick-Knacks** | +5% Critical Strike Chance, increased jump speed, provides autojump, and +10% fishing power | Preserved Paws and [Angler Earring](https://terraria.gamepedia.com/Angler_Earring) at a Tinkerer's Workshop |
