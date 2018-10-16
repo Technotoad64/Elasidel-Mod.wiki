@@ -368,6 +368,7 @@ The **Maniac** is an NPC that moves into a vacant house built in the Carnage bio
 <details>
 
 | NPC | Quote | Condition |
+| --- | ----- | --------- |
 | **Tavernkeep** | That shiny thing there would be great goblin bait, and I mean both kinds of goblin! | The player is carrying Electrum or an Electrum Payload |
 | **Pirate** | Arr, that be a fine bit o' booty! Be it for sale? | The player is carrying Electrum or an Electrum Payload |
 | **Skeleton Merchant** | My joints are achin'! Either this sack's getting heavy, or somebody's plotting something... | The player is carrying Cadmium or a Cadmium Payload |
