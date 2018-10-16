@@ -32,6 +32,8 @@ The **Folklorist** is an NPC that moves into any available housing after being r
 
 * The Dungeon near the ocean has its cold, dark halls decorated with a multitude of masterfully-done paintings. The fate of the painter is a secret King Slime took to his grave. What was he covering up, I wonder? (Pre-Hardmode, after King Slime has been defeated)
 * The guild of traveling merchants was founded in the days of yore by a band of forest-traipsing yeoman bowmen. While the merchants seldom use bows anymore, they still carry the ideals of their ancestors.
+* Deep underground, there are deposits of mineral calcium where the fleshless reanimated congregate to chaw on the walls. The gathering of necromantic energy has brought life to piles of fallen stalactites, which crawl around like arachnids.
+* Ossification is a nightmarish affliction that gradually converts muscular tissue to bone, making people into skeletons. It only seems to fully progress in the elderly, and sufficient necromancy can overcome most of its harmful symptoms. (Hardmode)
 </details>
 </details>
 
@@ -326,7 +328,7 @@ The **Maniac** is an NPC that moves into a vacant house built in the Carnage bio
 * Guten nacht, herr bürgermeister! (night, if player is male)
 * Guten nacht, frau bürgermeister! (night, if player is female)
 * Es ist eine beautiful nacht! (during a blood moon)
-* Meine nase itches... Mein kopf hurts... (if the player has Ferrous Sulfate or Ferrous Payload)
+* Meine nase itches... Mein kopf aches... (if the player has Ferrous Sulfate or Ferrous Payload)
 * With all due respekt, you are really ein hamsterer! (if the player has [Pure, Unadulterated Serendipity](https://github.com/Technotoad64/Elasidel-Mod/wiki/Other-Classes#hardmode))
 </details>
 
@@ -367,8 +369,11 @@ The **Maniac** is an NPC that moves into a vacant house built in the Carnage bio
 
 | NPC | Quote | Condition |
 | **Tavernkeep** | That shiny thing there would be great goblin bait, and I mean both kinds of goblin! | The player is carrying Electrum or an Electrum Payload |
+| **Pirate** | Arr, that be a fine bit o' booty! Be it for sale? | The player is carrying Electrum or an Electrum Payload |
 | **Skeleton Merchant** | My joints are achin'! Either this sack's getting heavy, or somebody's plotting something... | The player is carrying Cadmium or a Cadmium Payload |
 | **Party Girl** | Is it just me, or did it get kinda chilly in here? | The player is carrying Cold-Wrought Iron or a Cold-Wrought Payload |
+| **Cyborg** | CRITICAL ERROR: 0100100001100101011011000111000000100000011011010110010100100001 | The player is carrying Infrared Radiation or an Infrared Payload |
 | **Mechanic** | Weird, something's setting off the Geiger counter. | The player is carrying Enriched Uranium or a Uranium Payload |
 | **Witch Doctor** | *Your* commodities are volatile as well, I see. | The player is carrying Hydrochloric Acid or a Hydrochloric Payload |
+| **Wizard** | Oh, hello, \>name of another NPC same gender as the player\>. My spells don't seem to be working properly. Do you happen to know anything about that? | The player is carrying Himalayan Salt or a Himalayan Payload |
 </details>
