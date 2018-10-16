@@ -23,6 +23,7 @@ The **Folklorist** is an NPC that moves into any available housing after the [TB
 * \<Name of Tavernkeep\> knows some very interesting legends from Etheria. <Name of Dryad> has a story to tell, too; she found herself visiting, somehow!
 * \<Name of Angler\> once told me that he '[has] a story about the time [he] caught a fish thiiiiis big!' Children have such active imaginations.
 * I've been trying to translate some ballads written by \<Name of Witch Doctor\>'s people. It's not easy keeping the rhyme and meter intact.
+* Wow, that's a lot of tchotchkes. There's a story behind every single one, I bet! (If the player has [Pure, Unadulterated Serendipity](https://github.com/Technotoad64/Elasidel-Mod/wiki/Other-Classes#hardmode))
 </details>
 
 #### "Story"
@@ -69,6 +70,7 @@ The **Broker** is an NPC that moves into any available housing if the player has
 * I tried to buy stock from \<Name of Arms Dealer\>, but I wound up the butt of his jokes.
 * Interesting to see that, in this day and age, some people still choose to barter. (if Angler or Dye Trader is present)
 * \<Name of Cyborg\> tried to show me how he does markup; his version seems to involve a lot of brackets, slashes, and parentheses.
+* That's quite the collection of antiques. As a buyer and seller of the rare and unusual, I respect that. (if the player has [Pure, Unadulterated Serendipity](https://github.com/Technotoad64/Elasidel-Mod/wiki/Other-Classes#hardmode))
 </details>
 
 ### Items sold
@@ -321,6 +323,7 @@ The **Maniac** is an NPC that moves into a vacant house built in the Carnage bio
 * Guten tag, frau bürgermeister! (day, if player is female)
 * Guten nacht, herr bürgermeister! (night, if player is male)
 * Guten nacht, frau bürgermeister! (night, if player is female)
+* With all due respekt, you are really ein hamsterer! (if the player has [Pure, Unadulterated Serendipity](https://github.com/Technotoad64/Elasidel-Mod/wiki/Other-Classes#hardmode))
 </details>
 
 ### Items sold
