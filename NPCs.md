@@ -361,3 +361,12 @@ The **Maniac** is an NPC that moves into a vacant house built in the Carnage bio
 | ![](https://i.imgur.com/LovJt4u.png) | **Black Blood** | 2 ![](https://d1u5p3l4wpay3k.cloudfront.net/terraria_gamepedia/1/1f/Gold_Coin.png) | During Hardmode, when Kishin is present and Plantera has been defeated |
 </details>
 </details>
+
+## Added Quotes
+<details>
+| NPC | Quote | Condition |
+| **Tavernkeep** | That shiny thing there would be great goblin bait, and I mean both kinds of goblin! | The player is carrying Electrum or an Electrum Payload |
+| **Skeleton Merchant** | My joints are achin'! Either this sack's getting heavy, or somebody's plotting something... | The player is carrying Cadmium or a Cadmium Payload |
+| **Mechanic** | Weird, something's setting off the Geiger counter. | The player is carrying Enriched Uranium or a Uranium Payload |
+| **Witch Doctor** | *Your* commodities are volatile as well, I see. | The player is carrying Hydrochloric Acid or a Hydrochloric Payload |
+</details>
