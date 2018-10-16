@@ -232,6 +232,7 @@ The Artist class has two main types of weapons: Scribblers and Painters. All wea
 
 | Image  | Name | Effect | Obtaining | Notes |
 | :----: | :--: | ------ | --------- | ----- |
+| ![]() | **Octarin** | If Imagination is below current maximum, Mana will be drained to refill it | TBA |  |
 | ![]() | **Blending Stump** | Pencil projectiles "overshoot" the cursor, reducing the need for scribbling motions | TBA |  |
 | ![]() | **Inkwell** | Ink-based Painters' trails randomly "drip" ink projectiles | 6 [Clay Pots](https://terraria.gamepedia.com/Clay_Pot) and a Brown, Black, Blue, Red, Purple, and Silver [Dye](https://terraria.gamepedia.com/Dyes) at a pre-hardmode anvil |  |
 | ![]() | **Earth's Gift** | 8% reduced Imagination consumption | Harvested from [Cave Flowers](https://github.com/Technotoad64/Elasidel-Mod/wiki/Cavern-Expansion#pre-hardmode-2) |  |
