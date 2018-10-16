@@ -29,6 +29,7 @@ Below is a list of class-specific content added in the Elasidel mod that is not 
 | ![](https://i.imgur.com/mZyfgfm.png) | Pink Phasesaber¹ | 50 [Crystal Shard](https://terraria.gamepedia.com/Crystal_Shard) and a Pink Phaseblade at a [Hardmode Anvil](https://terraria.gamepedia.com/Hardmode_Anvils) |
 | ![](https://i.imgur.com/mGLeJYG.png) | Silver Phasesaber¹ | 50 [Crystal Shard](https://terraria.gamepedia.com/Crystal_Shard) and a Silver Phaseblade at a [Hardmode Anvil](https://terraria.gamepedia.com/Hardmode_Anvils) |
 | ![](https://i.imgur.com/fQaE8cC.gif) | Neopolitan Phasesaber¹ | 50 [Crystal Shard](https://terraria.gamepedia.com/Crystal_Shard) and a Neopolitan Phaseblade at a [Hardmode Anvil](https://terraria.gamepedia.com/Hardmode_Anvils) |
+| ![]() | Osteoacutid | Dropped by [Osteoarachnids](https://github.com/Technotoad64/Elasidel-Mod/wiki/Cavern-Expansion#boneyard) | 
 | ![](https://i.imgur.com/w7WcwV2.png) | Hywelbane | 12 Lavendrite Bars at a [Hardmode Anvil](https://terraria.gamepedia.com/Hardmode_Anvils) |
 | ![]() | Shackle Spear | Dropped by [Ares](https://github.com/Technotoad64/Elasidel-Mod/wiki/Olympian-Invasion) |
 | ![](https://i.imgur.com/vvaLuXD.png) | Uncanny Sword | 5 Black Blood and a [Muramasa](https://terraria.gamepedia.com/Muramasa) at a [Hardmode Anvil](https://terraria.gamepedia.com/Hardmode_Anvils) | ![](https://i.imgur.com/PYFiAwo.gif) 
