@@ -3,7 +3,7 @@ Below is a list of all NPCs added in the Elasidel mod.
 ## ![]() Folklorist
 <details>
 
-The **Folklorist** is an NPC that moves into any available housing after the [TBA] is defeated. Selecting the "Story" option in the dialogue window will have the Folklorist say a piece of lore from the Elasidel mod. If the player has a [Lore Item](https://calamitymod.gamepedia.com/Lore#Lore_Items)¹, the Folklorist will trade it for the Treasure Bag of the boss that drops it, even in normal mode. The Folklorist will attack nearby enemies with a [Water Bolt](https://terraria.gamepedia.com/Water_Bolt) to defend herself. In Hardmode, she will upgrade to a [Crystal Storm](https://terraria.gamepedia.com/Crystal_Storm).
+The **Folklorist** is an NPC that moves into any available housing after being rescued from petrification in a Marble Biome. Selecting the "Story" option in the dialogue window will have the Folklorist say a piece of lore from the Elasidel mod. If the player has a [Lore Item](https://calamitymod.gamepedia.com/Lore#Lore_Items)¹, the Folklorist will trade it for the Treasure Bag of the boss that drops it, even in normal mode. The Folklorist will attack nearby enemies with a [Water Bolt](https://terraria.gamepedia.com/Water_Bolt) to defend herself. In Hardmode, she will upgrade to a [Crystal Storm](https://terraria.gamepedia.com/Crystal_Storm).
 
 ### Possible Names
 <details>
@@ -17,9 +17,10 @@ The **Folklorist** is an NPC that moves into any available housing after the [TB
 #### Normal
 <details>
 
-* Well, sit right down, and you'll hear a tale / a tale of a -- sorry, I have that song stuck in my head.
-* Just take a look, it's in a book / a reading -- sorry, I've had that song in my head all day.
-* Books are fun, books are great / let's sit down with a- - sorry, I'm sure you've heard how I am with catchy songs.
+* Well, sit right down, and you'll hear a tale / a tale of a – sorry, I have that song stuck in my head.
+* Just take a look, it's in a book / a reading – sorry, I've had that song in my head all day.
+* Books are fun, books are great / let's sit down with a – sorry, I'm sure you've heard how I am with catchy songs.
+* Not a sports page / not a magazine / but a book, \*\*\*\*\*! A \*\*\*\*in' book, \*\*\*\*\*! (during a Blood Moon)
 * \<Name of Tavernkeep\> knows some very interesting legends from Etheria. <Name of Dryad> has a story to tell, too; she found herself visiting, somehow!
 * \<Name of Angler\> once told me that he '[has] a story about the time [he] caught a fish thiiiiis big!' Children have such active imaginations.
 * I've been trying to translate some ballads written by \<Name of Witch Doctor\>'s people. It's not easy keeping the rhyme and meter intact.
