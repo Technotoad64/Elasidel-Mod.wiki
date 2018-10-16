@@ -262,7 +262,8 @@ The **Kishin** is an NPC that moves into a vacant house built in the Ebony biome
 ### Quotes
 <details>
 
-* \*Cough, gag\* Is that *garlic* I smell? That's the most vile and putrid thing I ever... \*cough\* Ugh...
+* \*Cough, gag\* Is that *garlic* I smell? That's the most vile and putrid thing I ever... \*cough\* Ugh... (if the player has Concentrated Allicin or an Allicin Payload)
+* Oh, what a night! What a lovely night! (during a Blood Moon)
 </details>
 
 ### Items sold
@@ -323,6 +324,8 @@ The **Maniac** is an NPC that moves into a vacant house built in the Carnage bio
 * Guten tag, frau bürgermeister! (day, if player is female)
 * Guten nacht, herr bürgermeister! (night, if player is male)
 * Guten nacht, frau bürgermeister! (night, if player is female)
+* Es ist eine beautiful nacht! (during a blood moon)
+* Meine nase itches... Mein kopf hurts... (if the player has Ferrous Sulfate or Ferrous Payload)
 * With all due respekt, you are really ein hamsterer! (if the player has [Pure, Unadulterated Serendipity](https://github.com/Technotoad64/Elasidel-Mod/wiki/Other-Classes#hardmode))
 </details>
 
