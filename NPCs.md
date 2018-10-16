@@ -376,5 +376,5 @@ The **Maniac** is an NPC that moves into a vacant house built in the Carnage bio
 | **Cyborg** | CRITICAL ERROR: 0100100001100101011011000111000000100000011011010110010100100001 | The player is carrying Infrared Radiation or an Infrared Payload |
 | **Mechanic** | Weird, something's setting off the Geiger counter. | The player is carrying Enriched Uranium or a Uranium Payload |
 | **Witch Doctor** | *Your* commodities are volatile as well, I see. | The player is carrying Hydrochloric Acid or a Hydrochloric Payload |
-| **Wizard** | Oh, hello, \>name of another NPC same gender as the player\>. My spells don't seem to be working properly. Do you happen to know anything about that? | The player is carrying Himalayan Salt or a Himalayan Payload |
+| **Wizard** | Oh, hello, \<name of another NPC same gender as the player\>. My spells don't seem to be working properly. Do you happen to know anything about that? | The player is carrying Himalayan Salt or a Himalayan Payload |
 </details>
