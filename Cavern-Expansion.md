@@ -42,6 +42,21 @@ Below is a list of content added to Cavern-level environments by the Elasidel mo
 </details>
 </details>
 
+## Structures
+<details>
+
+### Boneyard
+<details>
+
+A Boneyard is a cave similar in size and shape to a Spider Cave, lined with Bone Blocks, and with a special background wall that increases the spawn rate of [Skeletons](https://terraria.gamepedia.com/Skeleton), [Skeleton Archers](https://terraria.gamepedia.com/Skeleton_Archer), [Undead Miners](https://terraria.gamepedia.com/Undead_Miner), [Armored Skeletons](https://terraria.gamepedia.com/Armored_Skeleton), [Tim](https://terraria.gamepedia.com/Tim), [Rune Wizards](https://terraria.gamepedia.com/Rune_Wizard), [Undead Vikings](https://terraria.gamepedia.com/Undead_Viking), [Armored Vikings](https://terraria.gamepedia.com/Armored_Viking), [Hoplites](https://terraria.gamepedia.com/Hoplite), and the [Skeleton Merchant](https://terraria.gamepedia.com/Skeleton_Merchant)
+
+| Image | Name | Behaviour | Location | Drops |
+| :---: | :--: | :-------: | :------: | ----- |
+| ![]() | **Eightbones** | Fighter AI, Spider AI | Boneyard (pre-hardmode) | none |
+| ![]() | **TBA** | Fighter AI, Spider AI | Boneyard (hardmode) | TBA |
+</details>
+</details>
+
 ## Vegetation
 <details>
 
@@ -50,13 +65,13 @@ Below is a list of content added to Cavern-level environments by the Elasidel mo
 
 | Image | Name | Block | Location | Drops | Notes |
 | :---: | :--: | :---: | :------: | :---: | ----- |
-| ![]() | **Cave Flower** | [Stone](https://terraria.gamepedia.com/Stone_Block) (underside) | Underground Purity | [Earth's Gift](https://github.com/Technotoad64/Elasidel-Mod/wiki/Artist-Class#accessories) (5% chance) | Glows dim white
+| ![]() | **Anthodite** | [Stone](https://terraria.gamepedia.com/Stone_Block) (underside) | Underground Purity | [Earth's Gift](https://github.com/Technotoad64/Elasidel-Mod/wiki/Artist-Class#accessories) (5% chance) | Glows dim white
 | ![]() | **Cave Coral** | [Stone](https://terraria.gamepedia.com/Stone_Block) (underwater) | Underground Purity | [Coral](https://terraria.gamepedia.com/Coral) (always) |
 | ![]() | **Light Flower** | [Mossy Stone](https://terraria.gamepedia.com/Moss) | Underground Purity | [Light Bulb](https://github.com/Technotoad64/Elasidel-Mod/wiki/Crafting-Materials#pre-hardmode) (always) | Glows bright white
 | ![]() | **Shadow Moss** | [Ebonstone](https://terraria.gamepedia.com/Ebonstone_Block) | Underground Corruption | None |
 | ![]() | **Blood Moss** | [Crimstone](https://terraria.gamepedia.com/Crimstone_Block) | Underground Crimson | None |
-| ![]() | **Vile Cave Flower** | Shadow Moss | Underground Corruption | [Cursed Flame](https://terraria.gamepedia.com/Cursed_Flame) (30% chance) | Glows dim green
-| ![]() | **Vicious Cave Flower** | Blood Moss | Underground Crimson | [Ichor](https://terraria.gamepedia.com/Ichor) (30% chance) | Glows dim yellow
+| ![]() | **Vile Light Flower** | Shadow Moss | Underground Corruption | [Cursed Flame](https://terraria.gamepedia.com/Cursed_Flame) (30% chance) | Glows bright green
+| ![]() | **Vicious Light Flower** | Blood Moss | Underground Crimson | [Ichor](https://terraria.gamepedia.com/Ichor) (30% chance) | Glows bright orange
 </details>
 
 ### Hardmode
@@ -65,6 +80,6 @@ Below is a list of content added to Cavern-level environments by the Elasidel mo
 | Image | Name | Block | Location | Drops | Notes |
 | :---: | :--: | :---: | :------: | :---: | ----- |
 | ![]() | **Holy Moss** | [Pearlstone](https://terraria.gamepedia.com/Pearlstone_Block) | Underground Hallow | None |
-| ![]() | **Crystal Cave Flower** | Holy Moss | Underground Corruption | [Crystal Shard](https://terraria.gamepedia.com/Crystal_Shard) (always) | Glows dim pink
+| ![]() | **Crystal Light Flower** | Holy Moss | Underground Corruption | [Crystal Shard](https://terraria.gamepedia.com/Crystal_Shard) (always) | Glows bright pink
 </details>
 </details>
