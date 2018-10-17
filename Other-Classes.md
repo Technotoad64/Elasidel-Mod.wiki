@@ -92,6 +92,15 @@ Below is a list of class-specific content added in the Elasidel mod that is not 
 | ![]() | Staff of the Tortured | Found in Hell biome chest in the Dungeon |
 </details>
 
+## Potions
+<details>
+
+| Image  | Name | Effect | Obtaining | Buff Name |
+| :----: | :--: | ------ | --------- | :-------: |
+| ![]() | **Marksmanship Potion** | 20% increased bullet speed and damage | A [Bottled Water](https://terraria.gamepedia.com/Bottled_Water), a [Moonglow](https://terraria.gamepedia.com/Moonglow), and a [Lens](https://terraria.gamepedia.com/Lens) at a placed [Bottle] or [Alchemy Table](https://terraria.gamepedia.com/Alchemy_Table) | Marksmanship  |
+</details>
+
+
 ## Accessories
 <details>
 
