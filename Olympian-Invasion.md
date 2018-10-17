@@ -5,10 +5,10 @@ The Olympian Invasion is a Pumpkin/Frost Moon-style event featuring Greek mythol
 ## Enemies
 | Image | Name | Behaviour | Drops | Wave | Point Value |
 | :---: | :--: | --------- | ----- | :--: | :---------: |
-| ![]() | **Hellenic Gladiator** | Fighter AI | Piece of [Gladiator Set](https://terraria.gamepedia.com/Gladiator_armor) (rarely) | 1-5 | 1 |
+| ![]() | **Hellenic Gladiator** | Fighter AI |  | 1-5 | 1 |
 | ![]() | **Hellenic Hoplite** | Same as [Hoplite](https://terraria.gamepedia.com/Hoplite) | Piece of [Gladiator Set](https://terraria.gamepedia.com/Gladiator_armor) (rarely) | 1-10 | 2 |
-| ![]() | **Hellenic Archer** | Same as [Skeleton Archer](https://terraria.gamepedia.com/Skeleton_Archer), but uses [Ichor Arrows](https://terraria.gamepedia.com/Ichor_Arrow) instead of Fire Arrows | [Ichor](https://terraria.gamepedia.com/Ichor) (rarely), piece of [Gladiator Set](https://terraria.gamepedia.com/Gladiator_armor) (rarely) | 2-10 | 2 |
-| ![]() | **Hellenic Priestess** | Same as [Dark Caster](https://terraria.gamepedia.com/Dark_Caster), but inflicts [Ichor](https://terraria.gamepedia.com/Ichor_(debuff)) on contact | [Ichor](https://terraria.gamepedia.com/Ichor) (rarely), piece of [Gladiator Set](https://terraria.gamepedia.com/Gladiator_armor) (rarely)  | 3-10 | 4 |
+| ![]() | **Hellenic Archer** | Same as [Skeleton Archer](https://terraria.gamepedia.com/Skeleton_Archer), but uses [Ichor Arrows](https://terraria.gamepedia.com/Ichor_Arrow) instead of Fire Arrows | [Ichor](https://terraria.gamepedia.com/Ichor) (rarely) | 2-10 | 2 |
+| ![]() | **Hellenic Priestess** | Same as [Dark Caster](https://terraria.gamepedia.com/Dark_Caster), but inflicts [Ichor](https://terraria.gamepedia.com/Ichor_(debuff)) on contact | [Ichor](https://terraria.gamepedia.com/Ichor) (rarely) | 3-10 | 4 |
 | ![]() | **Minotaur** | Fighter AI, moves slowly |  | 3-15 | 1 |
 | ![]() | **Orthrus** | Unicorn AI, inflicts [Cursed Inferno](https://terraria.gamepedia.com/Cursed_Inferno) on contact | [Cursed Flames](https://terraria.gamepedia.com/Cursed_Flames) (rarely) | 4-15 | 2 |
 | ![]() | **Centaur** | Same as [Skeleton Archer](https://terraria.gamepedia.com/Skeleton_Archer), but moves using Unicorn AI |  | 4-15 | 2 |
