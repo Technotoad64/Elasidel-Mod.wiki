@@ -52,7 +52,8 @@ A Drapery is a very small cave, comparable to a Gem Cave, with a background wall
 
 | Image | Name | Behaviour | Location | Drops |
 | :---: | :--: | :-------: | :------: | ----- |
-| ![]() | **Despereaux** | Fighter AI, attacks with a Sewing Needle | Drapery | Sewing Needle, [Bowl of Soup](https://terraria.gamepedia.com/Bowl_of_Soup) |
+| ![]() | **Despereaux** | Fighter AI, attacks with a Sewing Needle | Drapery (rare) | Sewing Needle, [Bowl of Soup](https://terraria.gamepedia.com/Bowl_of_Soup) |
+| ![]() | **Nicodemus** | Fighter AI, attacks with a [Revolver](https://terraria.gamepedia.com/Revolver) | Drapery (rare) | Revolver, Marksmanship Potion |
 </details>
 
 ### Boneyard
