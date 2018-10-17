@@ -9,6 +9,8 @@ The **Folklorist** is an NPC that moves into any available housing after being r
 <details>
 
 * Laura
+* Kate
+* Zena
 </details>
 
 ### Quotes
@@ -32,6 +34,7 @@ The **Folklorist** is an NPC that moves into any available housing after being r
 
 * The Dungeon near the ocean has its cold, dark halls decorated with a multitude of masterfully-done paintings. The fate of the painter is a secret King Slime took to his grave. What was he covering up, I wonder? (Pre-Hardmode, after King Slime has been defeated)
 * The guild of traveling merchants was founded in the days of yore by a band of forest-traipsing yeoman bowmen. While the merchants seldom use bows anymore, they still carry the ideals of their ancestors.
+* A long time ago, a wizard was trying to brew a potion that would magnify his magical power. After testing it on a rat, he found that it instead granted prowess with small firearms. Of course, he had to start over, but the rat is still out there somewhere.
 * Deep underground, there are deposits of mineral calcium where the fleshless reanimated congregate to chaw on the walls. The gathering of necromantic energy has brought life to piles of fallen stalactites, which crawl around like arachnids.
 * Ossification is a nightmarish affliction that gradually converts muscular tissue to bone, making people into skeletons. It only seems to fully progress in the elderly, and sufficient necromancy can overcome most of its harmful symptoms. (Hardmode)
 </details>
@@ -369,8 +372,9 @@ The **Maniac** is an NPC that moves into a vacant house built in the Carnage bio
 
 | NPC | Quote | Condition |
 | --- | ----- | --------- |
+| **Wizard** | Did you know that sixty years ago, I invented the Magic Power Potion? I should've patented it like the Greater Mana Potion. | The player is carrying a Magic Power Potion, during day |
 | **Tavernkeep** | That shiny thing there would be great goblin bait, and I mean both kinds of goblin! | The player is carrying Electrum or an Electrum Payload |
-| **Pirate** | Arr, that be a fine bit o' booty! Be it for sale? | The player is carrying Electrum or an Electrum Payload |
+| **Pirate** | That's a fine bit o' booty! Be it for sale? | The player is carrying Electrum or an Electrum Payload |
 | **Skeleton Merchant** | My joints are achin'! Either this sack's getting heavy, or somebody's plotting something... | The player is carrying Cadmium or a Cadmium Payload |
 | **Party Girl** | Is it just me, or did it get kinda chilly in here? | The player is carrying Cold-Wrought Iron or a Cold-Wrought Payload |
 | **Cyborg** | CRITICAL ERROR: 0100100001100101011011000111000000100000011011010110010100100001 | The player is carrying Infrared Radiation or an Infrared Payload |
