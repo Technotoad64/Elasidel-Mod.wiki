@@ -77,44 +77,44 @@ Crafted from 15 [**Wood**](Terraria.gamepedia.com/Wood) (any), 15 [**Wire**](htt
 
 | Icon | Placed | Name | Dimensions | Obtaining | Other |
 | :--: | :----: | :--: | :--------: | --------- | ----- |
-| ![]() | ![]() | Taupewood Bathtub | 4 wide × 2 high |
-| ![]() | ![]() | Taupewood Bed | 4 wide × 2 high |
-| ![]() | ![]() | Taupewood Bookcase | 3 wide × 4 high |
-| ![]() | ![]() | Taupewood Candelabra | 2 wide × 2 high |
-| ![]() | ![]() | Taupewood Candle | 1 wide × 1 high |
-| ![]() | ![]() | Taupewood Chandelier | 3 wide × 3 high |
-| ![]() | ![]() | Taupewood Chair | 1 wide × 2 high |
-| ![]() | ![]() | Taupewood Chest | 2 wide × 2 high |
-| ![]() | ![]() | Taupewood Clock | 2 wide × 5 high |
-| ![]() | ![]() | Taupewood Door | 2 wide × 3 high |
-| ![]() | ![]() | Taupewood Dresser | 3 wide × 2 high |
-| ![]() | ![]() | Taupewood Lamp | 1 wide × 3 high |
-| ![]() | ![]() | Taupewood Lantern | 1 wide × 2 high |
-| ![]() | ![]() | Taupewood Piano | 3 wide × 2 high |
-| ![]() | ![]() | Taupewood Platform | 1 wide × 1 high |
-| ![]() | ![]() | Taupewood Sink | 2 wide × 2 high |
-| ![]() | ![]() | Taupewood Sofa | 3 wide × 2 high |
-| ![]() | ![]() | Taupewood Table | 2 wide × 2 high |
-| ![]() | ![]() | Taupewood Work Bench | 2 wide × 1 high |
-| ![]() | ![]() | Penumbrawood Bathtub | 4 wide × 2 high |
-| ![]() | ![]() | Penumbrawood Bed | 4 wide × 2 high |
-| ![]() | ![]() | Penumbrawood Bookcase | 3 wide × 4 high |
-| ![]() | ![]() | Penumbrawood Candelabra | 2 wide × 2 high |
-| ![]() | ![]() | Penumbrawood Candle | 1 wide × 1 high |
-| ![]() | ![]() | Penumbrawood Chandelier | 3 wide × 3 high |
-| ![]() | ![]() | Penumbrawood Chair | 1 wide × 2 high |
-| ![]() | ![]() | Penumbrawood Chest | 2 wide × 2 high |
-| ![]() | ![]() | Penumbrawood Clock | 2 wide × 5 high |
-| ![]() | ![]() | Penumbrawood Door | 2 wide × 3 high |
-| ![]() | ![]() | Penumbrawood Dresser | 3 wide × 2 high |
-| ![]() | ![]() | Penumbrawood Lamp | 1 wide × 3 high |
-| ![]() | ![]() | Penumbrawood Lantern | 1 wide × 2 high |
-| ![]() | ![]() | Penumbrawood Piano | 3 wide × 2 high |
-| ![]() | ![]() | Penumbrawood Platform | 1 wide × 1 high |
-| ![]() | ![]() | Penumbrawood Sink | 2 wide × 2 high |
-| ![]() | ![]() | Penumbrawood Sofa | 3 wide × 2 high |
-| ![]() | ![]() | Penumbrawood Table | 2 wide × 2 high |
-| ![]() | ![]() | Penumbrawood Work Bench | 2 wide × 1 high |
+| ![]() | ![]() | Taupewood Bathtub | 4 wide × 2 high | 14 Taupewood at a [Pre-Hardmode Anvil](https://terraria.gamepedia.com/Pre-Hardmode_Anvils)
+| ![]() | ![]() | Taupewood Bed | 4 wide × 2 high | 15 Taupewood and 5 [Silk](https://terraria.gamepedia.com/Silk) at a [Sawmill](https://terraria.gamepedia.com/Sawmill)
+| ![]() | ![]() | Taupewood Bookcase | 3 wide × 4 high | 20 Taupewood and 10 [Books](https://terraria.gamepedia.com/Book) at a [Sawmill](https://terraria.gamepedia.com/Sawmill)
+| ![]() | ![]() | Taupewood Candelabra | 2 wide × 2 high | 5 Taupewood and 3 [Torches](https://terraria.gamepedia.com/Torch) at a [Work Bench](https://terraria.gamepedia.com/Work_Bench)
+| ![]() | ![]() | Taupewood Candle | 1 wide × 1 high | 4 Taupewood and 1 [Torch](https://terraria.gamepedia.com/Torch) at a [Work Bench](https://terraria.gamepedia.com/Work_Bench)
+| ![]() | ![]() | Taupewood Chandelier | 3 wide × 3 high | 4 Taupewood, 4 [Torches](https://terraria.gamepedia.com/Torch), and 1 [Chain](https://terraria.gamepedia.com/Chain) at a [Pre-Hardmode Anvil](https://terraria.gamepedia.com/Pre-Hardmode_Anvils)
+| ![]() | ![]() | Taupewood Chair | 1 wide × 2 high | 4 Taupewood at a [Work Bench](https://terraria.gamepedia.com/Work_Bench)
+| ![]() | ![]() | Taupewood Chest | 2 wide × 2 high | 8 Taupewood and 2 [Iron](https://terraria.gamepedia.com/Iron_Bar)/[Lead](https://terraria.gamepedia.com/Lead_Bar) Bars at a [Work Bench](https://terraria.gamepedia.com/Work_Bench)
+| ![]() | ![]() | Taupewood Clock | 2 wide × 5 high | 10 Taupewood, 6 [Glass](https://terraria.gamepedia.com/Glass), and 3 [Iron](https://terraria.gamepedia.com/Iron_Bar)/[Lead](https://terraria.gamepedia.com/Lead_Bar) Bars at a [Sawmill](https://terraria.gamepedia.com/Sawmill)
+| ![]() | ![]() | Taupewood Door | 2 wide × 3 high | 6 Taupewood at a [Work Bench](https://terraria.gamepedia.com/Work_Bench)
+| ![]() | ![]() | Taupewood Dresser | 3 wide × 2 high | 16 Taupewood at a [Sawmill](https://terraria.gamepedia.com/Sawmill)
+| ![]() | ![]() | Taupewood Lamp | 1 wide × 3 high | 3 Taupewood and 1 [Torch](https://terraria.gamepedia.com/Torch) at a [Work Bench](https://terraria.gamepedia.com/Work_Bench)
+| ![]() | ![]() | Taupewood Lantern | 1 wide × 2 high | 6 Taupewood and 1 [Torch](https://terraria.gamepedia.com/Torch) at a [Work Bench](https://terraria.gamepedia.com/Work_Bench)
+| ![]() | ![]() | Taupewood Piano | 3 wide × 2 high | 15 Taupewood, 1 [Book](https://terraria.gamepedia.com/Book), and 4 [Bones](https://terraria.gamepedia.com/Bone) at a [Sawmill](https://terraria.gamepedia.com/Sawmill)
+| ![]() | ![]() | Taupewood Platform | 1 wide × 1 high | 2 from 1 Taupewood [by hand](https://terraria.gamepedia.com/By_Hand)
+| ![]() | ![]() | Taupewood Sink | 2 wide × 2 high | 6 Taupewood and 1 [Water Bucket](https://terraria.gamepedia.com/Water_Bucket) at a [Work Bench](https://terraria.gamepedia.com/Work_Bench)
+| ![]() | ![]() | Taupewood Sofa | 3 wide × 2 high | 5 Taupewood and 2 [Silk](https://terraria.gamepedia.com/Silk) at a [Sawmill](https://terraria.gamepedia.com/Sawmill)
+| ![]() | ![]() | Taupewood Table | 2 wide × 2 high | 8 Taupewood at a [Work Bench](https://terraria.gamepedia.com/Work_Bench)
+| ![]() | ![]() | Taupewood Work Bench | 2 wide × 1 high | 10 Taupewood [by hand](https://terraria.gamepedia.com/By_Hand)
+| ![]() | ![]() | Penumbrawood Bathtub | 4 wide × 2 high | 14 Penumbrawood at a [Pre-Hardmode Anvil](https://terraria.gamepedia.com/Pre-Hardmode_Anvils)
+| ![]() | ![]() | Penumbrawood Bed | 4 wide × 2 high | 15 Penumbrawood and 5 [Silk](https://terraria.gamepedia.com/Silk) at a [Sawmill](https://terraria.gamepedia.com/Sawmill)
+| ![]() | ![]() | Penumbrawood Bookcase | 3 wide × 4 high | 20 Penumbrawood and 10 [Books](https://terraria.gamepedia.com/Book) at a [Sawmill](https://terraria.gamepedia.com/Sawmill)
+| ![]() | ![]() | Penumbrawood Candelabra | 2 wide × 2 high | 5 Penumbrawood and 3 [Torches](https://terraria.gamepedia.com/Torch) at a [Work Bench](https://terraria.gamepedia.com/Work_Bench)
+| ![]() | ![]() | Penumbrawood Candle | 1 wide × 1 high | 4 Penumbrawood and 1 [Torch](https://terraria.gamepedia.com/Torch) at a [Work Bench](https://terraria.gamepedia.com/Work_Bench)
+| ![]() | ![]() | Penumbrawood Chandelier | 3 wide × 3 high | 4 Penumbrawood, 4 [Torches](https://terraria.gamepedia.com/Torch), and 1 [Chain](https://terraria.gamepedia.com/Chain) at a [Pre-Hardmode Anvil](https://terraria.gamepedia.com/Pre-Hardmode_Anvils)
+| ![]() | ![]() | Penumbrawood Chair | 1 wide × 2 high | 4 Penumbrawood at a [Work Bench](https://terraria.gamepedia.com/Work_Bench)
+| ![]() | ![]() | Penumbrawood Chest | 2 wide × 2 high | 8 Penumbrawood and 2 [Iron](https://terraria.gamepedia.com/Iron_Bar)/[Lead](https://terraria.gamepedia.com/Lead_Bar) Bars at a [Work Bench](https://terraria.gamepedia.com/Work_Bench)
+| ![]() | ![]() | Penumbrawood Clock | 2 wide × 5 high | 10 Penumbrawood, 6 [Glass](https://terraria.gamepedia.com/Glass), and 3 [Iron](https://terraria.gamepedia.com/Iron_Bar)/[Lead](https://terraria.gamepedia.com/Lead_Bar) Bars at a [Sawmill](https://terraria.gamepedia.com/Sawmill)
+| ![]() | ![]() | Penumbrawood Door | 2 wide × 3 high | 6 Penumbrawood at a [Work Bench](https://terraria.gamepedia.com/Work_Bench)
+| ![]() | ![]() | Penumbrawood Dresser | 3 wide × 2 high | 16 Penumbrawood at a [Sawmill](https://terraria.gamepedia.com/Sawmill)
+| ![]() | ![]() | Penumbrawood Lamp | 1 wide × 3 high | 3 Penumbrawood and 1 [Torch](https://terraria.gamepedia.com/Torch) at a [Work Bench](https://terraria.gamepedia.com/Work_Bench)
+| ![]() | ![]() | Penumbrawood Lantern | 1 wide × 2 high | 6 Penumbrawood and 1 [Torch](https://terraria.gamepedia.com/Torch) at a [Work Bench](https://terraria.gamepedia.com/Work_Bench)
+| ![]() | ![]() | Penumbrawood Piano | 3 wide × 2 high | 15 Penumbrawood, 1 [Book](https://terraria.gamepedia.com/Book), and 4 [Bones](https://terraria.gamepedia.com/Bone) at a [Sawmill](https://terraria.gamepedia.com/Sawmill)
+| ![]() | ![]() | Penumbrawood Platform | 1 wide × 1 high | 2 from 1 Penumbrawood [by hand](https://terraria.gamepedia.com/By_Hand)
+| ![]() | ![]() | Penumbrawood Sink | 2 wide × 2 high | 6 Penumbrawood and 1 [Water Bucket](https://terraria.gamepedia.com/Water_Bucket) at a [Work Bench](https://terraria.gamepedia.com/Work_Bench)
+| ![]() | ![]() | Penumbrawood Sofa | 3 wide × 2 high | 5 Penumbrawood and 2 [Silk](https://terraria.gamepedia.com/Silk) at a [Sawmill](https://terraria.gamepedia.com/Sawmill)
+| ![]() | ![]() | Penumbrawood Table | 2 wide × 2 high | 8 Penumbrawood at a [Work Bench](https://terraria.gamepedia.com/Work_Bench)
+| ![]() | ![]() | Penumbrawood Work Bench | 2 wide × 1 high | 10 Penumbrawood [by hand](https://terraria.gamepedia.com/By_Hand)
 </details>
 
 ## Miscellaneous 
