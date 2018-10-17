@@ -6,27 +6,27 @@ Below is a list of content added to Cavern-level environments by the Elasidel mo
 ### Pre-Hardmode
 <details>
 
-| Image | Name | Behaviour | Location | Drops |
-| :---: | :--: | :-------: | :------: | ----- |
-| ![]() | **Marble Pawn** | [Slime AI](https://terraria.gamepedia.com/Slime_AI) | [Marble Cave](https://terraria.gamepedia.com/Marble_Cave) | [Chiseled Marble Chunk](https://github.com/Technotoad64/Elasidel-Mod/wiki/Crafting-Materials#pre-hardmode), [Marble Blocks](https://terraria.gamepedia.com/Marble_Block), piece of [Gladiator Set](https://terraria.gamepedia.com/Gladiator_armor) (rarely) |
-| ![]() | **Granite Pawn** | [Slime AI](https://terraria.gamepedia.com/Slime_AI) | [Granite Cave](https://terraria.gamepedia.com/Granite_Cave) | [Chiseled Granite Chunk](https://github.com/Technotoad64/Elasidel-Mod/wiki/Crafting-Materials#pre-hardmode), [Granite Blocks](https://terraria.gamepedia.com/Granite_Block), [Night Vision Helmet](https://terraria.gamepedia.com/Night_Vision_Helmet) (rarely) |
+| Image | Name | Behaviour | Location | Drops | Bane |
+| :---: | :--: | :-------: | :------: | ----- | ---- |
+| ![]() | **Marble Pawn** | [Slime AI](https://terraria.gamepedia.com/Slime_AI) | [Marble Cave](https://terraria.gamepedia.com/Marble_Cave) | [Chiseled Marble Chunk](https://github.com/Technotoad64/Elasidel-Mod/wiki/Crafting-Materials#pre-hardmode), [Marble Blocks](https://terraria.gamepedia.com/Marble_Block), piece of [Gladiator Set](https://terraria.gamepedia.com/Gladiator_armor) (1.67% chance), [Boot Statue](https://terraria.gamepedia.com/Statues#Decorative_statues) (5% chance) | Ultraviolet Light, Hydrochloric Acid
+| ![]() | **Granite Pawn** | [Slime AI](https://terraria.gamepedia.com/Slime_AI) | [Granite Cave](https://terraria.gamepedia.com/Granite_Cave) | [Chiseled Granite Chunk](https://github.com/Technotoad64/Elasidel-Mod/wiki/Crafting-Materials#pre-hardmode), [Granite Blocks](https://terraria.gamepedia.com/Granite_Block), [Night Vision Helmet](https://terraria.gamepedia.com/Night_Vision_Helmet) (3.3% chance), [Boot Statue](https://terraria.gamepedia.com/Statues#Decorative_statues) (5% chance) | Ultraviolet Light, Hydrochloric Acid
 </details>
 
 ### Hardmode
 <details>
 
-| Image | Name | Behaviour | Location | Drops |
-| :---: | :--: | :-------: | :------: | ----- |
-| ![]() | **Marble Knight** | Herpling [AI](https://terraria.gamepedia.com/AI) (41) | [Marble Cave](https://terraria.gamepedia.com/Marble_Cave)| [Marble Blocks](https://terraria.gamepedia.com/Marble_Block), piece of [Gladiator Set](https://terraria.gamepedia.com/Gladiator_armor) (rarely) |
-| ![]() | **Marble Bishop** | Like Ice Golem, but inflicts [Slow](https://terraria.gamepedia.com/Slow) instead of Chilled and [Stoned](https://terraria.gamepedia.com/Stoned) instead of Frozen | [Marble Cave](https://terraria.gamepedia.com/Marble_Cave)| [Marble Blocks](https://terraria.gamepedia.com/Marble_Block), piece of [Gladiator Set](https://terraria.gamepedia.com/Gladiator_armor) (rarely) |
-| ![]() | **Marble Rook** | Biome Mimic AI (87), but without jump-and-slam attack | [Marble Cave](https://terraria.gamepedia.com/Marble_Cave)| [Marble Blocks](https://terraria.gamepedia.com/Marble_Block), piece of [Gladiator Set](https://terraria.gamepedia.com/Gladiator_armor) (rarely) |
-| ![]() | **Marble Queen** | TBA; completely invincible, but dies when the associated Marble King dies | [Marble Cave](https://terraria.gamepedia.com/Marble_Cave)| [Marble Blocks](https://terraria.gamepedia.com/Marble_Block), piece of [Gladiator Set](https://terraria.gamepedia.com/Gladiator_armor) (rarely) |
-| ![]() | **Marble King** | Stationary AI, does not attack; death triggers death of associated Marble Queen | [Marble Cave](https://terraria.gamepedia.com/Marble_Cave)| [Marble Blocks](https://terraria.gamepedia.com/Marble_Block), piece of [Gladiator Set](https://terraria.gamepedia.com/Gladiator_armor) (rarely) |
-| ![]() | **Granite Knight** | Herpling [AI](https://terraria.gamepedia.com/AI) (41) | [Granite Cave](https://terraria.gamepedia.com/Granite_Cave)| [Granite Blocks](https://terraria.gamepedia.com/Granite_Block), [Night Vision Helmet](https://terraria.gamepedia.com/Night_Vision_Helmet) (rarely) |
-| ![]() | **Granite Bishop** | Like Ice Golem, but inflicts [Slow](https://terraria.gamepedia.com/Slow) instead of Chilled and [Stoned](https://terraria.gamepedia.com/Stoned) instead of Frozen | [Granite Cave](https://terraria.gamepedia.com/Granite_Cave)| [Granite Blocks](https://terraria.gamepedia.com/Granite_Block), [Night Vision Helmet](https://terraria.gamepedia.com/Night_Vision_Helmet) (rarely) |
-| ![]() | **Granite Rook** | Biome Mimic AI (87), but without jump-and-slam attack | [Granite Cave](https://terraria.gamepedia.com/Granite_Cave)| [Granite Blocks](https://terraria.gamepedia.com/Granite_Block), [Night Vision Helmet](https://terraria.gamepedia.com/Night_Vision_Helmet) (rarely) |
-| ![]() | **Granite Queen** | TBA; completely invincible, but dies when the associated Granite King dies | [Granite Cave](https://terraria.gamepedia.com/Granite_Cave)| [Granite Blocks](https://terraria.gamepedia.com/Granite_Block), [Night Vision Helmet](https://terraria.gamepedia.com/Night_Vision_Helmet) (rarely) |
-| ![]() | **Granite King** | Stationary AI, does not attack; death triggers death of associated Granite Queen | [Granite Cave](https://terraria.gamepedia.com/Granite_Cave)| [Granite Blocks](https://terraria.gamepedia.com/Granite_Block), [Night Vision Helmet](https://terraria.gamepedia.com/Night_Vision_Helmet) (rarely) |
+| Image | Name | Behaviour | Location | Drops | Bane |
+| :---: | :--: | :-------: | :------: | ----- | ---- |
+| ![]() | **Marble Knight** | Herpling [AI](https://terraria.gamepedia.com/AI) (41) | [Marble Cave](https://terraria.gamepedia.com/Marble_Cave)| [Marble Blocks](https://terraria.gamepedia.com/Marble_Block), piece of [Gladiator Set](https://terraria.gamepedia.com/Gladiator_armor) (1.67% chance), [Sword Statue](https://terraria.gamepedia.com/Statues#Decorative_statues) (5% chance) | Ultraviolet Light, Hydrochloric Acid
+| ![]() | **Marble Bishop** | Like Ice Golem, but inflicts [Slow](https://terraria.gamepedia.com/Slow) instead of Chilled and [Stoned](https://terraria.gamepedia.com/Stoned) instead of Frozen | [Marble Cave](https://terraria.gamepedia.com/Marble_Cave)| [Marble Blocks](https://terraria.gamepedia.com/Marble_Block), piece of [Gladiator Set](https://terraria.gamepedia.com/Gladiator_armor) (1.67% chance), [Cross Statue](https://terraria.gamepedia.com/Statues#Decorative_statues) (5% chance) | Ultraviolet Light, Hydrochloric Acid
+| ![]() | **Marble Rook** | Biome Mimic AI (87), but without jump-and-slam attack | [Marble Cave](https://terraria.gamepedia.com/Marble_Cave)| [Marble Blocks](https://terraria.gamepedia.com/Marble_Block), piece of [Gladiator Set](https://terraria.gamepedia.com/Gladiator_armor) (1.67% chance), [Pillar Statue](https://terraria.gamepedia.com/Statues#Decorative_statues) (5% chance) | Ultraviolet Light, Hydrochloric Acid
+| ![]() | **Marble Queen** | TBA; completely invincible, but dies when the associated Marble King dies | [Marble Cave](https://terraria.gamepedia.com/Marble_Cave)| [Marble Blocks](https://terraria.gamepedia.com/Marble_Block), piece of [Gladiator Set](https://terraria.gamepedia.com/Gladiator_armor) (4% chance), [Queen Statue](https://terraria.gamepedia.com/Statues#Functional_statues) (5% chance) | Invincible
+| ![]() | **Marble King** | Stationary AI, does not attack; death triggers death of associated Marble Queen | [Marble Cave](https://terraria.gamepedia.com/Marble_Cave)| [Marble Blocks](https://terraria.gamepedia.com/Marble_Block), piece of [Gladiator Set](https://terraria.gamepedia.com/Gladiator_armor) (4% chance), [King Statue](https://terraria.gamepedia.com/Statues#Functional_statues) (5% chance) | Hydrochloric Acid
+| ![]() | **Granite Knight** | Herpling [AI](https://terraria.gamepedia.com/AI) (41) | [Granite Cave](https://terraria.gamepedia.com/Granite_Cave)| [Granite Blocks](https://terraria.gamepedia.com/Granite_Block), [Night Vision Helmet](https://terraria.gamepedia.com/Night_Vision_Helmet) (3.3% chance), [Sword Statue](https://terraria.gamepedia.com/Statues#Decorative_statues) (5% chance) | Ultraviolet Light, Hydrochloric Acid
+| ![]() | **Granite Bishop** | Like Ice Golem, but inflicts [Slow](https://terraria.gamepedia.com/Slow) instead of Chilled and [Stoned](https://terraria.gamepedia.com/Stoned) instead of Frozen | [Granite Cave](https://terraria.gamepedia.com/Granite_Cave)| [Granite Blocks](https://terraria.gamepedia.com/Granite_Block), [Night Vision Helmet](https://terraria.gamepedia.com/Night_Vision_Helmet) (3.3% chance), [Cross Statue](https://terraria.gamepedia.com/Statues#Decorative_statues) (5% chance) | Ultraviolet Light, Hydrochloric Acid
+| ![]() | **Granite Rook** | Biome Mimic AI (87), but without jump-and-slam attack | [Granite Cave](https://terraria.gamepedia.com/Granite_Cave)| [Granite Blocks](https://terraria.gamepedia.com/Granite_Block), [Night Vision Helmet](https://terraria.gamepedia.com/Night_Vision_Helmet) (3.3% chance), [Pillar Statue](https://terraria.gamepedia.com/Statues#Decorative_statues) (5% chance) | Ultraviolet Light, Hydrochloric Acid
+| ![]() | **Granite Queen** | TBA; completely invincible, but dies when the associated Granite King dies | [Granite Cave](https://terraria.gamepedia.com/Granite_Cave)| [Granite Blocks](https://terraria.gamepedia.com/Granite_Block), [Night Vision Helmet](https://terraria.gamepedia.com/Night_Vision_Helmet) (6% chance), [Queen Statue](https://terraria.gamepedia.com/Statues#Functional_statues) (5% chance) | Invincible
+| ![]() | **Granite King** | Stationary AI, does not attack; death triggers death of associated Granite Queen | [Granite Cave](https://terraria.gamepedia.com/Granite_Cave)| [Granite Blocks](https://terraria.gamepedia.com/Granite_Block), [Night Vision Helmet](https://terraria.gamepedia.com/Night_Vision_Helmet) (6% chance), [King Statue](https://terraria.gamepedia.com/Statues#Functional_statues) (5% chance) | Hydrochloric Acid
 </details>
 </details>
 
@@ -50,10 +50,10 @@ Below is a list of content added to Cavern-level environments by the Elasidel mo
 
 A Drapery is a very small cave, comparable to a Gem Cave, with a background wall that decreases all spawn rates and increases the proportional spawn rates of [Cave Bats](https://terraria.gamepedia.com/Cave_Bat), [Giant Bats](https://terraria.gamepedia.com/Giant_Bat), [Cochineal Beetles](https://terraria.gamepedia.com/Cochineal_Beetle), and [Mice](https://terraria.gamepedia.com/Mouse)
 
-| Image | Name | Behaviour | Location | Drops |
-| :---: | :--: | :-------: | :------: | ----- |
-| ![]() | **Despereaux** | Fighter AI, attacks with a Sewing Needle | Drapery (rare) | Sewing Needle, [Bowl of Soup](https://terraria.gamepedia.com/Bowl_of_Soup) |
-| ![]() | **Nicodemus** | Fighter AI, attacks with a [Revolver](https://terraria.gamepedia.com/Revolver) | Drapery (rare) | Revolver, Marksmanship Potion |
+| Image | Name | Behaviour | Location | Drops | Bane |
+| :---: | :--: | :-------: | :------: | ----- | ---- |
+| ![]() | **Despereaux** | Fighter AI, attacks with a Sewing Needle | Drapery (rare) | Sewing Needle, [Bowl of Soup](https://terraria.gamepedia.com/Bowl_of_Soup) | Ultraviolet Light
+| ![]() | **Nicodemus** | Fighter AI, attacks with a [Revolver](https://terraria.gamepedia.com/Revolver) | Drapery (rare) | Revolver, Marksmanship Potion | Ultraviolet Light
 </details>
 
 ### Boneyard
@@ -61,10 +61,10 @@ A Drapery is a very small cave, comparable to a Gem Cave, with a background wall
 
 A Boneyard is a cave similar in size and shape to a Spider Cave, lined with Bone Blocks, and with a special background wall that increases the proportional spawn rate of [Skeletons](https://terraria.gamepedia.com/Skeleton), [Skeleton Archers](https://terraria.gamepedia.com/Skeleton_Archer), [Undead Miners](https://terraria.gamepedia.com/Undead_Miner), [Armored Skeletons](https://terraria.gamepedia.com/Armored_Skeleton), [Tim](https://terraria.gamepedia.com/Tim), [Rune Wizards](https://terraria.gamepedia.com/Rune_Wizard), [Undead Vikings](https://terraria.gamepedia.com/Undead_Viking), [Armored Vikings](https://terraria.gamepedia.com/Armored_Viking), [Hoplites](https://terraria.gamepedia.com/Hoplite), and the [Skeleton Merchant](https://terraria.gamepedia.com/Skeleton_Merchant)
 
-| Image | Name | Behaviour | Location | Drops |
-| :---: | :--: | :-------: | :------: | ----- |
-| ![]() | **Eightbones** | Fighter AI, Spider AI | Boneyard (pre-hardmode) | none |
-| ![]() | **Osteoarachnid** | Fighter AI, Spider AI; uses one leg to do a stabbing attack that inflicts [Ossifying](https://github.com/Technotoad64/Elasidel-Mod/wiki/Buffs-and-Debuffs#debuffs) | Boneyard (hardmode) | Osteoarachnite, [Osteoacutid](https://github.com/Technotoad64/Elasidel-Mod/wiki/Other-Classes#melee) |
+| Image | Name | Behaviour | Location | Drops | Bane |
+| :---: | :--: | :-------: | :------: | ----- | ---- |
+| ![]() | **Eightbones** | Fighter AI, Spider AI | Boneyard (pre-hardmode) | none | Diatomaceous Earth, Cadmium
+| ![]() | **Osteoarachnid** | Fighter AI, Spider AI; uses one leg to do a stabbing attack that inflicts [Ossifying](https://github.com/Technotoad64/Elasidel-Mod/wiki/Buffs-and-Debuffs#debuffs) | Boneyard (hardmode) | Osteoarachnite, [Osteoacutid](https://github.com/Technotoad64/Elasidel-Mod/wiki/Other-Classes#melee) | Diatomaceous Earth, Cadmium
 </details>
 </details>
 
