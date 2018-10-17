@@ -45,10 +45,20 @@ Below is a list of content added to Cavern-level environments by the Elasidel mo
 ## Structures
 <details>
 
+### Drapery
+<details>
+
+A Drapery is a very small cave, comparable to a Gem Cave, with a background wall that decreases all spawn rates and increases the proportional spawn rates of [Cave Bats](https://terraria.gamepedia.com/Cave_Bat), [Giant Bats](https://terraria.gamepedia.com/Giant_Bat), [Cochineal Beetles](https://terraria.gamepedia.com/Cochineal_Beetle), and [Mice](https://terraria.gamepedia.com/Mouse)
+
+| Image | Name | Behaviour | Location | Drops |
+| :---: | :--: | :-------: | :------: | ----- |
+| ![]() | **Despereaux** | Fighter AI, attacks with a Sewing Needle | Drapery | Sewing Needle, [Bowl of Soup](https://terraria.gamepedia.com/Bowl_of_Soup) |
+</details>
+
 ### Boneyard
 <details>
 
-A Boneyard is a cave similar in size and shape to a Spider Cave, lined with Bone Blocks, and with a special background wall that increases the spawn rate of [Skeletons](https://terraria.gamepedia.com/Skeleton), [Skeleton Archers](https://terraria.gamepedia.com/Skeleton_Archer), [Undead Miners](https://terraria.gamepedia.com/Undead_Miner), [Armored Skeletons](https://terraria.gamepedia.com/Armored_Skeleton), [Tim](https://terraria.gamepedia.com/Tim), [Rune Wizards](https://terraria.gamepedia.com/Rune_Wizard), [Undead Vikings](https://terraria.gamepedia.com/Undead_Viking), [Armored Vikings](https://terraria.gamepedia.com/Armored_Viking), [Hoplites](https://terraria.gamepedia.com/Hoplite), and the [Skeleton Merchant](https://terraria.gamepedia.com/Skeleton_Merchant)
+A Boneyard is a cave similar in size and shape to a Spider Cave, lined with Bone Blocks, and with a special background wall that increases the proportional spawn rate of [Skeletons](https://terraria.gamepedia.com/Skeleton), [Skeleton Archers](https://terraria.gamepedia.com/Skeleton_Archer), [Undead Miners](https://terraria.gamepedia.com/Undead_Miner), [Armored Skeletons](https://terraria.gamepedia.com/Armored_Skeleton), [Tim](https://terraria.gamepedia.com/Tim), [Rune Wizards](https://terraria.gamepedia.com/Rune_Wizard), [Undead Vikings](https://terraria.gamepedia.com/Undead_Viking), [Armored Vikings](https://terraria.gamepedia.com/Armored_Viking), [Hoplites](https://terraria.gamepedia.com/Hoplite), and the [Skeleton Merchant](https://terraria.gamepedia.com/Skeleton_Merchant)
 
 | Image | Name | Behaviour | Location | Drops |
 | :---: | :--: | :-------: | :------: | ----- |
