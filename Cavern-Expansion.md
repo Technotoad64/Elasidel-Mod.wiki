@@ -53,6 +53,7 @@ A Drapery is a very small cave, comparable to a Gem Cave, with a background wall
 | Image | Name | Behaviour | Location | Drops | Bane |
 | :---: | :--: | :-------: | :------: | ----- | ---- |
 | ![]() | **Despereaux** | Fighter AI, attacks with a Sewing Needle | Drapery (rare) | [Sewing Needle](https://github.com/Technotoad64/Elasidel-Mod/wiki/Throwing-Class-Expanded#knives) (10~15), [Bowl of Soup](https://terraria.gamepedia.com/Bowl_of_Soup) (30% chance) | Ultraviolet Light
+| ![]() | **Snottite** | Slime AI, inflicts [Sickly](https://github.com/Technotoad64/Elasidel-Mod/wiki/Buffs-and-Debuffs#debuffs) | Drapery | Gel (1~2), Slime Staff (0.01% chance) | Fast-acting Desiccant, Ultraviolet Light
 | ![]() | **Nicodemus** | Fighter AI, attacks with a [Revolver](https://terraria.gamepedia.com/Revolver) | Drapery (rare) | Revolver (5% chance), Marksmanship Potion (25% chance) | Ultraviolet Light
 </details>
 
