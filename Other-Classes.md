@@ -97,7 +97,7 @@ Below is a list of class-specific content added in the Elasidel mod that is not 
 
 | Image  | Name | Effect | Obtaining | Buff Name |
 | :----: | :--: | ------ | --------- | :-------: |
-| ![]() | **Marksmanship Potion** | 20% increased bullet speed and damage | A [Bottled Water](https://terraria.gamepedia.com/Bottled_Water), a [Moonglow](https://terraria.gamepedia.com/Moonglow), and a [Lens](https://terraria.gamepedia.com/Lens) at a [Placed Bottle](https://terraria.gamepedia.com/Placed_Bottle) or [Alchemy Table](https://terraria.gamepedia.com/Alchemy_Table) | Marksmanship  |
+| ![]() | **Marksmanship Potion** | 20% increased bullet speed and damage | A [Bottled Water](https://terraria.gamepedia.com/Bottled_Water), a [Moonglow](https://terraria.gamepedia.com/Moonglow), and a [Lens](https://terraria.gamepedia.com/Lens) at a [Placed Bottle](https://terraria.gamepedia.com/Placed_Bottle) or [Alchemy Table](https://terraria.gamepedia.com/Alchemy_Table) | [Marksmanship](https://github.com/Technotoad64/Elasidel-Mod/wiki/Buffs-and-Debuffs#buffs-from-potions) |
 </details>
 
 
