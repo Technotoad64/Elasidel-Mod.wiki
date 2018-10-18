@@ -6,9 +6,10 @@ Below is the list of all buffs and debuffs added in the Elasidel mod.
 ### Buffs from Potions
 <details>
 
-| Icon | Name | Description | Tooltip |
-| :--: | :--: | ----------- | :-----: |
-| ![]()  | **Strongarm** | Projectile velocity and damage from consumable throwing weapons is increased by 20% | _20% increased throwing damage and velocity_ |
+| Icon | Name | Description | Tooltip | Potion Name |
+| :--: | :--: | ----------- | :-----: | ----------- |
+| ![]()  | **Strongarm** | Projectile velocity and damage from consumable throwing weapons is increased by 20% | _20% increased throwing damage and velocity_ | [Strongarm Potion](https://github.com/Technotoad64/Elasidel-Mod/wiki/Throwing-Class-Expanded#potions)
+| ![]()  | **Marksmanship** | Projectile velocity and damage from bullet-consuming ranged weapons is increased by 20% | _20% increased bullet speed and damage_ | [Marksmanship Potion](https://github.com/Technotoad64/Elasidel-Mod/wiki/Other-Classes#potions)
 </details>
 
 ### Buffs from Hermeticist wands
