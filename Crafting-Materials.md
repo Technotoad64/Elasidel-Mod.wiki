@@ -36,6 +36,7 @@ A crafting material is an item used to make one or more other items. Only items 
 | Image  | Name | Obtaining | Used to Craft | Other |
 | :----: | :--: | --------- | :-----------: | :---: |
 | ![](https://i.imgur.com/HOEw4ht.png) | **Blank Emblem** | Crafted from any Emblem at a [Hardmode Anvil](https://terraria.gamepedia.com/Hardmode_Anvils) | Any Emblem |  |
+| ![]() | **Osteostalactite** | Dropped by [Osteoarachnids](https://github.com/Technotoad64/Elasidel-Mod/wiki/Cavern-Expansion#boneyard) | [Osteopanoplia Armor](https://github.com/Technotoad64/Elasidel-Mod/wiki/Throwing-Class-Expanded#armor), [Osteodory](https://github.com/Technotoad64/Elasidel-Mod/wiki/Throwing-Class-Expanded#javelins) |  |
 | ![](https://i.imgur.com/9wnsXtz.png) | **Lavendrite Bar** | Crafted from a [Demonite Bar](https://terraria.gamepedia.com/Demonite_Bar), [Crimtane Bar](https://terraria.gamepedia.com/Crimtane_Bar), and [Hallowed Bar](https://terraria.gamepedia.com/Hallowed_Bar) | [Hywelbane](https://github.com/Technotoad64/Elasidel-Mod/wiki/Others)
 | ![](https://i.imgur.com/9Szcd6W.png) | **Blue Thread** | Crafted with 3 [Hallowed Seeds](https://terraria.gamepedia.com/Hallowed_Seeds) at a [Loom](https://terraria.gamepedia.com/Loom) | TBA |  |
 | ![](https://i.imgur.com/t3wAIwW.png) | **Scorching Memorium** | TBA | TBA |  |
