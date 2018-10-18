@@ -373,6 +373,7 @@ The **Maniac** is an NPC that moves into a vacant house built in the Carnage bio
 | NPC | Quote | Condition |
 | --- | ----- | --------- |
 | **Wizard** | Did you know that sixty years ago, I invented the Magic Power Potion? I should've patented it like the Greater Mana Potion. | The player is carrying a Magic Power Potion, during day |
+| **Guide** | Giant bulbous eye / it still can't find me somehow / what a loser, right? | Before defeating Eye of Cthulhu |
 | **Tavernkeep** | That shiny thing there would be great goblin bait, and I mean both kinds of goblin! | The player is carrying Electrum or an Electrum Payload |
 | **Pirate** | That's a fine bit o' booty! Be it for sale? | The player is carrying Electrum or an Electrum Payload |
 | **Skeleton Merchant** | My joints are achin'! Either this sack's getting heavy, or somebody's plotting something... | The player is carrying Cadmium or a Cadmium Payload |
