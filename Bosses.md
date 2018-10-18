@@ -20,7 +20,7 @@ Below is a list of all bosses added in the Elasidel mod.
 
 **Description**: [This](https://cdn.discordapp.com/attachments/414030761021145091/471745548257591296/20180725_132607.jpg)
 
-**Attack(s)**: Lord Chitin has a Psychedelic Aura that inflicts [Confused](https://terraria.gamepedia.com/Confused) for 2 <u>_(5)_</u> seconds and deals no damage. Climbs on walls, with Psychedelic Aura dealing damage only during this attack, and also being smaller. <u>_During this attack, [Brain of Cthulhu](https://terraria.gamepedia.com/Brain_of_Cthulhu)-style decoys appear._ Raises shell, releasing seeking Shroomlets (similar to [Fungi Spore](https://terraria.gamepedia.com/Fungi_Spore)), which have 10hp and 5 defense; aura is inactive during this attack. Charges forward, leaving damaging mushroom trail <u>_TBA_</u>
+**Attack(s)**: Lord Chitin has a Psychedelic Aura that inflicts [Confused](https://terraria.gamepedia.com/Confused) for 2 <u>_(5)_</u> seconds and deals no damage. Climbs on walls, with Psychedelic Aura dealing damage only during this attack, and also being smaller. <u>_During this attack, [Brain of Cthulhu](https://terraria.gamepedia.com/Brain_of_Cthulhu)-style decoys appear._</u> Raises shell, releasing seeking Shroomlets (similar to [Fungi Spore](https://terraria.gamepedia.com/Fungi_Spore)), which have 10hp and 5 defense; aura is inactive during this attack. Charges forward, leaving damaging mushroom trail (similar to [Hammush](https://terraria.gamepedia.com/Hammush) or [Mushroom Spear](https://terraria.gamepedia.com/Mushroom_Spear)) <u>_TBA_</u>
 
 **Lore**: TBA...
 
