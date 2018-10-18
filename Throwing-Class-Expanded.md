@@ -46,9 +46,10 @@ Below is a list of all throwing-related content added in the Elasidel mod.
 | Image  | Name | Obtaining | Notes |
 | :----: | :--: | --------- | ----- |
 | ![](https://i.imgur.com/D27cVZh.png) | Stake Javelin | One from one [Stake](https://terraria.gamepedia.com/Stake) at a Work Bench |
+| ![]() | Osteodory | Two from one [Osteostalactite](https://github.com/Technotoad64/Elasidel-Mod/wiki/Crafting-Materials#early-hardmode) | Functions like [Bone Javelin](https://terraria.gamepedia.com/Bone_Javelin) |
+| ![]() | Arcing Thunderbolt | 75-100 dropped by [Zeus](https://github.com/Technotoad64/Elasidel-Mod/wiki/Olympian-Invasion) | Bounces between enemies like a Crystal Dart |
 | ![](https://i.imgur.com/2ffUNwA.png) | Stynger Javelin | One from one [Stynger Bolt](https://terraria.gamepedia.com/Stynger_Bolt) at a Work Bench |
 | ![](https://i.imgur.com/nn0potA.png) | South Pole | One from one [North Pole](https://terraria.gamepedia.com/North_Pole) at a Work Bench | Not consumed on use
-| ![]() | Arcing Thunderbolt | 75-100 dropped by [Zeus](https://github.com/Technotoad64/Elasidel-Mod/wiki/Olympian-Invasion) | Bounces between enemies like a Crystal Dart |
 </details>
 
 ### Grenades
@@ -75,6 +76,7 @@ Below is a list of all throwing-related content added in the Elasidel mod.
 
 | Image | Worn | Name | Obtaining | Head | Chest | Legs | Set Bonus |
 | :---: | :--: | :--: | --------- | ---- | ----- | ---- | --------- |
+| ![]() | ![]() | Osteopanoplia Armor | 36 [Osteostalactites](https://github.com/Technotoad64/Elasidel-Mod/wiki/Crafting-Materials#early-hardmode) at a [Pre-Hardmode Anvil](https://terraria.gamepedia.com/Pre-Hardmode_Anvils) | 17% chance not to consume thrown item | 17% chance not to consume thrown item, increases throwing damage by 6% | 17% chance not to consume thrown item, increases throwing damage by 6% | Increases throwing damage by 12%
 | ![](https://i.imgur.com/5xt4yGH.png) | ![](https://i.imgur.com/Pe8Tspv.png) | Cobalt Cowl | 10 [Cobalt Bar](https://terraria.gamepedia.com/Cobalt_Bar)s at a [Pre-Hardmode Anvil](https://terraria.gamepedia.com/Pre-Hardmode_Anvils) | 5 Defense; 25% increased throwing velocity, 15% increased throwing damage, and 20% increased throwing critical strike chance |  |  | 50% chance to not consume thrown item
 | ![](https://i.imgur.com/OjEYiVE.png) | ![](https://i.imgur.com/dYsjYcO.png) | Palladium Cowl | 12 [Palladium Bar](https://terraria.gamepedia.com/Palladium_Bar)s at a [Pre-Hardmode Anvil](https://terraria.gamepedia.com/Pre-Hardmode_Anvils) |  6 Defense; |  |  | Greatly increases life regeneration after striking an enemy
 | ![](https://i.imgur.com/HDq6eIa.png) | ![](https://i.imgur.com/ljzFp4B.png) | Mythril Cowl | 10 [Mythril Bar](https://terraria.gamepedia.com/Mythril_Bar)s at a [Hardmode Anvil](https://terraria.gamepedia.com/Hardmode_Anvils) |  7 Defense; |  |  | 50% chance to not consume thrown item
