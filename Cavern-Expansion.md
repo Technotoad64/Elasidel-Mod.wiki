@@ -64,7 +64,7 @@ A Boneyard is a cave similar in size and shape to a Spider Cave, lined with Bone
 | Image | Name | Behaviour | Location | Drops | Bane |
 | :---: | :--: | :-------: | :------: | ----- | ---- |
 | ![]() | **Eightbones** | Fighter AI, Spider AI | Boneyard (pre-hardmode) | none | Diatomaceous Earth, Cadmium
-| ![]() | **Osteoarachnid** | Fighter AI, Spider AI; uses one leg to do a stabbing attack that inflicts [Ossifying](https://github.com/Technotoad64/Elasidel-Mod/wiki/Buffs-and-Debuffs#debuffs) | Boneyard (hardmode) | Osteoarachnite, [Osteoacutid](https://github.com/Technotoad64/Elasidel-Mod/wiki/Other-Classes#melee) | Diatomaceous Earth, Cadmium
+| ![]() | **Osteoarachnid** | Fighter AI, Spider AI; uses one leg to do a stabbing attack that inflicts [Ossifying](https://github.com/Technotoad64/Elasidel-Mod/wiki/Buffs-and-Debuffs#debuffs) | Boneyard (hardmode) | [Osteostalactite](https://github.com/Technotoad64/Elasidel-Mod/wiki/Crafting-Materials#early-hardmode) (4~6), [Osteoacutid](https://github.com/Technotoad64/Elasidel-Mod/wiki/Other-Classes#melee) (5% chance) | Diatomaceous Earth, Cadmium
 </details>
 </details>
 
