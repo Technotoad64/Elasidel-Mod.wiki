@@ -80,16 +80,41 @@ Crafted from 15 [**Wood**](Terraria.gamepedia.com/Wood) (any), 15 [**Wire**](htt
 
 **SCP-294** is a crafting station that allows the player easy access to various buffs, though for shorter durations than their proper potions. All potions are crafted from some type of [cup](https://terraria.gamepedia.com/Cup) and 50 Silver [Coins](https://terraria.gamepedia.com/Coins).
 
-| Image | Name | Buff | Cup | 
-| :---: | :--: | :--: | :-: |
-| ![]() | **Cup of ** |  |  |
-| ![]() | **Cup of ** |  |  |
-| ![]() | **Cup of ** |  |  |
-| ![]() | **Cup of ** |  |  |
-| ![]() | **Cup of ** |  |  |
-| ![]() | **Cup of ** |  |  |
-| ![]() | **Cup of ** |  |  |
-| ![]() | **Cup of ** |  |  |
+| Image | Name | Buff | Cup | Tooltip |
+| :---: | :--: | :--: | :-: | ------- |
+| ![]() | **Cup of Coffee** |  |  |
+| ![]() | **Cup of Oolong Tea** |  | Dynasty Cup |
+| ![]() | **Cup of Hot Cocoa** |  |  |
+| ![]() | **Cup of Ale** |  | Mug | _You could've gotten more by other methods..._
+| ![]() | **Cup of Sake** |  | Dynasty Cup |
+| ![]() | **Cup of Wine** |  | Wine Glass |
+| ![]() | **Cup of Tequila** |  |  |
+| ![]() | **Cup of Mead** |  | Chalice |
+| ![]() | **Cup of Hard Cider** |  |  | _That's good scrumpy!_
+| ![]() | **Cup of Vegetable Juice** |  |  |
+| ![]() | **Cup of Soup** |  |  |
+| ![]() | **Cup of Eggnog** |  |  |
+| ![]() | **Cup of Honey** |  |  |
+| ![]() | **Cup of Love** |  | Wine Glass |
+| ![]() | **Cup of Joy** |  | Chalice |
+| ![]() | **Cup of Willpower** |  | Dynasty Cup |
+| ![]() | **Cup of Life** |  |  |
+| ![]() | **Cup of Wrath** |  | Chalice |
+| ![]() | **Cup of Rage** |  | Chalice |
+| ![]() | **Cup of Holiness** |  | Chalice |
+| ![]() | **Cup of Water** |  |  |
+| ![]() | **Cup of Resourcefulness** |  |  |
+| ![]() | **Cup of Danger** |  |  |
+| ![]() | **Cup of Alertness** |  |  |
+| ![]() | **Cup of Endurance** |  |  |
+| ![]() | **Cup of Stealth** |  |  |
+| ![]() | **Cup of Magic** |  | Chalice |
+| ![]() | **Cup of Mana** |  | Chalice |
+| ![]() | **Cup of Bioluminescence** |  |  |
+| ![]() | **Cup of Ichor** |  | Wine Glass |
+| ![]() | **Cup of Cursed Flames** |  | Wine Glass |
+| ![]() | **Cup of Poison** |  | Mug |
+| ![]() | **Cup of Venom** |  | Wine Glass |
 | ![]() | **Cup of ** |  |  |
 
 </details>
