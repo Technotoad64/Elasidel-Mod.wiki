@@ -78,7 +78,19 @@ Crafted from 15 [**Wood**](Terraria.gamepedia.com/Wood) (any), 15 [**Wire**](htt
 | :--: | :----: | :--: | :--------: | --------- | ----- |
 | ![]() | ![]() | SCP-294 | 2 wide × 3 high | TBA | _Dispenses (almost) any liquid_
 
-**SCP-294** is a crafting station that allows the player easy access to various buffs, though for shorter durations than their proper potions. All potions are crafted from some type of [cup](https://terraria.gamepedia.com/Cup) and a gold [coin](https://terraria.gamepedia.com/Coins).
+**SCP-294** is a crafting station that allows the player easy access to various buffs, though for shorter durations than their proper potions. All potions are crafted from some type of [cup](https://terraria.gamepedia.com/Cup) and 50 Silver [Coins](https://terraria.gamepedia.com/Coins).
+
+| Image | Name | Buff | Cup | 
+| :---: | :--: | :--: | :-: |
+| ![]() | **Cup of ** |  |  |
+| ![]() | **Cup of ** |  |  |
+| ![]() | **Cup of ** |  |  |
+| ![]() | **Cup of ** |  |  |
+| ![]() | **Cup of ** |  |  |
+| ![]() | **Cup of ** |  |  |
+| ![]() | **Cup of ** |  |  |
+| ![]() | **Cup of ** |  |  |
+| ![]() | **Cup of ** |  |  |
 
 </details>
 </details>
