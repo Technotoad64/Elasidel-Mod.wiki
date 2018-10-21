@@ -56,8 +56,8 @@ Below is the list of all buffs and debuffs added in the Elasidel mod.
 
 | Icon | Name | Description | Tooltip | Sources |
 | :--: | :--: | ----------- | :-----: | ------- |
-| ![]() | **Prepare The Woosh!** | Right-clicking grants the player The Woosh! | _Right-click to release The Woosh!_ | TBA |
-| ![]() | **The Woosh!** | Sand projectiles stream from the player towards the cursor, dealing Null damage | _Woosh!_ | Right-clicking with Prepare The Woosh! active |
+| ![]() | **Prepare The Woosh!** | Right-clicking grants the player The Woosh!; [Wind](https://terraria.gamepedia.com/Wind) speed increases rapidly and stays at the player's back | _Right-click to release The Woosh!_ | TBA |
+| ![]() | **The Woosh!** | Null-damage sand projectiles stream from the player in the direction the [Wind](https://terraria.gamepedia.com/Wind) blows; [Wind](https://terraria.gamepedia.com/Wind) speed increases rapidly and stays at the player's back | _Woosh!_ | Right-clicking with Prepare The Woosh! active |
 | ![](https://i.imgur.com/ydlLdYl.png) | **Cozy Hearth** | Increases health regeneration | _Life regen is significantly increased_ | Olympian Hearth, Hearthfire Wand |
 | ![]() | **Proportional Depth** | Boss presence gives an increase to Imagination regeneration as the Boss(es)' health gets lower (not past 4% increase) | _Extra Imagination regen near bosses_ | Landscape Armor set bonus |
 | ![]() | **Atmospheric Depth** | Rain/Snow give an increase to Imagination regeneration | _Extra Imagination regen during precipitation_ | Landscape Armor set bonus |
@@ -66,7 +66,7 @@ Below is the list of all buffs and debuffs added in the Elasidel mod.
 | ![]() | **Realism** | Imagination regen is more heavily influenced by biomes | _Extra Imagination regen in pleasant biomes_ | Stijlmeester Armor set bonus |
 | ![]() | **Surrealism** | Imagination regen is increased in biomes that normally decrease it, but decreased in biomes that normally increase it | _Extra Imagination regen in creepy biomes_ | Stijlmeester Armor set bonus |
 | ![]() | **Impressionism** | Imagination regen is more heavily influenced overall | _Imagination regen is more dramatically affected_ | Stijlmeester Armor set bonus |
-| ![]() | **Expressionism** | Imagination regen is unaffected by anything | _Imagination regen stays constant_ | Stijlmeester Armor set bonus |
+| ![]() | **Expressionism** | Imagination regen is unaffected by surroundings | _Imagination regen stays constant_ | Stijlmeester Armor set bonus |
 </details>
 </details>
 
