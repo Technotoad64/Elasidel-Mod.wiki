@@ -32,6 +32,76 @@ The Artist class has two main types of weapons: Scribblers and Painters. All wea
 ## Weapons
 <details>
 
+### Painters
+**Painters** are things like sponges or paint brushes. Painters function similarly to a combination of the [Rainbow Gun](https://terraria.gamepedia.com/Rainbow_Gun) and [Magic Missile](https://terraria.gamepedia.com/Magic_Missile); a medium-sized projectile follows the cursor and leaves a damaging trail that persists for a few seconds. (The idea is that player is "painting" on their screen.) 
+
+<details>
+
+#### Ink-Based
+<details>
+
+| Image  | Name | Obtaining | Other | Tooltip | Projectile | Fluidity | Permanence | Setting Time |
+| :----: | :--: | --------- | :---: | ------- | :--------: | -------- | ---------- | ------------ |
+| ![]() | **India Ink Brush**  | TBA | | | | High | High | High |
+| ![]() | **Squid-Ink Brush**  | TBA | | _"Woomy!"_ | | Medium | Low | High |
+| ![]() | **Octobrush**  | TBA | | _"Veemo!"_ | | Medium | Low | Medium |
+| ![]() | **Fude Pen** | Sold by Traveling Merchant | | _A strange hybrid of pen and brush_ | | High | High | High |
+| ![]() | **SCP-067** | TBA | Independently seeks out furthest enemy within 100 tiles, returns to player, and repeats the process until Setting Time or Imagination runs out | _Just needs to borrow control of your arm for a bit..._ | | High | High | High |
+| ![]() | **Flaming Quill**  | A [Fire Feather](https://terraria.gamepedia.com/Fire_Feather) and a [Silver or Tungsten Nib](https://github.com/Technotoad64/Elasidel-Mod/wiki/Crafting-Materials#pre-hardmode) | | | | High | Medium | High |
+| ![]() | **Harpy Quill**  | A [Giant Harpy Feather](https://terraria.gamepedia.com/Giant_Harpy_Feather) and a [Silver or Tungsten Nib](https://github.com/Technotoad64/Elasidel-Mod/wiki/Crafting-Materials#pre-hardmode) | | | | High | Medium | High |
+| ![]() | **Bony Quill**  | A [Bone Feather](https://terraria.gamepedia.com/Bone_Feather) and a [Silver or Tungsten Nib](https://github.com/Technotoad64/Elasidel-Mod/wiki/Crafting-Materials#pre-hardmode) | | | | High | Medium | High |
+| ![]() | **Frozen Quill**  | An [Ice Feather](https://terraria.gamepedia.com/Ice_Feather) and a [Silver or Tungsten Nib](https://github.com/Technotoad64/Elasidel-Mod/wiki/Crafting-Materials#pre-hardmode) | | | | High | Medium | High |
+| ![]() | **Bee-Wing Quill**  | A [Tattered Bee Wing](https://terraria.gamepedia.com/Tattered_Bee_Wing) and a [Silver or Tungsten Nib](https://github.com/Technotoad64/Elasidel-Mod/wiki/Crafting-Materials#pre-hardmode) | | | | High | Medium | High |
+| ![]() | **Black Fairy Quill**  | [Black Fairy Dust](https://terraria.gamepedia.com/Black_Fairy_Dust) and a [Silver or Tungsten Nib](https://github.com/Technotoad64/Elasidel-Mod/wiki/Crafting-Materials#pre-hardmode) | | | | High | Medium | High |
+| ![]() | **Vampiric Quill**  | A [Broken Bat Wing](https://terraria.gamepedia.com/Broken_Bat_Wing) and a [Silver or Tungsten Nib](https://github.com/Technotoad64/Elasidel-Mod/wiki/Crafting-Materials#pre-hardmode) | | | | High | Medium | High |
+| ![]() | **Butterfly Quill**  | [Butterfly Dust](https://terraria.gamepedia.com/Butterfly_Dust) and a [Silver or Tungsten Nib](https://github.com/Technotoad64/Elasidel-Mod/wiki/Crafting-Materials#pre-hardmode) | | | | High | Medium | High |
+| ![]() | **Spooky Quill**  | A [Spooky Twig](https://terraria.gamepedia.com/Spooky_Twig) and a [Silver or Tungsten Nib](https://github.com/Technotoad64/Elasidel-Mod/wiki/Crafting-Materials#pre-hardmode) | | | | High | Medium | High |
+| ![]() | **Cursed Highlighter**  | A Porous Nib, 20 [Cursed Flame](https://terraria.gamepedia.com/Cursed_Flame), and 15 [Souls of Night](https://terraria.gamepedia.com/Soul_of_Night) | | | | Medium | Medium | Low |
+| ![]() | **Ichor Highlighter**  | A Porous Nib, 20 [Ichor](https://terraria.gamepedia.com/Ichor), and 15 [Souls of Night](https://terraria.gamepedia.com/Soul_of_Night) | | | | Medium | Medium | Low |
+| ![]() | **Permanent Marker**  | TBA | | | | Medium | High | Low |
+| ![]() | **Alizarin Pen**  | TBA | _Alizarin adds attractive crimson coloration_ | | | High | Medium | High |
+| ![]() | **Stark's Pen**  | TBA | _Sufficient sulfate of indigo is iridescent_ | | | High | Medium | High |
+| ![]() | **Allicin Highlighter**  | A Porous Nib and 15 Concentrated Allicin | | | | Medium | Medium | Low |
+| ![]() | **Ferrous Highlighter**  | A Porous Nib and 15 Ferrous Sulfate | | | | Medium | Medium | Low |
+| ![]() | **Subzero Highlighter**  | A Porous Nib and 15 Liquid Air | | | | Medium | Medium | Low |
+| ![]() | **Hydrochloric Highlighter**  | A Porous Nib and 15 Hydrochloric Acid | | | | Medium | Medium | Low |
+</details>
+
+#### Paint-Based
+<details>
+
+| Image  | Name | Obtaining | Other | Tooltip | Projectile | Fluidity | Permanence | Setting Time |
+| :----: | :--: | --------- | :---: | ------- | :--------: | -------- | ---------- | ------------ |
+| ![]() | **Ochre Emulsion Flatbrush**  | Crafted with [Topaz](https://terraria.gamepedia.com/Topaz), [Amber](https://terraria.gamepedia.com/Amber), Citrine, and [Tin](https://terraria.gamepedia.com/Tin_Bar)/[Copper](https://terraria.gamepedia.com/Copper_Bar) Bars | | | ![](https://i.imgur.com/UIKDfCR.png) | Medium | Medium | Medium
+| ![]() | **Navy Emulsion Flatbrush**  | Crafted with [Sapphire](https://terraria.gamepedia.com/Sapphire), [Amethyst](https://terraria.gamepedia.com/Amethyst), and [Lead](https://terraria.gamepedia.com/Lead_Bar)/[Iron](https://terraria.gamepedia.com/Iron_Bar) Bars | | | ![](https://i.imgur.com/6BJ6cOl.png) | Medium | Medium | Medium
+| ![]() | **Viridian Emulsion Flatbrush**  | Crafted with Aquamarine, [Emerald](https://terraria.gamepedia.com/Emerald), Limestone, and [Tungsten](https://terraria.gamepedia.com/Tungsten_Bar)/[Silver](https://terraria.gamepedia.com/Silver_Bar) Bars | | | | Medium | Medium | Medium
+| ![]() | **Mottled Emulsion Flatbrush**  | Crafted with [Diamond](https://terraria.gamepedia.com/Diamond), Graphite, Pyrope, and [Platinum](https://terraria.gamepedia.com/Platinum_Bar)/[Gold](https://terraria.gamepedia.com/Gold_Bar) Bars | | | | Medium | Medium | Medium
+| ![](https://i.imgur.com/VmKbMxD.png) | **Demonite Anglebrush**  | Crafted with [Demonite Bars](https://terraria.gamepedia.com/Demonite_Bar) | | |
+| ![](https://i.imgur.com/w5NtfkD.png) | **Crimtane Anglebrush**  | Crafted with [Crimtane Bars](https://terraria.gamepedia.com/Crimtane_Bar) | | |
+| ![](https://i.imgur.com/b2vFao3.png) | **Feathered Fanbrush**  | Crafted with 15 [Sunplate Blocks](https://terraria.gamepedia.com/Sunplate_Block) and 10 [Feathers](https://terraria.gamepedia.com/Feather) | | | | High | Medium | Low
+| ![](https://i.imgur.com/5JCFPi3.png) | **Forgotten Fanbrush** | TBA | TBA | _"For the colorblind"_ | | High | Medium | Low
+| ![](https://i.imgur.com/rSMMn9d.png) | **Watercolor Bolt**  | Crafted with a [Water Bolt](https://terraria.gamepedia.com/Water_Bolt) | Projectile isn't slowed by [Liquids](https://terraria.gamepedia.com/Liquids) | |
+| ![](https://i.imgur.com/wxqZ9Jv.png) | **Plant-Fiber Roundbrush** | Crafted with [Jungle Spores](https://terraria.gamepedia.com/Jungle_Spores) and [Vines](https://terraria.gamepedia.com/Vine)| | |
+| ![](https://i.imgur.com/CJFCJdC.png) | **Paradise Brush**  | Found in [dungeon](https://terraria.gamepedia.com/Dungeon) chests | | | | Medium | Medium | High
+| ![](https://i.imgur.com/Jl1o2Dk.png) | **Honey Glaze Roundbrush**  | Dropped by [Queen Bee](https://terraria.gamepedia.com/Queen_Bee) | Paint trail inflicts Slow for 0.1 seconds | |
+| ![](https://i.imgur.com/grh5TFM.png) | **Great Flamebrush** | Crafted from [Hellstone Bars](https://terraria.gamepedia.com/Hellstone_Bar) | Paint trail inflicts [On Fire!](https://terraria.gamepedia.com/On_Fire!) for 1 second | |
+| ![](https://i.imgur.com/HvTbujk.png) | **Night's Shade** | Crafted from Demonite/Crimtane brush, Jungle Brush, Paradise Brush, and Great Flamebrush | | | ![]() | Medium | High | Low
+| ![](https://i.imgur.com/sMpVXFr.png) | **True Night's Shade** | Crafted from a Night's Shade and a [Broken Hero Sword](https://terraria.gamepedia.com/Broken_Hero_Sword) | | | ![]() | High | High | Low
+| ![](https://i.imgur.com/Qqsadsd.png) | **Excalibrush** | Crafted from [Hallowed Bars](https://terraria.gamepedia.com/Hallowed_Bar) | | | ![]() | Medium | Low | High
+| ![](https://i.imgur.com/hMWAKEO.png) | **True Excalibrush** | Crafted from an Excalibrush and a [Broken Hero Sword](https://terraria.gamepedia.com/Broken_Hero_Sword) | | | ![]() | High | Low | High
+| ![](https://i.imgur.com/oPQfI5q.png) | **Fonte Gaia**  | Crafted with a True Excalibrush and a True Night's Shade | | | ![]() | High | High | High
+| ![](https://i.imgur.com/ADkaHL6.png) | **Van Ghost's Roundbrush**  | Dropped by [Van Ghost](https://github.com/Technotoad64/Jon-gedel-Nu-telkoltak-Mod/wiki/Bosses#van-ghost) | Projectile passes through solid blocks | | ![]() | High | Low | Medium
+</details>
+
+#### Pastel-Based
+<details>
+
+| Image  | Name | Obtaining | Other | Tooltip | Projectile | Fluidity | Permanence | Setting Time |
+| :----: | :--: | --------- | :---: | ------- | :--------: | -------- | ---------- | ------------ |
+| ![]() | **Beeswax Crayon**  | 14 [Bee Wax](https://terraria.gamepedia.com/Bee_Wax) and a Yellow Dye | Trail steadily releases Bees | | | Low | Medium | Medium |
+</details>
+</details>
+
 ### Scribblers
 
 **Scribblers** are things like pencils or pens. Scribblers function similarly to Thorium's Kinetic Knife; a small projectile follows the cursor and deals damage when "slashed" across a target. Damage dealt is increased by moving the cursor more quickly, and by hitting a target (can be multiple enemies or the same enemy) multiple times in one stroke; this is to encourage the user the make "scribbling" motions with the cursor instead of just keeping it in place. They tend to be able to be usable longer, but have weaker individual attacks than painters.
@@ -148,6 +218,7 @@ The Artist class has two main types of weapons: Scribblers and Painters. All wea
 | ![]() | **Living Flame Pen**  | A Living Ocean Pen, 20 [Living Fire Block](https://terraria.gamepedia.com/Living_Fire_Block), and 15 [Hellstone Bars](https://terraria.gamepedia.com/Hellstone_Bar) | _"It's like a heat wave!"_ | Critical hits release homing Lava Bubbles, which behave like normal Bubbles but inflict On Fire!
 | ![]() | **Infernal Wisp Pen**  | A Wisp Pen and a Living Flame Pen | _"Look into my eyes... Feel the pain of your sins..."_ | Critical hits release Lava Bubbles and Spectre Homing Orbs; player constantly releases homing [Flaming Skulls](https://terraria.gamepedia.com/Book_of_Skulls) while projectile is active
 | ![]() | **Burning Hades Pen**  | A Hades Pen and a Living Flame Pen | _"...And you are wearing his MERCHANDISE?!"_ | Critical hits release homing Stygian Bubbles, which behave like normal Bubbles but inflict Hellenic Flames
+</details>
 </details>
 
 ### Sprayers
