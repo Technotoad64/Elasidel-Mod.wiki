@@ -12,7 +12,7 @@ Below is the list of all buffs and debuffs added in the Elasidel mod.
 | ![]()  | **Marksmanship** | Projectile velocity and damage from bullet-consuming ranged weapons is increased by 20% | _20% increased bullet speed and damage_ | [Marksmanship Potion](https://github.com/Technotoad64/Elasidel-Mod/wiki/Other-Classes#potions)
 </details>
 
-### Buffs from Hermeticist wands
+### Buffs from Hermeticist [Wands](https://github.com/Technotoad64/Elasidel-Mod/wiki/Hermeticist-class#wands)
 <details>
 
 | Icon | Name | Description | Tooltip | Wand Name |
@@ -31,7 +31,7 @@ Below is the list of all buffs and debuffs added in the Elasidel mod.
 
 </details>
 
-### Buffs from Summoner staves
+### Buffs from Summoner [Staves](https://github.com/Technotoad64/Elasidel-Mod/wiki/Summoner-Class-Expanded#weapons)
 <details>
 
 | Icon | Name | Tooltip | Staff Name |
@@ -59,14 +59,12 @@ Below is the list of all buffs and debuffs added in the Elasidel mod.
 | ![]() | **Prepare The Woosh!** | Right-clicking grants the player The Woosh!; [Wind](https://terraria.gamepedia.com/Wind) speed increases rapidly and stays at the player's back | _Right-click to release The Woosh!_ | TBA |
 | ![]() | **The Woosh!** | Null-damage sand projectiles stream from the player in the direction the [Wind](https://terraria.gamepedia.com/Wind) blows; [Wind](https://terraria.gamepedia.com/Wind) speed increases rapidly and stays at the player's back | _Woosh!_ | Right-clicking with Prepare The Woosh! active |
 | ![](https://i.imgur.com/ydlLdYl.png) | **Cozy Hearth** | Increases health regeneration | _Life regen is significantly increased_ | Olympian Hearth, Hearthfire Wand |
-| ![]() | **Proportional Depth** | Boss presence gives an increase to Imagination regeneration as the Boss(es)' health gets lower (not past 4% increase) | _Extra Imagination regen near bosses_ | Landscape Armor set bonus |
-| ![]() | **Atmospheric Depth** | Rain/Snow give an increase to Imagination regeneration | _Extra Imagination regen during precipitation_ | Landscape Armor set bonus |
-| ![]() | **Color Depth** | Time of day gives an increase to Imagination regeneration scaling by time (highest at sunrise/sunset, lowest at noon) | _Extra Imagination regen based on time of day_ | Landscape Armor set bonus |
-| ![]() | **Shading Depth** | Moon phases give an increase to Imagination regeneration scaling by phase (highest at full moon, lowest at new moon) | _Extra Imagination regen based on moon phase_ | Landscape Armor set bonus |
-| ![]() | **Realism** | Imagination regen is more heavily influenced by biomes | _Extra Imagination regen in pleasant biomes_ | Stijlmeester Armor set bonus |
-| ![]() | **Surrealism** | Imagination regen is increased in biomes that normally decrease it, but decreased in biomes that normally increase it | _Extra Imagination regen in creepy biomes_ | Stijlmeester Armor set bonus |
-| ![]() | **Impressionism** | Imagination regen is more heavily influenced overall | _Imagination regen is more dramatically affected_ | Stijlmeester Armor set bonus |
-| ![]() | **Expressionism** | Imagination regen is unaffected by surroundings | _Imagination regen stays constant_ | Stijlmeester Armor set bonus |
+| ![]() | **Linear Perspective** | Boss presence increases Imagination regeneration as the Boss(es)' health gets lower (caps at +5%) per boss (caps at 4 bosses), and normal enemy presence increases it by +0.5% per enemy on screen (caps at +10%) | _Extra Imagination against bosses and crowds_ | [Landscape Armor](https://github.com/Technotoad64/Elasidel-Mod/wiki/Artist-Class#armor) set bonus |
+| ![]() | **Atmospheric Perspective** | Time of day increases Imagination regeneration (highest at sunrise/sunset, lowest at noon/midnight), [Rain](https://terraria.gamepedia.com/Rain) increases it more than normal, and [Sandstorms](https://terraria.gamepedia.com/Sandstorm) increase it instead of decreasing it | _Extra Imagination during dawn, dusk, and weather_ | [Landscape Armor](https://github.com/Technotoad64/Elasidel-Mod/wiki/Artist-Class#armor) set bonus |
+| ![]() | **Realism** | Imagination regen is more heavily influenced by biomes | _Extra Imagination regen in pleasant biomes_ | [Stijlmeester Armor](https://github.com/Technotoad64/Elasidel-Mod/wiki/Artist-Class#armor) set bonus |
+| ![]() | **Surrealism** | Imagination regen is increased by biomes and events that normally decrease it, but decreased by biomes and events that normally increase it | _Extra Imagination regen in eerie circumstances_ | [Stijlmeester Armor](https://github.com/Technotoad64/Elasidel-Mod/wiki/Artist-Class#armor) set bonus |
+| ![]() | **Impressionism** | Imagination regen is more heavily influenced overall | _Imagination regen is more dramatically affected_ | [Stijlmeester Armor](https://github.com/Technotoad64/Elasidel-Mod/wiki/Artist-Class#armor) set bonus |
+| ![]() | **Expressionism** | Imagination regen cannot be increased by biomes and events, or decreased by any means | _Imagination regen stays constant_ | [Stijlmeester Armor](https://github.com/Technotoad64/Elasidel-Mod/wiki/Artist-Class#armor) set bonus |
 </details>
 </details>
 
