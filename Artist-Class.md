@@ -40,7 +40,7 @@ The Artist class has two main types of weapons: Scribblers and Painters. All wea
 #### Ink-Based
 <details>
 
-| Image  | Name | Obtaining | Other | Tooltip | Projectile | Fluidity | Permanence | Setting Time |
+| Image  | Name | Obtaining | Notes | Tooltip | Projectile | Fluidity | Permanence | Setting Time |
 | :----: | :--: | --------- | :---: | ------- | :--------: | -------- | ---------- | ------------ |
 | ![]() | **India Ink Brush**  | TBA | | | | High | High | High |
 | ![]() | **Squid-Ink Brush**  | TBA | | _"Woomy!"_ | | Medium | Low | High |
@@ -59,8 +59,8 @@ The Artist class has two main types of weapons: Scribblers and Painters. All wea
 | ![]() | **Cursed Highlighter**  | A Porous Nib, 20 [Cursed Flame](https://terraria.gamepedia.com/Cursed_Flame), and 15 [Souls of Night](https://terraria.gamepedia.com/Soul_of_Night) | | | | Medium | Medium | Low |
 | ![]() | **Ichor Highlighter**  | A Porous Nib, 20 [Ichor](https://terraria.gamepedia.com/Ichor), and 15 [Souls of Night](https://terraria.gamepedia.com/Soul_of_Night) | | | | Medium | Medium | Low |
 | ![]() | **Permanent Marker**  | TBA | | | | Medium | High | Low |
-| ![]() | **Alizarin Pen**  | TBA | _Alizarin adds attractive crimson coloration_ | | | High | Medium | High |
-| ![]() | **Stark's Pen**  | TBA | _Sufficient sulfate of indigo is iridescent_ | | | High | Medium | High |
+| ![]() | **Alizarin Pen**  | TBA |  | _Alizarin adds attractive crimson coloration_ | | High | Medium | High |
+| ![]() | **Stark's Pen**  | TBA |  | _Sufficient sulfate of indigo is iridescent_ | | High | Medium | High |
 | ![]() | **Allicin Highlighter**  | A Porous Nib and 15 Concentrated Allicin | | | | Medium | Medium | Low |
 | ![]() | **Ferrous Highlighter**  | A Porous Nib and 15 Ferrous Sulfate | | | | Medium | Medium | Low |
 | ![]() | **Subzero Highlighter**  | A Porous Nib and 15 Liquid Air | | | | Medium | Medium | Low |
