@@ -23,5 +23,6 @@ A Solar Flare is a randomly occurring event that has a 1/10 chance of beginning 
 | ![]() | **Hallowed Bunny** | Fighter AI | [Bunny Hood](https://terraria.gamepedia.com/Bunny_Hood) |
 | ![]() | **Hallowed Goldfish** | Swimming AI |  |
 | ![]() | **Hallowed Penguin** | Fighter AI | [Pedguin's Set](https://terraria.gamepedia.com/Pedguin%27s_set) |
+| ![]() | **Lich** | [Caster AI](https://terraria.gamepedia.com/Caster_AI), contact may inflict [Weak](https://terraria.gamepedia.com/Weak) (20% chance), projectiles use Flying AI and may inflict [Cursed Inferno](https://terraria.gamepedia.com/Cursed_Inferno) (50% chance) | [Undead Rod](https://github.com/Technotoad64/Elasidel-Mod/wiki/Hermeticist-Class#rods) |
 </details>
 </details>
