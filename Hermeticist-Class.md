@@ -61,7 +61,7 @@ The bane that wands and rods apply depend on which payload the player is using. 
 | ![]() | **Dark Angra-Mainyu Rod** | Made with a Dark Daeva Rod, 12 [Souls of Night](https://terraria.gamepedia.com/Soul_of_Night), and 16 [Cursed Flames](https://terraria.gamepedia.com/Cursed_Flame) | [Cursed Inferno](https://terraria.gamepedia.com/Cursed_Inferno)
 | ![]() | **Red Angra-Mainyu Rod** | Made with a Dark Daeva Rod, 12 [Souls of Night](https://terraria.gamepedia.com/Soul_of_Night), and 16 [Ichor](https://terraria.gamepedia.com/Ichor) | [Ichor](https://terraria.gamepedia.com/Ichor_(debuff))
 | ![]() | **Amesha-Spenta Rod** | Made with 12 [Souls of Light](https://terraria.gamepedia.com/Soul_of_Light) and 16 [Crystal Shards](https://terraria.gamepedia.com/Crystal_Shards) | [Confused](https://terraria.gamepedia.com/Confused)
-| ![]() | **GOLB Rod** | Made from a Dark/Red Angra-Mainyu Rod and an Undead Rod | [Broken Armor](https://terraria.gamepedia.com/Broken_Armor) | _"In every crevice where chaos lurks..."_ |
+| ![]() | **GOLB Rod** | Made from a Dark/Red Angra-Mainyu Rod and an Undead Rod | [Cursed Inferno](https://terraria.gamepedia.com/Cursed_Inferno), [Ichor](https://terraria.gamepedia.com/Ichor_(debuff)), and [Broken Armor](https://terraria.gamepedia.com/Broken_Armor) | _"In every crevice where chaos lurks..."_ |
 | ![]() | **Nuclear Rod** | Found in Space biome chest in the Dungeon | [Cosmic Rays](https://github.com/Technotoad64/Elasidel-Mod/wiki/Buffs-and-Debuffs#debuffs)
 
 </details>
