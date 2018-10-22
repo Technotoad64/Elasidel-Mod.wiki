@@ -1,14 +1,15 @@
 ## Stats
 
-Fluidity: how fast a painter's line can be drawn. Each painter has a maximum projectile speed, proportional to the frequency at which secondary projectiles are placed, so that the line stays largely unbroken. For example, if the projectile is 10px long, and the brush places them three times per second, the projectile's maximum speed is 30px/s. 
+**Fluidity**: how fast a painter's line can be drawn. Each painter has a maximum projectile speed, proportional to the frequency at which secondary projectiles are placed, so that the line stays largely unbroken. For example, if the projectile is 10px long, and the brush places them three times per second, the projectile's maximum speed is 30px/s. 
 
-Permanence: how long a painter's line lasts. Each painter has a maximum number of seconds that the secondary projectiles last.
+**Permanence**: how long a painter's line lasts. Each painter has a maximum number of seconds that the secondary projectiles last.
 
-Setting time: how long a painter's line can be drawn in one go. Each painter has a maximum number of seconds that the primary projectiles last. Setting time can be significantly shorter or longer than permanence.
+**Setting time**: how long a painter's line can be drawn in one go. Each painter has a maximum number of seconds that the primary projectiles last. Setting time can be significantly shorter or longer than permanence.
 
-Stroke length: how long a scribbler can be used in one go. Each scribbler has a maximum number of seconds that the projectile lasts.
+**Stroke length**: how long a scribbler can be used in one go. Each scribbler has a maximum number of seconds that the projectile lasts.
 
-Imagination: a resource that allows painters to be used, similar in function to mana. Imagination drains while extending the line of a painter, and regenerates naturally. 
+**Imagination**: a resource that allows painters to be used, similar in function to mana. Imagination drains while extending the line of a painter, deploying the projectile of a scribbler (moving it has no cost), and releasing each projectile of a sprayer, and regenerates naturally. 
+
 Imagination regeneration rate *increases* from the following:
 * [Space](https://terraria.gamepedia.com/Space), [Forest](https://terraria.gamepedia.com/Forest), [Snow](https://terraria.gamepedia.com/Snow_biome), [Desert](https://terraria.gamepedia.com/Desert), [Ocean](https://terraria.gamepedia.com/Ocean), [Mushroom](https://terraria.gamepedia.com/Mushroom_Biome), and [Hallow](https://terraria.gamepedia.com/The_Hallow) biomes, [Aquatic Depths](https://thoriummod.gamepedia.com/Aquatic_Depths) biome¹, [Spirit](https://spiritmod.gamepedia.com/Spirit_Biome) biome², Flame-Razed [Forest](https://sacredtools.gamepedia.com/Flame_Razed_Forest)/[Desert](https://sacredtools.gamepedia.com/Scorched_Sands) biome³, and [Sulphurous Sea](https://calamitymod.gamepedia.com/Sulphurous_Sea) biome⁴
 * [Rain](https://terraria.gamepedia.com/Rain), [Party](https://terraria.gamepedia.com/Party), and [Solar Flare](https://github.com/Technotoad64/Elasidel-Mod/wiki/Solar-Flare) events and [Blue Moon](https://spiritmod.gamepedia.com/Blue_Moon) event²
