@@ -82,11 +82,11 @@ Crafted from 15 [**Wood**](Terraria.gamepedia.com/Wood) (any), 15 [**Wire**](htt
 
 | Image | Name | Buff | Cup | Tooltip |
 | :---: | :--: | :--: | :-: | ------- |
-| ![]() | **Cup of Coffee** |  |  |
+| ![]() | **Cup of Coffee** |  |  | _Fairly strong black coffee_
 | ![]() | **Cup of Oolong Tea** |  | Dynasty Cup |
 | ![]() | **Cup of Hot Cocoa** |  |  |
 | ![]() | **Cup of Ale** |  | Mug | _You could've gotten more by other methods..._
-| ![]() | **Cup of Sake** |  | Dynasty Cup |
+| ![]() | **Cup of Sake** |  | Dynasty Cup | 
 | ![]() | **Cup of Wine** |  | Wine Glass |
 | ![]() | **Cup of Tequila** |  |  |
 | ![]() | **Cup of Mead** |  | Chalice |
@@ -94,15 +94,15 @@ Crafted from 15 [**Wood**](Terraria.gamepedia.com/Wood) (any), 15 [**Wire**](htt
 | ![]() | **Cup of Vegetable Juice** |  |  |
 | ![]() | **Cup of Soup** |  |  |
 | ![]() | **Cup of Eggnog** |  |  |
-| ![]() | **Cup of Honey** |  |  |
-| ![]() | **Cup of Love** |  | Wine Glass |
-| ![]() | **Cup of Joy** |  | Chalice |
+| ![]() | **Cup of Honey** |  |  | _It's incredibly sweet_
+| ![]() | **Cup of Love** |  | Wine Glass | _You're in the mood for romance_
+| ![]() | **Cup of Joy** |  | Chalice | _An calm sense of happiness takes you over_
 | ![]() | **Cup of Willpower** |  | Dynasty Cup |
-| ![]() | **Cup of Life** |  |  |
-| ![]() | **Cup of Wrath** |  | Chalice |
-| ![]() | **Cup of Rage** |  | Chalice |
-| ![]() | **Cup of Holiness** |  | Chalice |
-| ![]() | **Cup of Water** |  |  |
+| ![]() | **Cup of Life** |  |  | _You feel better than ever_
+| ![]() | **Cup of Wrath** |  | Chalice | _As opposed to a cup of rage_
+| ![]() | **Cup of Rage** |  | Chalice | _As opposed to a cup of wrath_
+| ![]() | **Cup of Holiness** |  | Chalice | _"Hic est enim Calix Sánguinis mei"_
+| ![]() | **Cup of Water** |  |  | _Well, that was refreshing_
 | ![]() | **Cup of Resourcefulness** |  |  |
 | ![]() | **Cup of Danger** |  |  |
 | ![]() | **Cup of Alertness** |  |  |
