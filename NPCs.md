@@ -19,14 +19,14 @@ The **Folklorist** is an NPC that moves into any available housing after being r
 #### Normal
 <details>
 
-* Well, sit right down, and you'll hear a tale / a tale of a – sorry, I have that song stuck in my head.
-* Just take a look, it's in a book / a reading – sorry, I've had that song in my head all day.
-* Books are fun, books are great / let's sit down with a – sorry, I'm sure you've heard how I am with catchy songs.
-* Not a sports page / not a magazine / but a book, \*\*\*\*\*! A \*\*\*\*in' book, \*\*\*\*\*! (during a Blood Moon)
-* \<Name of Tavernkeep\> knows some very interesting legends from Etheria. <Name of Dryad> has a story to tell, too; she found herself visiting, somehow!
+* Well, sit right down, and you'll hear a tale, a tale of a – sorry, I have that song stuck in my head.
+* Just take a look, it's in a book, a reading – sorry, I've had that song in my head all day.
+* Books are fun, books are great, let's sit down with a – sorry, I'm sure you've heard how I am with catchy songs.
+* Not a sports page, not a magazine, but a book, \*\*\*\*\*! A \*\*\*\*in' book, \*\*\*\*\*! (during a Blood Moon)
+* \<Name of Tavernkeep\> knows some very interesting legends from Etheria. \<Name of Dryad\> has a story to tell, too; she found herself visiting, somehow!
 * \<Name of Angler\> once told me that he '[has] a story about the time [he] caught a fish thiiiiis big!' Children have such active imaginations.
 * I've been trying to translate some ballads written by \<Name of Witch Doctor\>'s people. It's not easy keeping the rhyme and meter intact.
-* Wow, that's a lot of tchotchkes. There's a story behind every single one, I bet! (If the player has [Pure, Unadulterated Serendipity](https://github.com/Technotoad64/Elasidel-Mod/wiki/Other-Classes#hardmode))
+* Wow, that's a lot of tchotchkes. There's a story behind every single one, I bet! (If the player has [Serendipity](https://github.com/Technotoad64/Elasidel-Mod/wiki/Other-Classes#hardmode))
 </details>
 
 #### "Story"
@@ -76,7 +76,7 @@ The **Broker** is an NPC that moves into any available housing if the player has
 * I tried to buy stock from \<Name of Arms Dealer\>, but I wound up the butt of his jokes.
 * Interesting to see that, in this day and age, some people still choose to barter. (if Angler or Dye Trader is present)
 * \<Name of Cyborg\> tried to show me how he does markup; his version seems to involve a lot of brackets, slashes, and parentheses.
-* That's quite the collection of antiques. As a buyer and seller of the rare and unusual, I respect that. (if the player has [Pure, Unadulterated Serendipity](https://github.com/Technotoad64/Elasidel-Mod/wiki/Other-Classes#hardmode))
+* That's quite the collection of antiques. As a buyer and seller of the rare and unusual, I respect that. (if the player has [Serendipity](https://github.com/Technotoad64/Elasidel-Mod/wiki/Other-Classes#hardmode))
 </details>
 
 ### Items sold
@@ -330,9 +330,9 @@ The **Maniac** is an NPC that moves into a vacant house built in the Carnage bio
 * Guten tag, frau bürgermeister! (day, if player is female)
 * Guten nacht, herr bürgermeister! (night, if player is male)
 * Guten nacht, frau bürgermeister! (night, if player is female)
-* Es ist eine beautiful nacht! (during a blood moon)
+* Es ist eine *beautiful* nacht! (during a blood moon)
 * Meine nase itches... Mein kopf aches... (if the player has Ferrous Sulfate or Ferrous Payload)
-* With all due respekt, you are really ein hamsterer! (if the player has [Pure, Unadulterated Serendipity](https://github.com/Technotoad64/Elasidel-Mod/wiki/Other-Classes#hardmode))
+* With all due respekt, you are ein hamsterer! (if the player has [Serendipity](https://github.com/Technotoad64/Elasidel-Mod/wiki/Other-Classes#hardmode))
 </details>
 
 ### Items sold
@@ -373,7 +373,8 @@ The **Maniac** is an NPC that moves into a vacant house built in the Carnage bio
 | NPC | Quote | Condition |
 | --- | ----- | --------- |
 | **Wizard** | Did you know that sixty years ago, I invented the Magic Power Potion? I should've patented it like the Greater Mana Potion. | The player is carrying a Magic Power Potion, during day |
-| **Guide** | Giant bulbous eye / it still can't find me somehow / what a loser, right? | Before defeating Eye of Cthulhu |
+| **Cyborg** | ERROR: Global positioning system offline... locomotion compromised... main() {cout << "Help!";} | During a Solar Flare |
+| **Guide** | Giant bulbous eye... it still can't find me somehow... what a loser, right? | Before defeating Eye of Cthulhu |
 | **Tavernkeep** | That shiny thing there would be great goblin bait, and I mean both kinds of goblin! | The player is carrying Electrum or an Electrum Payload |
 | **Pirate** | That's a fine bit o' booty! Be it for sale? | The player is carrying Electrum or an Electrum Payload |
 | **Skeleton Merchant** | My joints are achin'! Either this sack's getting heavy, or somebody's plotting something... | The player is carrying Cadmium or a Cadmium Payload |
