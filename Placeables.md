@@ -90,17 +90,17 @@ Crafted from 15 [**Wood**](Terraria.gamepedia.com/Wood) (any), 15 [**Wire**](htt
 | ![]() | **Cup of Sake** | [Tipsy](https://terraria.gamepedia.com/Tipsy) | Dynasty Cup | _"Snake? Snake! Saaaaake."_
 | ![]() | **Cup of Wine** | [Tipsy](https://terraria.gamepedia.com/Tipsy), [Lovestruck](https://terraria.gamepedia.com/Love_Potion) | Wine Glass | _The world seems to shine_
 | ![]() | **Cup of Mead** | [Tipsy](https://terraria.gamepedia.com/Tipsy), [Honey](https://terraria.gamepedia.com/Honey_(buff)) | Honey Cup | _Valhalla awaits!_
-| ![]() | **Cup of Carrot Juice** |  |  | _High in Vitamin A_
-| ![]() | **Cup of Soup** |  |  | _Tastes like spinach_
+| ![]() | **Cup of Carrot Juice** | [Night Owl](https://terraria.gamepedia.com/Night_Owl_Potion) | Dynasty Cup | _High in Vitamin A_
+| ![]() | **Cup of Soup** | [Well Fed](https://terraria.gamepedia.com/Well_Fed) | Mug | _Tastes like spinach_
 | ![]() | **Cup of Eggnog** |  |  | _Alcohol, milk, and raw egg... Yum!_
-| ![]() | **Cup of Strange Brew** |  | Pink Vase | _It looks and smells terrible_
-| ![]() | **Cup of Joy** |  | Chalice | _An calm sense of happiness takes you over_
-| ![]() | **Cup of Willpower** |  | Dynasty Cup | _Increased resistance to cognitohazards_
-| ![]() | **Cup of Life** |  |  | _You feel better than ever_
+| ![]() | **Cup of Strange Brew** | Restores 400 mana and 80hp | Pink Vase | _It looks and smells terrible_
+| ![]() | **Cup of Joy** | [Happy!](https://terraria.gamepedia.com/Sunflower) | Chalice | _An calm sense of happiness takes you over_
+| ![]() | **Cup of Willpower** | [Solomon's Seal](https://github.com/Technotoad64/Elasidel-Mod/wiki/Buffs-and-Debuffs#buffs-from-hermeticist-wands) | Chalice | _Increased resistance to cognitohazards_
+| ![]() | **Cup of Life** | [Lifeforce](https://terraria.gamepedia.com/Lifeforce_Potion) | Chalice | _You feel healthier than ever_
 | ![]() | **Cup of Wrath** |  | Chalice | _As opposed to a cup of rage_
 | ![]() | **Cup of Rage** |  | Chalice | _As opposed to a cup of wrath_
 | ![]() | **Cup of Holiness** |  | Chalice | _"Hic est enim Calix Sánguinis mei"_
-| ![]() | **Cup of Danger** |  |  | _"I am the one who knocks!"_
+| ![]() | **Cup of Danger** | [Battle](https://terraria.gamepedia.com/Battle_Potion) | Mug | _"I am the one who knocks!"_
 | ![]() | **Cup of Alertness** |  |  |
 | ![]() | **Cup of Endurance** |  |  |
 | ![]() | **Cup of Stealth** |  |  |
