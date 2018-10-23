@@ -78,7 +78,7 @@ Crafted from 15 [**Wood**](Terraria.gamepedia.com/Wood) (any), 15 [**Wire**](htt
 | :--: | :----: | :--: | :--------: | --------- | ----- |
 | ![]() | ![]() | SCP-294 | 2 wide × 3 high | TBA | _Dispenses (almost) any liquid_
 
-**SCP-294** is a crafting station that allows the player easy access to various buffs, though for shorter durations than their proper potions. All potions are crafted from some type of [cup](https://terraria.gamepedia.com/Cup) and 50 Silver [Coins](https://terraria.gamepedia.com/Coins).
+**SCP-294** is a crafting station that allows the player easy access to various buffs, though for different durations than their proper potions. All potions are crafted from some type of [cup](https://terraria.gamepedia.com/Cup) and 20 Silver [Coins](https://terraria.gamepedia.com/Coins).
 
 | Image | Name | Effect | Cup | Tooltip |
 | :---: | :--: | :----: | :-: | ------- |
@@ -86,10 +86,9 @@ Crafted from 15 [**Wood**](Terraria.gamepedia.com/Wood) (any), 15 [**Wire**](htt
 | ![]() | **Cup of Coffee** | [Swiftness](https://terraria.gamepedia.com/Swiftness_Potion) | Mug | _It's fairly strong black coffee_
 | ![]() | **Cup of Oolong Tea** | [Calm](https://terraria.gamepedia.com/Calming_Potion) | Dynasty Cup | _You feel at peace_
 | ![]() | **Cup of Hot Cocoa** | [Warmth](https://terraria.gamepedia.com/Warmth_Potion) | Mug | _It's rich and warming to the core_
-| ![]() | **Cup of Ale** | [Tipsy](https://terraria.gamepedia.com/Tipsy) | Mug | _You could've gotten more by other methods..._
+| ![]() | **Cup of Ale** | [Tipsy](https://terraria.gamepedia.com/Tipsy) | Mug | _A bigger serving than what the Tavernkeep sells_
 | ![]() | **Cup of Sake** | [Tipsy](https://terraria.gamepedia.com/Tipsy) | Dynasty Cup | _"Snake? Snake! Saaaaake."_
 | ![]() | **Cup of Wine** | [Tipsy](https://terraria.gamepedia.com/Tipsy), [Lovestruck](https://terraria.gamepedia.com/Love_Potion) | Wine Glass | _The world seems to shine_
-| ![]() | **Cup of Tequila** | [Tipsy](https://terraria.gamepedia.com/Tipsy) | Wine Glass | _Could've used some salt and lime_
 | ![]() | **Cup of Mead** | [Tipsy](https://terraria.gamepedia.com/Tipsy), [Honey](https://terraria.gamepedia.com/Honey_(buff)) | Honey Cup | _Valhalla awaits!_
 | ![]() | **Cup of Carrot Juice** |  |  | _High in Vitamin A_
 | ![]() | **Cup of Soup** |  |  | _Tastes like spinach_
