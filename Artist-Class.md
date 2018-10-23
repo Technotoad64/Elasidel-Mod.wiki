@@ -16,7 +16,7 @@ Imagination regeneration rate *increases* from the following:
 * Standing still
 
 Imagination regeneration rate *decreases* from the following:
-* [Hell](https://terraria.gamepedia.com/The_Underworld), [Corruption](https://terraria.gamepedia.com/The_Corruption), [Crimson](https://terraria.gamepedia.com/The_Crimson), [Jungle](https://terraria.gamepedia.com/Jungle), and [Dungeon](https://terraria.gamepedia.com/Dungeon) biomes, [Abyss](https://calamitymod.gamepedia.com/Abyss) and [Brimstone Crag](https://calamitymod.gamepedia.com/Brimstone_Crag) biomes, and [Reach](https://spiritmod.gamepedia.com/Reach) biome²
+* [Hell](https://terraria.gamepedia.com/The_Underworld), [Corruption](https://terraria.gamepedia.com/The_Corruption), [Crimson](https://terraria.gamepedia.com/The_Crimson), [Jungle](https://terraria.gamepedia.com/Jungle), and [Dungeon](https://terraria.gamepedia.com/Dungeon) biomes, [Reach](https://spiritmod.gamepedia.com/Reach) biome², and [Abyss](https://calamitymod.gamepedia.com/Abyss) and [Brimstone Crag](https://calamitymod.gamepedia.com/Brimstone_Crag) biomes⁴
 * [Blood Moon](https://terraria.gamepedia.com/Blood_Moon), [Sandstorm](https://terraria.gamepedia.com/Sandstorm), and [Solar Eclipse](https://terraria.gamepedia.com/Solar_Eclipse) events
 * Having taken damage in the last 3 seconds
 
@@ -62,10 +62,10 @@ The Artist class has two main types of weapons: Scribblers and Painters. All wea
 | ![]() | **Permanent Marker**  | TBA | | | | Medium | High | Low |
 | ![]() | **Alizarin Pen**  | TBA |  | _Alizarin adds attractive crimson coloration_ | | High | Medium | High |
 | ![]() | **Stark's Pen**  | TBA |  | _Sufficient sulfate of indigo is iridescent_ | | High | Medium | High |
-| ![]() | **Allicin Highlighter**  | A Porous Nib and 15 Concentrated Allicin | | | | Medium | Medium | Low |
-| ![]() | **Ferrous Highlighter**  | A Porous Nib and 15 Ferrous Sulfate | | | | Medium | Medium | Low |
-| ![]() | **Subzero Highlighter**  | A Porous Nib and 15 Liquid Air | | | | Medium | Medium | Low |
-| ![]() | **Hydrochloric Highlighter**  | A Porous Nib and 15 Hydrochloric Acid | | | | Medium | Medium | Low |
+| ![]() | **Allicin Highlighter**  | A Porous Nib and 15 [Concentrated Allicin](https://github.com/Technotoad64/Elasidel-Mod/wiki/Banes#bane-list) | | | | Medium | Medium | Low |
+| ![]() | **Ferrous Highlighter**  | A Porous Nib and 15 [Ferrous Sulfate](https://github.com/Technotoad64/Elasidel-Mod/wiki/Banes#bane-list) | | | | Medium | Medium | Low |
+| ![]() | **Subzero Highlighter**  | A Porous Nib and 15 [Liquid Air](https://github.com/Technotoad64/Elasidel-Mod/wiki/Banes#bane-list) | | | | Medium | Medium | Low |
+| ![]() | **Hydrochloric Highlighter**  | A Porous Nib and 15 [Hydrochloric Acid](https://github.com/Technotoad64/Elasidel-Mod/wiki/Banes#bane-list) | | | | Medium | Medium | Low |
 </details>
 
 #### Paint-Based
@@ -158,7 +158,10 @@ The Artist class has two main types of weapons: Scribblers and Painters. All wea
 
 | Image  | Name | Obtaining | Tooltip | Projectile |
 | :----: | :--: | --------- | ------- | :--------: |
-| ![]() | **TBA**  | TBA | |
+| ![]() | **Violet Pencil**  | A Wood Pencil and 15 [Ultraviolet Light](https://github.com/Technotoad64/Elasidel-Mod/wiki/Banes) | _So much violet that your eyes can't perceive all of it!_ |
+| ![]() | **Red Pencil**  | A Pearlwood Pencil and 15 [Infrared Radiation](https://github.com/Technotoad64/Elasidel-Mod/wiki/Banes) | _So much red that your eyes can't perceive all of it!_ |
+| ![]() | **Green Pencil**  | A Pearlwood Pencil and 15 [Enriched Uranium](https://github.com/Technotoad64/Elasidel-Mod/wiki/Banes) | _Bright neon-green — err, uranium-green — color!_ |
+| ![]() | **White Pencil**  | An Ithpuphob Pencil and 15 [Incense of Somniferum](https://github.com/Technotoad64/Elasidel-Mod/wiki/Banes) | _With the smoky scent that grannies love and Cthulhu hates!_ |
 </details>
 
 #### Other Pencils
