@@ -373,8 +373,13 @@ The **Maniac** is an NPC that moves into a vacant house built in the Carnage bio
 | NPC | Quote | Condition |
 | --- | ----- | --------- |
 | **Wizard** | Did you know that sixty years ago, I invented the Magic Power Potion? I should've patented it like the Greater Mana Potion. | The player is carrying a Magic Power Potion, during day |
-| **Cyborg** | ERROR: Global positioning system offline... locomotion compromised... main() {cout << "Help!";} | During a Solar Flare |
 | **Guide** | Giant bulbous eye... it still can't find me somehow... what a loser, right? | Before defeating Eye of Cthulhu |
+| **Guide** | You can tell a Solar Flare has hit when the sun gets really bright. There is something about it that puts me in a *great* mood! | During a Solar Flare |
+| **Guide** | If you were to look up, you'd probably go blind right now, but who needs vision, right? | During a Solar Flare |
+| **Guide** | Hey, best friend! Know where any Fireblossom is? I'm totally not asking so I can go take it all for myself - promise! | During a Solar Flare |
+| **Merchant** | Hurry, hurry! Big blowout sale! Limited edition items! Today only! Woooooooooo! | During a Solar Flare |
+| **Demolitionist** | You and I are going to play Fuse Chicken, and I'm not taking "no" for an answer! | During a Solar Flare |
+| **Cyborg** | ERROR: Global positioning system offline... locomotion compromised... main() {cout << "Help!";} | During a Solar Flare |
 | **Tavernkeep** | That shiny thing there would be great goblin bait, and I mean both kinds of goblin! | The player is carrying Electrum or an Electrum Payload |
 | **Pirate** | That's a fine bit o' booty! Be it for sale? | The player is carrying Electrum or an Electrum Payload |
 | **Skeleton Merchant** | My joints are achin'! Either this sack's getting heavy, or somebody's plotting something... | The player is carrying Cadmium or a Cadmium Payload |
