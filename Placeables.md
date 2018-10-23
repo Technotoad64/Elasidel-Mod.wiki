@@ -70,50 +70,6 @@ Crafted from 15 [**Wood**](Terraria.gamepedia.com/Wood) (any), 15 [**Wire**](htt
 | TBA![]() | **Acid-Tipped Arrows** |
 </details>
 </details>
-
-### SCP-294
-<details>
-
-| Icon | Placed | Name | Dimensions | Obtaining | Other |
-| :--: | :----: | :--: | :--------: | --------- | ----- |
-| ![]() | ![]() | SCP-294 | 2 wide × 3 high | TBA | _Dispenses (almost) any liquid_
-
-**SCP-294** is a crafting station that allows the player easy access to various buffs, though for different durations than their proper potions. All potions are crafted from some type of [cup](https://terraria.gamepedia.com/Cup) and 20 Silver [Coins](https://terraria.gamepedia.com/Coins).
-
-| Image | Name | Effect | Cup | Tooltip |
-| :---: | :--: | :----: | :-: | ------- |
-| ![]() | **Cup of Water** | Heals 20hp | Mug | _Well, that was refreshing_
-| ![]() | **Cup of Coffee** | [Swiftness](https://terraria.gamepedia.com/Swiftness_Potion) | Mug | _It's fairly strong black coffee_
-| ![]() | **Cup of Oolong Tea** | [Calm](https://terraria.gamepedia.com/Calming_Potion) | Dynasty Cup | _You feel at peace_
-| ![]() | **Cup of Hot Cocoa** | [Warmth](https://terraria.gamepedia.com/Warmth_Potion) | Mug | _It's rich and warming to the core_
-| ![]() | **Cup of Ale** | [Tipsy](https://terraria.gamepedia.com/Tipsy) | Mug | _A bigger serving than what the Tavernkeep sells_
-| ![]() | **Cup of Sake** | [Tipsy](https://terraria.gamepedia.com/Tipsy) | Dynasty Cup | _"Snake? Snake! Saaaaake."_
-| ![]() | **Cup of Wine** | [Tipsy](https://terraria.gamepedia.com/Tipsy), [Lovestruck](https://terraria.gamepedia.com/Love_Potion) | Wine Glass | _The world seems to shine_
-| ![]() | **Cup of Mead** | [Tipsy](https://terraria.gamepedia.com/Tipsy), [Honey](https://terraria.gamepedia.com/Honey_(buff)) | Honey Cup | _Valhalla awaits!_
-| ![]() | **Cup of Carrot Juice** | [Night Owl](https://terraria.gamepedia.com/Night_Owl_Potion) | Dynasty Cup | _High in Vitamin A_
-| ![]() | **Cup of Soup** | [Well Fed](https://terraria.gamepedia.com/Well_Fed) | Mug | _Tastes like spinach_
-| ![]() | **Cup of Eggnog** |  |  | _Alcohol, milk, and raw egg... Yum!_
-| ![]() | **Cup of Strange Brew** | Restores 400 mana and 80hp | Pink Vase | _It looks and smells terrible_
-| ![]() | **Cup of Joy** | [Happy!](https://terraria.gamepedia.com/Sunflower) | Chalice | _An calm sense of happiness takes you over_
-| ![]() | **Cup of Willpower** | [Solomon's Seal](https://github.com/Technotoad64/Elasidel-Mod/wiki/Buffs-and-Debuffs#buffs-from-hermeticist-wands) | Chalice | _Increased resistance to cognitohazards_
-| ![]() | **Cup of Life** | [Lifeforce](https://terraria.gamepedia.com/Lifeforce_Potion) | Chalice | _You feel healthier than ever_
-| ![]() | **Cup of Wrath** |  | Chalice | _As opposed to a cup of rage_
-| ![]() | **Cup of Rage** |  | Chalice | _As opposed to a cup of wrath_
-| ![]() | **Cup of Holiness** |  | Chalice | _"Hic est enim Calix Sánguinis mei"_
-| ![]() | **Cup of Danger** | [Battle](https://terraria.gamepedia.com/Battle_Potion) | Mug | _"I am the one who knocks!"_
-| ![]() | **Cup of Alertness** |  |  |
-| ![]() | **Cup of Endurance** |  |  |
-| ![]() | **Cup of Stealth** |  |  |
-| ![]() | **Cup of Magic** |  | Chalice |
-| ![]() | **Cup of Mana** |  | Chalice |
-| ![]() | **Cup of Bioluminescence** |  |  |
-| ![]() | **Cup of Ichor** | [Weapon Imbue: Ichor](https://terraria.gamepedia.com/Flask_of_Ichor) | Wine Glass | _You coat your weapon with it, not drink it_
-| ![]() | **Cup of Cursed Flames** | [Weapon Imbue: Cursed Flames](https://terraria.gamepedia.com/Flask_of_Cursed_Flames) | Wine Glass | _You coat your weapon with it, not drink it_
-| ![]() | **Cup of Poison** | [Weapon Imbue: Poison](https://terraria.gamepedia.com/Flask_of_Poison) | Wine Glass | _You coat your weapon with it, not drink it_
-| ![]() | **Cup of Venom** | [Weapon Imbue: Venom](https://terraria.gamepedia.com/Flask_of_Venom) | Wine Glass | _You coat your weapon with it, not drink it_
-| ![]() | **Cup of ** |  |  |
-
-</details>
 </details>
 
 ## House Furniture
@@ -185,6 +141,16 @@ Crafted from 15 [**Wood**](Terraria.gamepedia.com/Wood) (any), 15 [**Wire**](htt
 
 | Icon | Placed | Name | Dimensions | Obtaining | Other |
 | :--: | :----: | :--: | :--------: | --------- | ----- |
+### SCP-294
+<details>
+
+| Icon | Placed | Name | Dimensions | Obtaining | Other |
+| :--: | :----: | :--: | :--------: | --------- | ----- |
+| ![]() | ![]() | SCP-294 | 2 wide × 3 high | TBA | _Dispenses (almost) any liquid_
+
+**SCP-294** is a crafting station that allows the player easy access to various buffs, though for different durations than their proper potions. All potions are crafted from any type of [cup](https://terraria.gamepedia.com/Cup) and 20 Silver [Coins](https://terraria.gamepedia.com/Coins).
+
+
 | ![]() | ![](https://i.imgur.com/f856m9i.png) | Cursed Painting (Blue) | 2 wide × 2 high | 25 [Spectre bars](https://Terraria.gamepedia.com/Spectre_Bar), 50 [Blue Dungeon Brick](https://Terraria.gamepedia.com/Dungeon_Brick), and 20 Canvas | When interacted with with [Cursed Cloth](https://github.com/Technotoad64/Elasidel-Mod/wiki/Crafting-Materials#post-plantera) in the [Dungeon](https://Terraria.gamepedia.com/Dungeon), summons [Van Ghost](https://github.com/Technotoad64/Elasidel-Mod/wiki/Bosses#van-ghost) (if destroyed, the boss despawns) _Why would somebody frame a blank canvas?_
 | ![]() | ![](https://i.imgur.com/sVnKBHu.png) | Cursed Painting (Green) | 2 wide × 2 high | 25 [Spectre bars](https://Terraria.gamepedia.com/Spectre_Bar), 50 [Green Dungeon Brick](https://Terraria.gamepedia.com/Dungeon_Brick), and 20 Canvas | When interacted with with [Cursed Cloth](https://github.com/Technotoad64/Elasidel-Mod/wiki/Crafting-Materials#post-plantera) in the [Dungeon](https://Terraria.gamepedia.com/Dungeon), summons [Van Ghost](https://github.com/Technotoad64/Elasidel-Mod/wiki/Bosses#van-ghost) (if destroyed, the boss despawns) _Why would somebody frame a blank canvas?_
 | ![]() | ![](https://i.imgur.com/Tz0U4e8.png) | Cursed Painting (Pink) | 2 wide × 2 high | 25 [Spectre bars](https://Terraria.gamepedia.com/Spectre_Bar), 50 [Pink Dungeon Brick](https://Terraria.gamepedia.com/Dungeon_Brick), and 20 Canvas | When interacted with with [Cursed Cloth](https://github.com/Technotoad64/Elasidel-Mod/wiki/Crafting-Materials#post-plantera) in the [Dungeon](https://Terraria.gamepedia.com/Dungeon), summons [Van Ghost](https://github.com/Technotoad64/Elasidel-Mod/wiki/Bosses#van-ghost) (if destroyed, the boss despawns) _Why would somebody frame a blank canvas?_
