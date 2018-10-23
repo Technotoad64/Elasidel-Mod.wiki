@@ -10,7 +10,7 @@ Each bane is either classified as liquid, solid, powder, or metal. The Hermetici
 | :---: | --------------- |
 | Hermetic | All |
 | Acrobatic | Powder and Metal |
-| Artistic | Powder, Liquid (brushes only), and solid (scribblers only) |
+| Artistic | Powder, Liquid (painters only), and solid (scribblers only) |
 | Illusory | Solid and Metal |
 | Melee | Liquid and Powder |
 | Ranged | Powder, Liquid (arrows only), and Metal (bullets only) |
