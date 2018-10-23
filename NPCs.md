@@ -3,7 +3,7 @@ Below is a list of all NPCs added in the Elasidel mod.
 ## ![]() Coffee Machine
 <details>
 
-SCP-294 is a standard coffee vending machine that is functionally an NPC (in that it sells items), though it mostly behaves like furniture. The two parts of SCP-294 are the placed item and the NPC. The NPC does not move or attack, but will respawn in place if killed, leaving no message in chat. The placed item is a 
+The Coffee Machine is a standard coffee vending machine that is functionally an NPC (in that it sells items), though it mostly behaves like furniture. The Coffee Machine consists of two parts: the placed item and the NPC. The placed item is a 2-wide, 3-high background object that can be placed on any flat surface and freed with any [pickaxe](https://terraria.gamepedia.com/Pickaxe). The NPC instantly spawns in the placed item's exact location whenever it is placed and does not move or attack. The NPC instantly despawns when the placed item is removed. The NPC can die (leaving no message in chat), in which case the player can pick the item up and place it again. If the player does not do so, the NPC will respawn automatically after 90 in-game minutes (1.5 real-world minutes).
 
 ### Possible Names
 <details>
@@ -14,8 +14,9 @@ SCP-294 is a standard coffee vending machine that is functionally an NPC (in tha
 ### Quotes
 <details>
 
-* (A sign posted on it says, "Only personnel with 2 or higher security clearance permitted")
-* (A sign posted on it says, "Non-human consumable beverages are forbidden")
+* (A sign posted on it says, "Only personnel with LEVEL 2 OR HIGHER security clearance permitted")
+* (A sign posted on it says, "Dispensing of highly reactive substances is STRICTLY FORBIDDEN")
+* (A sign posted on it says, "Dispensing of abstract concepts is RESTRICTED")
 * OUT OF RANGE
 * PLEASE INSERT CHANGE
 * PLEASE ENTER NAME OF DESIRED BEVERAGE
