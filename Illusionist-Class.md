@@ -115,6 +115,15 @@ Illusionists have two main types of weapons: Fields and Barriers. The fields and
 </details>
 </details>
 
+## Accessories
+<details>
+
+| Image  | Name | Effect | Obtaining | Notes |
+| :----: | :--: | ------ | --------- | ----- |
+| ![]() | **TBA** | TBA | TBA |  |
+</details>
+
+
 ## Armor sets
 <details>
 
