@@ -109,4 +109,5 @@ The bane that wands and rods apply depend on which payload the player is using. 
 | ![]()  | ![]() | **Titanium Circlet** | 13 [Titanium Bar](https://terraria.gamepedia.com/Titanium_Bar)s at a [Hardmode Anvil](https://terraria.gamepedia.com/Hardmode_Anvils) | TBA |  |  | Briefly become invulnerable after striking an enemy
 | ![]()  | ![]() | **Hallowed Circlet** | 12 [Hallowed Bar](https://terraria.gamepedia.com/Hallowed_Bar)s at a [Hardmode Anvil](https://terraria.gamepedia.com/Hardmode_Anvils) | TBA |  |  | TBA
 | ![]()  | ![]() | **Chlorophyte Circlet** | 12 [Chlorophyte Bar](https://terraria.gamepedia.com/Chlorophyte_Bar)s at a [Hardmode Anvil](https://terraria.gamepedia.com/Hardmode_Anvils) | TBA |  |  | Summons a powerful leaf crystal to shoot at nearby enemies
+| ![]() | ![]() | **Fusion Armor** | 45 [Fusion Fragments](https://github.com/Technotoad64/Elasidel-Mod/wiki/Crafting-Materials#post-plantera) and 36 [Luminite Bars](https://terraria.gamepedia.com/Luminite_Bar) |  |  |  |  |
 </details>
