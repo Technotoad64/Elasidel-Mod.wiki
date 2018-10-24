@@ -139,4 +139,5 @@ Illusionists have two main types of weapons: Fields and Barriers. The fields and
 | ![]()  | ![]() | **Titanium Top Hat** | 13 [Titanium Bar](https://terraria.gamepedia.com/Titanium_Bar)s at a [Hardmode Anvil](https://terraria.gamepedia.com/Hardmode_Anvils) | TBA |  |  | Briefly become invulnerable after striking an enemy
 | ![]()  | ![]() | **Hallowed Top Hat** | 12 [Hallowed Bar](https://terraria.gamepedia.com/Hallowed_Bar)s at a [Hardmode Anvil](https://terraria.gamepedia.com/Hardmode_Anvils) | TBA |  |  | TBA
 | ![]()  | ![]() | **Chlorophyte Top Hat** | 12 [Chlorophyte Bar](https://terraria.gamepedia.com/Chlorophyte_Bar)s at a [Hardmode Anvil](https://terraria.gamepedia.com/Hardmode_Anvils) | TBA |  |  | Summons a powerful leaf crystal to shoot at nearby enemies
+| ![]() | ![]() | **Tesseract Armor** | 45 [Tesseract Fragments](https://github.com/Technotoad64/Elasidel-Mod/wiki/Crafting-Materials#post-plantera) and 36 [Luminite Bars](https://terraria.gamepedia.com/Luminite_Bar) |  |  |  |  |
 </details>
