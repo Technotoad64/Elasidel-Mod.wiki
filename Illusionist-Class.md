@@ -115,6 +115,14 @@ Illusionists have two main types of weapons: Fields and Barriers. The fields and
 </details>
 </details>
 
+## Potions
+<details>
+
+| Image  | Name | Effect | Obtaining | Buff Name |
+| :----: | :--: | ------ | --------- | :-------: |
+| ![]() | **Barrier Potion** | Increases Barrier placement speed and reach | Bottled Water, [Light Bulb](https://github.com/Technotoad64/Elasidel-Mod/wiki/Crafting-Materials#pre-hardmode), [Moonglow](https://terraria.gamepedia.com/Moonglow), and [Blinkroot](https://terraria.gamepedia.com/Blinkroot) | Barrier |
+</details>
+
 ## Accessories
 <details>
 
@@ -124,7 +132,7 @@ Illusionists have two main types of weapons: Fields and Barriers. The fields and
 </details>
 
 
-## Armor sets
+## Armor
 <details>
 
 | Image | Worn | Name | Obtaining | Head | Chest | Legs | Set Bonus |
