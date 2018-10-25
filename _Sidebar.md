@@ -23,17 +23,16 @@
 **Events:**
 * [**Olympian Invasion**](https://github.com/Technotoad64/Elasidel-Mod/wiki/Olympian-Invasion)
 * [**Solar Flare**](https://github.com/Technotoad64/Elasidel-Mod/wiki/Solar-Flare)
-
-[**Banes**](https://github.com/Technotoad64/Elasidel-Mod/wiki/Banes)
+* [**Celestial Pillars**](https://github.com/Technotoad64/Elasidel-Mod/wiki/Pillars)
 
 [**Bosses**](https://github.com/Technotoad64/Elasidel-Mod/wiki/Bosses)
 
 [**Buffs and Debuffs**](https://github.com/Technotoad64/Elasidel-Mod/wiki/Buffs-and-Debuffs)
+
+[**Banes**](https://github.com/Technotoad64/Elasidel-Mod/wiki/Banes)
 
 [**Crafting Materials**](https://github.com/Technotoad64/Elasidel-Mod/wiki/Crafting-Materials)
 
 [**Placeables**](https://github.com/Technotoad64/Elasidel-Mod/wiki/Placeables)
 
 [**NPCs**](https://github.com/Technotoad64/Elasidel-Mod/wiki/NPCs)
-
-[**Pillars**](https://github.com/Technotoad64/Elasidel-Mod/wiki/Pillars)
