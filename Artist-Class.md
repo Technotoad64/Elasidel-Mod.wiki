@@ -249,7 +249,7 @@ The Artist class has two main types of weapons: Scribblers and Painters. All wea
 | Image  | Name | Effect | Obtaining | Buff Name |
 | :----: | :--: | ------ | --------- | :-------: |
 | ![]() | **Rainbow Crystal** | Permanently increases maximum Imagination | 3 Fallen Stars and 5 Cloud by hand | N/A |
-| ![]() | **Pointillism Potion** | Setting Time and Stroke Length are greatly reduced, but Artistic damage is doubled | TBA | N/A |
+| ![]() | **Pointillism Potion** | Setting Time and Stroke Length are greatly reduced, but Artistic damage is doubled | TBA | Pointillism |
 </details>
 
 ## Accessories
