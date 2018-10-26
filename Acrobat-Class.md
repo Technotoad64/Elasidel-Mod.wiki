@@ -1,8 +1,10 @@
 ## Stats
 
-**String Length**:
+**String Length**: the maximum distance that a yoyo can travel away from the player.
 
-**Spin Time**:
+**Spin Time**: the time that a yoyo can be deployed before being used again. Some yoyos have infinite spin time.
+
+**Dexterity**: the speed at which yoyos move through the air. 
 
 The acrobat class takes the yoyos out of melee and expands on them, similarly to Expanded Sentries taking the sentries out of summoning. The acrobat class's yoyos include yoyos that are used to do techniques (other than "sleeping", which is when the yoyo is kept spinning at the end of its uncoiled string and is how Terraria yoyos are used normally) such as looping (where the yoyo is kept in constant revolution around the hand), off-string (where the yoyo is not tied directly to the string, allowing the yoyo to be thrown from the string and then caught on the string again) or freehand (where the yoyo's string ends in a counterweight instead of being tied to the user's hand, allowing the counterweight to be thrown from hand to hand). The acrobat class also features some things that are similar to yoyos, such as diabolos (which is like a combination of yoyo and juggling, and involves the manipulation of two sticks).
 
@@ -132,5 +134,5 @@ The yoyos on the table below are all crafted with a [bane](https://github.com/Te
 | ![]()  | ![]() | **Titanium Headband** | 13 [Titanium Bar](https://terraria.gamepedia.com/Titanium_Bar)s at a [Hardmode Anvil](https://terraria.gamepedia.com/Hardmode_Anvils) | TBA |  |  | Briefly become invulnerable after striking an enemy
 | ![]()  | ![]() | **Hallowed Headband** | 12 [Hallowed Bar](https://terraria.gamepedia.com/Hallowed_Bar)s at a [Hardmode Anvil](https://terraria.gamepedia.com/Hardmode_Anvils) | TBA |  |  | TBA
 | ![]()  | ![]() | **Chlorophyte Headband** | 12 [Chlorophyte Bar](https://terraria.gamepedia.com/Chlorophyte_Bar)s at a [Hardmode Anvil](https://terraria.gamepedia.com/Hardmode_Anvils) | TBA |  |  | Summons a powerful leaf crystal to shoot at nearby enemies
-| ![]() | ![]() | **Mercurial Armor** | 45 [Mercurial Fragments](https://github.com/Technotoad64/Elasidel-Mod/wiki/Crafting-Materials#post-plantera) and 36 [Luminite Bars](https://terraria.gamepedia.com/Luminite_Bar) | 14 Defense, 20% increased Acrobatic critical hit chance | 24 Defense, 25% increased Acrobatic damage, a mercurial counterweight constantly orbits you | 10 Defense, 20% increased movement speed and string length | Double tap [◀ Left/▶ Right] to dash, dodging all damage and applying [Mercury Sickness](https://github.com/Technotoad64/Elasidel-Mod/wiki/Buffs-and-Debuffs#debuffs); 110% of damage dodged is added to next succesful attack | Dodge has a 15-second cooldown, dash has a 2-second cooldown; bonus damage cannot crit |
+| ![]() | ![]() | **Mercurial Armor** | 45 [Mercurial Fragments](https://github.com/Technotoad64/Elasidel-Mod/wiki/Crafting-Materials#post-plantera) and 36 [Luminite Bars](https://terraria.gamepedia.com/Luminite_Bar) | 14 Defense, 20% increased Acrobatic critical hit chance and string length | 24 Defense, 25% increased Acrobatic damage, a mercurial counterweight constantly orbits you | 10 Defense, 20% increased movement speed and jump height | Double tap [◀ Left/▶ Right] to dash, dodging all damage and applying [Mercury Sickness](https://github.com/Technotoad64/Elasidel-Mod/wiki/Buffs-and-Debuffs#debuffs); 110% of damage dodged is added to next succesful attack | Dodge has a 15-second cooldown, dash has a 2-second cooldown; bonus damage cannot crit |
 </details>
