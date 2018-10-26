@@ -3,20 +3,22 @@ Below is a list of all NPCs added in the Elasidel mod.
 ## ![]() Coffee Machine
 <details>
 
-The Coffee Machine is a standard coffee vending machine that is functionally an NPC (in that it sells items), though it mostly behaves like furniture. The Coffee Machine consists of two parts: the placed item and the NPC. The placed item is a 2-wide, 3-high background object that can be placed on any flat surface and freed with any [pickaxe](https://terraria.gamepedia.com/Pickaxe). The NPC instantly spawns in the placed item's exact location whenever it is placed and does not move or attack. The NPC instantly despawns when the placed item is removed. The NPC can die (leaving no message in chat), in which case the player can pick the item up and place it again. If the player does not do so, the NPC will respawn automatically after 90 in-game minutes (1.5 real-world minutes).
+The Coffee Machine ~~appears to be a standard coffee vending machine~~ is functionally an NPC (in that it sells items), though it mostly behaves like furniture. The Coffee Machine consists of two parts: the placed item and the NPC. The placed item is a 2-wide, 3-high background object that can be placed on any flat surface and freed with any [pickaxe](https://terraria.gamepedia.com/Pickaxe). The NPC instantly spawns in the placed item's exact location whenever it is placed and does not move or attack. The NPC instantly despawns when the placed item is removed. If the NPC is killed, the player can pick the item up and place it again. If the player does not do so, the NPC will respawn automatically after 90 in-game minutes (1.5 real-world minutes).
 
 ### Possible Names
 <details>
 
-* SCP-294
+* SCP-294,
 </details>
 
 ### Quotes
 <details>
 
 * (A sign posted on it says, "Only personnel with LEVEL 2 OR HIGHER security clearance permitted")
-* (A sign posted on it says, "Dispensing of highly reactive substances is STRICTLY FORBIDDEN")
+* (A sign posted on it says, "Dispensing of spontaneously reactive substances is STRICTLY FORBIDDEN")
 * (A sign posted on it says, "Dispensing of abstract concepts is RESTRICTED")
+* (A sign posted on it says, "Request 'iced tea and lemonade', 'Arnold Palmer' will fail. Refer to Document SCP-294a, Addendum [SCP-294ag]")
+* (A sign posted on it says, "Request 'ginger ale with grenadine', 'Shirley Temple' will fail. Refer to Document SCP-294a, Addendum [SCP-294ag]")
 * OUT OF RANGE
 * PLEASE INSERT CHANGE
 * PLEASE ENTER NAME OF DESIRED BEVERAGE
@@ -38,19 +40,18 @@ The Coffee Machine is a standard coffee vending machine that is functionally an 
 | ![]() | **Cup of Soup** | [Well Fed](https://terraria.gamepedia.com/Well_Fed) | _Tastes like spinach_
 | ![]() | **Cup of Eggnog** |  |  | _Alcohol, milk, and raw egg... Yum!_
 | ![]() | **Cup of Strange Brew** | Restores 400 mana and 80hp | _It looks and smells terrible_
-| ![]() | **Cup of Joy** | [Happy!](https://terraria.gamepedia.com/Sunflower) | _An calm sense of happiness takes you over_
+| ![]() | **Cup of Joy** | [Happy!](https://terraria.gamepedia.com/Sunflower) | _A calm sense of happiness takes you over_
 | ![]() | **Cup of Willpower** | [Solomon's Seal](https://github.com/Technotoad64/Elasidel-Mod/wiki/Buffs-and-Debuffs#buffs-from-hermeticist-wands) | _Increased resistance to cognitohazards_
 | ![]() | **Cup of Life** | [Lifeforce](https://terraria.gamepedia.com/Lifeforce_Potion) | _You feel healthier than ever_
 | ![]() | **Cup of Wrath** |  | _As opposed to a cup of rage_
 | ![]() | **Cup of Rage** |  | _As opposed to a cup of wrath_
 | ![]() | **Cup of Holiness** |  | _"Hic est enim Calix Sánguinis mei"_
 | ![]() | **Cup of Danger** | [Battle](https://terraria.gamepedia.com/Battle_Potion) | _"I am the one who knocks!"_
-| ![]() | **Cup of Alertness** |  |  |
 | ![]() | **Cup of Endurance** |  |  |
 | ![]() | **Cup of Stealth** |  |  |
 | ![]() | **Cup of Magic** |  |
 | ![]() | **Cup of Mana** |  |
-| ![]() | **Cup of Light** | [Shine](https://terraria.gamepedia.com/Shine_Potion) | _It's like somebody cracked open a glowstick_
+| ![]() | **Cup of Light** | [Shine](https://terraria.gamepedia.com/Shine_Potion) | _You've got a "healthy" glow_
 | ![]() | **Cup of Ichor** | [Weapon Imbue: Ichor](https://terraria.gamepedia.com/Flask_of_Ichor) | _You coat your weapon with it, not drink it_
 | ![]() | **Cup of Cursed Flames** | [Weapon Imbue: Cursed Flames](https://terraria.gamepedia.com/Flask_of_Cursed_Flames) | _You coat your weapon with it, not drink it_
 | ![]() | **Cup of Poison** | [Weapon Imbue: Poison](https://terraria.gamepedia.com/Flask_of_Poison) | _You coat your weapon with it, not drink it_
