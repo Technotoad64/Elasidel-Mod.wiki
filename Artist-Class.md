@@ -265,7 +265,7 @@ The Artist class has two main types of weapons: Scribblers and Painters. All wea
 | ![]() | **Pigment Flower** | 15% reduced Imagination consumption, Painters' trails randomly "drip" ink projectiles | Inkwell, Paint Pot Set, and Earth's Gift at a Tinkerer's Workshop |  |
 | ![]() | **Calligraphy Pounce** | When a painter's projectile touches a solid tile, instead of dissipating, it will break free of the cursor's control and ricochet from all tiles for the remaining duration of its setting time, continuing to drain Imagination | 30 [Bones](https://terraria.gamepedia.com/Bone) and 15 [Coral](https://terraria.gamepedia.com/Coral) |  |
 | ![]() | **Octarin** | If Imagination reaches 0, Mana will be drained to refill it; Imagination must reach maximum naturally at least once before this can happen again | From [Van Ghost](https://github.com/Technotoad64/Elasidel-Mod/wiki/Bosses#van-ghost) Treasure Bag | Inflicts [Silenced](https://terraria.gamepedia.com/Silenced) and [Mana Sickness](https://terraria.gamepedia.com/Mana_Sickness) until unequipped |
-| ![]() | **Blotting Roll** | Ink-based weapons' projectiles are "mirrored" in relation to the player, but their Setting Time and Stroke Length is halved | TBA |  |
+| ![]() | **Blotting Roll** | Ink-based weapons' projectiles are "mirrored" (Я\|R) in relation to the player, but their Setting Time and Stroke Length is halved | TBA |  |
 </details>
 
 ## Armor
