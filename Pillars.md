@@ -1,6 +1,6 @@
 Below is a list of all celestial pillars added in the Elasidel mod. Keep in mind that the vanilla ones are also listed, plus the ones added by the dependencies (Expanded Sentries, Thorium, and Battle Rods, which add classes, but not pillars), and whether or not the latter three mods will allow cross-mod support is uncertain at this point.
 
-With this mod enabled, there is a total of **14 pillars**, but always **four at once**, chosen randomly when the Lunatic Cultist is killed. The recipe for any fragment is three of any other fragment, instead of one of each. The dropped amount of fragments from one pillar is set to **36**/<u>_**54**_</u>, allowing you to make both of your pillar's weapons after just one pillar, but you'd have to beat at least one other pillar (unless you're in expert mode) before you can make Super Healing Potions.
+With this mod enabled, there is a total of **13 pillars**, but always **four at once**, chosen randomly when the Lunatic Cultist is killed. The recipe for any fragment is three of any other fragment, instead of one of each. The dropped amount of fragments from one pillar is set to **36**/<u>_**54**_</u>, allowing you to make both of your pillar's weapons after just one pillar, but you'd have to beat at least one other pillar (unless you're in expert mode) before you can make Super Healing Potions.
 
 The pillars are listed as follows:
 > Fragment + Noun / Adjective (original _italicized_) + pillar
@@ -119,19 +119,6 @@ _"You nearly succumb to panic..."_
 
 <details>
 A quasar is an active galactic nucleus that is overwhelmingly bright. It consists of a supermassive black hole at the center of a galaxy, like the one I just mentioned, and the large disc of gas that it's constantly devouring. Quasars are some of the most energetic objects in the known universe, capable of emitting up to a thousand times as much electromagnetic energy (from x-rays to gamma-rays) as the entire Milky Way galaxy, which contains hundreds of billions of stars. Since they are a type of black hole, the functioning part of the quasar (the area within the black hole's event horizon, which nothing can escape, not even light) is itself invisible. The huge amount of energy is actually produced by the friction of material that is about to be devoured. These fearsome behemoths are known only by the deaths of their victims.
-</details>
-
-***
-
-#### ![](https://forums.terraria.org/index.php?attachments/nova_fragment-png.193438/) **_Nova_ / Explosive pillar**
-* Tremor
-* Alchemist
-* Alchemic
-
-_"Your hands are shaking..."_
-
-<details>
-A nova (commonly confused with a supernova) is an interaction between two stars that are close together that makes a huge flash of light that can persist for multiple months. It usually happens with two stars that orbit each other, one of which is a white dwarf and the other of which isn't, when the white dwarf absorbs a ton of the other star's gas, making a dense but thin atmosphere. The atmosphere heats up a ton because white dwarves are extremely hot, and it eventually gets so hot it explodes like a nuclear bomb (more specifically, it explodes because of runaway hydrogen fusion). The energy of this huge explosion shoots the flaming gas out into space, giving the appearance of a new star having appeared out of nowhere, several times brighter than the two stars combined.
 </details>
 
 ***
