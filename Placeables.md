@@ -141,16 +141,7 @@ Crafted from 15 [**Wood**](Terraria.gamepedia.com/Wood) (any), 15 [**Wire**](htt
 
 | Icon | Placed | Name | Dimensions | Obtaining | Other |
 | :--: | :----: | :--: | :--------: | --------- | ----- |
-### SCP-294
-<details>
-
-| Icon | Placed | Name | Dimensions | Obtaining | Other |
-| :--: | :----: | :--: | :--------: | --------- | ----- |
 | ![]() | ![]() | SCP-294 | 2 wide × 3 high | TBA | _Dispenses (almost) any liquid_
-
-**SCP-294** is a crafting station that allows the player easy access to various buffs, though for different durations than their proper potions. All potions are crafted from any type of [cup](https://terraria.gamepedia.com/Cup) and 20 Silver [Coins](https://terraria.gamepedia.com/Coins).
-
-
 | ![]() | ![](https://i.imgur.com/f856m9i.png) | Cursed Painting (Blue) | 2 wide × 2 high | 25 [Spectre bars](https://Terraria.gamepedia.com/Spectre_Bar), 50 [Blue Dungeon Brick](https://Terraria.gamepedia.com/Dungeon_Brick), and 20 Canvas | When interacted with with [Cursed Cloth](https://github.com/Technotoad64/Elasidel-Mod/wiki/Crafting-Materials#post-plantera) in the [Dungeon](https://Terraria.gamepedia.com/Dungeon), summons [Van Ghost](https://github.com/Technotoad64/Elasidel-Mod/wiki/Bosses#van-ghost) (if destroyed, the boss despawns) _Why would somebody frame a blank canvas?_
 | ![]() | ![](https://i.imgur.com/sVnKBHu.png) | Cursed Painting (Green) | 2 wide × 2 high | 25 [Spectre bars](https://Terraria.gamepedia.com/Spectre_Bar), 50 [Green Dungeon Brick](https://Terraria.gamepedia.com/Dungeon_Brick), and 20 Canvas | When interacted with with [Cursed Cloth](https://github.com/Technotoad64/Elasidel-Mod/wiki/Crafting-Materials#post-plantera) in the [Dungeon](https://Terraria.gamepedia.com/Dungeon), summons [Van Ghost](https://github.com/Technotoad64/Elasidel-Mod/wiki/Bosses#van-ghost) (if destroyed, the boss despawns) _Why would somebody frame a blank canvas?_
 | ![]() | ![](https://i.imgur.com/Tz0U4e8.png) | Cursed Painting (Pink) | 2 wide × 2 high | 25 [Spectre bars](https://Terraria.gamepedia.com/Spectre_Bar), 50 [Pink Dungeon Brick](https://Terraria.gamepedia.com/Dungeon_Brick), and 20 Canvas | When interacted with with [Cursed Cloth](https://github.com/Technotoad64/Elasidel-Mod/wiki/Crafting-Materials#post-plantera) in the [Dungeon](https://Terraria.gamepedia.com/Dungeon), summons [Van Ghost](https://github.com/Technotoad64/Elasidel-Mod/wiki/Bosses#van-ghost) (if destroyed, the boss despawns) _Why would somebody frame a blank canvas?_
