@@ -20,9 +20,9 @@ Below is a list of all bosses added in the Elasidel mod.
 
 **Description**: [This](https://cdn.discordapp.com/attachments/414030761021145091/471745548257591296/20180725_132607.jpg)
 
-**Attack(s)**: Lord Chitin has a Psychedelic Aura that inflicts [Confused](https://terraria.gamepedia.com/Confused) for 2 <u>_(5)_</u> seconds and deals no damage. Climbs on walls, with Psychedelic Aura dealing damage only during this attack, and also being smaller. <u>_During this attack, [Brain of Cthulhu](https://terraria.gamepedia.com/Brain_of_Cthulhu)-style decoys appear._</u> Raises shell, releasing seeking Shroomlets (similar to [Fungi Spore](https://terraria.gamepedia.com/Fungi_Spore)), which have 10hp and 5 defense; aura is inactive during this attack. Charges forward, leaving damaging mushroom trail (similar to [Hammush](https://terraria.gamepedia.com/Hammush) or [Mushroom Spear](https://terraria.gamepedia.com/Mushroom_Spear)) <u>_TBA_</u>
+**Attack(s)**: Lord Chitin has a Psychedelic Aura that inflicts [Confused](https://terraria.gamepedia.com/Confused) for 2 <u>_(5)_</u> seconds and deals no damage. Climbs on walls, with Psychedelic Aura dealing damage only during this attack, and also being smaller. <u>_During this attack, [Brain of Cthulhu](https://terraria.gamepedia.com/Brain_of_Cthulhu)-style decoys appear._</u> Raises shell, releasing seeking Shroomlets (similar to [Fungi Spore](https://terraria.gamepedia.com/Fungi_Spore)), which have 10hp and 5 defense; aura is inactive during this attack. Charges forward, leaving damaging mushroom trail (similar to [Hammush](https://terraria.gamepedia.com/Hammush) or [Mushroom Spear](https://terraria.gamepedia.com/Mushroom_Spear)); stops if hits a wall of solid blocks or tactile barriers. <u>_Charges the other direction instead of stopping._</u>
 
-**Lore**: TBA...
+**Lore**: Queen Bee, ruler of the insect kingdom, presides over all the six-legged arthropods of Terraria. The Jungle, the seat of her power, flourishes in the light of day, extending far and wide. But scattered throughout the underground, hidden in the darkness, there are those not satisfied with her rule. They are the beetles, heavier in armor, greater in guile, banished from the jungle for their strange and forbidden experimentations with mana and lifeforce energy. Their new homes are their artificially-created fungal "jungles", with vegetation feeding from arcane power, rather than light. And their leader is Chitin, the lord of beetles and master of illusion, plotting for the day that his forces will become strong enough to retake their native lands-- the day he will become king...
 
 ### Drops
 
@@ -30,14 +30,16 @@ Below is a list of all bosses added in the Elasidel mod.
 
 | Image | Name | Quantity | Rate |
 | :---: | :--: | :------: | :--: |
-| ![]() | **Gray Scale** | 15-25 | 100% |
+| ![]() | **Fungal Chitin** | 15-25 | 100% |
+| ![]() | **Pileus** | 1 | 33% |
+| ![]() | **Fungal Wand** | 1 | 33% |
+| ![]() | **Mycelium-Fiber Roundrush** | 1 | 33% |
 
 </details>
 
 </details>
 
 ## Van Ghost
-
 <details>
 
 > _Post-[Plantera](https://terraria.gamepedia.com/Plantera) [Dungeon](https://terraria.gamepedia.com/Dungeon) Boss_
@@ -58,7 +60,7 @@ Below is a list of all bosses added in the Elasidel mod.
 
 **Attack(s)**: Slashes at the player with two massive spectral paintbrushes, the trails left behind stay there and do 50% of the original damage. Paints orbs near it that fly towards the player. Makes slashes of paint not directed at the player that stay there and are difficult to get around as obstacles. <u>_Inflicts [Inverted](https://github.com/Technotoad64/Elasidel-Mod/wiki/Buffs-and-Debuffs) when below 50% health and randomly removes it._</u>
 
-**Lore**: Vincent Van Ghost was once a respected painter in the world, painting many impressive works that were featured in many galleries. However one day he painted an unflattering picture of the [King Slime](https://terraria.gamepedia.com/King_Slime), sending him into an outrage. The king banished the artist into the Dungeon under [Skeletron](https://terraria.gamepedia.com/Skeletron)’s curse, never to be seen again, all of his works of art being sent with him. Instead of becoming a skeleton however, the unfettering will of the artist allowed him to absorb souls of the destroyed bones, becoming a Dungeon Apparition bent on vengeance. He only needs one more soul, a human soul, to escape...
+**Lore**: Vincent Van Ghost was once a respected painter in the world, painting many impressive works that were featured in many galleries. However one day he painted an unflattering picture of the [King Slime](https://terraria.gamepedia.com/King_Slime), sending him into an outrage. The king banished the artist into the Dungeon under [Skeletron](https://terraria.gamepedia.com/Skeletron)’s curse, never to be seen again, all of his works of art being sent with him. Instead of becoming a skeleton however, the unfettering will of the artist allowed him to absorb souls of the destroyed bones, becoming a Dungeon apparition bent on vengeance. He only needs one more soul, a human soul, to escape...
 
 ### Drops
 
