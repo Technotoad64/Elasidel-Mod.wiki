@@ -26,8 +26,9 @@ The Coffee Machine ~~appears to be a standard coffee vending machine~~ is functi
 
 ### Items Sold
 <details>
-| Image | Name | Effect | Tooltip |
-| :---: | :--: | :----: | ------- |
+
+| Image | Name | Effect | Tooltip | Cost | Availability |
+| :---: | :--: | :----: | ------- | ---- | ------------ |
 | ![]() | **Cup of Water** | Heals 20hp | _Well, that was refreshing_
 | ![]() | **Cup of Coffee** | [Swiftness](https://terraria.gamepedia.com/Swiftness_Potion) | _It's fairly strong black coffee_
 | ![]() | **Cup of Oolong Tea** | [Calm](https://terraria.gamepedia.com/Calming_Potion) | _You feel at peace_
