@@ -81,6 +81,7 @@ The **Folklorist** is an NPC that moves into any available housing after being r
 * Well, sit right down, and you'll hear a tale, a tale of a – sorry, I have that song stuck in my head.
 * Just take a look, it's in a book, a reading – sorry, I've had that song in my head all day.
 * Books are fun, books are great, let's sit down with a – sorry, I'm sure you've heard how I am with catchy songs.
+* The sun is mass of incandescent gas, a gigantic nuclear furnace, where hydrogen - sorry, I keep thinking of that song every time it gets this bright. (during a Solar Flare)
 * Not a sports page, not a magazine, but a book, \*\*\*\*\*! A \*\*\*\*in' book, \*\*\*\*\*! (during a Blood Moon)
 * \<Name of Tavernkeep\> knows some very interesting legends from Etheria. \<Name of Dryad\> has a story to tell, too; she found herself visiting, somehow!
 * \<Name of Angler\> once told me that he '[has] a story about the time [he] caught a fish thiiiiis big!' Children have such active imaginations.
@@ -130,6 +131,7 @@ The **Broker** is an NPC that moves into any available housing if the player has
 * Let's make a deal!
 * Deal or no deal?
 * Uh-oh, I think we might be in jeopardy... (During a Blood Moon)
+* Today, I feel like giving my entire life's savings to one lucky winner! Who wants to be a millionaire? (During a Solar Flare)
 * I hear that, out in the desert, there's a pyramid with ten thousand coins' worth of treasure in it.
 * The way our taxes are calculated is weird. Is living here some kind of subscription service? (if Tax Collector is present)
 * I tried to buy stock from \<Name of Arms Dealer\>, but I wound up the butt of his jokes.
@@ -196,7 +198,7 @@ The **Traveling Chemist** is an NPC that randomly spawns on the Overworld. The T
 
 * Can I bother you for a drink? All I've had is distilled water, and this stuff tastes *awful.* (in desert)
 * Thermite burns at around two-and-a-half thousand degrees, so if that doesn't warm you up, I don't know what will. (in snow)
-* "...If any living creature eat or drink / a mouthful, ere he has the time to think / though he took less than makes a grain of wheat / you’ll see him fall down dying at your feet." (in Hallow)
+* "If any living creature eat or drink... a mouthful, ere he has the time to think... though he took less than makes a grain of wheat... you’ll see him fall down dying at your feet." (in Hallow)
 </details>
 
 ### Items sold
@@ -437,7 +439,16 @@ The **Maniac** is an NPC that moves into a vacant house built in the Carnage bio
 | **Guide** | If you were to look up, you'd probably go blind right now, but who needs vision, right? | During a Solar Flare |
 | **Guide** | Hey, best friend! Know where any Fireblossom is? I'm totally not asking so I can go take it all for myself - promise! | During a Solar Flare |
 | **Merchant** | Hurry, hurry! Big blowout sale! Limited edition items! Today only! Woooooooooo! | During a Solar Flare |
+| **Nurse** | You had better not go out and nearly get yourself killed like all these other guys are, you hear me? | During a Solar Flare, if the player is male |
+| **Nurse** | And men wonder why they get charged more for insurance... | During a Solar Flare |
 | **Demolitionist** | You and I are going to play Fuse Chicken, and I'm not taking "no" for an answer! | During a Solar Flare |
+| **Dye Trader** | My Scimitar hungers for action! Care for a duel? | During a Solar Flare |
+| **Arms Dealer** | Watch me reload this thing like they do in movies! \*click, whirl, CRACK\* Nevermind, I broke it. | During a Solar Flare |
+| **Painter** | Try stripy neon green with hot pink, it works, I swear! | During a Solar Flare |
+| **Goblin Tinkerer** | I bet I can overclock that for you! Come on, let me try it! | During a Solar Flare |
+| **Clothier** | Ain't no sun making me loopy! I'm protected, sees? I gotta HAT! | During a Solar Flare |
+| **Wizard** | I'm fit as a fiddle, see? Watch what my hip can do! \*click, whirl, CRACK\* Nevermind, I broke it. | During a Solar Flare |
+| **Pirate** | I'm gonna plunder all the booty in the world, ya hearr me? Allllllll the booty! All of it! | During a Solar Flare |
 | **Cyborg** | ERROR: Global positioning system offline... locomotion compromised... main() {cout << "Help!";} | During a Solar Flare |
 | **Tavernkeep** | That shiny thing there would be great goblin bait, and I mean both kinds of goblin! | The player is carrying Electrum or an Electrum Payload |
 | **Pirate** | That's a fine bit o' booty! Be it for sale? | The player is carrying Electrum or an Electrum Payload |
