@@ -257,15 +257,15 @@ The Artist class has two main types of weapons: Scribblers and Painters. All wea
 
 | Image  | Name | Effect | Obtaining | Notes |
 | :----: | :--: | ------ | --------- | ----- |
-| ![]() | **Smudging Stump** | Pencil projectiles "overshoot" the cursor, reducing the need for scribbling motions | TBA |  |
-| ![]() | **Blending Tortillon** | Scribbler projectiles "overshoot" the cursor, reducing the need for scribbling motions; scribbler projectiles move more quickly | Smudging Stump and TBA |  |
+| ![]() | **Smudging Stump** | Scribbler projectiles "overshoot" the cursor, as if by momentum | 20 [Paper](https://github.com/Technotoad64/Elasidel-Mod/wiki/Crafting-Materials#pre-hardmode) and 10 [Tallow](https://github.com/Technotoad64/Elasidel-Mod/wiki/Crafting-Materials#pre-hardmode) at a Work Bench |  |
+| ![]() | **Blending Tortillon** | Scribbler projectiles "overshoot" the cursor, as if by momentum; scribbler projectiles move more quickly | Smudging Stump and TBA |  |
 | ![]() | **Inkwell** | Ink-based Painters' trails randomly "drip" ink projectiles | 6 [Clay Pots](https://terraria.gamepedia.com/Clay_Pot) and a Brown, Black, Blue, Red, Purple, and Silver [Dye](https://terraria.gamepedia.com/Dyes) at a pre-hardmode anvil |  |
 | ![]() | **Earth's Gift** | 8% reduced Imagination consumption | Harvested from [Anthodites](https://github.com/Technotoad64/Elasidel-Mod/wiki/Cavern-Expansion#pre-hardmode-2) |  |
 | ![]() | **Paint Pot Set** | Paint-based Painters' trails randomly "drip" [Paint](https://terraria.gamepedia.com/Paintball_Gun) projectiles | 6 [Clay Pots](https://terraria.gamepedia.com/Clay_Pot) and a Red, Orange, Yellow, Green, Blue, and Violet [Paint](https://terraria.gamepedia.com/Paint) at a pre-hardmode anvil |  |
 | ![]() | **Pigment Flower** | 15% reduced Imagination consumption, Painters' trails randomly "drip" ink projectiles | Inkwell, Paint Pot Set, and Earth's Gift at a Tinkerer's Workshop |  |
+| ![]() | **Blotting Roll** | Ink-based weapons' projectiles are "mirrored" (Я\|R) in relation to the player, but their Setting Time and Stroke Length is halved | 40 Paper and a [Paint Roller](https://terraria.gamepedia.com/Paint_Roller) |  |
 | ![]() | **Calligraphy Pounce** | When a painter's projectile touches a solid tile, instead of dissipating, it will break free of the cursor's control and ricochet from all tiles for the remaining duration of its setting time, continuing to drain Imagination | 30 [Bones](https://terraria.gamepedia.com/Bone) and 15 [Coral](https://terraria.gamepedia.com/Coral) |  |
-| ![]() | **Octarin** | If Imagination reaches 0, Mana will be drained to refill it; Imagination must reach maximum naturally at least once before this can happen again | From [Van Ghost](https://github.com/Technotoad64/Elasidel-Mod/wiki/Bosses#van-ghost) Treasure Bag | Inflicts [Silenced](https://terraria.gamepedia.com/Silenced) and [Mana Sickness](https://terraria.gamepedia.com/Mana_Sickness) until unequipped |
-| ![]() | **Blotting Roll** | Ink-based weapons' projectiles are "mirrored" (Я\|R) in relation to the player, but their Setting Time and Stroke Length is halved | TBA |  |
+| ![]() | **Octarin** | If Imagination reaches 0, Mana will be drained to refill it; Imagination must reach minimum then maximum naturally at least once before this can happen again | From [Van Ghost](https://github.com/Technotoad64/Elasidel-Mod/wiki/Bosses#van-ghost) Treasure Bag | Inflicts [Silenced](https://terraria.gamepedia.com/Silenced) and [Mana Sickness](https://terraria.gamepedia.com/Mana_Sickness) until unequipped |
 </details>
 
 ## Armor
@@ -273,7 +273,7 @@ The Artist class has two main types of weapons: Scribblers and Painters. All wea
 
 | Image | Worn | Name | Obtaining | Head | Chest | Legs | Set Bonus |
 | :---: | :--: | :--: | --------- | ---- | ----- | ---- | --------- |
-| ![]() | ![]() | **Landscape Armor** | TBA | TBA |  |  | Double tap [▼ Down/▲ Up] to switch between [Perspectives](https://github.com/Technotoad64/Elasidel-Mod/wiki/Buffs-and-Debuffs#buffs-from-other-sources); Increased Artistic damage scaling on Imagination regen rate |
+| ![]() | ![]() | **Landscape Armor** | 120 [Canvas](https://github.com/Technotoad64/Elasidel-Mod/wiki/Crafting-Materials#pre-hardmode) and TBA | TBA |  |  | Double tap [▼ Down/▲ Up] to switch between [Perspectives](https://github.com/Technotoad64/Elasidel-Mod/wiki/Buffs-and-Debuffs#buffs-from-other-sources); Increased Artistic damage scaling on Imagination regen rate |
 | ![]() | ![]() | **Cobalt Beret** | 10 [Cobalt Bar](https://terraria.gamepedia.com/Cobalt_Bar)s at a [Pre-Hardmode Anvil](https://terraria.gamepedia.com/Pre-Hardmode_Anvils) | TBA |  |  | TBA
 | ![]()  | ![]() | **Palladium Beret** | 12 [Palladium Bar](https://terraria.gamepedia.com/Palladium_Bar)s at a [Pre-Hardmode Anvil](https://terraria.gamepedia.com/Pre-Hardmode_Anvils) | TBA |  |  | Greatly increases life regeneration after striking an enemy
 | ![]()  | ![]() | **Mythril Beret** | 10 [Mythril Bar](https://terraria.gamepedia.com/Mythril_Bar)s at a [Hardmode Anvil](https://terraria.gamepedia.com/Hardmode_Anvils) | TBA |  |  | TBA
