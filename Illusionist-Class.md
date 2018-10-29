@@ -24,14 +24,14 @@ Illusionists have two main types of weapons: Fields and Barriers. The fields and
 <details>
 
 #### Optical Fields
-**Optical fields** are large in size (between 1 and 1.5 times the size of an Inferno Potion) and decay slowly, but do not apply knockback and are generally low-damage for their tier. Their main purpose is to apply debuffs.
+**Optical fields** are large in size (between 1 and 1.5 times the size of an Inferno Potion) and decay slowly, but do not apply knockback and are generally low-damage for their tier. Their main purpose is to apply debuffs to enemies currently directly within them.
 <details>
 
-| Image | Name | Obtaining | Other |
-| :---: | :--: | --------- | :---: |
-| ![](https://i.imgur.com/DnMm2R3.png) | **Iron Mirror** | TBA | Inflicts [Slow](https://terraria.gamepedia.com/Slow) |
-| ![](https://i.imgur.com/KfOeyWx.png) | **Lead Mirror** | TBA | Inflicts [Slow](https://terraria.gamepedia.com/Slow) |
-| ![]() | **Brainwave Mirror** | 8 [Tissue Sample](https://terraria.gamepedia.com/Tissue_Sample)s at a [Pre-Hardmode Anvil](https://terraria.gamepedia.com/Pre-Hardmode_Anvils) | _Reduced to the feuds, fortunes, and the follies of a few_ |
+| Image | Name | Obtaining | Debuff | Other |
+| :---: | :--: | --------- | :----: | :---: |
+| ![](https://i.imgur.com/DnMm2R3.png) | **Iron Mirror** | TBA | [Slow](https://terraria.gamepedia.com/Slow) |
+| ![](https://i.imgur.com/KfOeyWx.png) | **Lead Mirror** | TBA | [Slow](https://terraria.gamepedia.com/Slow) |
+| ![]() | **Bilious Brainwave** | 8 [Tissue Sample](https://terraria.gamepedia.com/Tissue_Sample)s at a [Pre-Hardmode Anvil](https://terraria.gamepedia.com/Pre-Hardmode_Anvils) | [Confused](https://terraria.gamepedia.com/Confused) | _Reduced to the feuds, fortunes, and the follies of a few_ |
 | ![](https://i.imgur.com/5ABIAGi.png) | **Meteor Mirror** | 15 [Meteorite Bar](https://terraria.gamepedia.com/Meteorite_Bar)s at a Pre-Hardmode [Anvil](https://terraria.gamepedia.com/Pre-Hardmode_Anvils) | Inflicts [On Fire](https://terraria.gamepedia.com/On_Fire!)
 | ![]() | **Mirage Mirror** | Found in Desert biome chest in Dungeon | 
 </details>
@@ -50,7 +50,7 @@ Illusionists have two main types of weapons: Fields and Barriers. The fields and
 | ![](https://i.imgur.com/rD8MNlC.png) | **Tungsten Fork** | 8 [Tungsten Bar](https://terraria.gamepedia.com/Tungsten_Bar)s at a [Pre-Hardmode Anvil](https://terraria.gamepedia.com/Pre-Hardmode_Anvils) |
 | ![](https://i.imgur.com/JJGaAXa.png) | **Gold Fork** | 8 [Gold Bar](https://terraria.gamepedia.com/Gold_Bar)s at a [Pre-Hardmode Anvil](https://terraria.gamepedia.com/Pre-Hardmode_Anvils) |
 | ![](https://i.imgur.com/bdzMssv.png) | **Platinum Fork** | 8 [Platinum Bar](https://terraria.gamepedia.com/Platinum_Bar)s at a [Pre-Hardmode Anvil](https://terraria.gamepedia.com/Pre-Hardmode_Anvils) |
-| ![]() | **Earworm Fork**  | 8 [Shadow Scale](https://terraria.gamepedia.com/Shadow_Scale)s at a [Pre-Hardmode Anvil](https://terraria.gamepedia.com/Pre-Hardmode_Anvils) | _Corruption isn't always purple_ |
+| ![]() | **Eerie Earworm**  | 8 [Shadow Scale](https://terraria.gamepedia.com/Shadow_Scale)s at a [Pre-Hardmode Anvil](https://terraria.gamepedia.com/Pre-Hardmode_Anvils) | _Corruption isn't always purple_ |
 | ![](https://i.imgur.com/UF5Ln34.png) | **Ghastly Fork** | TBA |
 </details>
 
@@ -66,10 +66,10 @@ Illusionists have two main types of weapons: Fields and Barriers. The fields and
 | ![](https://i.imgur.com/ismmdfb.png) | **Pale Glove** | Field - Tactile | TBA |
 | ![](https://i.imgur.com/nokZQko.png) | **Black Glove** | Field - Tactile | 3 [Black Thread](https://terraria.gamepedia.com/Thread) and 10 [Silk](https://terraria.gamepedia.com/Silk) at a [Loom](https://terraria.gamepedia.com/Loom) |
 | ![](https://i.imgur.com/uGwq4ti.png) | **Pink Glove** | Field - Tactile | 3 [Pink Thread](https://terraria.gamepedia.com/Thread) and 10 [Silk](https://terraria.gamepedia.com/Silk) at a [Loom](https://terraria.gamepedia.com/Loom) |
-| ![](https://i.imgur.com/T4nb5en.png) | **Molten Glove** | Field - Tactile | TBA |
+| ![](https://i.imgur.com/T4nb5en.png) | **Dantean Drivers** | Field - Tactile | TBA |
 | ![](https://i.imgur.com/MHi19CT.png) | **Blue Glove** | Field - Tactile | 3 Blue Thread and 10 [Silk](https://terraria.gamepedia.com/Silk) at a [Loom](https://terraria.gamepedia.com/Loom)|
-| ![](https://i.imgur.com/KMUkdjr.png) | **Ancient Glove** | Field - Tactile | TBA |
-| ![](https://i.imgur.com/PC0w4FC.png) | **Cursed Glove** | Field - Tactile | TBA |
+| ![](https://i.imgur.com/KMUkdjr.png) | **Mummified Hand** | Field - Tactile | TBA |
+| ![](https://i.imgur.com/PC0w4FC.png) | **Handschoenen van Ghost** | Field - Tactile | TBA |
 </details>
 </details>
 
@@ -108,9 +108,10 @@ Illusionists have two main types of weapons: Fields and Barriers. The fields and
 **Tactile barriers** can be placed at and dissipate at a medium speed, and a good number of them can be placed at once, but not as many as auditory barriers. They deal high knockback. Tactile barriers damage and block projectiles, and also block player and enemy movement. Their main function is to stop enemies from going into a certain area, box small groups of enemies in (damaging them very quickly since they're constantly in contact with the blocks this way), and to be used as mundane transportation (such as resetting wing flight time).
 <details>
 
-| Image | Name | Type | Obtaining | Other |
-| :---: | :--: | :--: | --------- | :---: |
-| ![](https://i.imgur.com/OEpefmm.png) | **Meteor Glove** | Barrier - Tactile | TBA |
+| Image | Name | Obtaining | Other |
+| :---: | :--: | --------- | :---: |
+| ![]() | **Paper Claw** | Enemies that touch side of barrier are knocked further back and are inflicted [Bleeding](https://terraria.gamepedia.com/Bleeding) |
+| ![](https://i.imgur.com/OEpefmm.png) | **Meteor Mitt** | Enemies standing directly on top of barrier are set [On Fire!](https://terraria.gamepedia.com/On_Fire!) |
 </details>
 </details>
 </details>
