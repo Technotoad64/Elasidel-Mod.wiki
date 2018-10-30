@@ -3,8 +3,9 @@ Below is a list of class-specific content added in the Elasidel mod that is not 
 ## Melee
 <details>
 
-| Image  | Name | Obtaining | Projectile (if any) |
-| :----: | :--: | --------- | :-----------------: |
+| Image  | Name | Obtaining | Projectile (if any) | Notes |
+| :----: | :--: | --------- | :-----------------: | ----- |
+| ![]() | Wrap Assassin | 20 [Paper](https://github.com/Technotoad64/Elasidel-Mod/wiki/Crafting-Materials#pre-hardmode) at a Work Bench | ![]() | Projectile inflicts Bleeding |
 | ![](https://i.imgur.com/VqKK7Mp.png) | Phosphorous | 3 [Light Bulbs](https://github.com/Technotoad64/Elasidel-Mod/wiki/Crafting-Materials#pre-hardmode) at a Pre-Hardmode Anvil | ![](https://i.imgur.com/wZakus0.png) |
 | ![](https://i.imgur.com/glA9VW9.png) | Orange Phaseblade | 15 [Meteorite Bars](https://terraria.gamepedia.com/Meteorite_Bar) and 10 [Amber](https://terraria.gamepedia.com/Amber) at a [Pre-Hardmode Anvil](https://terraria.gamepedia.com/Pre-Hardmode_Anvils) |
 | ![](https://i.imgur.com/3KPIigm.png) | Ochre Phaseblade | 15 [Meteorite Bars](https://terraria.gamepedia.com/Meteorite_Bar) and 10 [Citrine]() at a [Pre-Hardmode Anvil](https://terraria.gamepedia.com/Pre-Hardmode_Anvils) |
@@ -61,10 +62,11 @@ Below is a list of class-specific content added in the Elasidel mod that is not 
 
 | Image  | Name | Obtaining | Ammo |
 | :----: | :--: | --------- | ---- |
+| ![]() | M.I.A. | 20 [Paper](https://github.com/Technotoad64/Elasidel-Mod/wiki/Crafting-Materials#pre-hardmode) and 5 [plastic] at a Work Bench | ![]() | Converts bullets to Paper Flak |
 | ![](https://i.imgur.com/lSTZWzl.png) | Weed Burner | [Illegal Gun Parts](https://terraria.gamepedia.com/Illegal_Gun_Parts), 50 [Torch](https://terraria.gamepedia.com/Torch)es, and 15 [Iron](https://terraria.gamepedia.com/Iron_Bar) or [Lead](https://terraria.gamepedia.com/Lead_Bar) Bars at a [Hardmode Anvil](https://terraria.gamepedia.com/Hardmode_Anvils) | Consumes [Gel](https://terraria.gamepedia.com/Gel)
 | ![]() | Green-Noise Gatling | Noise Box (Green) at a [Pre-Hardmode Anvil](https://terraria.gamepedia.com/Pre-Hardmode_Anvils) |
 | ![]() | Duck Launcher | [Illegal Gun Parts](https://terraria.gamepedia.com/Illegal_Gun_Parts), 25 [Feather](https://terraria.gamepedia.com/Feather)s, and 5 [Souls of Flight](https://terraria.gamepedia.com/Soul_of_Flight) at a [Hardmode Anvil](https://terraria.gamepedia.com/Hardmode_Anvils) | Consumes [Duck](https://terraria.gamepedia.com/Duck)s or [Mallard Duck](https://terraria.gamepedia.com/Mallard_Duck)s
-| ![]() | Moonlight Bow | Dropped by [Artemis](https://github.com/Technotoad64/Elasidel-Mod/wiki/Olympian-Invasion) | Converts Wooden Arrows to Moonlight Arrows |
+| ![]() | Moonlight Bow | Dropped by [Artemis](https://github.com/Technotoad64/Elasidel-Mod/wiki/Olympian-Invasion) | Converts arrows to Moonlight Arrows |
 </details>
 </details>
 
