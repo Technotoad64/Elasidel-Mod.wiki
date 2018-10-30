@@ -3,7 +3,7 @@ Below is a list of all NPCs added in the Elasidel mod.
 ## ![]() Coffee Machine
 <details>
 
-The Coffee Machine ~~appears to be a standard coffee vending machine~~ is functionally an NPC (in that it sells items), though it mostly behaves like furniture. The Coffee Machine consists of two parts: the placed item and the NPC. The placed item is a 2-wide, 3-high background object that can be placed on any flat surface and freed with any [pickaxe](https://terraria.gamepedia.com/Pickaxe). The NPC instantly spawns in the placed item's exact location whenever it is placed and does not move or attack. The NPC instantly despawns when the placed item is removed. If the NPC is killed, the player can pick the item up and place it again. If the player does not do so, the NPC will respawn automatically after 90 in-game minutes (1.5 real-world minutes).
+The Coffee Machine is functionally an NPC (in that it sells items), though it mostly behaves like furniture. The Coffee Machine consists of two parts: the placed item and the NPC. The placed item is a 2-wide, 3-high background object that can be placed on any flat surface and freed with any [pickaxe](https://terraria.gamepedia.com/Pickaxe). The NPC instantly spawns in the placed item's exact location whenever it is placed and does not move or attack. The NPC instantly despawns when the placed item is removed. If the NPC is killed, the player can pick the item up and place it again. If the player does not do so, the NPC will respawn automatically after 90 in-game minutes (1.5 real-world minutes).
 
 ### Possible Names
 <details>
@@ -35,11 +35,10 @@ The Coffee Machine ~~appears to be a standard coffee vending machine~~ is functi
 | ![]() | **Cup of Caffè Affogato** | [Swiftness](https://terraria.gamepedia.com/Swiftness_Potion), [Cool](https://github.com/Technotoad64/Elasidel-Mod/wiki/Buffs-and-Debuffs#buffs-from-potions) | _Ice \< ice cream_ |  | Desert Biome
 | ![]() | **Cup of Caffè Mocha** | [Swiftness](https://terraria.gamepedia.com/Swiftness_Potion), [Warmth](https://terraria.gamepedia.com/Warmth_Potion) | _Like hot chocolate, but caffeinated_ |  | Snow Biome
 | ![]() | **Cup of Ale** | [Tipsy](https://terraria.gamepedia.com/Tipsy) | _A bigger serving than what the Tavernkeep sells_ |  | When no other alcohol is being sold
-| ![]() | **Cup of Vodka** | [Tipsy](https://terraria.gamepedia.com/Tipsy) | __ |  |
-| ![]() | **Cup of Sake Omiki** | [Tipsy](https://terraria.gamepedia.com/Tipsy) | _"Snake? Snake! Saaaaake."_ |  |
+| ![]() | **Cup of Vodka** | [Tipsy](https://terraria.gamepedia.com/Tipsy) | _Чики-брики!_ |  |
+| ![]() | **Cup of Omiki** | [Tipsy](https://terraria.gamepedia.com/Tipsy), [Purity]() | _"Snake? Snake! Saaaaake."_ |  |
 | ![]() | **Cup of Oolong Tea** | [Calm](https://terraria.gamepedia.com/Calming_Potion) | _You feel at peace_ |  |
 | ![]() | **Cup of Hot Cocoa** | [Warmth](https://terraria.gamepedia.com/Warmth_Potion) | _It's rich and warming to the core_ |  |
-| ![]() | **Cup of Sake** | [Tipsy](https://terraria.gamepedia.com/Tipsy) | _"Snake? Snake! Saaaaake."_ |  |
 | ![]() | **Cup of Wine** | [Tipsy](https://terraria.gamepedia.com/Tipsy), [Lovestruck](https://terraria.gamepedia.com/Love_Potion)  | _The world seems to shine_ |  |
 | ![]() | **Cup of Mead** | [Tipsy](https://terraria.gamepedia.com/Tipsy), [Honey](https://terraria.gamepedia.com/Honey_(buff)) | _Valhalla awaits!_ |  |
 | ![]() | **Cup of Carrot Juice** | [Night Owl](https://terraria.gamepedia.com/Night_Owl_Potion) | _High in Vitamin A_ |  |
