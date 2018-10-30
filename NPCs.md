@@ -29,34 +29,38 @@ The Coffee Machine ~~appears to be a standard coffee vending machine~~ is functi
 
 | Image | Name | Effect | Tooltip | Cost | Availability |
 | :---: | :--: | :----: | ------- | ---- | ------------ |
-| ![]() | **Cup of Water** | Heals 20hp | _Well, that was refreshing_
-| ![]() | **Cup of Coffee** | [Swiftness](https://terraria.gamepedia.com/Swiftness_Potion) | _It's fairly strong black coffee_
-| ![]() | **Cup of Oolong Tea** | [Calm](https://terraria.gamepedia.com/Calming_Potion) | _You feel at peace_
-| ![]() | **Cup of Hot Cocoa** | [Warmth](https://terraria.gamepedia.com/Warmth_Potion) | _It's rich and warming to the core_
-| ![]() | **Cup of Ale** | [Tipsy](https://terraria.gamepedia.com/Tipsy) | _A bigger serving than what the Tavernkeep sells_
-| ![]() | **Cup of Sake** | [Tipsy](https://terraria.gamepedia.com/Tipsy) | _"Snake? Snake! Saaaaake."_
-| ![]() | **Cup of Wine** | [Tipsy](https://terraria.gamepedia.com/Tipsy), [Lovestruck](https://terraria.gamepedia.com/Love_Potion)  | _The world seems to shine_
-| ![]() | **Cup of Mead** | [Tipsy](https://terraria.gamepedia.com/Tipsy), [Honey](https://terraria.gamepedia.com/Honey_(buff)) | _Valhalla awaits!_
-| ![]() | **Cup of Carrot Juice** | [Night Owl](https://terraria.gamepedia.com/Night_Owl_Potion) | _High in Vitamin A_
-| ![]() | **Cup of Soup** | [Well Fed](https://terraria.gamepedia.com/Well_Fed) | _Tastes like spinach_
-| ![]() | **Cup of Eggnog** |  |  | _Alcohol, milk, and raw egg... Yum!_
-| ![]() | **Cup of Strange Brew** | Restores 400 mana and 80hp | _It looks and smells terrible_
-| ![]() | **Cup of Joy** | [Happy!](https://terraria.gamepedia.com/Sunflower) | _A calm sense of happiness takes you over_
-| ![]() | **Cup of Willpower** | [Solomon's Seal](https://github.com/Technotoad64/Elasidel-Mod/wiki/Buffs-and-Debuffs#buffs-from-hermeticist-wands) | _Increased resistance to cognitohazards_
-| ![]() | **Cup of Life** | [Lifeforce](https://terraria.gamepedia.com/Lifeforce_Potion) | _You feel healthier than ever_
-| ![]() | **Cup of Wrath** |  | _As opposed to a cup of rage_
-| ![]() | **Cup of Rage** |  | _As opposed to a cup of wrath_
-| ![]() | **Cup of Holiness** |  | _"Hic est enim Calix Sánguinis mei"_
-| ![]() | **Cup of Danger** | [Battle](https://terraria.gamepedia.com/Battle_Potion) | _"I am the one who knocks!"_
-| ![]() | **Cup of Endurance** |  |  |
-| ![]() | **Cup of Stealth** |  |  |
-| ![]() | **Cup of Magic** |  |
-| ![]() | **Cup of Mana** |  |
-| ![]() | **Cup of Light** | [Shine](https://terraria.gamepedia.com/Shine_Potion) | _You've got a "healthy" glow_
-| ![]() | **Cup of Ichor** | [Weapon Imbue: Ichor](https://terraria.gamepedia.com/Flask_of_Ichor) | _You coat your weapon with it, not drink it_
-| ![]() | **Cup of Cursed Flames** | [Weapon Imbue: Cursed Flames](https://terraria.gamepedia.com/Flask_of_Cursed_Flames) | _You coat your weapon with it, not drink it_
-| ![]() | **Cup of Poison** | [Weapon Imbue: Poison](https://terraria.gamepedia.com/Flask_of_Poison) | _You coat your weapon with it, not drink it_
-| ![]() | **Cup of Venom** | [Weapon Imbue: Venom](https://terraria.gamepedia.com/Flask_of_Venom) | _You coat your weapon with it, not drink it_
+| ![]() | **Cup of Water** | Heals 20hp | _Well, that was refreshing_ |  | Always
+| ![]() | **Cup of Caffè Americano** | [Swiftness](https://terraria.gamepedia.com/Swiftness_Potion) | _Your average plain coffee_ |  | When no other coffee is being sold
+| ![]() | **Cup of Caffè Espresso** | [Swiftness](https://terraria.gamepedia.com/Swiftness_Potion), [Dangersense](https://terraria.gamepedia.com/Dangersense_Potion) | _Very strong black coffee_ |  | At night
+| ![]() | **Cup of Caffè Affogato** | [Swiftness](https://terraria.gamepedia.com/Swiftness_Potion), [Cool](https://github.com/Technotoad64/Elasidel-Mod/wiki/Buffs-and-Debuffs#buffs-from-potions) | _Ice \< ice cream_ |  | Desert Biome
+| ![]() | **Cup of Caffè Mocha** | [Swiftness](https://terraria.gamepedia.com/Swiftness_Potion), [Warmth](https://terraria.gamepedia.com/Warmth_Potion) | _Like hot chocolate, but caffeinated_ |  | Snow Biome
+| ![]() | **Cup of Ale** | [Tipsy](https://terraria.gamepedia.com/Tipsy) | _A bigger serving than what the Tavernkeep sells_ |  | When no other alcohol is being sold
+| ![]() | **Cup of Vodka** | [Tipsy](https://terraria.gamepedia.com/Tipsy) | __ |  |
+| ![]() | **Cup of Sake Omiki** | [Tipsy](https://terraria.gamepedia.com/Tipsy) | _"Snake? Snake! Saaaaake."_ |  |
+| ![]() | **Cup of Oolong Tea** | [Calm](https://terraria.gamepedia.com/Calming_Potion) | _You feel at peace_ |  |
+| ![]() | **Cup of Hot Cocoa** | [Warmth](https://terraria.gamepedia.com/Warmth_Potion) | _It's rich and warming to the core_ |  |
+| ![]() | **Cup of Sake** | [Tipsy](https://terraria.gamepedia.com/Tipsy) | _"Snake? Snake! Saaaaake."_ |  |
+| ![]() | **Cup of Wine** | [Tipsy](https://terraria.gamepedia.com/Tipsy), [Lovestruck](https://terraria.gamepedia.com/Love_Potion)  | _The world seems to shine_ |  |
+| ![]() | **Cup of Mead** | [Tipsy](https://terraria.gamepedia.com/Tipsy), [Honey](https://terraria.gamepedia.com/Honey_(buff)) | _Valhalla awaits!_ |  |
+| ![]() | **Cup of Carrot Juice** | [Night Owl](https://terraria.gamepedia.com/Night_Owl_Potion) | _High in Vitamin A_ |  |
+| ![]() | **Cup of Soup** | [Well Fed](https://terraria.gamepedia.com/Well_Fed) | _Tastes like spinach_ |  |
+| ![]() | **Cup of Strange Brew** | Restores 400 mana and 80hp | _It looks and smells terrible_ |  |
+| ![]() | **Cup of Joy** | [Happy!](https://terraria.gamepedia.com/Sunflower) | _A calm sense of happiness takes you over_ |  |
+| ![]() | **Cup of Willpower** | [Solomon's Seal](https://github.com/Technotoad64/Elasidel-Mod/wiki/Buffs-and-Debuffs#buffs-from-hermeticist-wands) | _Increased resistance to cognitohazards_ |  |
+| ![]() | **Cup of Life** | [Lifeforce](https://terraria.gamepedia.com/Lifeforce_Potion) | _You feel healthier than ever_ |  |
+| ![]() | **Cup of Wrath** |  | _As opposed to a cup of rage_ |  |
+| ![]() | **Cup of Rage** |  | _As opposed to a cup of wrath_ |  |
+| ![]() | **Cup of Holiness** |  | _"Hic est enim Calix Sánguinis mei"_ |  |
+| ![]() | **Cup of Danger** | [Battle](https://terraria.gamepedia.com/Battle_Potion) | _"I am the one who knocks!"_ |  |
+| ![]() | **Cup of Endurance** |  |  | |  |
+| ![]() | **Cup of Stealth** |  |  | |  |
+| ![]() | **Cup of Magic** |  | |  |
+| ![]() | **Cup of Mana** |  | |  |
+| ![]() | **Cup of Light** | [Shine](https://terraria.gamepedia.com/Shine_Potion) | _You've got a "healthy" glow_ |  |
+| ![]() | **Cup of Ichor** | [Weapon Imbue: Ichor](https://terraria.gamepedia.com/Flask_of_Ichor) | _You coat your weapon with it, not drink it_ |  |
+| ![]() | **Cup of Cursed Flames** | [Weapon Imbue: Cursed Flames](https://terraria.gamepedia.com/Flask_of_Cursed_Flames) | _You coat your weapon with it, not drink it_ |  |
+| ![]() | **Cup of Poison** | [Weapon Imbue: Poison](https://terraria.gamepedia.com/Flask_of_Poison) | _You coat your weapon with it, not drink it_ |  |
+| ![]() | **Cup of Venom** | [Weapon Imbue: Venom](https://terraria.gamepedia.com/Flask_of_Venom) | _You coat your weapon with it, not drink it_ |  |
 </details>
 </details>
 
