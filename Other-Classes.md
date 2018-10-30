@@ -5,7 +5,7 @@ Below is a list of class-specific content added in the Elasidel mod that is not 
 
 | Image  | Name | Obtaining | Projectile (if any) | Notes |
 | :----: | :--: | --------- | :-----------------: | ----- |
-| ![]() | Wrap Assassin | 20 [Paper](https://github.com/Technotoad64/Elasidel-Mod/wiki/Crafting-Materials#pre-hardmode) at a Work Bench | ![]() | Projectile inflicts Bleeding |
+| ![]() | Wrap Assassin | 20 [Paper](https://github.com/Technotoad64/Elasidel-Mod/wiki/Crafting-Materials#pre-hardmode) and 6 [Glass](https://terraria.gamepedia.com/Glass) at a Work Bench | ![]() | Projectile inflicts [Bleeding](https://terraria.gamepedia.com/Bleeding) |
 | ![](https://i.imgur.com/VqKK7Mp.png) | Phosphorous | 3 [Light Bulbs](https://github.com/Technotoad64/Elasidel-Mod/wiki/Crafting-Materials#pre-hardmode) at a Pre-Hardmode Anvil | ![](https://i.imgur.com/wZakus0.png) |
 | ![](https://i.imgur.com/glA9VW9.png) | Orange Phaseblade | 15 [Meteorite Bars](https://terraria.gamepedia.com/Meteorite_Bar) and 10 [Amber](https://terraria.gamepedia.com/Amber) at a [Pre-Hardmode Anvil](https://terraria.gamepedia.com/Pre-Hardmode_Anvils) |
 | ![](https://i.imgur.com/3KPIigm.png) | Ochre Phaseblade | 15 [Meteorite Bars](https://terraria.gamepedia.com/Meteorite_Bar) and 10 [Citrine]() at a [Pre-Hardmode Anvil](https://terraria.gamepedia.com/Pre-Hardmode_Anvils) |
