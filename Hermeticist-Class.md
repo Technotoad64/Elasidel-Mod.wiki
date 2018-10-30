@@ -93,6 +93,15 @@ The bane that wands and rods apply depend on which payload the player is using. 
 
 </details>
 
+## Potions
+<details>
+
+| Image  | Name | Effect | Obtaining | Buff Name |
+| :----: | :--: | ------ | --------- | :-------: |
+| ![]() | **Purity Potion** | Hermetic Impurity reduced by 4 seconds | TBA | Purity |
+</details>
+
+
 ## Armor
 <details>
 
