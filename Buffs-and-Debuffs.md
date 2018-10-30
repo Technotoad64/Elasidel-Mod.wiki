@@ -10,7 +10,7 @@ Below is the list of all buffs and debuffs added in the Elasidel mod.
 | :--: | :--: | ----------- | :-----: | ----------- |
 | ![]()  | **Strongarm** | Projectile velocity and damage from consumable throwing weapons is increased by 20% | _20% increased throwing damage and velocity_ | [Strongarm Potion](https://github.com/Technotoad64/Elasidel-Mod/wiki/Throwing-Class-Expanded#potions)
 | ![]()  | **Marksmanship** | Projectile velocity and damage from bullet-consuming ranged weapons is increased by 20% | _20% increased bullet speed and damage_ | [Marksmanship Potion](https://github.com/Technotoad64/Elasidel-Mod/wiki/Other-Classes#potions)
-| ![]()  | **Cool** | Reduces damage from heat-themed enemies (anything that can inflict [On Fire!](https://terraria.gamepedia.com/On_Fire!), as well as [Hellbats](https://terraria.gamepedia.com/Hellbat), [Lava Slimes](https://terraria.gamepedia.com/Lava_Slime), and [Lava Bats](https://terraria.gamepedia.com/Lava_Bat)) by 30% | _Reduced damage from heat sources_ | 
+| ![]()  | **Cool** | Reduces damage from heat-themed enemies (anything that can inflict [On Fire!](https://terraria.gamepedia.com/On_Fire!), as well as [Hellbats](https://terraria.gamepedia.com/Hellbat), [Lava Slimes](https://terraria.gamepedia.com/Lava_Slime), and [Lava Bats](https://terraria.gamepedia.com/Lava_Bat)) by 30% | _Reduced damage from heat sources_ | [Cool Potion](https://github.com/Technotoad64/Elasidel-Mod/wiki/Other-Classes#potions)
 </details>
 
 ### Buffs from Hermeticist [Wands](https://github.com/Technotoad64/Elasidel-Mod/wiki/Hermeticist-class#wands)
