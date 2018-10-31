@@ -38,16 +38,16 @@ The Coffee Machine is functionally an NPC (in that it sells items), though it mo
 | ![]() | **Cup of Omiki** | [Tipsy](https://terraria.gamepedia.com/Tipsy), [Purity](https://github.com/Technotoad64/Elasidel-Mod/wiki/Hermeticist-Class#potions) | _"Snake? Snake! Saaaaake."_ | At night |
 | ![]() | **Cup of Tequila** | [Swiftness](https://terraria.gamepedia.com/Swiftness_Potion), [Cool](https://github.com/Technotoad64/Elasidel-Mod/wiki/Buffs-and-Debuffs#buffs-from-potions) | _¡Desde Guadalajara!_ |  | Desert Biome
 | ![]() | **Cup of Brandy** | [Tipsy](https://terraria.gamepedia.com/Tipsy), [Warmth](https://terraria.gamepedia.com/Warmth_Potion) | _"Woof, woof!"_ |  | Snow Biome
-| ![]() | **Cup of Rum** | [Tipsy](https://terraria.gamepedia.com/Tipsy), [Feral Bite](https://terraria.gamepedia.com/Feral_Bite) | _It's very high proof_ | Ocean Biome |
+| ![]() | **Cup of Rum** | [Tipsy](https://terraria.gamepedia.com/Tipsy), [Feral Bite](https://terraria.gamepedia.com/Feral_Bite) | _"Drink up, me hearties! Yo-ho!"_ | Ocean Biome |
 | ![]() | **Cup of Oolong** | [Calm](https://terraria.gamepedia.com/Calming_Potion) | _You feel at peace_ |  |
 | ![]() | **Cup of Cocoa** | [Warmth](https://terraria.gamepedia.com/Warmth_Potion), [Season's Greeting](https://thoriummod.gamepedia.com/Mistletoe)¹, [Chocolate](https://spiritmod.gamepedia.com/Chocolate)² | _It's rich and warming to the core_ |  |
 | ![]() | **Cup of Wine** | [Heartreach](https://terraria.gamepedia.com/Heartreach_Potion), [Lovestruck](https://terraria.gamepedia.com/Love_Potion)  | _The world seems to shine_ |  |
-| ![]() | **Cup of Mead** | [Tipsy](https://terraria.gamepedia.com/Tipsy), [Honey](https://terraria.gamepedia.com/Honey_(buff)) | _Valhalla awaits!_ |  |
+| ![]() | **Cup of Mead** | [Tipsy](https://terraria.gamepedia.com/Tipsy), [Honey](https://terraria.gamepedia.com/Honey_(buff)), [Mining]() | _"Born underground, suckled from a teat of stone"_ |  |
 | ![]() | **Cup of Carrot Juice** | [Night Owl](https://terraria.gamepedia.com/Night_Owl_Potion) | _High in Vitamin A_ |  |
 | ![]() | **Cup of Soup** | [Well Fed](https://terraria.gamepedia.com/Well_Fed) | _Tastes like spinach_ |  |
 | ![]() | **Cup of Strange Brew** | Restores 400 mana and 80hp | _It looks and smells terrible_ |  |
-| ![]() | **Cup of Joy** | [Happy!](https://terraria.gamepedia.com/Sunflower) | _A calm sense of happiness takes you over_ |  |
-| ![]() | **Cup of Willpower** | [Solomon's Seal](https://github.com/Technotoad64/Elasidel-Mod/wiki/Buffs-and-Debuffs#buffs-from-hermeticist-wands) | _Increased resistance to cognitohazards_ |  |
+| ![]() | **Cup of Instant Smile** | [Happy!](https://terraria.gamepedia.com/Sunflower) | _"Number 12 looks just like you"_ |  |
+| ![]() | **Cup of Class-A Amnestic** | [Solomon's Seal](https://github.com/Technotoad64/Elasidel-Mod/wiki/Buffs-and-Debuffs#buffs-from-hermeticist-wands) (0 min 1s) | _Instantly cures the effects of most cognitohazards_ |  |
 | ![]() | **Cup of Life** | [Lifeforce](https://terraria.gamepedia.com/Lifeforce_Potion) | _You feel healthier than ever_ |  |
 | ![]() | **Cup of Wrath** |  | _As opposed to a cup of rage_ |  |
 | ![]() | **Cup of Rage** |  | _As opposed to a cup of wrath_ |  |
