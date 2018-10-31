@@ -38,10 +38,10 @@ The Coffee Machine is functionally an NPC (in that it sells items), though it mo
 | ![]() | **Cup of Omiki** | [Tipsy](https://terraria.gamepedia.com/Tipsy), [Purity](https://github.com/Technotoad64/Elasidel-Mod/wiki/Hermeticist-Class#potions) | _"Snake? Snake! Saaaaake."_ | At night |
 | ![]() | **Cup of Tequila** | [Swiftness](https://terraria.gamepedia.com/Swiftness_Potion), [Cool](https://github.com/Technotoad64/Elasidel-Mod/wiki/Buffs-and-Debuffs#buffs-from-potions) | _¡Desde Guadalajara!_ |  | Desert Biome
 | ![]() | **Cup of Brandy** | [Tipsy](https://terraria.gamepedia.com/Tipsy), [Warmth](https://terraria.gamepedia.com/Warmth_Potion) | _"Woof, woof!"_ |  | Snow Biome
+| ![]() | **Cup of Rum** | [Tipsy](https://terraria.gamepedia.com/Tipsy), [Feral Bite](https://terraria.gamepedia.com/Feral_Bite) | _It's very high proof_ | Ocean Biome |
 | ![]() | **Cup of Oolong** | [Calm](https://terraria.gamepedia.com/Calming_Potion) | _You feel at peace_ |  |
 | ![]() | **Cup of Cocoa** | [Warmth](https://terraria.gamepedia.com/Warmth_Potion) | _It's rich and warming to the core_ |  |
-| ![]() | **Cup of Rum** | [Tipsy](https://terraria.gamepedia.com/Tipsy), [Feral Bite](https://terraria.gamepedia.com/Feral_Bite) | _It's very high proof_ | Ocean Biome |
-| ![]() | **Cup of Wine** | [Tipsy](https://terraria.gamepedia.com/Tipsy), [Lovestruck](https://terraria.gamepedia.com/Love_Potion)  | _The world seems to shine_ |  |
+| ![]() | **Cup of Wine** | [Heartreach](https://terraria.gamepedia.com/Heartreach_Potion), [Lovestruck](https://terraria.gamepedia.com/Love_Potion)  | _The world seems to shine_ |  |
 | ![]() | **Cup of Mead** | [Tipsy](https://terraria.gamepedia.com/Tipsy), [Honey](https://terraria.gamepedia.com/Honey_(buff)) | _Valhalla awaits!_ |  |
 | ![]() | **Cup of Carrot Juice** | [Night Owl](https://terraria.gamepedia.com/Night_Owl_Potion) | _High in Vitamin A_ |  |
 | ![]() | **Cup of Soup** | [Well Fed](https://terraria.gamepedia.com/Well_Fed) | _Tastes like spinach_ |  |
@@ -62,6 +62,19 @@ The Coffee Machine is functionally an NPC (in that it sells items), though it mo
 | ![]() | **Cup of Cursed Flames** | [Weapon Imbue: Cursed Flames](https://terraria.gamepedia.com/Flask_of_Cursed_Flames) | _You coat your weapon with it, not drink it_ |  |
 | ![]() | **Cup of Poison** | [Weapon Imbue: Poison](https://terraria.gamepedia.com/Flask_of_Poison) | _You coat your weapon with it, not drink it_ |  |
 | ![]() | **Cup of Venom** | [Weapon Imbue: Venom](https://terraria.gamepedia.com/Flask_of_Venom) | _You coat your weapon with it, not drink it_ |  |
+| ![]() | **Cup of Cactus Fruit Juice¹** | [Prickly and Tasty](https://thoriummod.gamepedia.com/Cactus_Fruit) | _Thankfully, the cup contains no spikes_ | 8 ![Silver Coins]
+(https://d1u5p3l4wpay3k.cloudfront.net/terraria_gamepedia/4/4e/Silver_Coin.png?version=ef6f4e800d43064edf4b37feb40e8fe7) | After [The Grand Thunder Bird](https://thoriummod.gamepedia.com/The_Grand_Thunder_Bird) has been defeated
+(https://d1u5p3l4wpay3k.cloudfront.net/terraria_gamepedia/4/4e/Silver_Coin.png?version=ef6f4e800d43064edf4b37feb40e8fe7) | Desert Biome, after [The Grand Thunder Bird](https://thoriummod.gamepedia.com/The_Grand_Thunder_Bird) has been defeated
+| ![]() | **Cup of Midnight Oil¹** | Restores 80 hp, [Midnight Oil](https://thoriummod.gamepedia.com/Midnight_Oil) | _Enemies are less interested in you_ | 4 ![Gold Coins](https://d1u5p3l4wpay3k.cloudfront.net/terraria_gamepedia/1/1f/Gold_Coin.png?version=1d8ff35fcbace590318c748278310663) | Night, after Skeletron has been defeated
+| ![]() | **Cup of Life Water¹** | Restores 120 hp, [Life Water's Gift](https://thoriummod.gamepedia.com/Life_Water) | _Fuelled with instense life-giving properties_ | 10 ![Silver Coins](https://d1u5p3l4wpay3k.cloudfront.net/terraria_gamepedia/4/4e/Silver_Coin.png?version=ef6f4e800d43064edf4b37feb40e8fe7) | Hardmode
+
+¹This item is dependant on [Thorium](http://thoriummod.gamepedia.com) Mod
+
+²This item is dependant on [Spirit](http://spiritmod.gamepedia.com) Mod
+
+³This item is dependant on [SacredTools](http://sacredtools.gamepedia.com) Mod
+
+⁴This item is dependant on [Calamity](https://calamitymod.gamepedia.com) Mod
 </details>
 </details>
 
