@@ -30,15 +30,17 @@ The Coffee Machine is functionally an NPC (in that it sells items), though it mo
 | Image | Name | Effect | Tooltip | Cost | Availability |
 | :---: | :--: | :----: | ------- | ---- | ------------ |
 | ![]() | **Cup of Water** | Heals 20hp | _Well, that was refreshing_ |  | Always
-| ![]() | **Cup of Caffè Americano** | [Swiftness](https://terraria.gamepedia.com/Swiftness_Potion) | _Your average plain coffee_ |  | When no other coffee is being sold
-| ![]() | **Cup of Caffè Espresso** | [Swiftness](https://terraria.gamepedia.com/Swiftness_Potion), [Dangersense](https://terraria.gamepedia.com/Dangersense_Potion) | _Very strong black coffee_ |  | At night
-| ![]() | **Cup of Caffè Affogato** | [Swiftness](https://terraria.gamepedia.com/Swiftness_Potion), [Cool](https://github.com/Technotoad64/Elasidel-Mod/wiki/Buffs-and-Debuffs#buffs-from-potions) | _Ice \< ice cream_ |  | Desert Biome
-| ![]() | **Cup of Caffè Mocha** | [Swiftness](https://terraria.gamepedia.com/Swiftness_Potion), [Warmth](https://terraria.gamepedia.com/Warmth_Potion) | _Like hot chocolate, but caffeinated_ |  | Snow Biome
-| ![]() | **Cup of Ale** | [Tipsy](https://terraria.gamepedia.com/Tipsy) | _A bigger serving than what the Tavernkeep sells_ |  | When no other alcohol is being sold
-| ![]() | **Cup of Vodka** | [Tipsy](https://terraria.gamepedia.com/Tipsy) | _Чики-брики!_ |  |
-| ![]() | **Cup of Omiki** | [Tipsy](https://terraria.gamepedia.com/Tipsy), [Purity]() | _"Snake? Snake! Saaaaake."_ |  |
-| ![]() | **Cup of Oolong Tea** | [Calm](https://terraria.gamepedia.com/Calming_Potion) | _You feel at peace_ |  |
-| ![]() | **Cup of Hot Cocoa** | [Warmth](https://terraria.gamepedia.com/Warmth_Potion) | _It's rich and warming to the core_ |  |
+| ![]() | **Cup of Americano** | [Swiftness](https://terraria.gamepedia.com/Swiftness_Potion) | _Your average plain coffee_ |  | When no other coffee is being sold
+| ![]() | **Cup of Espresso** | [Swiftness](https://terraria.gamepedia.com/Swiftness_Potion), [Dangersense](https://terraria.gamepedia.com/Dangersense_Potion) | _Very strong black coffee_ |  | At night
+| ![]() | **Cup of Affogato** | [Swiftness](https://terraria.gamepedia.com/Swiftness_Potion), [Cool](https://github.com/Technotoad64/Elasidel-Mod/wiki/Buffs-and-Debuffs#buffs-from-potions) | _Ice \< ice cream_ |  | Desert Biome
+| ![]() | **Cup of Mocha** | [Swiftness](https://terraria.gamepedia.com/Swiftness_Potion), [Warmth](https://terraria.gamepedia.com/Warmth_Potion) | _Like hot chocolate, but caffeinated_ |  | Snow Biome
+| ![]() | **Cup of Vodka** | [Tipsy](https://terraria.gamepedia.com/Tipsy) | _Чики-брики!_ |  | When no other alcohol is being sold
+| ![]() | **Cup of Omiki** | [Tipsy](https://terraria.gamepedia.com/Tipsy), [Purity](https://github.com/Technotoad64/Elasidel-Mod/wiki/Hermeticist-Class#potions) | _"Snake? Snake! Saaaaake."_ | At night |
+| ![]() | **Cup of Tequila** | [Swiftness](https://terraria.gamepedia.com/Swiftness_Potion), [Cool](https://github.com/Technotoad64/Elasidel-Mod/wiki/Buffs-and-Debuffs#buffs-from-potions) | _¡Desde Guadalajara!_ |  | Desert Biome
+| ![]() | **Cup of Brandy** | [Tipsy](https://terraria.gamepedia.com/Tipsy), [Warmth](https://terraria.gamepedia.com/Warmth_Potion) | _"Woof, woof!"_ |  | Snow Biome
+| ![]() | **Cup of Oolong** | [Calm](https://terraria.gamepedia.com/Calming_Potion) | _You feel at peace_ |  |
+| ![]() | **Cup of Cocoa** | [Warmth](https://terraria.gamepedia.com/Warmth_Potion) | _It's rich and warming to the core_ |  |
+| ![]() | **Cup of Rum** | [Tipsy](https://terraria.gamepedia.com/Tipsy), [Feral Bite](https://terraria.gamepedia.com/Feral_Bite) | _It's very high proof_ | Ocean Biome |
 | ![]() | **Cup of Wine** | [Tipsy](https://terraria.gamepedia.com/Tipsy), [Lovestruck](https://terraria.gamepedia.com/Love_Potion)  | _The world seems to shine_ |  |
 | ![]() | **Cup of Mead** | [Tipsy](https://terraria.gamepedia.com/Tipsy), [Honey](https://terraria.gamepedia.com/Honey_(buff)) | _Valhalla awaits!_ |  |
 | ![]() | **Cup of Carrot Juice** | [Night Owl](https://terraria.gamepedia.com/Night_Owl_Potion) | _High in Vitamin A_ |  |
