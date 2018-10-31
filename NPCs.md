@@ -57,10 +57,10 @@ The Coffee Machine is functionally an NPC (in that it sells items), though it mo
 | ![]() | **Cup of Magic** |  | |  |
 | ![]() | **Cup of Mana** |  | |  |
 | ![]() | **Cup of Light** | [Shine](https://terraria.gamepedia.com/Shine_Potion) | _You've got a "healthy" glow_ |  |
-| ![]() | **Cup of Ichor** | [Weapon Imbue: Ichor](https://terraria.gamepedia.com/Flask_of_Ichor) | _You coat your weapon with it, not drink it_ |  |
-| ![]() | **Cup of Cursed Flames** | [Weapon Imbue: Cursed Flames](https://terraria.gamepedia.com/Flask_of_Cursed_Flames) | _You coat your weapon with it, not drink it_ |  |
-| ![]() | **Cup of Poison** | [Weapon Imbue: Poison](https://terraria.gamepedia.com/Flask_of_Poison) | _You coat your weapon with it, not drink it_ |  |
-| ![]() | **Cup of Venom** | [Weapon Imbue: Venom](https://terraria.gamepedia.com/Flask_of_Venom) | _You coat your weapon with it, not drink it_ |  |
+| ![]() | **Cup of Ichor** | [Weapon Imbue: Ichor](https://terraria.gamepedia.com/Flask_of_Ichor) | _You coat your weapon with it, not drink it_ |  | Crimson or Carnage Biome, Hardmode 
+| ![]() | **Cup of Cursed Flames** | [Weapon Imbue: Cursed Flames](https://terraria.gamepedia.com/Flask_of_Cursed_Flames) | _You coat your weapon with it, not drink it_ |  | Corruption or Wither Biome, Hardmode 
+| ![]() | **Cup of Poison** | [Weapon Imbue: Poison](https://terraria.gamepedia.com/Flask_of_Poison) | _You coat your weapon with it, not drink it_ |  | Jungle Biome, pre-Hardmode 
+| ![]() | **Cup of Venom** | [Weapon Imbue: Venom](https://terraria.gamepedia.com/Flask_of_Venom) | _You coat your weapon with it, not drink it_ |  | Jungle Biome, during Hardmode 
 | ![]() | **Cup of Cactus Fruit Juice¹** | [Prickly and Tasty](https://thoriummod.gamepedia.com/Cactus_Fruit) | _Thankfully, the cup contains no spikes_ | 8 ![Silver Coins](https://d1u5p3l4wpay3k.cloudfront.net/terraria_gamepedia/4/4e/Silver_Coin.png?version=ef6f4e800d43064edf4b37feb40e8fe7) | Desert Biome, after [The Grand Thunder Bird](https://thoriummod.gamepedia.com/The_Grand_Thunder_Bird) has been defeated
 | ![]() | **Cup of Midnight Oil¹** | Restores 80 hp, [Midnight Oil](https://thoriummod.gamepedia.com/Midnight_Oil) | _Enemies are less interested in you_ | 4 ![Gold Coins](https://d1u5p3l4wpay3k.cloudfront.net/terraria_gamepedia/1/1f/Gold_Coin.png?version=1d8ff35fcbace590318c748278310663) | Night, after Skeletron has been defeated
 | ![]() | **Cup of Life Water¹** | Restores 120 hp, [Life Water's Gift](https://thoriummod.gamepedia.com/Life_Water) | _Fuelled with instense life-giving properties_ | 10 ![Silver Coins](https://d1u5p3l4wpay3k.cloudfront.net/terraria_gamepedia/4/4e/Silver_Coin.png?version=ef6f4e800d43064edf4b37feb40e8fe7) | Hardmode
@@ -74,6 +74,8 @@ The Coffee Machine is functionally an NPC (in that it sells items), though it mo
 ³This item is dependant on [SacredTools](http://sacredtools.gamepedia.com) Mod
 
 ⁴This item is dependant on [Calamity](https://calamitymod.gamepedia.com) Mod
+
+⁵This item is dependant on Expanded Sentries Mod
 </details>
 </details>
 
