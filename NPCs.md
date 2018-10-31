@@ -8,7 +8,7 @@ The Coffee Machine is functionally an NPC (in that it sells items), though it mo
 ### Possible Names
 <details>
 
-* SCP-294,
+* SCP-294
 </details>
 
 ### Quotes
@@ -17,8 +17,8 @@ The Coffee Machine is functionally an NPC (in that it sells items), though it mo
 * (A sign posted on it says, "Only personnel with LEVEL 2 OR HIGHER security clearance permitted")
 * (A sign posted on it says, "Dispensing of spontaneously reactive substances is STRICTLY FORBIDDEN")
 * (A sign posted on it says, "Dispensing of abstract concepts is RESTRICTED")
-* (A sign posted on it says, "Request 'iced tea and lemonade', 'Arnold Palmer' will fail. Refer to Document SCP-294a, Addendum [SCP-294ag]")
-* (A sign posted on it says, "Request 'ginger ale with grenadine', 'Shirley Temple' will fail. Refer to Document SCP-294a, Addendum [SCP-294ag]")
+* (A sign posted on it says, "Request 'iced tea and lemonade' - 'Arnold Palmer' will fail. Refer to Document SCP-294a, Addendum [SCP-294ag]")
+* (A sign posted on it says, "Request 'ginger ale with grenadine' - 'Shirley Temple' will fail. Refer to Document SCP-294a, Addendum [SCP-294ag]")
 * OUT OF RANGE
 * PLEASE INSERT CHANGE
 * PLEASE ENTER NAME OF DESIRED BEVERAGE
