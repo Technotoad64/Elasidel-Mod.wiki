@@ -65,7 +65,10 @@ The Coffee Machine is functionally an NPC (in that it sells items), though it mo
 | ![]() | **Cup of Midnight Oil¹** | Restores 80 hp, [Midnight Oil](https://thoriummod.gamepedia.com/Midnight_Oil) | _Enemies are less interested in you_ | 4 ![Gold Coins](https://d1u5p3l4wpay3k.cloudfront.net/terraria_gamepedia/1/1f/Gold_Coin.png?version=1d8ff35fcbace590318c748278310663) | Night, after Skeletron has been defeated
 | ![]() | **Cup of Life Water¹** | Restores 120 hp, [Life Water's Gift](https://thoriummod.gamepedia.com/Life_Water) | _Fuelled with instense life-giving properties_ | 10 ![Silver Coins](https://d1u5p3l4wpay3k.cloudfront.net/terraria_gamepedia/4/4e/Silver_Coin.png?version=ef6f4e800d43064edf4b37feb40e8fe7) | Hardmode
 | ![]() | **Cup of Christ's Blood¹** | [Holy Power](https://thoriummod.gamepedia.com/Holy_Potion) (2 min 25s) | _"Hic est enim Calix Sánguinis mei"_ | 75 ![Silver Coins](https://d1u5p3l4wpay3k.cloudfront.net/terraria_gamepedia/4/4e/Silver_Coin.png?version=ef6f4e800d43064edf4b37feb40e8fe7) | Hallow Biome
-| ![]() | **Cup of Dungeon Spirit²** | [Drunk](https://spiritmod.gamepedia.com/Dungeon_Spirit_(Potion)) (7 min 50s) | _"It has had millennia to mature"_ | 75 ![Silver Coins](https://d1u5p3l4wpay3k.cloudfront.net/terraria_gamepedia/4/4e/Silver_Coin.png?version=ef6f4e800d43064edf4b37feb40e8fe7) | 
+| ![]() | **Cup of Dungeon Spirit²** | [Drunk](https://spiritmod.gamepedia.com/Dungeon_Spirit_(Potion)) (7 min 50s) | _"It has had millennia to mature"_ | 75 ![Silver Coins](https://d1u5p3l4wpay3k.cloudfront.net/terraria_gamepedia/4/4e/Silver_Coin.png?version=ef6f4e800d43064edf4b37feb40e8fe7) | Night, after Plantera has been defeated |
+| ![]() | **Cup of Red Roast** | [Swiftness](https://terraria.gamepedia.com/Swiftness_Potion) (3 min), [Defender](https://forums.terraria.org/index.php?threads/expanded-sentries.63170/) (5 min) | _Brewed in the Badlands_ |  | Desert, at night, after Skeletron has been defeated
+| ![]() | **Cup of Blu Streak** | [Tipsy](https://terraria.gamepedia.com/Tipsy) (3 min), [Defender](https://forums.terraria.org/index.php?threads/expanded-sentries.63170/) (5 min) | _Brewed in the Badlands_ |  | Desert, during day, after Skeletron has been defeated
+
 
 ¹This item is dependant on [Thorium](http://thoriummod.gamepedia.com) Mod
 
@@ -75,7 +78,7 @@ The Coffee Machine is functionally an NPC (in that it sells items), though it mo
 
 ⁴This item is dependant on [Calamity](https://calamitymod.gamepedia.com) Mod
 
-⁵This item is dependant on Expanded Sentries Mod
+⁵This item is dependant on [Expanded Sentries](https://forums.terraria.org/index.php?threads/expanded-sentries.63170/) Mod
 </details>
 </details>
 
