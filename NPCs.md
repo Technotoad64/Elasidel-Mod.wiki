@@ -29,7 +29,7 @@ The Coffee Machine is functionally an NPC (in that it sells items), though it mo
 
 | Image | Name | Effect | Tooltip | Cost | Availability |
 | :---: | :--: | :----: | ------- | ---- | ------------ |
-| ![]() | **Cup of Water** | Heals 20hp | _Well, that was refreshing_ |  | Always
+| ![]() | **Cup of Water** | Heals 20hp | _Well, that was refreshing_ | 20 ![Copper Coins](https://d1u5p3l4wpay3k.cloudfront.net/terraria_gamepedia/4/43/Copper_Coin.png?version=2f785f0e29f3f6fc551c874e5e7f5f82) | Always
 | ![]() | **Cup of Americano** | [Swiftness](https://terraria.gamepedia.com/Swiftness_Potion) | _Your average plain coffee_ |  | When no other coffee is being sold
 | ![]() | **Cup of Espresso** | [Swiftness](https://terraria.gamepedia.com/Swiftness_Potion), [Dangersense](https://terraria.gamepedia.com/Dangersense_Potion) | _Very strong black coffee_ |  | At night
 | ![]() | **Cup of Affogato** | [Swiftness](https://terraria.gamepedia.com/Swiftness_Potion), [Cool](https://github.com/Technotoad64/Elasidel-Mod/wiki/Buffs-and-Debuffs#buffs-from-potions) | _Ice \< ice cream_ |  | Desert Biome
@@ -44,7 +44,7 @@ The Coffee Machine is functionally an NPC (in that it sells items), though it mo
 | ![]() | **Cup of Wine** | [Heartreach](https://terraria.gamepedia.com/Heartreach_Potion), [Lovestruck](https://terraria.gamepedia.com/Love_Potion)  | _The world seems to shine_ |  |
 | ![]() | **Cup of Mead** | [Tipsy](https://terraria.gamepedia.com/Tipsy), [Honey](https://terraria.gamepedia.com/Honey_(buff)), [Mining]() | _"Born underground, suckled from a teat of stone"_ |  |
 | ![]() | **Cup of Carrot Juice** | [Night Owl](https://terraria.gamepedia.com/Night_Owl_Potion) | _High in Vitamin A_ |  |
-| ![]() | **Cup of Soup** | [Well Fed](https://terraria.gamepedia.com/Well_Fed) | _Tastes like spinach_ |  |
+| ![]() | **Cup of Soup** | [Well Fed](https://terraria.gamepedia.com/Well_Fed) | _Tastes like spinach_ | 10 ![Silver Coins](https://d1u5p3l4wpay3k.cloudfront.net/terraria_gamepedia/4/4e/Silver_Coin.png?version=ef6f4e800d43064edf4b37feb40e8fe7) |
 | ![]() | **Cup of Strange Brew** | Restores 400 mana and 80hp | _It looks and smells terrible_ |  |
 | ![]() | **Cup of Instant Smile** | [Happy!](https://terraria.gamepedia.com/Sunflower) | _"Number 12 looks just like you"_ |  |
 | ![]() | **Cup of Class-A Amnestic** | [Solomon's Seal](https://github.com/Technotoad64/Elasidel-Mod/wiki/Buffs-and-Debuffs#buffs-from-hermeticist-wands) (0 min 1s) | _Instantly cures the effects of most cognitohazards_ |  |
