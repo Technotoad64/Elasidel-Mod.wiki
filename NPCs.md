@@ -34,11 +34,11 @@ The Coffee Machine is functionally an NPC (in that it sells items), though it mo
 | ![]() | **Cup of Espresso** | [Swiftness](https://terraria.gamepedia.com/Swiftness_Potion), [Dangersense](https://terraria.gamepedia.com/Dangersense_Potion) | _Very strong black coffee_ |  | At night
 | ![]() | **Cup of Affogato** | [Swiftness](https://terraria.gamepedia.com/Swiftness_Potion), [Cool](https://github.com/Technotoad64/Elasidel-Mod/wiki/Buffs-and-Debuffs#buffs-from-potions) | _Ice \< ice cream_ |  | Desert Biome
 | ![]() | **Cup of Mocha** | [Swiftness](https://terraria.gamepedia.com/Swiftness_Potion), [Warmth](https://terraria.gamepedia.com/Warmth_Potion) | _Like hot chocolate, but caffeinated_ |  | Snow Biome
-| ![]() | **Cup of Vodka** | [Tipsy](https://terraria.gamepedia.com/Tipsy) | _Чики-брики!_ |  | When no other alcohol is being sold
-| ![]() | **Cup of Omiki** | [Tipsy](https://terraria.gamepedia.com/Tipsy), [Purity](https://github.com/Technotoad64/Elasidel-Mod/wiki/Hermeticist-Class#potions) | _"Snake? Snake! Saaaaake."_ | At night |
-| ![]() | **Cup of Tequila** | [Swiftness](https://terraria.gamepedia.com/Swiftness_Potion), [Cool](https://github.com/Technotoad64/Elasidel-Mod/wiki/Buffs-and-Debuffs#buffs-from-potions) | _¡Desde Guadalajara!_ |  | Desert Biome
-| ![]() | **Cup of Brandy** | [Tipsy](https://terraria.gamepedia.com/Tipsy), [Warmth](https://terraria.gamepedia.com/Warmth_Potion) | _"Woof, woof!"_ |  | Snow Biome
-| ![]() | **Cup of Rum** | [Tipsy](https://terraria.gamepedia.com/Tipsy), [Feral Bite](https://terraria.gamepedia.com/Feral_Bite) | _"Drink up, me hearties! Yo-ho!"_ | Ocean Biome |
+| ![]() | **Cup of Vodka** | [Tipsy](https://terraria.gamepedia.com/Tipsy) (3 min) | _Чики-брики!_ | 5 ![Silver Coins](https://d1u5p3l4wpay3k.cloudfront.net/terraria_gamepedia/4/4e/Silver_Coin.png?version=ef6f4e800d43064edf4b37feb40e8fe7) | When no other alcohol is being sold
+| ![]() | **Cup of Omiki** | [Tipsy](https://terraria.gamepedia.com/Tipsy) (3 min), [Purity](https://github.com/Technotoad64/Elasidel-Mod/wiki/Hermeticist-Class#potions) | _"Snake? Snake! Saaaaake."_ | At night |
+| ![]() | **Cup of Tequila** | [Tipsy](https://terraria.gamepedia.com/Tipsy) (3 min), [Cool](https://github.com/Technotoad64/Elasidel-Mod/wiki/Buffs-and-Debuffs#buffs-from-potions) | _¡Desde Guadalajara!_ |  | Desert Biome
+| ![]() | **Cup of Brandy** | [Tipsy](https://terraria.gamepedia.com/Tipsy) (3 min), [Warmth](https://terraria.gamepedia.com/Warmth_Potion) | _"Woof, woof!"_ |  | Snow Biome
+| ![]() | **Cup of Rum** | [Tipsy](https://terraria.gamepedia.com/Tipsy) (5 min), [Feral Bite](https://terraria.gamepedia.com/Feral_Bite) (5 min) | _"Drink up, me hearties! Yo-ho!"_ | Ocean Biome |
 | ![]() | **Cup of Oolong** | [Calm](https://terraria.gamepedia.com/Calming_Potion) | _You feel at peace_ |  |
 | ![]() | **Cup of Cocoa** | [Warmth](https://terraria.gamepedia.com/Warmth_Potion), [Season's Greeting](https://thoriummod.gamepedia.com/Mistletoe)¹, [Chocolate](https://spiritmod.gamepedia.com/Chocolate)² | _It's rich and warming to the core_ |  |
 | ![]() | **Cup of Wine** | [Heartreach](https://terraria.gamepedia.com/Heartreach_Potion), [Lovestruck](https://terraria.gamepedia.com/Love_Potion)  | _The world seems to shine_ |  |
