@@ -27,13 +27,26 @@ Illusionists have two main types of weapons: Fields and Barriers. The fields and
 **Optical fields** are large in size (between 1 and 1.5 times the size of an Inferno Potion) and decay slowly, but do not apply knockback and are generally low-damage for their tier. Their main purpose is to apply debuffs to enemies currently directly within them.
 <details>
 
+##### Main Progression
+<details>
+
 | Image | Name | Obtaining | Debuff | Other |
 | :---: | :--: | --------- | :----: | :---: |
-| ![](https://i.imgur.com/DnMm2R3.png) | **Iron Mirror** | TBA | [Slow](https://terraria.gamepedia.com/Slow) |
-| ![](https://i.imgur.com/KfOeyWx.png) | **Lead Mirror** | TBA | [Slow](https://terraria.gamepedia.com/Slow) |
-| ![]() | **Bilious Brainwave** | 8 [Tissue Sample](https://terraria.gamepedia.com/Tissue_Sample)s at a [Pre-Hardmode Anvil](https://terraria.gamepedia.com/Pre-Hardmode_Anvils) | [Confused](https://terraria.gamepedia.com/Confused) | _Reduced to the feuds, fortunes, and the follies of a few_ |
-| ![](https://i.imgur.com/5ABIAGi.png) | **Meteor Mirror** | 15 [Meteorite Bar](https://terraria.gamepedia.com/Meteorite_Bar)s at a Pre-Hardmode [Anvil](https://terraria.gamepedia.com/Pre-Hardmode_Anvils) | Inflicts [On Fire](https://terraria.gamepedia.com/On_Fire!)
+| ![](https://i.imgur.com/DnMm2R3.png) | **Iron Mirror** | 7 [Iron Bars](https://terraria.gamepedia.com/Iron_Bar) and 15 [Glass](https://terraria.gamepedia.com/Glass) at a [Pre-Hardmode Anvil](https://terraria.gamepedia.com/Pre-Hardmode_Anvils) | [Slow](https://terraria.gamepedia.com/Slow) |
+| ![](https://i.imgur.com/KfOeyWx.png) | **Lead Mirror** | 7 [Iron Bars](https://terraria.gamepedia.com/Iron_Bar) and 15 [Glass](https://terraria.gamepedia.com/Glass) at a [Pre-Hardmode Anvil](https://terraria.gamepedia.com/Pre-Hardmode_Anvils) | [Slow](https://terraria.gamepedia.com/Slow) |
+| ![](https://i.imgur.com/5ABIAGi.png) | **Meteor Mirror** | 15 [Meteorite Bar](https://terraria.gamepedia.com/Meteorite_Bar)s at a Pre-Hardmode [Anvil](https://terraria.gamepedia.com/Pre-Hardmode_Anvils) | [On Fire](https://terraria.gamepedia.com/On_Fire!) |
 | ![]() | **Mirage Mirror** | Found in Desert biome chest in Dungeon | 
+</details>
+
+##### Baneful Progression
+<details>
+
+| Image | Name | Obtaining | Debuff | Other |
+| :---: | :--: | --------- | :----: | :---: |
+| ![]() | **Silver Mirror** | An Iron/Lead Mirror and 15 [Purified Silver](https://github.com/Technotoad64/Elasidel-Mod/wiki/Banes#bane-list) at an [Electroplater](https://github.com/Technotoad64/Elasidel-Mod/wiki/Placeables#electroplater) | Bane of the Undead |
+| ![]() | **Electrum Mirror** | An Iron/Lead Mirror and 15 [Electrum](https://github.com/Technotoad64/Elasidel-Mod/wiki/Banes#bane-list) at an [Electroplater](https://github.com/Technotoad64/Elasidel-Mod/wiki/Placeables#electroplater) | Bane of Greed |
+| ![]() | **Osmium Mirror** | An Iron/Lead Mirror and 15 [Osmium](https://github.com/Technotoad64/Elasidel-Mod/wiki/Banes#bane-list) at an [Electroplater](https://github.com/Technotoad64/Elasidel-Mod/wiki/Placeables#electroplater) | Bane of the Airborne |
+</details>
 </details>
 
 #### Auditory Fields
@@ -51,6 +64,7 @@ Illusionists have two main types of weapons: Fields and Barriers. The fields and
 | ![](https://i.imgur.com/JJGaAXa.png) | **Gold Fork** | 8 [Gold Bar](https://terraria.gamepedia.com/Gold_Bar)s at a [Pre-Hardmode Anvil](https://terraria.gamepedia.com/Pre-Hardmode_Anvils) |
 | ![](https://i.imgur.com/bdzMssv.png) | **Platinum Fork** | 8 [Platinum Bar](https://terraria.gamepedia.com/Platinum_Bar)s at a [Pre-Hardmode Anvil](https://terraria.gamepedia.com/Pre-Hardmode_Anvils) |
 | ![]() | **Eerie Earworm**  | 8 [Shadow Scale](https://terraria.gamepedia.com/Shadow_Scale)s at a [Pre-Hardmode Anvil](https://terraria.gamepedia.com/Pre-Hardmode_Anvils) | _Corruption isn't always purple_ |
+| ![]() | **Bilious Brainwave** | 8 [Tissue Sample](https://terraria.gamepedia.com/Tissue_Sample)s at a [Pre-Hardmode Anvil](https://terraria.gamepedia.com/Pre-Hardmode_Anvils) | _Reduced to the feuds, fortunes, and the follies of a few_ |
 | ![](https://i.imgur.com/UF5Ln34.png) | **Ghastly Fork** | TBA |
 </details>
 
@@ -110,8 +124,8 @@ Illusionists have two main types of weapons: Fields and Barriers. The fields and
 
 | Image | Name | Obtaining | Other |
 | :---: | :--: | --------- | :---: |
-| ![]() | **Paper Claw** | Enemies that touch side of barrier are knocked further back and are inflicted [Bleeding](https://terraria.gamepedia.com/Bleeding) |
-| ![](https://i.imgur.com/OEpefmm.png) | **Meteor Mitt** | Enemies standing directly on top of barrier are set [On Fire!](https://terraria.gamepedia.com/On_Fire!) |
+| ![]() | **Paper Claw** |  | Enemies that touch side of barrier are knocked further back and are inflicted [Bleeding](https://terraria.gamepedia.com/Bleeding) |  |
+| ![](https://i.imgur.com/OEpefmm.png) | **Meteor Mitt** |  | Enemies standing directly on top of barrier are set [On Fire!](https://terraria.gamepedia.com/On_Fire!) |  |
 </details>
 </details>
 </details>
