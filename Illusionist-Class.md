@@ -58,18 +58,18 @@ Illusionists have two main types of weapons: Fields and Barriers. The fields and
 **Tactile fields** are very small (between .25 and .5 times the size of an Inferno Potion) and decay at a medium rate, and do medium damage and very high knockback. Their main purpose is to keep smaller, faster enemies off of your back, or reward you for taking risks and getting in close (similar to Battle Rods's fishing knives).
 <details>
 
-| Image | Name | Type | Obtaining | Other |
-| :---: | :--: | :--: | --------- | :---: |
-| ![](https://i.imgur.com/OZWYZfZ.png) | **Green Glove** | Field - Tactile | 3 [Green Thread](https://terraria.gamepedia.com/Thread) and 10 [Silk](https://terraria.gamepedia.com/Silk) at a [Loom](https://terraria.gamepedia.com/Loom) |
-| ![](https://i.imgur.com/Hduj1X4.png) | **Violet Glove** | Field - Tactile | 3 Violet Thread and 10 [Silk](https://terraria.gamepedia.com/Silk) at a [Loom](https://terraria.gamepedia.com/Loom) |
-| ![](https://i.imgur.com/t07HAMy.png) | **Red Glove** | Field - Tactile | 3 Red Thread and 10 [Silk](https://terraria.gamepedia.com/Silk) at a [Loom](https://terraria.gamepedia.com/Loom) |
-| ![](https://i.imgur.com/ismmdfb.png) | **Pale Glove** | Field - Tactile | TBA |
-| ![](https://i.imgur.com/nokZQko.png) | **Black Glove** | Field - Tactile | 3 [Black Thread](https://terraria.gamepedia.com/Thread) and 10 [Silk](https://terraria.gamepedia.com/Silk) at a [Loom](https://terraria.gamepedia.com/Loom) |
-| ![](https://i.imgur.com/uGwq4ti.png) | **Pink Glove** | Field - Tactile | 3 [Pink Thread](https://terraria.gamepedia.com/Thread) and 10 [Silk](https://terraria.gamepedia.com/Silk) at a [Loom](https://terraria.gamepedia.com/Loom) |
-| ![](https://i.imgur.com/T4nb5en.png) | **Dantean Drivers** | Field - Tactile | TBA |
-| ![](https://i.imgur.com/MHi19CT.png) | **Blue Glove** | Field - Tactile | 3 Blue Thread and 10 [Silk](https://terraria.gamepedia.com/Silk) at a [Loom](https://terraria.gamepedia.com/Loom)|
-| ![](https://i.imgur.com/KMUkdjr.png) | **Mummified Hand** | Field - Tactile | TBA |
-| ![](https://i.imgur.com/PC0w4FC.png) | **Handschoenen van Ghost** | Field - Tactile | TBA |
+| Image | Name | Obtaining | Other |
+| :---: | :--: | --------- | :---: |
+| ![](https://i.imgur.com/OZWYZfZ.png) | **Green Glove** | 3 [Green Thread](https://terraria.gamepedia.com/Thread) and 10 [Silk](https://terraria.gamepedia.com/Silk) at a [Loom](https://terraria.gamepedia.com/Loom) |
+| ![](https://i.imgur.com/Hduj1X4.png) | **Violet Glove** | 3 Violet Thread and 10 [Silk](https://terraria.gamepedia.com/Silk) at a [Loom](https://terraria.gamepedia.com/Loom) |
+| ![](https://i.imgur.com/t07HAMy.png) | **Red Glove** | 3 Red Thread and 10 [Silk](https://terraria.gamepedia.com/Silk) at a [Loom](https://terraria.gamepedia.com/Loom) |
+| ![](https://i.imgur.com/ismmdfb.png) | **Pale Glove** | TBA |
+| ![](https://i.imgur.com/nokZQko.png) | **Black Glove** | 3 [Black Thread](https://terraria.gamepedia.com/Thread) and 10 [Silk](https://terraria.gamepedia.com/Silk) at a [Loom](https://terraria.gamepedia.com/Loom) |
+| ![](https://i.imgur.com/uGwq4ti.png) | **Pink Glove** | 3 [Pink Thread](https://terraria.gamepedia.com/Thread) and 10 [Silk](https://terraria.gamepedia.com/Silk) at a [Loom](https://terraria.gamepedia.com/Loom) |
+| ![](https://i.imgur.com/T4nb5en.png) | **Dantean Drivers** | TBA |
+| ![](https://i.imgur.com/MHi19CT.png) | **Blue Glove** | 3 Blue Thread and 10 [Silk](https://terraria.gamepedia.com/Silk) at a [Loom](https://terraria.gamepedia.com/Loom)|
+| ![](https://i.imgur.com/KMUkdjr.png) | **Mummified Hand** | 3 [Ancient Cloth](https://terraria.gamepedia.com/Ancient_Cloth) and 10 [Silk](https://terraria.gamepedia.com/Silk) at a [Loom](https://terraria.gamepedia.com/Loom) |
+| ![](https://i.imgur.com/PC0w4FC.png) | **Handschoenen van Ghost** | TBA |
 </details>
 </details>
 
@@ -121,7 +121,7 @@ Illusionists have two main types of weapons: Fields and Barriers. The fields and
 
 | Image  | Name | Effect | Obtaining | Buff Name |
 | :----: | :--: | ------ | --------- | :-------: |
-| ![]() | **Barrier Potion** | Increases Barrier placement speed and reach | Bottled Water, [Light Bulb](https://github.com/Technotoad64/Elasidel-Mod/wiki/Crafting-Materials#pre-hardmode), [Moonglow](https://terraria.gamepedia.com/Moonglow), and [Blinkroot](https://terraria.gamepedia.com/Blinkroot) | Barrier |
+| ![]() | **Barrier Potion** | Increases Barrier placement speed and reach | Bottled Water, [Light Bulb](https://github.com/Technotoad64/Elasidel-Mod/wiki/Crafting-Materials#pre-hardmode), [Moonglow](https://terraria.gamepedia.com/Moonglow), and [Blinkroot](https://terraria.gamepedia.com/Blinkroot) | [Barrier](https://github.com/Technotoad64/Elasidel-Mod/wiki/Buffs-and-Debuffs#buffs-from-potions) |
 </details>
 
 ## Accessories
