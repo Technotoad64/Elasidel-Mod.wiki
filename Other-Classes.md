@@ -63,7 +63,7 @@ Below is a list of class-specific content added in the Elasidel mod that is not 
 
 | Image  | Name | Obtaining | Ammo | Notes |
 | :----: | :--: | --------- | ---- | ----- |
-| ![](https://i.imgur.com/lSTZWzl.png) | Weed Burner | [Illegal Gun Parts](https://terraria.gamepedia.com/Illegal_Gun_Parts), 50 [Torch](https://terraria.gamepedia.com/Torch)es, and 15 [Iron](https://terraria.gamepedia.com/Iron_Bar) or [Lead](https://terraria.gamepedia.com/Lead_Bar) Bars at a [Hardmode Anvil](https://terraria.gamepedia.com/Hardmode_Anvils) | [Gel](https://terraria.gamepedia.com/Gel)
+| ![](https://i.imgur.com/lSTZWzl.png) | Weed Burner | [Illegal Gun Parts](https://terraria.gamepedia.com/Illegal_Gun_Parts), 25 [Pink Gel](https://terraria.gamepedia.com/Pink_Gel), and 15 [Iron](https://terraria.gamepedia.com/Iron_Bar) or [Lead](https://terraria.gamepedia.com/Lead_Bar) Bars at a [Pre-Hardmode Anvil](https://terraria.gamepedia.com/Pre-Hardmode_Anvils) | [Gel](https://terraria.gamepedia.com/Gel)
 | ![]() | Green-Noise Gatling | Noise Box (Green) at a [Pre-Hardmode Anvil](https://terraria.gamepedia.com/Pre-Hardmode_Anvils) |
 | ![]() | Duck Launcher | [Illegal Gun Parts](https://terraria.gamepedia.com/Illegal_Gun_Parts), 25 [Feather](https://terraria.gamepedia.com/Feather)s, and 5 [Souls of Flight](https://terraria.gamepedia.com/Soul_of_Flight) at a [Hardmode Anvil](https://terraria.gamepedia.com/Hardmode_Anvils) | [Duck](https://terraria.gamepedia.com/Duck)s or [Mallard Duck](https://terraria.gamepedia.com/Mallard_Duck)s
 | ![]() | Moonlight Bow | Dropped by [Artemis](https://github.com/Technotoad64/Elasidel-Mod/wiki/Olympian-Invasion) | Converts arrows to Moonlight Arrows |
