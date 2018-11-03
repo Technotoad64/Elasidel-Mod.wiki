@@ -47,6 +47,7 @@ Below is a list of class-specific content added in the Elasidel mod that is not 
 
 | Image  | Name | Obtaining | Notes |
 | :----: | :--: | --------- | ----- |
+| ![]() | Paper Dart | 100 from 4 [Paper](https://github.com/Technotoad64/Elasidel-Mod/wiki/Crafting-Materials#pre-hardmode) at a [Work Bench](https://terraria.gamepedia.com/Work_Bench) | Inflicts [Bleeding](https://terraria.gamepedia.com/Bleeding); _"I fly like paper, get high like planes"_
 | ![](https://i.imgur.com/I23n2tx.png) | Blood Arrow | 5 from 5 [Wooden Arrows](https://terraria.gamepedia.com/Wooden_Arrow) and one [Crawler Fang](https://github.com/Technotoad64/Elasidel-Mod/wiki/Crafting-Materials) at a [Pre-Hardmode Anvil](https://terraria.gamepedia.com/Pre-Hardmode_Anvils); dropped by [Eye of Cthulhu](https://terraria.gamepedia.com/Eye_of_Cthulhu); bought from [Arms Dealer](https://terraria.gamepedia.com/Arms_Dealer) post-[EoW](https://terraria.gamepedia.com/Eater_of_Worlds)/[BoC](https://terraria.gamepedia.com/Brain_of_Cthulhu) at [night](https://terraria.gamepedia.com/Day_and_night_cycle) | 13 Damage, 3 Knockback, 3.5 Velocity
 | ![](https://i.imgur.com/DGu7T7q.png) | Tungsten Bullet | 70 from 70 [Musket Balls](https://terraria.gamepedia.com/Musket_Ball) and one [Tungsten Bar](https://terraria.gamepedia.com/Tungsten_Bar) at a [Pre-Hardmode Anvil](https://terraria.gamepedia.com/Pre-Hardmode_Anvils); bought from [Arms Dealer](https://terraria.gamepedia.com/Arms_Dealer) during a Solar Flare or at any time in Hardmode | 10 Damage, 3 Knockback, 4.5 Velocity
 | ![]() | Anti-Zombie Bullet | 70 from 70 [Musket Balls](https://terraria.gamepedia.com/Musket_Ball) and one [Purified Silver](https://github.com/Technotoad64/Elasidel-Mod/wiki/Banes#bane-list) at an [Electroplater](https://github.com/Technotoad64/Elasidel-Mod/wiki/Placeables#electroplater) | 
@@ -60,12 +61,11 @@ Below is a list of class-specific content added in the Elasidel mod that is not 
 ### Weapons
 <details>
 
-| Image  | Name | Obtaining | Ammo |
-| :----: | :--: | --------- | ---- |
-| ![]() | M.I.A. | 20 [Paper](https://github.com/Technotoad64/Elasidel-Mod/wiki/Crafting-Materials#pre-hardmode) and 5 [plastic] at a Work Bench | Converts bullets to Paper Flak |
-| ![](https://i.imgur.com/lSTZWzl.png) | Weed Burner | [Illegal Gun Parts](https://terraria.gamepedia.com/Illegal_Gun_Parts), 50 [Torch](https://terraria.gamepedia.com/Torch)es, and 15 [Iron](https://terraria.gamepedia.com/Iron_Bar) or [Lead](https://terraria.gamepedia.com/Lead_Bar) Bars at a [Hardmode Anvil](https://terraria.gamepedia.com/Hardmode_Anvils) | Consumes [Gel](https://terraria.gamepedia.com/Gel)
+| Image  | Name | Obtaining | Ammo | Notes |
+| :----: | :--: | --------- | ---- | ----- |
+| ![](https://i.imgur.com/lSTZWzl.png) | Weed Burner | [Illegal Gun Parts](https://terraria.gamepedia.com/Illegal_Gun_Parts), 50 [Torch](https://terraria.gamepedia.com/Torch)es, and 15 [Iron](https://terraria.gamepedia.com/Iron_Bar) or [Lead](https://terraria.gamepedia.com/Lead_Bar) Bars at a [Hardmode Anvil](https://terraria.gamepedia.com/Hardmode_Anvils) | [Gel](https://terraria.gamepedia.com/Gel)
 | ![]() | Green-Noise Gatling | Noise Box (Green) at a [Pre-Hardmode Anvil](https://terraria.gamepedia.com/Pre-Hardmode_Anvils) |
-| ![]() | Duck Launcher | [Illegal Gun Parts](https://terraria.gamepedia.com/Illegal_Gun_Parts), 25 [Feather](https://terraria.gamepedia.com/Feather)s, and 5 [Souls of Flight](https://terraria.gamepedia.com/Soul_of_Flight) at a [Hardmode Anvil](https://terraria.gamepedia.com/Hardmode_Anvils) | Consumes [Duck](https://terraria.gamepedia.com/Duck)s or [Mallard Duck](https://terraria.gamepedia.com/Mallard_Duck)s
+| ![]() | Duck Launcher | [Illegal Gun Parts](https://terraria.gamepedia.com/Illegal_Gun_Parts), 25 [Feather](https://terraria.gamepedia.com/Feather)s, and 5 [Souls of Flight](https://terraria.gamepedia.com/Soul_of_Flight) at a [Hardmode Anvil](https://terraria.gamepedia.com/Hardmode_Anvils) | [Duck](https://terraria.gamepedia.com/Duck)s or [Mallard Duck](https://terraria.gamepedia.com/Mallard_Duck)s
 | ![]() | Moonlight Bow | Dropped by [Artemis](https://github.com/Technotoad64/Elasidel-Mod/wiki/Olympian-Invasion) | Converts arrows to Moonlight Arrows |
 </details>
 </details>
