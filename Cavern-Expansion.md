@@ -94,8 +94,6 @@ A Drapery is a very small cave, comparable to a Gem Cave, with a background wall
 | ![]() | **Light Flower** | [Mossy Stone](https://terraria.gamepedia.com/Moss) | Underground Purity | [Light Bulb](https://github.com/Technotoad64/Elasidel-Mod/wiki/Crafting-Materials#pre-hardmode) (always) | Glows bright white
 | ![]() | **Shadow Moss** | [Ebonstone](https://terraria.gamepedia.com/Ebonstone_Block) | Underground Corruption | None |
 | ![]() | **Blood Moss** | [Crimstone](https://terraria.gamepedia.com/Crimstone_Block) | Underground Crimson | None |
-| ![]() | **Vile Light Flower** | Shadow Moss | Underground Corruption | [Cursed Flame](https://terraria.gamepedia.com/Cursed_Flame) (30% chance) | Glows bright green
-| ![]() | **Vicious Light Flower** | Blood Moss | Underground Crimson | [Ichor](https://terraria.gamepedia.com/Ichor) (30% chance) | Glows bright orange
 </details>
 
 ### Hardmode
@@ -105,5 +103,8 @@ A Drapery is a very small cave, comparable to a Gem Cave, with a background wall
 | :---: | :--: | :---: | :------: | :---: | ----- |
 | ![]() | **Holy Moss** | [Pearlstone](https://terraria.gamepedia.com/Pearlstone_Block) | Underground Hallow | None |
 | ![]() | **Crystal Light Flower** | Holy Moss | Underground Corruption | [Crystal Shard](https://terraria.gamepedia.com/Crystal_Shard) (always) | Glows bright pink
+| ![]() | **Vile Light Flower** | Shadow Moss | Underground Corruption | [Cursed Flame](https://terraria.gamepedia.com/Cursed_Flame) (30% chance) | Glows bright green
+| ![]() | **Vicious Light Flower** | Blood Moss | Underground Crimson | [Ichor](https://terraria.gamepedia.com/Ichor) (30% chance) | Glows bright orange
+
 </details>
 </details>
