@@ -15,7 +15,7 @@ NPCs can live in Carnage, as Carnage tiles do not contribute to a house's "[Corr
 | :---: | :--: | ----- | ---- |
 | ![](https://d1u5p3l4wpay3k.cloudfront.net/terraria_gamepedia/3/3c/Crimera.png?version=70f01aa55ec7aa2501af4bc3913dfa83) | **Crimera** | [Vertebrae](https://terraria.gamepedia.com/Vertebrae) (33% chance) | Ferrous Sulfate, Osmium |
 | ![](https://d1u5p3l4wpay3k.cloudfront.net/terraria_gamepedia/f/f6/Face_Monster.png?version=5103e0c95f8580ef4b018762b1af0729) | **Face Monster** | [Vertebrae](https://terraria.gamepedia.com/Vertebrae) (33% chance) | Ferrous Sulfate |
-| ![](https://d1u5p3l4wpay3k.cloudfront.net/terraria_gamepedia/7/7e/Blood_Crawler.png?version=9922c31aac5733346bff2d796ffe4db6) | **Blood Crawler** | [Vertebrae](https://terraria.gamepedia.com/Vertebrae) (33% chance) | Diatomaceous Earth, Ferrous Sulfate |
+| ![](https://d1u5p3l4wpay3k.cloudfront.net/terraria_gamepedia/7/7e/Blood_Crawler.png?version=9922c31aac5733346bff2d796ffe4db6) | **Blood Crawler** | [Crawler Fang](https://github.com/Technotoad64/Elasidel-Mod/wiki/Crafting-Materials#pre-hardmode) (3-8, 100% chance), [Vertebrae](https://terraria.gamepedia.com/Vertebrae) (33% chance) | Diatomaceous Earth, Ferrous Sulfate |
 </details>
 
 ### Hardmode
