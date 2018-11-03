@@ -64,7 +64,7 @@ NPCs can live in Wither, as Withered tiles do not contribute to a house's "[Corr
 | :---: | :--: | :---: | :------: | :---: | ----- |
 | ![](https://i.imgur.com/508tePY.png) | **Wither Grass** | Dirt | Forest | None |
 | ![](https://i.imgur.com/RcwQyCR.png) | **Wither Vine** | Wither Grass (bottom) | Forest | [Vine Rope](https://terraria.gamepedia.com/Rope) (if [Guide to Plant Fiber Cordage](https://terraria.gamepedia.com/Guide_to_Plant_Fiber_Cordage) is equipped) |
-| ![](https://i.imgur.com/5rI1Ouk.png) | **Wither Sapling** | Wither Grass (top) | Forest | None |
+| ![](https://i.imgur.com/5rI1Ouk.png) | **Wither Sapling** | Wither Grass (top) | Forest | None | An [Acorn](https://terraria.gamepedia.com/Acorn) must be planted |
 | ![](https://i.imgur.com/NqThbaw.png) | **Withertree** | Wither Grass (top) | Forest | Taupewood | Starts as Wither Sapling |
 | ![](https://i.imgur.com/PkMLYi6.png) | **Withered Mushroom** | Wither Grass (top) | Forest | [Withered Mushroom](https://github.com/Technotoad64/Elasidel-Mod/wiki/Crafting-Materials#pre-hardmode)
 | ![](https://i.imgur.com/SdlUSSF.png) | **Duskweed** | Wither Grass (top) | Forest | [Duskweed](https://github.com/Technotoad64/Elasidel-Mod/wiki/Crafting-Materials#pre-hardmode)
@@ -82,6 +82,8 @@ NPCs can live in Wither, as Withered tiles do not contribute to a house's "[Corr
 </details>
 
 ## Terrain
+<details>
+
 | Dropped | Placed | Name | Replaces |
 | :-----: | :----: | :--: | -------- |
 | ![](https://i.imgur.com/l5BEz3C.png) | ![](https://i.imgur.com/CI0Lxmz.png) | **Taupewood** | Wood or Ebonwood
@@ -91,3 +93,4 @@ NPCs can live in Wither, as Withered tiles do not contribute to a house's "[Corr
 | ![](https://i.imgur.com/uaSGlQw.png) | ![](https://i.imgur.com/LNZlrGb.png) | **Taupesandstone** | Sandstone or Ebonsandstone
 | ![](https://i.imgur.com/RHDzVTA.png) | ![](https://i.imgur.com/s8rd4OR.png) | **Taupestone Brick** | Sandstone Brick or Ebonstone Brick
 | ![](https://i.imgur.com/9nSgSyi.png) | ![](https://i.imgur.com/ESR7Fgk.png) | **Purplish Ice** | Ice or Purple Ice
+</details>
