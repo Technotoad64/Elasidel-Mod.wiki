@@ -124,8 +124,9 @@ Illusionists have two main types of weapons: Fields and Barriers. The fields and
 
 | Image | Name | Obtaining | Other |
 | :---: | :--: | --------- | :---: |
-| ![]() | **Paper Claw** |  | Enemies that touch side of barrier are knocked further back and are inflicted [Bleeding](https://terraria.gamepedia.com/Bleeding) |  |
-| ![](https://i.imgur.com/OEpefmm.png) | **Meteor Mitt** |  | Enemies standing directly on top of barrier are set [On Fire!](https://terraria.gamepedia.com/On_Fire!) |  |
+| ![]() | **Paper Claw** |  | Enemies that touch side of barrier are knocked further back and are inflicted [Bleeding](https://terraria.gamepedia.com/Bleeding) | 20 [Paper](https://github.com/Technotoad64/Elasidel-Mod/wiki/Crafting-Materials#pre-hardmode) at a Pre-Hardmode Anvil |
+| ![](https://i.imgur.com/OEpefmm.png) | **Meteor Mitt** | 20 [Meteorite Bars](https://terraria.gamepedia.com/Meteorite_Bar) at a Pre-Hardmode Anvil | Enemies standing directly on top of barrier are set [On Fire!](https://terraria.gamepedia.com/On_Fire!) |  |
+| ![]() | **Fungal Gauntlet** | 20 [Fungal Chitin](https://github.com/Technotoad64/Elasidel-Mod/wiki/Crafting-Materials#pre-hardmode) at a Pre-Hardmode Anvil | Barrier constantly releases Fungal Spores |  |
 </details>
 </details>
 </details>
