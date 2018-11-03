@@ -5,6 +5,9 @@ A crafting material is an item used to make one or more other items. Only items 
 ## Pre-Hardmode
 <details>
 
+### Pre-Boss
+<details>
+
 | Image  | Name | Obtaining | Used to Craft | Other |
 | :----: | :--: | --------- | :-----------: | :---: |
 | ![]() | **Porous Nib** | 12 [Clay Blocks](https://terraria.gamepedia.com/Clay_Block) at a [Furnace](https://terraria.gamepedia.com/Furnace) | [Cursed Highlighter](https://github.com/Technotoad64/Elasidel-Mod/wiki/Artist-Class#ink-based), [Ichor Highlighter](https://github.com/Technotoad64/Elasidel-Mod/wiki/Artist-Class#ink-based), [Allicin Highlighter](https://github.com/Technotoad64/Elasidel-Mod/wiki/Artist-Class#ink-based), [Ferrous Highlighter](https://github.com/Technotoad64/Elasidel-Mod/wiki/Artist-Class#ink-based), [Subzero Highlighter](https://github.com/Technotoad64/Elasidel-Mod/wiki/Artist-Class#ink-based), [Hydrochloric Highlighter](https://github.com/Technotoad64/Elasidel-Mod/wiki/Artist-Class#ink-based) |  |
@@ -33,10 +36,22 @@ A crafting material is an item used to make one or more other items. Only items 
 | ![](https://i.imgur.com/Ojityav.png) | **Violet Thread** | Crafted with 3 [Corrupt Seeds](https://terraria.gamepedia.com/Corrupt_Seeds) at a [Loom](https://terraria.gamepedia.com/Loom) | [Violet Glove](https://github.com/Technotoad64/Elasidel-Mod/wiki/Illusionist-Class#tactile-fields), [Corporate Armor](https://github.com/Technotoad64/Elasidel-Mod/wiki/Illusionist-Class#armor) |  |
 | ![](https://i.imgur.com/VkhsyrJ.png) | **Red Thread** | Crafted with 3 [Crimson Seeds](https://terraria.gamepedia.com/Crimson_Seeds) at a [Loom](https://terraria.gamepedia.com/Loom) | [Red Glove](https://github.com/Technotoad64/Elasidel-Mod/wiki/Illusionist-Class#tactile-fields), [Karmazyni Armor](https://github.com/Technotoad64/Elasidel-Mod/wiki/Illusionist-Class#armor) |  |
 | ![](https://i.imgur.com/reJcIUp.png) | **Ligninium Bar** | Crafted from one [Rich Mahogany](https://terraria.gamepedia.com/Rich_Mahogany), one [Boreal Wood](https://terraria.gamepedia.com/Boreal_Wood), one [Palm Wood](https://terraria.gamepedia.com/Palm_Wood), and one [Ebonwood](https://terraria.gamepedia.com/Ebonwood) or [Shadewood](https://terraria.gamepedia.com/Shadewood) | [Woodland Wand](https://github.com/Technotoad64/Elasidel-Mod/wiki/Hermeticist-class#wands), [Ligninium Armor](https://github.com/Technotoad64/Elasidel-Mod/wiki/Hermeticist-class#armor) |  |
-| ![](https://i.imgur.com/0I73WJw.png) | **Cobalt Bar** | Crafted from any [Dungeon](https://terraria.gamepedia.com/Dungeon) Chest item at a [Hellforge](https://terraria.gamepedia.com/Hellforge) | [Aqua Scepter](https://terraria.gamepedia.com/Aqua_Scepter), [Magic Missile](https://terraria.gamepedia.com/Magic_Missile), [Blue Moon](https://terraria.gamepedia.com/Blue_Moon), [Cobalt Shield](https://terraria.gamepedia.com/Cobalt_Shield), [Muramasa](https://terraria.gamepedia.com/Muramasa), [Paradise Brush](https://github.com/Technotoad64/Elasidel-Mod/wiki/Artist-Class#painters), [Lion Staff](https://github.com/Technotoad64/Elasidel-Mod/wiki/Others), and [Heraldic Wand](https://github.com/Technotoad64/Elasidel-Mod/wiki/Hermeticist-class#wands) |  |
 </details>
 
-## Early Hardmode
+### Post-Boss
+<details>
+
+| Image  | Name | Obtaining | Used to Craft | Other |
+| :----: | :--: | --------- | :-----------: | :---: |
+| ![](https://i.imgur.com/0I73WJw.png) | **Cobalt Bar** | Crafted from any [Dungeon](https://terraria.gamepedia.com/Dungeon) Chest item at a [Hellforge](https://terraria.gamepedia.com/Hellforge) | [Aqua Scepter](https://terraria.gamepedia.com/Aqua_Scepter), [Magic Missile](https://terraria.gamepedia.com/Magic_Missile), [Blue Moon](https://terraria.gamepedia.com/Blue_Moon), [Cobalt Shield](https://terraria.gamepedia.com/Cobalt_Shield), [Muramasa](https://terraria.gamepedia.com/Muramasa), [Paradise Brush](https://github.com/Technotoad64/Elasidel-Mod/wiki/Artist-Class#painters), [Lion Staff](https://github.com/Technotoad64/Elasidel-Mod/wiki/Others), and [Heraldic Wand](https://github.com/Technotoad64/Elasidel-Mod/wiki/Hermeticist-class#wands) |  |
+| ![]() | **Fungal Chitin** | Dropped by [Lord Chitin](https://github.com/Technotoad64/Elasidel-Mod/wiki/Bosses#lord-chitin) (15-25, 100% chance) | [Fungal Armor](https://github.com/Technotoad64/Elasidel-Mod/wiki/Illusionist-Class#armor), [Fungal Gauntlet](https://github.com/Technotoad64/Elasidel-Mod/wiki/Illusionist-Class#tactile-barriers) |  |
+</details>
+</details>
+
+## Hardmode
+<details>
+
+### Pre-Plantera
 <details>
 
 | Image  | Name | Obtaining | Used to Craft | Other |
@@ -50,10 +65,9 @@ A crafting material is an item used to make one or more other items. Only items 
 | ![](https://i.imgur.com/bOMd08F.png) | **Frigid Memorium** | TBA | TBA |  |
 | ![](https://i.imgur.com/p7eDr6o.png) | **Verdant Memorium** | TBA | TBA |  |
 | ![](https://i.imgur.com/ojHOHOv.png) | **Macabre Memorium** | TBA | TBA |  |
-
 </details>
 
-## Post-Plantera
+### Post-Plantera
 <details>
 
 | Image  | Name | Obtaining | Used to Craft | Other |
@@ -61,19 +75,19 @@ A crafting material is an item used to make one or more other items. Only items 
 | ![](https://i.imgur.com/LovJt4u.png) | **Black Blood** | Bought from Kishin or Maniac post-Plantera | [Vajra](https://github.com/Technotoad64/Elasidel-Mod/wiki/Throwing-Class-Expanded), [Uncanny Sword](https://github.com/Technotoad64/Elasidel-Mod/wiki/Others), [Rose Thorn Storm](https://github.com/Technotoad64/Elasidel-Mod/wiki/Others), and [Arachne Head](https://github.com/Technotoad64/Elasidel-Mod/wiki/Others) |  |
 | ![](https://i.imgur.com/ul4cfzI.png) | **Cursed Cloth** | Crafted with 5 [Ectoplasm](https://terraria.gamepedia.com/Ectoplasm) and 3 [Silk](https://terraria.gamepedia.com/Silk) at a [Loom](https://terraria.gamepedia.com/Loom) | [Stijlmeester Armor](https://github.com/Technotoad64/Elasidel-Mod/wiki/Artist-Class#armor) | Can be used on a [Cursed Painting](https://github.com/Technotoad64/Elasidel-Mod/wiki/Placeables#miscellaneous) to summon [Van Ghost](https://github.com/Technotoad64/Elasidel-Mod/wiki/Bosses) |
 | ![](https://i.imgur.com/HdZ8pPd.png) | **Spectoplasm** | 15-25 dropped by [Van Ghost](https://github.com/Technotoad64/Elasidel-Mod/wiki/Bosses) | [Stijlmeester Armor](https://github.com/Technotoad64/Elasidel-Mod/wiki/Artist-Class#armor)
+
+
+¹This item is dependant on [Battle Rods](https://github.com/JPANv2/UnuBattleRods/wiki) Mod
+</details>
+
+### Post-Pillars
+<details>
+
+| Image  | Name | Obtaining | Used to Craft | Other |
+| :----: | :--: | --------- | :-----------: | :---: |
 | ![](https://forums.terraria.org/index.php?attachments/mercurial-fragment-ex-low-res-png.193444/) | **Mercurial Fragment**  | Dropped by Mercurial Pillar; crafted from three of any fragment | [Hydrargyrum](https://github.com/Technotoad64/Elasidel-Mod/wiki/Acrobat-Class#freehands), [Mercurial Armor](https://github.com/Technotoad64/Elasidel-Mod/wiki/Acrobat-Class#armor) | Acrobat |
 | ![](https://i.imgur.com/o4m9aU1.png) | **Comet Fragment** | Dropped by Comet Pillar; crafted from three of any fragment | [TBA], [Comet Tail Armor](https://github.com/Technotoad64/Elasidel-Mod/wiki/Artist-Class#armor) | Artist |
 | ![](https://i.imgur.com/k9h9Z4m.png) | **Tesseract Fragment** | Dropped by Tesseract Pillar; crafted from three of any fragment | [Delirium](https://github.com/Technotoad64/Elasidel-Mod/wiki/Illusionist-Class), [Tesseract Armor](https://github.com/Technotoad64/Elasidel-Mod/wiki/Illusionist-Class#armor-sets) | Illusionist |
 | ![](https://i.imgur.com/iVWX9u8.png) | **Fusion Fragment** | Dropped by Fusion Pillar; crafted from three of any fragment | [Himalayan Salt](https://github.com/Technotoad64/Elasidel-Mod/wiki/Banes), [Fusion Armor](https://github.com/Technotoad64/Elasidel-Mod/wiki/Hermeticist-Class#armor) | Hermeticist |
 | ![](https://i.imgur.com/kfGdkqW.png) | **Gas Giant Fragment¹** | Dropped by Gas Giant Pillar; crafted from three of any fragment | [TBA] | Angler |
-
-¹This item is dependant on [Battle Rods](https://github.com/JPANv2/UnuBattleRods/wiki) Mod
-</details>
-
-## Post-Moon Lord
-<details>
-
-| Image  | Name | Obtaining | Used to Craft | Other |
-| :----: | :--: | --------- | :-----------: | :---: |
-| ![]() | **TBA** | TBA | TBA | |
 </details>
