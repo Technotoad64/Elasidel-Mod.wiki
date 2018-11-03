@@ -16,6 +16,7 @@ Below is a list of all throwing-related content added in the Elasidel mod.
 | ![](https://i.imgur.com/wmrMBV1.png) | Dante's Throwing Dart | One from one [Hellfire Arrow](https://terraria.gamepedia.com/Hellfire_Arrow) at a Work Bench |
 | ![](https://i.imgur.com/N5L7zP1.png) | Unicorn Throwing Dart | One from one [Holy Arrow](https://terraria.gamepedia.com/Holy_Arrow) at a Work Bench |
 | ![](https://i.imgur.com/0KaPnhU.png) | Toxic Throwing Dart | One from one [Venom Arrow](https://terraria.gamepedia.com/Venom_Arrow) at a Work Bench |
+| ![]() | Paper Throwing Dart | One from one [Paper Dart](https://github.com/Technotoad64/Elasidel-Mod/wiki/Other-Classes#ammo) or 100 from 4 [Paper](https://github.com/Technotoad64/Elasidel-Mod/wiki/Crafting-Materials#pre-hardmode) at a Work Bench |
 | ![](https://i.imgur.com/xWhrAxP.png) | Poison Throwing Dart | One from one [Poison Dart](https://terraria.gamepedia.com/Poison_Dart) or 100 from one [Stinger](https://terraria.gamepedia.com/Stinger) at a Work Bench |
 | ![](https://i.imgur.com/s3FmLoN.png) | Crystal Throwing Dart | One from one [Crystal Dart](https://terraria.gamepedia.com/Crystal_Dart) or 100 from one [Crystal Shard](https://terraria.gamepedia.com/Crystal_Shard) at a Work Bench |
 | ![](https://i.imgur.com/YIENAzl.png) | Cursed Throwing Dart | One from one [Cursed Dart](https://terraria.gamepedia.com/Cursed_Dart) or 100 from one [Cursed Flame](https://terraria.gamepedia.com/Cursed_Flame) at a Work Bench |
