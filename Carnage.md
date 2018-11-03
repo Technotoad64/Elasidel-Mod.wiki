@@ -79,7 +79,7 @@ NPCs can live in Carnage, as Carnage tiles do not contribute to a house's "[Corr
 
 | Image | Name | Block | Location | Drops | Notes |
 | :---: | :--: | :---: | :------: | :---: | ----- |
-| ![]() | **Carnal Light Flower** | Carnal Moss | Underground | [Cursed Flame](https://terraria.gamepedia.com/Cursed_Flame) (15% chance), Light Bulb (50% chance) | Glows bright green
+| ![]() | **Carnal Light Flower** | Carnal Moss | Underground | [Ichor](https://terraria.gamepedia.com/Ichor) (15% chance), Light Bulb (50% chance) | Glows bright orange
 </details>
 </details>
 
@@ -96,8 +96,3 @@ NPCs can live in Carnage, as Carnage tiles do not contribute to a house's "[Corr
 | ![](https://i.imgur.com/rYpP4vx.png) | ![](https://i.imgur.com/TcuVunr.png) | **Carnalsand Brick** | Sandstone Brick
 | ![](https://i.imgur.com/DUwHcu7.png) | ![](https://i.imgur.com/3KTnUHy.png) | **Reddish Ice** | Ice or Red Ice
 </details>
-
-
-
-
-The biome is a "weakened" version of the . All of the enemy spawns are identical to the Crimson's, but the spawn rates are lower. Unlike the Crimson, the Carnage does not spread, and NPCs can live in it. Crimson will not spread to Carnage except by method of Red Solution or thrown Blood Water. If there is a vacant house built in the Carnage biome, the  [NPC](https://github.com/Technotoad64/Elasidel-Mod/wiki/NPCs) will move in.
