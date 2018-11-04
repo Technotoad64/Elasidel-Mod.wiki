@@ -117,17 +117,36 @@ Below is a list of class-specific content added in the Elasidel mod that is not 
 ## Ammo
 <details>
 
+### Main Progression
+<details>
+
+| Image  | Name | Obtaining | Damage | Velocity | Knockback | Notes |
+| :----: | :--: | --------- | :----: | :------: | :-------: | ----- |
+| ![]() | Paper Dart | 100 from 4 [Paper](https://github.com/Technotoad64/Elasidel-Mod/wiki/Crafting-Materials#pre-hardmode) at a [Work Bench](https://terraria.gamepedia.com/Work_Bench) |  |  |  | Inflicts [Bleeding](https://terraria.gamepedia.com/Bleeding); _"I fly like paper, get high like planes"_
+| ![](https://i.imgur.com/I23n2tx.png) | Blood Arrow | 5 from 5 [Wooden Arrows](https://terraria.gamepedia.com/Wooden_Arrow) and one [Crawler Fang](https://github.com/Technotoad64/Elasidel-Mod/wiki/Crafting-Materials) at a [Pre-Hardmode Anvil](https://terraria.gamepedia.com/Pre-Hardmode_Anvils); dropped by [Eye of Cthulhu](https://terraria.gamepedia.com/Eye_of_Cthulhu); bought from [Arms Dealer](https://terraria.gamepedia.com/Arms_Dealer) post-[EoW](https://terraria.gamepedia.com/Eater_of_Worlds)/[BoC](https://terraria.gamepedia.com/Brain_of_Cthulhu) at [night](https://terraria.gamepedia.com/Day_and_night_cycle) | 13 | 3.5 | 3 |
+| ![](https://i.imgur.com/SzEuSHG.png) | Steel-Tipped Arrow | 60 from 3 [Wood](https://terraria.gamepedia.com/Wood) and 1 [Iron](https://terraria.gamepedia.com/Iron_Bar)/[Lead](https://terraria.gamepedia.com/Lead_Bar) Bar at a [Pre-Hardmode Anvil](https://terraria.gamepedia.com/Pre-Hardmode_Anvils) | 10 | 5 | 7 | pierces up to two times |
+| ![](https://i.imgur.com/DGu7T7q.png) | Tungsten Bullet | 70 from 70 [Musket Balls](https://terraria.gamepedia.com/Musket_Ball) and one [Tungsten Bar](https://terraria.gamepedia.com/Tungsten_Bar) at a [Pre-Hardmode Anvil](https://terraria.gamepedia.com/Pre-Hardmode_Anvils); bought from [Arms Dealer](https://terraria.gamepedia.com/Arms_Dealer) during a Solar Flare or at any time in Hardmode | 10 | 4.5 | 3 |
+| ![]() | Buckshot Round | 50 from 50 [Empty Bullets](https://terraria.gamepedia.com/Empty_Bullet) and 250 [Musket Balls](https://terraria.gamepedia.com/Musket_Ball) at a [Work Bench](https://terraria.gamepedia.com/Work_Bench) | | | | Fires as a close spread of five Musket Balls
+</details>
+
+### Baneful Progression
+<details>
+
 | Image  | Name | Obtaining | Notes |
 | :----: | :--: | --------- | ----- |
-| ![]() | Paper Dart | 100 from 4 [Paper](https://github.com/Technotoad64/Elasidel-Mod/wiki/Crafting-Materials#pre-hardmode) at a [Work Bench](https://terraria.gamepedia.com/Work_Bench) | Inflicts [Bleeding](https://terraria.gamepedia.com/Bleeding); _"I fly like paper, get high like planes"_
-| ![](https://i.imgur.com/I23n2tx.png) | Blood Arrow | 5 from 5 [Wooden Arrows](https://terraria.gamepedia.com/Wooden_Arrow) and one [Crawler Fang](https://github.com/Technotoad64/Elasidel-Mod/wiki/Crafting-Materials) at a [Pre-Hardmode Anvil](https://terraria.gamepedia.com/Pre-Hardmode_Anvils); dropped by [Eye of Cthulhu](https://terraria.gamepedia.com/Eye_of_Cthulhu); bought from [Arms Dealer](https://terraria.gamepedia.com/Arms_Dealer) post-[EoW](https://terraria.gamepedia.com/Eater_of_Worlds)/[BoC](https://terraria.gamepedia.com/Brain_of_Cthulhu) at [night](https://terraria.gamepedia.com/Day_and_night_cycle) | 13 Damage, 3 Knockback, 3.5 Velocity
-| ![](https://i.imgur.com/DGu7T7q.png) | Tungsten Bullet | 70 from 70 [Musket Balls](https://terraria.gamepedia.com/Musket_Ball) and one [Tungsten Bar](https://terraria.gamepedia.com/Tungsten_Bar) at a [Pre-Hardmode Anvil](https://terraria.gamepedia.com/Pre-Hardmode_Anvils); bought from [Arms Dealer](https://terraria.gamepedia.com/Arms_Dealer) during a Solar Flare or at any time in Hardmode | 10 Damage, 3 Knockback, 4.5 Velocity
 | ![]() | Anti-Zombie Bullet | 70 from 70 [Musket Balls](https://terraria.gamepedia.com/Musket_Ball) and one [Purified Silver](https://github.com/Technotoad64/Elasidel-Mod/wiki/Banes#bane-list) at an [Electroplater](https://github.com/Technotoad64/Elasidel-Mod/wiki/Placeables#electroplater) | 
 | ![]() | Anti-Goblin Bullet | 70 from 70 [Musket Balls](https://terraria.gamepedia.com/Musket_Ball) and one [Electrum](https://github.com/Technotoad64/Elasidel-Mod/wiki/Banes#bane-list) at an [Electroplater](https://github.com/Technotoad64/Elasidel-Mod/wiki/Placeables#electroplater) | 
 | ![]() | Anti-Eyeball Bullet | 70 from 70 [Musket Balls](https://terraria.gamepedia.com/Musket_Ball) and one [Osmium](https://github.com/Technotoad64/Elasidel-Mod/wiki/Banes#bane-list) at an [Electroplater](https://github.com/Technotoad64/Elasidel-Mod/wiki/Placeables#electroplater) | 
 | ![]() | Anti-Skeleton Bullet | 70 from 70 [Musket Balls](https://terraria.gamepedia.com/Musket_Ball) and one [Cadmium](https://github.com/Technotoad64/Elasidel-Mod/wiki/Banes#bane-list) at an [Electroplater](https://github.com/Technotoad64/Elasidel-Mod/wiki/Placeables#electroplater) | 
-| ![]() | Buckshot Bullet | 50 from 50 [Empty Bullets](https://terraria.gamepedia.com/Empty_Bullet) and 250 [Musket Balls](https://terraria.gamepedia.com/Musket_Ball) at a [Work Bench](https://terraria.gamepedia.com/Work_Bench) | Fires as a close spread of five Musket Balls
 | ![]() | Anti-Fairy Bullet | 70 from 70 [Musket Balls](https://terraria.gamepedia.com/Musket_Ball) and one [Cold-Wrought Steel](https://github.com/Technotoad64/Elasidel-Mod/wiki/Banes#bane-list) at an [Electroplater](https://github.com/Technotoad64/Elasidel-Mod/wiki/Placeables#electroplater) | 
+| ![](https://i.imgur.com/LsIMANM.png) | Desiccant-Tipped Arrow | TBA |  |
+| ![](https://i.imgur.com/ZLcNmU6.png) | Thermite-Tipped Arrow | TBA |  |
+| ![](https://i.imgur.com/qkIBfpK.png) | Allicin-Tipped Arrow | TBA |  |
+| ![](https://i.imgur.com/ue4WSXT.png) | Ferrous Sulfate-Tipped Arrow | TBA |  |
+| ![](https://i.imgur.com/h10LhoG.png) | Diatomite-Tipped Arrow | TBA |  |
+| ![](https://i.imgur.com/fMdjf6y.png) | Liquid Air-Tipped Arrow | TBA |  |
+| ![](https://cdn.discordapp.com/attachments/415293860759994370/422477384323956736/AcidTippedArrow.png) | Acid-Tipped Arrows | TBA |  |
+</details>
 </details>
 
 ## Accessories
