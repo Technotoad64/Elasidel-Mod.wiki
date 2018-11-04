@@ -1,6 +1,9 @@
 Below is a list of class-specific content added in the Elasidel mod that is not added as part of a new class or expansion to the summoner or throwing classes.
 
-## Melee
+## Weapons
+<details>
+
+### Melee
 <details>
 
 | Image  | Name | Obtaining | Projectile (if any) | Notes |
@@ -39,26 +42,7 @@ Below is a list of class-specific content added in the Elasidel mod that is not 
 ¹This item is dependant on [Thorium Mod](https://thoriummod.gamepedia.com)
 </details>
 
-## Ranged
-<details>
-
-### Ammo
-<details>
-
-| Image  | Name | Obtaining | Notes |
-| :----: | :--: | --------- | ----- |
-| ![]() | Paper Dart | 100 from 4 [Paper](https://github.com/Technotoad64/Elasidel-Mod/wiki/Crafting-Materials#pre-hardmode) at a [Work Bench](https://terraria.gamepedia.com/Work_Bench) | Inflicts [Bleeding](https://terraria.gamepedia.com/Bleeding); _"I fly like paper, get high like planes"_
-| ![](https://i.imgur.com/I23n2tx.png) | Blood Arrow | 5 from 5 [Wooden Arrows](https://terraria.gamepedia.com/Wooden_Arrow) and one [Crawler Fang](https://github.com/Technotoad64/Elasidel-Mod/wiki/Crafting-Materials) at a [Pre-Hardmode Anvil](https://terraria.gamepedia.com/Pre-Hardmode_Anvils); dropped by [Eye of Cthulhu](https://terraria.gamepedia.com/Eye_of_Cthulhu); bought from [Arms Dealer](https://terraria.gamepedia.com/Arms_Dealer) post-[EoW](https://terraria.gamepedia.com/Eater_of_Worlds)/[BoC](https://terraria.gamepedia.com/Brain_of_Cthulhu) at [night](https://terraria.gamepedia.com/Day_and_night_cycle) | 13 Damage, 3 Knockback, 3.5 Velocity
-| ![](https://i.imgur.com/DGu7T7q.png) | Tungsten Bullet | 70 from 70 [Musket Balls](https://terraria.gamepedia.com/Musket_Ball) and one [Tungsten Bar](https://terraria.gamepedia.com/Tungsten_Bar) at a [Pre-Hardmode Anvil](https://terraria.gamepedia.com/Pre-Hardmode_Anvils); bought from [Arms Dealer](https://terraria.gamepedia.com/Arms_Dealer) during a Solar Flare or at any time in Hardmode | 10 Damage, 3 Knockback, 4.5 Velocity
-| ![]() | Anti-Zombie Bullet | 70 from 70 [Musket Balls](https://terraria.gamepedia.com/Musket_Ball) and one [Purified Silver](https://github.com/Technotoad64/Elasidel-Mod/wiki/Banes#bane-list) at an [Electroplater](https://github.com/Technotoad64/Elasidel-Mod/wiki/Placeables#electroplater) | 
-| ![]() | Anti-Goblin Bullet | 70 from 70 [Musket Balls](https://terraria.gamepedia.com/Musket_Ball) and one [Electrum](https://github.com/Technotoad64/Elasidel-Mod/wiki/Banes#bane-list) at an [Electroplater](https://github.com/Technotoad64/Elasidel-Mod/wiki/Placeables#electroplater) | 
-| ![]() | Anti-Eyeball Bullet | 70 from 70 [Musket Balls](https://terraria.gamepedia.com/Musket_Ball) and one [Osmium](https://github.com/Technotoad64/Elasidel-Mod/wiki/Banes#bane-list) at an [Electroplater](https://github.com/Technotoad64/Elasidel-Mod/wiki/Placeables#electroplater) | 
-| ![]() | Anti-Skeleton Bullet | 70 from 70 [Musket Balls](https://terraria.gamepedia.com/Musket_Ball) and one [Cadmium](https://github.com/Technotoad64/Elasidel-Mod/wiki/Banes#bane-list) at an [Electroplater](https://github.com/Technotoad64/Elasidel-Mod/wiki/Placeables#electroplater) | 
-| ![]() | Buckshot Bullet | 50 from 50 [Empty Bullets](https://terraria.gamepedia.com/Empty_Bullet) and 250 [Musket Balls](https://terraria.gamepedia.com/Musket_Ball) at a [Work Bench](https://terraria.gamepedia.com/Work_Bench) | Fires as a close spread of five Musket Balls
-| ![]() | Anti-Fairy Bullet | 70 from 70 [Musket Balls](https://terraria.gamepedia.com/Musket_Ball) and one [Cold-Wrought Steel](https://github.com/Technotoad64/Elasidel-Mod/wiki/Banes#bane-list) at an [Electroplater](https://github.com/Technotoad64/Elasidel-Mod/wiki/Placeables#electroplater) | 
-</details>
-
-### Weapons
+### Ranged
 <details>
 
 | Image  | Name | Obtaining | Ammo | Notes |
@@ -68,9 +52,8 @@ Below is a list of class-specific content added in the Elasidel mod that is not 
 | ![]() | Duck Launcher | [Illegal Gun Parts](https://terraria.gamepedia.com/Illegal_Gun_Parts), 25 [Feather](https://terraria.gamepedia.com/Feather)s, and 5 [Souls of Flight](https://terraria.gamepedia.com/Soul_of_Flight) at a [Hardmode Anvil](https://terraria.gamepedia.com/Hardmode_Anvils) | [Duck](https://terraria.gamepedia.com/Duck)s or [Mallard Duck](https://terraria.gamepedia.com/Mallard_Duck)s
 | ![]() | Moonlight Bow | Dropped by [Artemis](https://github.com/Technotoad64/Elasidel-Mod/wiki/Olympian-Invasion) | Converts arrows to Moonlight Arrows |
 </details>
-</details>
 
-## Magic
+### Magic
 <details>
 
 | Image  | Name | Obtaining | Projectile |
@@ -99,7 +82,8 @@ Below is a list of class-specific content added in the Elasidel mod that is not 
 | ![]() | Book of Omichles | Dropped by [Hecate](https://github.com/Technotoad64/Elasidel-Mod/wiki/Olympian-Invasion) |
 | ![](https://i.imgur.com/KmwnPxR.png) | Rose Thorn Storm | 5 Black Blood and a [Nettle Burst](https://terraria.gamepedia.com/Nettle_Burst) at a [Hardmode Anvil](https://terraria.gamepedia.com/Hardmode_Anvils) | 
 | ![](https://i.imgur.com/0Sh4CEv.png) | Arachne Head | 5 Black Blood and a [Medusa Head](https://terraria.gamepedia.com/Medusa_Head) at a [Hardmode Anvil](https://terraria.gamepedia.com/Hardmode_Anvils) |
-| ![]() | Staff of the Tortured | Found in Hell biome chest in the Dungeon |
+| ![]() | Tortured Tome | Found in Hell biome chest in the Dungeon |
+</details>
 </details>
 
 ## Potions
@@ -108,8 +92,32 @@ Below is a list of class-specific content added in the Elasidel mod that is not 
 | Image  | Name | Effect | Obtaining | Buff Name |
 | :----: | :--: | ------ | --------- | :-------: |
 | ![]() | **Marksmanship Potion** | 20% increased bullet speed and damage | A [Bottled Water](https://terraria.gamepedia.com/Bottled_Water), a [Moonglow](https://terraria.gamepedia.com/Moonglow), and a [Lens](https://terraria.gamepedia.com/Lens) at a [Placed Bottle](https://terraria.gamepedia.com/Placed_Bottle) or [Alchemy Table](https://terraria.gamepedia.com/Alchemy_Table) | [Marksmanship](https://github.com/Technotoad64/Elasidel-Mod/wiki/Buffs-and-Debuffs#buffs-from-potions) |
+| ![]() | **Flask of Distilled Water** | Melee attacks inflict Bane of the Dry | A [Distilled Water](https://github.com/Technotoad64/Elasidel-Mod/wiki/Banes#bane-list) at an [Imbuing Station](https://terraria.gamepedia.com/Imbuing_Station) | [Weapon Imbue Distilled Water](https://github.com/Technotoad64/Elasidel-Mod/wiki/Buffs-and-Debuffs#buffs-from-potions) |
+| ![]() | **Flask of Desiccant** | Melee attacks inflict Bane of Moisture | A [Bottled Water](https://terraria.gamepedia.com/Bottled_Water) and a [Fast-acting Desiccant](https://github.com/Technotoad64/Elasidel-Mod/wiki/Banes#bane-list) at an [Imbuing Station](https://terraria.gamepedia.com/Imbuing_Station) | [Weapon Imbue Desiccant](https://github.com/Technotoad64/Elasidel-Mod/wiki/Buffs-and-Debuffs#buffs-from-potions) |
+| ![](https://i.imgur.com/iuAt04p.png) | **Flask of Thermite** | Melee attacks inflict Bane of Cold | A [Bottled Water](https://terraria.gamepedia.com/Bottled_Water) and a [Thermite](https://github.com/Technotoad64/Elasidel-Mod/wiki/Banes#bane-list) at an [Imbuing Station](https://terraria.gamepedia.com/Imbuing_Station) | [Weapon Imbue Thermite](https://github.com/Technotoad64/Elasidel-Mod/wiki/Buffs-and-Debuffs#buffs-from-potions) |
+| ![]() | **Flask of Allicin** | Melee attacks inflict Bane of Disease | A [Bottled Water](https://terraria.gamepedia.com/Bottled_Water) and a [Concentrated Allicin](https://github.com/Technotoad64/Elasidel-Mod/wiki/Banes#bane-list) at an [Imbuing Station](https://terraria.gamepedia.com/Imbuing_Station) | [Weapon Imbue Allicin](https://github.com/Technotoad64/Elasidel-Mod/wiki/Buffs-and-Debuffs#buffs-from-potions) |
+| ![]() | **Flask of Ferrous Sulfate** | Melee attacks inflict Bane of Blood | A [Bottled Water](https://terraria.gamepedia.com/Bottled_Water) and a [Ferrous Sulfate](https://github.com/Technotoad64/Elasidel-Mod/wiki/Banes#bane-list) at an [Imbuing Station](https://terraria.gamepedia.com/Imbuing_Station) | [Weapon Imbue Ferrous Sulfate](https://github.com/Technotoad64/Elasidel-Mod/wiki/Buffs-and-Debuffs#buffs-from-potions) |
+| ![]() | **Flask of Diatoms** | Melee attacks inflict Bane of Arthropods | A [Bottled Water](https://terraria.gamepedia.com/Bottled_Water) and a [Diatomaceous Earth](https://github.com/Technotoad64/Elasidel-Mod/wiki/Banes#bane-list) at an [Imbuing Station](https://terraria.gamepedia.com/Imbuing_Station) | [Weapon Imbue Diatoms](https://github.com/Technotoad64/Elasidel-Mod/wiki/Buffs-and-Debuffs#buffs-from-potions) |
+| ![]() | **Flask of Liquid Air** | Melee attacks inflict Bane of Heat | A [Bottled Water](https://terraria.gamepedia.com/Bottled_Water) and a [Liquid Air](https://github.com/Technotoad64/Elasidel-Mod/wiki/Banes#bane-list) at an [Imbuing Station](https://terraria.gamepedia.com/Imbuing_Station) | [Weapon Imbue Liquid Air](https://github.com/Technotoad64/Elasidel-Mod/wiki/Buffs-and-Debuffs#buffs-from-potions) |
+| ![]() | **Flask of Acid** | Melee attacks inflict Bane of Ancients | A [Bottled Water](https://terraria.gamepedia.com/Bottled_Water) and a [Hydrochloric Acid](https://github.com/Technotoad64/Elasidel-Mod/wiki/Banes#bane-list) at an [Imbuing Station](https://terraria.gamepedia.com/Imbuing_Station) | [Weapon Imbue Acid](https://github.com/Technotoad64/Elasidel-Mod/wiki/Buffs-and-Debuffs#buffs-from-potions) |
+| ![]() | **Flask of Himalayan Salt** | Melee attacks inflict Bane of the Otherworldly | A [Bottled Water](https://terraria.gamepedia.com/Bottled_Water) and a [Himalayan Salt](https://github.com/Technotoad64/Elasidel-Mod/wiki/Banes#bane-list) at an [Imbuing Station](https://terraria.gamepedia.com/Imbuing_Station) | [Weapon Imbue Himalayan Salt](https://github.com/Technotoad64/Elasidel-Mod/wiki/Buffs-and-Debuffs#buffs-from-potions) |
 </details>
 
+## Ammo
+<details>
+
+| Image  | Name | Obtaining | Notes |
+| :----: | :--: | --------- | ----- |
+| ![]() | Paper Dart | 100 from 4 [Paper](https://github.com/Technotoad64/Elasidel-Mod/wiki/Crafting-Materials#pre-hardmode) at a [Work Bench](https://terraria.gamepedia.com/Work_Bench) | Inflicts [Bleeding](https://terraria.gamepedia.com/Bleeding); _"I fly like paper, get high like planes"_
+| ![](https://i.imgur.com/I23n2tx.png) | Blood Arrow | 5 from 5 [Wooden Arrows](https://terraria.gamepedia.com/Wooden_Arrow) and one [Crawler Fang](https://github.com/Technotoad64/Elasidel-Mod/wiki/Crafting-Materials) at a [Pre-Hardmode Anvil](https://terraria.gamepedia.com/Pre-Hardmode_Anvils); dropped by [Eye of Cthulhu](https://terraria.gamepedia.com/Eye_of_Cthulhu); bought from [Arms Dealer](https://terraria.gamepedia.com/Arms_Dealer) post-[EoW](https://terraria.gamepedia.com/Eater_of_Worlds)/[BoC](https://terraria.gamepedia.com/Brain_of_Cthulhu) at [night](https://terraria.gamepedia.com/Day_and_night_cycle) | 13 Damage, 3 Knockback, 3.5 Velocity
+| ![](https://i.imgur.com/DGu7T7q.png) | Tungsten Bullet | 70 from 70 [Musket Balls](https://terraria.gamepedia.com/Musket_Ball) and one [Tungsten Bar](https://terraria.gamepedia.com/Tungsten_Bar) at a [Pre-Hardmode Anvil](https://terraria.gamepedia.com/Pre-Hardmode_Anvils); bought from [Arms Dealer](https://terraria.gamepedia.com/Arms_Dealer) during a Solar Flare or at any time in Hardmode | 10 Damage, 3 Knockback, 4.5 Velocity
+| ![]() | Anti-Zombie Bullet | 70 from 70 [Musket Balls](https://terraria.gamepedia.com/Musket_Ball) and one [Purified Silver](https://github.com/Technotoad64/Elasidel-Mod/wiki/Banes#bane-list) at an [Electroplater](https://github.com/Technotoad64/Elasidel-Mod/wiki/Placeables#electroplater) | 
+| ![]() | Anti-Goblin Bullet | 70 from 70 [Musket Balls](https://terraria.gamepedia.com/Musket_Ball) and one [Electrum](https://github.com/Technotoad64/Elasidel-Mod/wiki/Banes#bane-list) at an [Electroplater](https://github.com/Technotoad64/Elasidel-Mod/wiki/Placeables#electroplater) | 
+| ![]() | Anti-Eyeball Bullet | 70 from 70 [Musket Balls](https://terraria.gamepedia.com/Musket_Ball) and one [Osmium](https://github.com/Technotoad64/Elasidel-Mod/wiki/Banes#bane-list) at an [Electroplater](https://github.com/Technotoad64/Elasidel-Mod/wiki/Placeables#electroplater) | 
+| ![]() | Anti-Skeleton Bullet | 70 from 70 [Musket Balls](https://terraria.gamepedia.com/Musket_Ball) and one [Cadmium](https://github.com/Technotoad64/Elasidel-Mod/wiki/Banes#bane-list) at an [Electroplater](https://github.com/Technotoad64/Elasidel-Mod/wiki/Placeables#electroplater) | 
+| ![]() | Buckshot Bullet | 50 from 50 [Empty Bullets](https://terraria.gamepedia.com/Empty_Bullet) and 250 [Musket Balls](https://terraria.gamepedia.com/Musket_Ball) at a [Work Bench](https://terraria.gamepedia.com/Work_Bench) | Fires as a close spread of five Musket Balls
+| ![]() | Anti-Fairy Bullet | 70 from 70 [Musket Balls](https://terraria.gamepedia.com/Musket_Ball) and one [Cold-Wrought Steel](https://github.com/Technotoad64/Elasidel-Mod/wiki/Banes#bane-list) at an [Electroplater](https://github.com/Technotoad64/Elasidel-Mod/wiki/Placeables#electroplater) | 
+</details>
 
 ## Accessories
 <details>
