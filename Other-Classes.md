@@ -89,9 +89,19 @@ Below is a list of class-specific content added in the Elasidel mod that is not 
 ## Potions
 <details>
 
+### Buff Potions
+<details>
+
 | Image  | Name | Effect | Obtaining | Buff Name |
 | :----: | :--: | ------ | --------- | :-------: |
 | ![]() | **Marksmanship Potion** | 20% increased bullet speed and damage | A [Bottled Water](https://terraria.gamepedia.com/Bottled_Water), a [Moonglow](https://terraria.gamepedia.com/Moonglow), and a [Lens](https://terraria.gamepedia.com/Lens) at a [Placed Bottle](https://terraria.gamepedia.com/Placed_Bottle) or [Alchemy Table](https://terraria.gamepedia.com/Alchemy_Table) | [Marksmanship](https://github.com/Technotoad64/Elasidel-Mod/wiki/Buffs-and-Debuffs#buffs-from-potions) |
+</details>
+
+### Flasks
+<details>
+
+| Image  | Name | Effect | Obtaining | Buff Name |
+| :----: | :--: | ------ | --------- | :-------: |
 | ![]() | **Flask of Distilled Water** | Melee attacks inflict Bane of the Dry | A [Distilled Water](https://github.com/Technotoad64/Elasidel-Mod/wiki/Banes#bane-list) at an [Imbuing Station](https://terraria.gamepedia.com/Imbuing_Station) | [Weapon Imbue Distilled Water](https://github.com/Technotoad64/Elasidel-Mod/wiki/Buffs-and-Debuffs#buffs-from-potions) |
 | ![]() | **Flask of Desiccant** | Melee attacks inflict Bane of Moisture | A [Bottled Water](https://terraria.gamepedia.com/Bottled_Water) and a [Fast-acting Desiccant](https://github.com/Technotoad64/Elasidel-Mod/wiki/Banes#bane-list) at an [Imbuing Station](https://terraria.gamepedia.com/Imbuing_Station) | [Weapon Imbue Desiccant](https://github.com/Technotoad64/Elasidel-Mod/wiki/Buffs-and-Debuffs#buffs-from-potions) |
 | ![](https://i.imgur.com/iuAt04p.png) | **Flask of Thermite** | Melee attacks inflict Bane of Cold | A [Bottled Water](https://terraria.gamepedia.com/Bottled_Water) and a [Thermite](https://github.com/Technotoad64/Elasidel-Mod/wiki/Banes#bane-list) at an [Imbuing Station](https://terraria.gamepedia.com/Imbuing_Station) | [Weapon Imbue Thermite](https://github.com/Technotoad64/Elasidel-Mod/wiki/Buffs-and-Debuffs#buffs-from-potions) |
@@ -101,6 +111,7 @@ Below is a list of class-specific content added in the Elasidel mod that is not 
 | ![]() | **Flask of Liquid Air** | Melee attacks inflict Bane of Heat | A [Bottled Water](https://terraria.gamepedia.com/Bottled_Water) and a [Liquid Air](https://github.com/Technotoad64/Elasidel-Mod/wiki/Banes#bane-list) at an [Imbuing Station](https://terraria.gamepedia.com/Imbuing_Station) | [Weapon Imbue Liquid Air](https://github.com/Technotoad64/Elasidel-Mod/wiki/Buffs-and-Debuffs#buffs-from-potions) |
 | ![]() | **Flask of Acid** | Melee attacks inflict Bane of Ancients | A [Bottled Water](https://terraria.gamepedia.com/Bottled_Water) and a [Hydrochloric Acid](https://github.com/Technotoad64/Elasidel-Mod/wiki/Banes#bane-list) at an [Imbuing Station](https://terraria.gamepedia.com/Imbuing_Station) | [Weapon Imbue Acid](https://github.com/Technotoad64/Elasidel-Mod/wiki/Buffs-and-Debuffs#buffs-from-potions) |
 | ![]() | **Flask of Himalayan Salt** | Melee attacks inflict Bane of the Otherworldly | A [Bottled Water](https://terraria.gamepedia.com/Bottled_Water) and a [Himalayan Salt](https://github.com/Technotoad64/Elasidel-Mod/wiki/Banes#bane-list) at an [Imbuing Station](https://terraria.gamepedia.com/Imbuing_Station) | [Weapon Imbue Himalayan Salt](https://github.com/Technotoad64/Elasidel-Mod/wiki/Buffs-and-Debuffs#buffs-from-potions) |
+</details>
 </details>
 
 ## Ammo
