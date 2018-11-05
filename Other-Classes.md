@@ -139,13 +139,13 @@ Below is a list of class-specific content added in the Elasidel mod that is not 
 | ![](https://i.imgur.com/RlkbQea.png) | Anti-Eyeball Bullet | 70 from 70 [Musket Balls](https://terraria.gamepedia.com/Musket_Ball) and one [Osmium](https://github.com/Technotoad64/Elasidel-Mod/wiki/Banes#bane-list) at an [Electroplater](https://github.com/Technotoad64/Elasidel-Mod/wiki/Placeables#electroplater) | 
 | ![](https://i.imgur.com/iOktvxh.png) | Anti-Skeleton Bullet | 70 from 70 [Musket Balls](https://terraria.gamepedia.com/Musket_Ball) and one [Cadmium](https://github.com/Technotoad64/Elasidel-Mod/wiki/Banes#bane-list) at an [Electroplater](https://github.com/Technotoad64/Elasidel-Mod/wiki/Placeables#electroplater) | 
 | ![](https://i.imgur.com/4CCfwoK.png) | Anti-Fairy Bullet | 70 from 70 [Musket Balls](https://terraria.gamepedia.com/Musket_Ball) and one [Cold-Wrought Steel](https://github.com/Technotoad64/Elasidel-Mod/wiki/Banes#bane-list) at an [Electroplater](https://github.com/Technotoad64/Elasidel-Mod/wiki/Placeables#electroplater) | 
-| ![](https://i.imgur.com/LsIMANM.png) | Desiccant-Tipped Arrow | TBA |  |
-| ![](https://i.imgur.com/ZLcNmU6.png) | Thermite-Tipped Arrow | TBA |  |
-| ![](https://i.imgur.com/qkIBfpK.png) | Allicin-Tipped Arrow | TBA |  |
-| ![](https://i.imgur.com/ue4WSXT.png) | Ferrous Sulfate-Tipped Arrow | TBA |  |
-| ![](https://i.imgur.com/h10LhoG.png) | Diatomite-Tipped Arrow | TBA |  |
-| ![](https://i.imgur.com/fMdjf6y.png) | Liquid Air-Tipped Arrow | TBA |  |
-| ![](https://cdn.discordapp.com/attachments/415293860759994370/422477384323956736/AcidTippedArrow.png) | Acid-Tipped Arrows | TBA |  |
+| ![](https://i.imgur.com/LsIMANM.png) | Desiccant-Tipped Arrow | 150 from 150 [Wooden Arrows](https://terraria.gamepedia.com/Wooden_Arrow) and a [Fast-acting Desiccant](https://github.com/Technotoad64/Elasidel-Mod/wiki/Banes#bane-list) |  |
+| ![](https://i.imgur.com/ZLcNmU6.png) | Thermite-Tipped Arrow | 150 from 150 [Wooden Arrows](https://terraria.gamepedia.com/Wooden_Arrow) and a [Thermite](https://github.com/Technotoad64/Elasidel-Mod/wiki/Banes#bane-list) |  |
+| ![](https://i.imgur.com/qkIBfpK.png) | Allicin-Tipped Arrow | 150 from 150 [Wooden Arrows](https://terraria.gamepedia.com/Wooden_Arrow) and a [Concentrated Allicin](https://github.com/Technotoad64/Elasidel-Mod/wiki/Banes#bane-list) |  |
+| ![](https://i.imgur.com/ue4WSXT.png) | Ferrous Sulfate-Tipped Arrow | 150 from 150 [Wooden Arrows](https://terraria.gamepedia.com/Wooden_Arrow) and a [Ferrous Sulfate](https://github.com/Technotoad64/Elasidel-Mod/wiki/Banes#bane-list) |  |
+| ![](https://i.imgur.com/h10LhoG.png) | Diatomite-Tipped Arrow | 150 from 150 [Wooden Arrows](https://terraria.gamepedia.com/Wooden_Arrow) and a [Diatomaceous Earth](https://github.com/Technotoad64/Elasidel-Mod/wiki/Banes#bane-list) |  |
+| ![](https://i.imgur.com/fMdjf6y.png) | Liquid Air-Tipped Arrow | 150 from 150 [Wooden Arrows](https://terraria.gamepedia.com/Wooden_Arrow) and a [Liquid Air](https://github.com/Technotoad64/Elasidel-Mod/wiki/Banes#bane-list) |  |
+| ![](https://cdn.discordapp.com/attachments/415293860759994370/422477384323956736/AcidTippedArrow.png) | Acid-Tipped Arrow | 150 from 150 [Wooden Arrows](https://terraria.gamepedia.com/Wooden_Arrow) and a [Hydrochloric Acid](https://github.com/Technotoad64/Elasidel-Mod/wiki/Banes#bane-list) |  |
 </details>
 </details>
 
