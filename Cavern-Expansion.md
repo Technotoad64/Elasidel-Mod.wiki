@@ -1,7 +1,23 @@
 Below is a list of content added to Cavern-level environments by the Elasidel mod.
 
-## Enemies
+## Drapery
 <details>
+
+A Drapery is a very small cave, comparable to a Gem Cave, with a background wall that decreases all spawn rates and increases the proportional spawn rates of [Cave Bats](https://terraria.gamepedia.com/Cave_Bat), [Giant Bats](https://terraria.gamepedia.com/Giant_Bat), [Cochineal Beetles](https://terraria.gamepedia.com/Cochineal_Beetle), and [Mice](https://terraria.gamepedia.com/Mouse)
+
+### Enemies
+<details>
+
+| Image | Name | Behaviour | Drops | Bane |
+| :---: | :--: | :-------: | ----- | ---- |
+| ![](https://d1u5p3l4wpay3k.cloudfront.net/terraria_gamepedia/8/85/Cave_Bat.png?version=5411c4ab5e5d7be47cbfddfbafe3dc99) | **Cave Bat** | | [Chain Knife](https://terraria.gamepedia.com/Chain_Knife) (0.4% chance), [Depth Meter](https://terraria.gamepedia.com/Depth_Meter) (1% chance) | Osmium, Ultraviolet Light
+| ![](https://d1u5p3l4wpay3k.cloudfront.net/terraria_gamepedia/3/3f/Giant_Bat.png?version=55ccba9918855362978d67ebc9c8aa38) | **Giant Bat** | | [Trifold Map](https://terraria.gamepedia.com/Trifold_Map) (1% chance), [Depth Meter](https://terraria.gamepedia.com/Depth_Meter) (1% chance) | Osmium, Ultraviolet Light
+| ![]() | **Cochineal Beetle** | | [Red Husk](https://terraria.gamepedia.com/Red_Husk) (100% chance) | Diatomaceous Earth, Ultraviolet Light
+| ![]() | **Despereaux** | Fighter AI, attacks with a [Sewing Needle](https://github.com/Technotoad64/Elasidel-Mod/wiki/Throwing-Class-Expanded#knives) | Drapery (rare) | [Sewing Needle](https://github.com/Technotoad64/Elasidel-Mod/wiki/Throwing-Class-Expanded#knives) (20-25, 100% chance), [Bowl of Soup](https://terraria.gamepedia.com/Bowl_of_Soup) (30% chance) | Ultraviolet Light
+| ![]() | **Snottite** | Slime AI, inflicts [Caustic Burn](https://github.com/Technotoad64/Elasidel-Mod/wiki/Buffs-and-Debuffs#debuffs) | Drapery | Gel (1~2), Slime Staff (0.01% chance) | Fast-acting Desiccant, Ultraviolet Light
+| ![]() | **Nicodemus** | Fighter AI, attacks with a [Revolver](https://terraria.gamepedia.com/Revolver) | Drapery (rare) | Revolver (5% chance), Marksmanship Potion (25% chance) | Ultraviolet Light
+</details>
+</details>
 
 ### Pre-Hardmode
 <details>
@@ -42,20 +58,6 @@ Below is a list of content added to Cavern-level environments by the Elasidel mo
 </details>
 </details>
 
-## Structures
-<details>
-
-### Drapery
-<details>
-
-A Drapery is a very small cave, comparable to a Gem Cave, with a background wall that decreases all spawn rates and increases the proportional spawn rates of [Cave Bats](https://terraria.gamepedia.com/Cave_Bat), [Giant Bats](https://terraria.gamepedia.com/Giant_Bat), [Cochineal Beetles](https://terraria.gamepedia.com/Cochineal_Beetle), and [Mice](https://terraria.gamepedia.com/Mouse)
-
-| Image | Name | Behaviour | Location | Drops | Bane |
-| :---: | :--: | :-------: | :------: | ----- | ---- |
-| ![]() | **Despereaux** | Fighter AI, attacks with a Sewing Needle | Drapery (rare) | [Sewing Needle](https://github.com/Technotoad64/Elasidel-Mod/wiki/Throwing-Class-Expanded#knives) (10~15), [Bowl of Soup](https://terraria.gamepedia.com/Bowl_of_Soup) (30% chance) | Ultraviolet Light
-| ![]() | **Snottite** | Slime AI, inflicts [Caustic Burn](https://github.com/Technotoad64/Elasidel-Mod/wiki/Buffs-and-Debuffs#debuffs) | Drapery | Gel (1~2), Slime Staff (0.01% chance) | Fast-acting Desiccant, Ultraviolet Light
-| ![]() | **Nicodemus** | Fighter AI, attacks with a [Revolver](https://terraria.gamepedia.com/Revolver) | Drapery (rare) | Revolver (5% chance), Marksmanship Potion (25% chance) | Ultraviolet Light
-</details>
 
 ### Boneyard
 <details>
