@@ -146,6 +146,7 @@ Below is a list of class-specific content added in the Elasidel mod that is not 
 | ![](https://i.imgur.com/h10LhoG.png) | Diatomite-Tipped Arrow | 150 from 150 [Wooden Arrows](https://terraria.gamepedia.com/Wooden_Arrow) and a [Diatomaceous Earth](https://github.com/Technotoad64/Elasidel-Mod/wiki/Banes#bane-list) |  |
 | ![](https://i.imgur.com/fMdjf6y.png) | Liquid Air-Tipped Arrow | 150 from 150 [Wooden Arrows](https://terraria.gamepedia.com/Wooden_Arrow) and a [Liquid Air](https://github.com/Technotoad64/Elasidel-Mod/wiki/Banes#bane-list) |  |
 | ![](https://cdn.discordapp.com/attachments/415293860759994370/422477384323956736/AcidTippedArrow.png) | Acid-Tipped Arrow | 150 from 150 [Wooden Arrows](https://terraria.gamepedia.com/Wooden_Arrow) and a [Hydrochloric Acid](https://github.com/Technotoad64/Elasidel-Mod/wiki/Banes#bane-list) |  |
+| ![](https://i.imgur.com/Yu4nPmY.png) | Himalayan-Tipped Arrow | 150 from 150 [Wooden Arrows](https://terraria.gamepedia.com/Wooden_Arrow) and a [Himalayan Salt](https://github.com/Technotoad64/Elasidel-Mod/wiki/Banes#bane-list) |  |
 </details>
 </details>
 
