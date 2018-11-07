@@ -250,7 +250,7 @@ The Artist class has two main types of weapons: Scribblers and Painters. All wea
 | Image  | Name | Effect | Obtaining | Buff Name |
 | :----: | :--: | ------ | --------- | :-------: |
 | ![]() | **Rainbow Crystal** | Permanently increases maximum Imagination | 3 Fallen Stars and 5 Cloud by hand | N/A |
-| ![]() | **Pointillism Potion** | Setting Time and Stroke Length are greatly reduced, but Artistic damage is doubled | TBA | Pointillism |
+| ![]() | **Silverpoint Potion** | 30% increased stroke length and 25% increased damage for scribblers; scribbler projectiles move at double speed | A [Silverfish](https://github.com/Technotoad64/Elasidel-Mod/wiki/Forgotten#pre-hardmode-1), a [Graycho](https://github.com/Technotoad64/Elasidel-Mod/wiki/Crafting-Materials#pre-hardmode), and a [Bottled Water](https://terraria.gamepedia.com/Bottled_Water) at a [Placed Bottle](https://terraria.gamepedia.com/Bottle_(crafting_station))/[Alchemy Table](https://terraria.gamepedia.com/Alchemy_Table) | Pointillism |
 </details>
 
 ## Accessories
@@ -266,6 +266,7 @@ The Artist class has two main types of weapons: Scribblers and Painters. All wea
 | ![]() | **Pigment Flower** | 15% reduced Imagination consumption, Painters' trails randomly "drip" ink projectiles | Inkwell, Paint Pot Set, and Earth's Gift at a Tinkerer's Workshop |  |
 | ![]() | **Blotting Roll** | Ink-based weapons' projectiles are "mirrored" (Я\|R) in relation to the player, but their Setting Time and Stroke Length is halved | 40 [Paper](https://github.com/Technotoad64/Elasidel-Mod/wiki/Crafting-Materials#pre-hardmode) and a [Paint Roller](https://terraria.gamepedia.com/Paint_Roller) |  |
 | ![]() | **Calligraphy Pounce** | When a painter's projectile touches a solid tile, instead of dissipating, it will break free of the cursor's control and ricochet from all tiles for the remaining duration of its setting time, continuing to drain Imagination | 30 [Bones](https://terraria.gamepedia.com/Bone) and 15 [Coral](https://terraria.gamepedia.com/Coral) |  |
+| ![]() | **Rorschach** | Ink-based weapons' projectiles are "mirrored" (Я\|R) and ╬ ⴻ in relation to the player, but their Setting Time and Stroke Length is halved | 40 [Paper](https://github.com/Technotoad64/Elasidel-Mod/wiki/Crafting-Materials#pre-hardmode) and a [Paint Roller](https://terraria.gamepedia.com/Paint_Roller) |  |
 | ![]() | **Octarin** | If Imagination reaches 0, Mana will be drained to refill it; Imagination must reach minimum then maximum naturally at least once before this can happen again | From [Van Ghost](https://github.com/Technotoad64/Elasidel-Mod/wiki/Bosses#van-ghost) Treasure Bag | Inflicts [Silenced](https://terraria.gamepedia.com/Silenced) and [Mana Sickness](https://terraria.gamepedia.com/Mana_Sickness) until unequipped |
 </details>
 
