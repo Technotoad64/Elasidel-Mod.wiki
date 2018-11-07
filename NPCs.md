@@ -219,8 +219,14 @@ The **Traveling Chemist** is an NPC that randomly spawns on the Overworld. The T
 ### Quotes
 <details>
 
-* Can I bother you for a drink? All I've had is distilled water, and this stuff tastes *awful.* (in desert)
-* Thermite burns at around two-and-a-half thousand degrees, so if that doesn't warm you up, I don't know what will. (in snow)
+* Technically, the "Ultraviolet Light" component is a sort of prism or lens that filters out non-ultraviolet light so that you can shine very bright light and not make yourself blind.
+* How does Purification Powder turn Tungsten into Purified Silver? I dunno, ask \<name of Dryad\>
+* Electrum doesn't actually do any harm to the thing it's a "bane" to, it's just so appealing that those affected get distracted from fighting.
+* Can I bother you for a drink? All I've had is distilled water, and this stuff tastes *awful.* (in Desert)
+* Thermite burns at around two-and-a-half thousand degrees, so if that doesn't warm you up, I don't know what will. (in Snow)
+* Oh right, the poison. The poison for the Eater of Worlds. The poison chosen specially to kill the Eater of Worlds. The Eater of World's poison. That poison? Gotcha covered. (in Corruption)
+* Oh right, the poison. The poison for the Brain of Cthulhu. The poison chosen specially to kill the Brain of Cthulhu. The Brain of Cthulhu's poison. That poison? Gotcha covered. (in Crimson)
+* Technically, the "Infrared Radiation" component is something that very intensely *produces* the actual radiation. (during Hardmode)
 * "If any living creature eat or drink... a mouthful, ere he has the time to think... though he took less than makes a grain of wheat... you’ll see him fall down dying at your feet." (in Hallow)
 </details>
 
