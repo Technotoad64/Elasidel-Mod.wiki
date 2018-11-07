@@ -1,6 +1,6 @@
 Below is a list of all bosses added in the Elasidel mod.
 
- ## Lord Chitin
+## Lord Chitin
 ![]()
 <details>
 
@@ -43,6 +43,7 @@ Below is a list of all bosses added in the Elasidel mod.
 </details>
 
 ## Van Ghost
+![]()
 <details>
 
 > _Post-[Plantera](https://terraria.gamepedia.com/Plantera) [Dungeon](https://terraria.gamepedia.com/Dungeon) Boss_
