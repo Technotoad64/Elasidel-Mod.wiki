@@ -90,23 +90,23 @@ Below is the list of all buffs and debuffs added in the Elasidel mod.
 ## Debuffs
 <details>
 
-| Icon | Name | Description | Tooltip | Sources |
-| :--: | :--: | ----------- | :-----: | ------- |
-| ![](https://i.imgur.com/e2jAcsA.png) | **Divine Limitation** | Cannot use hermetic wands to buff players | _Your buffing capabilities are on cooldown_ | Using a Hermeticist wand to buff a player
-| ![](https://i.imgur.com/YZPk3v5.png) | **Smoky** | Emit cosmetic smoke particles | _You feel like sneezing_ | Charred Rod
-| ![](https://i.imgur.com/DEiXYpW.png) | **Sickly** | Lose 1HP per second, cannot regen HP | _Slowly losing life_ | Dark Daeva Rod, Red Daeva Rod
-| ![]() | **Caustic Burn** | -2 hp per second, cannot regen hp; -8 additional hp per second if also afflicted with [Bleeding](https://terraria.gamepedia.com/Bleeding) | _Slowly losing life_ | [Snottite](https://github.com/Technotoad64/Elasidel-Mod/wiki/Cavern-Expansion#drapery)
-| ![](https://i.imgur.com/RhZH6WJ.png) | **Inverted** | Similar to [Gravitation](https://terraria.gamepedia.com/Gravitation), but gravity stays inverted and can't return to normal until the debuff runs out | _Falling towards the sky_ | Negative Pen, Van Ghost (expert only)
-| ![]()  | **Cosmic Rays**  | -20 hp per second, defense reduced by 30 | _Consumed by solar rays_ | Nuclear Rod, going into Space during a Solar Flare
-| ![](https://i.imgur.com/JXlXKDL.png) | **Bees!** | Any enemy or player that dies with this debuff active will release Bee projectiles | _Infested with Bees!_ | Saccharine Rod
-| ![]()  | **Obsidified** | Combination of [Stoned](https://terraria.gamepedia.com/Stoned) and [On Fire!](https://terraria.gamepedia.com/On_Fire!) | _Enveloped by obsidian_ | Reflective Obsidian Pen
-| ![]()  | **Ossifying** | Combination of [Venom](https://terraria.gamepedia.com/Venom) and [Weak](https://terraria.gamepedia.com/Weak) | _Flesh is turning to bone_ | Osteoarachnid (stab attack)
-| ![](https://i.imgur.com/OEGeEYD.png)  | **Blinding Blizzard** | Combination of [Chilled](https://terraria.gamepedia.com/Chilled) and [Frostburn](https://terraria.gamepedia.com/Frostburn) | _Enveloped by frost_ | Whiteout
-| ![](https://i.imgur.com/WIlvjNl.png)  | **Primer**  | Enemies affected take 15% increased damage from Artist weapons | _Vulnerable to Artistic damage_ | Skeletron Primer
-| ![](https://i.imgur.com/fvnkBGA.png)  | **Hellenic Flames**  | Defense reduced by 15 and -5 hp per second | _Reduced defence and losing life_ | Hades Pen (and upgrades)
-| ![]()  | **Salty**  | Bane potency reduced to 0 seconds | _Hermeticist weapons can't apply banes_ | Duke Fishron (contact)
-| ![](https://i.imgur.com/GQLlPOb.png)  | **Disillusioned**  | +20% Decay and dissipation speed, -10% magnification, and -3 reach | _Illusory abilities are decreased_ |
-| ![](https://forums.terraria.org/index.php?attachments/magnetized-png.193705/) | **Magnetized** | Combination of [Electrified](https://terraria.gamepedia.com/Electrified) and [Slow](https://terraria.gamepedia.com/Slow) | _Iron is being pulled from your blood_ | (Pulsar Pillar enemy, TBA)
-| ![](https://i.imgur.com/dEhSNVH.png) | **Mercury Sickness** | Inflicts 4 damage per second and can stack up to 5 times per enemy (only 1 time on a player) | _Mercury spreads through your veins_ | (Mecurial Pillar enemy, TBA)
+| Icon | Name | Description | Tooltip | Sources | Affects bosses |
+| :--: | :--: | ----------- | :-----: | ------- | :------------: |
+| ![](https://i.imgur.com/e2jAcsA.png) | **Divine Limitation** | Cannot use hermetic wands to buff players | _Your buffing capabilities are on cooldown_ | Using a Hermeticist wand to buff a player | No
+| ![](https://i.imgur.com/YZPk3v5.png) | **Smoky** | Emit cosmetic smoke particles | _You feel like sneezing_ | Charred Rod | Yes
+| ![](https://i.imgur.com/DEiXYpW.png) | **Sickly** | Lose 1HP per second, cannot regen HP | _Slowly losing life_ | Dark Daeva Rod, Red Daeva Rod | Yes
+| ![]() | **Caustic Burn** | -2 hp per second, cannot regen hp; -8 additional hp per second if also afflicted with [Bleeding](https://terraria.gamepedia.com/Bleeding) | _Slowly losing life_ | [Snottite](https://github.com/Technotoad64/Elasidel-Mod/wiki/Cavern-Expansion#drapery) | Yes
+| ![](https://i.imgur.com/RhZH6WJ.png) | **Inverted** | Similar to [Gravitation](https://terraria.gamepedia.com/Gravitation), but gravity stays inverted and can't return to normal until the debuff runs out | _Falling towards the sky_ | Negative Pen, Van Ghost (expert only) | No
+| ![]()  | **Cosmic Rays**  | -20 hp per second, defense reduced by 30 | _Consumed by solar rays_ | Nuclear Rod, going into Space during a Solar Flare | Yes
+| ![](https://i.imgur.com/JXlXKDL.png) | **Bees!** | Any enemy or player that dies with this debuff active will release Bee projectiles | _Infested with Bees!_ | Saccharine Rod | Yes
+| ![]()  | **Obsidified** | Combination of [Stoned](https://terraria.gamepedia.com/Stoned) and [On Fire!](https://terraria.gamepedia.com/On_Fire!) | _Enveloped by obsidian_ | Reflective Obsidian Pen | No
+| ![]()  | **Ossifying** | Combination of [Venom](https://terraria.gamepedia.com/Venom) and [Weak](https://terraria.gamepedia.com/Weak) | _Flesh is turning to bone_ | Osteoarachnid (stab attack) | Yes
+| ![](https://i.imgur.com/OEGeEYD.png)  | **Blinding Blizzard** | Combination of [Chilled](https://terraria.gamepedia.com/Chilled) and [Frostburn](https://terraria.gamepedia.com/Frostburn) | _Enveloped by frost_ | Whiteout | No
+| ![](https://i.imgur.com/WIlvjNl.png)  | **Primer**  | Enemies affected take 15% increased damage from Artist weapons | _Vulnerable to Artistic damage_ | Skeletron Primer | Yes
+| ![](https://i.imgur.com/fvnkBGA.png)  | **Hellenic Flames**  | Defense reduced by 15 and -5 hp per second | _Reduced defence and losing life_ | Hades Pen (and upgrades) | Yes
+| ![]()  | **Salty**  | Bane potency reduced to 0 seconds | _Hermeticist weapons can't apply banes_ | Duke Fishron (contact) | No
+| ![](https://i.imgur.com/GQLlPOb.png)  | **Disillusioned**  | +20% Decay and dissipation speed, -10% magnification, and -3 reach | _Illusory abilities are decreased_ |  | No
+| ![](https://forums.terraria.org/index.php?attachments/magnetized-png.193705/) | **Magnetized** | Combination of [Electrified](https://terraria.gamepedia.com/Electrified) and [Slow](https://terraria.gamepedia.com/Slow) | _Iron is being pulled from your blood_ | (Pulsar Pillar enemy, TBA) | Yes
+| ![](https://i.imgur.com/dEhSNVH.png) | **Mercury Sickness** | Inflicts 4 damage per second and can stack up to 5 times per enemy (only 1 time on a player) | _Mercury spreads through your veins_ | (Mecurial Pillar enemy, TBA) | Yes
 
 </details>
