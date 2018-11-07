@@ -21,7 +21,6 @@ The main types of yoyo used in the acrobat class are **sleepers** (vanilla yoyos
 
 | Image | Name | Obtaining | Other | Projectile |
 | :---: | :--: | --------- | ----- | :--------: |
-| ![]() | **Whirligig Buzzer** | 20 [Paper](https://github.com/Technotoad64/Elasidel-Mod/wiki/Crafting-Materials#pre-hardmode) at a Work Bench | Inflicts [Bleeding](https://terraria.gamepedia.com/Bleeding) | ![]()
 | ![](https://i.imgur.com/2T2JrnQ.png) | **Yomega Brain of Cthulhu** | Dropped by [Crimson Hearts](https://terraria.gamepedia.com/Crimson_Heart) | Has a chance to inflict [Confused](https://terraria.gamepedia.com/Confused) | ![](https://i.imgur.com/zCYKknS.png)
 | ![]() | **Colour Out of Space** | 10 [Demonite Bars](https://terraria.gamepedia.com/Demonite_Bar) and 5 [Shadow Scales](https://terraria.gamepedia.com/Shadow_Scale) | Inflicts [Sickly](https://github.com/Technotoad64/Elasidel-Mod/wiki/Buffs-and-Debuffs#debuffs) | ![]()
 | ![](https://i.imgur.com/dc9SWf8.png) | **Natalicium**  | Crafted from a [Wooden Yoyo](https://terraria.gamepedia.com/Wooden_Yoyo) and [Confetti](https://terraria.gamepedia.com/Confetti) at a [Work Bench](https://terraria.gamepedia.com/Work_Bench) | Releases confetti projectiles while used | ![](https://i.imgur.com/si9kIcD.png)
@@ -60,6 +59,7 @@ The yoyos on the table below are all crafted with a [bane](https://github.com/Te
 
 | Image | Name | Obtaining | Other | Projectile |
 | :---: | :--: | --------- | ----- | :--------: |
+| ![]() | **Whirligig Buzzer** | 20 [Paper](https://github.com/Technotoad64/Elasidel-Mod/wiki/Crafting-Materials#pre-hardmode) at a Work Bench | Inflicts [Bleeding](https://terraria.gamepedia.com/Bleeding) | ![]() |
 | ![]() | **Blue-Noise Bola**  | Crafted from a [Noise Box (Blue)]() at a [Pre-Hardmode anvil]() |  | ![]() |
 | ![](https://i.imgur.com/aSQmxnL.png) | **Shadow Orbit**  | Crafted from a [Ball O' Hurt](https://terraria.gamepedia.com/Ball_O%27_Hurt) at an [Axle Inserter](https://github.com/Technotoad64/Elasidel-Mod/wiki/Crafting-Stations#axle-inserter) |  | ![](https://i.imgur.com/An0rVUZ.png) |
 | ![](https://i.imgur.com/FxAoQyk.png) | **Die Schnitzel**  | Crafted from a [The Meatball](https://terraria.gamepedia.com/The_Meatball) at an [Axle Inserter](https://github.com/Technotoad64/Elasidel-Mod/wiki/Crafting-Stations#axle-inserter) |  | ![](https://i.imgur.com/mpGC76x.png)
