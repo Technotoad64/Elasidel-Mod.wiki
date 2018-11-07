@@ -51,7 +51,7 @@ A crafting material is an item used to make one or more other items. Only items 
 ## Hardmode
 <details>
 
-### Pre-Plantera
+### Pre-[Plantera](https://terraria.gamepedia.com/Plantera)
 <details>
 
 | Image  | Name | Obtaining | Used to Craft | Other |
@@ -67,7 +67,7 @@ A crafting material is an item used to make one or more other items. Only items 
 | ![](https://i.imgur.com/ojHOHOv.png) | **Macabre Memorium** | TBA | TBA |  |
 </details>
 
-### Post-Plantera
+### Post-[Plantera](https://terraria.gamepedia.com/Plantera)
 <details>
 
 | Image  | Name | Obtaining | Used to Craft | Other |
@@ -80,7 +80,7 @@ A crafting material is an item used to make one or more other items. Only items 
 ¹This item is dependant on [Battle Rods](https://github.com/JPANv2/UnuBattleRods/wiki) Mod
 </details>
 
-### Post-Pillars
+### Post-[Lunatic Cultist](https://terraria.gamepedia.com/Lunatic_Cultist)
 <details>
 
 | Image  | Name | Obtaining | Used to Craft | Other |
