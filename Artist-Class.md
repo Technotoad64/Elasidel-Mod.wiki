@@ -1,6 +1,6 @@
 ## Stats
 
-**Fluidity**: how fast a painter's line can be drawn. Each painter has a maximum projectile speed, proportional to the frequency at which secondary projectiles are placed, so that the line stays largely unbroken. For example, if the projectile is 10px long, and the brush places them three times per second, the projectile's maximum speed is 30px/s. 
+**Fluidity**: how fast a painter's line can be drawn. Each painter has a maximum projectile speed, proportional to the frequency at which secondary projectiles are placed, so that the line stays largely unbroken. For example, if the projectile is 10px long, and the projectile's maximum speed is 30px/s, the brush places them three times per second. 
 
 **Permanence**: how long a painter's line lasts. Each painter has a maximum number of seconds that the secondary projectiles last.
 
@@ -250,7 +250,7 @@ The Artist class has two main types of weapons: Scribblers and Painters. All wea
 | Image  | Name | Effect | Obtaining | Buff Name |
 | :----: | :--: | ------ | --------- | :-------: |
 | ![]() | **Rainbow Crystal** | Permanently increases maximum Imagination | 3 Fallen Stars and 5 Cloud by hand | N/A |
-| ![]() | **Silverpoint Potion** | 30% increased stroke length and 25% increased damage for scribblers; scribbler projectiles move at double speed | A [Silverfish](https://github.com/Technotoad64/Elasidel-Mod/wiki/Forgotten#pre-hardmode-1), a [Graycho](https://github.com/Technotoad64/Elasidel-Mod/wiki/Crafting-Materials#pre-hardmode), and a [Bottled Water](https://terraria.gamepedia.com/Bottled_Water) at a [Placed Bottle](https://terraria.gamepedia.com/Bottle_(crafting_station))/[Alchemy Table](https://terraria.gamepedia.com/Alchemy_Table) | Pointillism |
+| ![]() | **Silverpoint Potion** | 30% increased stroke length and 30% increased damage for scribblers; scribbler projectiles move at double speed | A [Silverfish](https://github.com/Technotoad64/Elasidel-Mod/wiki/Forgotten#pre-hardmode-1), a [Graycho](https://github.com/Technotoad64/Elasidel-Mod/wiki/Crafting-Materials#pre-hardmode), and a [Bottled Water](https://terraria.gamepedia.com/Bottled_Water) at a [Placed Bottle](https://terraria.gamepedia.com/Bottle_(crafting_station))/[Alchemy Table](https://terraria.gamepedia.com/Alchemy_Table) | Pointillism |
 </details>
 
 ## Accessories
@@ -258,16 +258,20 @@ The Artist class has two main types of weapons: Scribblers and Painters. All wea
 
 | Image  | Name | Effect | Obtaining | Notes |
 | :----: | :--: | ------ | --------- | ----- |
+| ![]() | **Palette Knife** | Paint-based painters gain 20% increased fluidity | 12 [Wood](https://terraria.gamepedia.com/Wood) and 5 [Iron](https://terraria.gamepedia.com/Iron_Bar)/[Lead](https://terraria.gamepedia.com/Lead_Bar) Bars at a Work Bench |  |
 | ![]() | **Smudging Stump** | Scribbler projectiles "overshoot" the cursor, as if by momentum | 20 [Paper](https://github.com/Technotoad64/Elasidel-Mod/wiki/Crafting-Materials#pre-hardmode) and 10 [Tallow](https://github.com/Technotoad64/Elasidel-Mod/wiki/Crafting-Materials#pre-hardmode) at a Work Bench |  |
-| ![]() | **Blending Tortillon** | Scribbler projectiles "overshoot" the cursor, as if by momentum; scribbler projectiles move more quickly | Smudging Stump and TBA |  |
+| ![]() | **Blending Tortillon** | Scribbler projectiles "overshoot" the cursor, as if by momentum; scribbler projectiles move more quickly | Smudging Stump and 5 [Graycho](https://github.com/Technotoad64/Elasidel-Mod/wiki/Crafting-Materials#pre-hardmode) at a Work Bench |  |
 | ![]() | **Inkwell** | Ink-based Painters' trails randomly "drip" ink projectiles | 6 [Clay Pots](https://terraria.gamepedia.com/Clay_Pot) and a Brown, Black, Blue, Red, Purple, and Silver [Dye](https://terraria.gamepedia.com/Dyes) at a pre-hardmode anvil |  |
 | ![]() | **Paint Pot Set** | Paint-based Painters' trails randomly "drip" [Paint](https://terraria.gamepedia.com/Paintball_Gun) projectiles | 6 [Clay Pots](https://terraria.gamepedia.com/Clay_Pot) and a Red, Orange, Yellow, Green, Blue, and Violet [Paint](https://terraria.gamepedia.com/Paint) at a pre-hardmode anvil |  |
 | ![]() | **Earth's Gift** | 8% reduced Imagination consumption | Harvested from [Anthodites](https://github.com/Technotoad64/Elasidel-Mod/wiki/Cavern-Expansion#pre-hardmode-2) |  |
 | ![]() | **Pigment Flower** | 15% reduced Imagination consumption, Painters' trails randomly "drip" ink projectiles | Inkwell, Paint Pot Set, and Earth's Gift at a Tinkerer's Workshop |  |
-| ![]() | **Blotting Roll** | Ink-based weapons' projectiles are "mirrored" (Я\|R) in relation to the player, but their Setting Time and Stroke Length is halved | 40 [Paper](https://github.com/Technotoad64/Elasidel-Mod/wiki/Crafting-Materials#pre-hardmode) and a [Paint Roller](https://terraria.gamepedia.com/Paint_Roller) |  |
+| ![]() | **Blotting Roll** | Ink-based weapons' projectiles are "mirrored" (ЯR) in relation to the player, consuming a total of two times as much imagination | 40 [Paper](https://github.com/Technotoad64/Elasidel-Mod/wiki/Crafting-Materials#pre-hardmode) and a [Paint Roller](https://terraria.gamepedia.com/Paint_Roller) | "Mirrored" projectiles imitate the primary projectiles regardless of line-of-sight, homing properties, or tile collision |
 | ![]() | **Calligraphy Pounce** | When a painter's projectile touches a solid tile, instead of dissipating, it will break free of the cursor's control and ricochet from all tiles for the remaining duration of its setting time, continuing to drain Imagination | 30 [Bones](https://terraria.gamepedia.com/Bone) and 15 [Coral](https://terraria.gamepedia.com/Coral) |  |
-| ![]() | **Rorschach** | Ink-based weapons' projectiles are "mirrored" (Я\|R) and ╬ ⴻ in relation to the player, but their Setting Time and Stroke Length is halved | 40 [Paper](https://github.com/Technotoad64/Elasidel-Mod/wiki/Crafting-Materials#pre-hardmode) and a [Paint Roller](https://terraria.gamepedia.com/Paint_Roller) |  |
+| ![]() | **Bonefolder** | Non ink-based scribblers and painters' projectiles are "reflected" (ⴻ) in relation to the player, consuming a total of two times as much imagination | 50 [Eldritch Ivory](https://github.com/Technotoad64/Elasidel-Mod/wiki/Crafting-Materials#pre-plantera) and a Palette Knife | "Reflected" projectiles imitate the primary projectiles regardless of line-of-sight, homing properties, or tile collision |
+| ![]() | **The Rorschach** | Scribblers and painters' projectiles are "reflected and mirrored" (╬) in relation to the player, consuming a total of four times as much imagination | A Blotting Roll and a Bonefolder at a Tinkerer's Workshop | _"I'm not locked up in here with you..."_ |
+| ![]() | **Memorium Kaleidoscope** | Scribblers and painters' projectiles are "reflected and mirrored", then copied again at a 45° angle (❋) in relation to the player, consuming a total of eight times as much imagination; stroke length is reduced by 50% | The Rorschach and 5 of any [Memorium Bar](https://github.com/Technotoad64/Elasidel-Mod/wiki/Crafting-Materials#pre-plantera) at a Hardmode Anvil |  |
 | ![]() | **Octarin** | If Imagination reaches 0, Mana will be drained to refill it; Imagination must reach minimum then maximum naturally at least once before this can happen again | From [Van Ghost](https://github.com/Technotoad64/Elasidel-Mod/wiki/Bosses#van-ghost) Treasure Bag | Inflicts [Silenced](https://terraria.gamepedia.com/Silenced) and [Mana Sickness](https://terraria.gamepedia.com/Mana_Sickness) until unequipped |
+| ![]() | **Spectral Spirograph** | Scribblers' projectiles are "reflected and mirrored", copied again at a 45° angle, and copied again at a 22.5° angle (✺) in relation to the player, consuming a total of sixteen times as much imagination; stroke length is reduced by 50% | The Rorschach and 10 [Spectoplasm](https://github.com/Technotoad64/Elasidel-Mod/wiki/Crafting-Materials#post-plantera) at a Hardmode Anvil |
 </details>
 
 ## Armor
