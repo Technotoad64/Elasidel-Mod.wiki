@@ -350,6 +350,13 @@ The **Kishin** is an NPC that moves into a vacant house built in the Ebony biome
 ### Possible Names
 <details>
 
+* Jack
+* Al
+* Lupin
+* Fisher
+* Sonson
+* Nals
+* Mosquito
 * Rasputin
 * Asura
 * Crona
