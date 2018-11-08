@@ -250,7 +250,7 @@ The Artist class has two main types of weapons: Scribblers and Painters. All wea
 | Image  | Name | Effect | Obtaining | Buff Name |
 | :----: | :--: | ------ | --------- | :-------: |
 | ![]() | **Rainbow Crystal** | Permanently increases maximum Imagination | 3 Fallen Stars and 5 Cloud by hand | N/A |
-| ![]() | **Silverpoint Potion** | 30% increased stroke length and 30% increased damage for scribblers; scribbler projectiles move at double speed | A [Silverfish](https://github.com/Technotoad64/Elasidel-Mod/wiki/Forgotten#pre-hardmode-1), a [Graycho](https://github.com/Technotoad64/Elasidel-Mod/wiki/Crafting-Materials#pre-hardmode), and a [Bottled Water](https://terraria.gamepedia.com/Bottled_Water) at a [Placed Bottle](https://terraria.gamepedia.com/Bottle_(crafting_station))/[Alchemy Table](https://terraria.gamepedia.com/Alchemy_Table) | Pointillism |
+| ![]() | **Silverpoint Potion** | 30% increased stroke length and 30% increased damage for scribblers; scribbler projectiles move at double speed | A [Silverfish](https://github.com/Technotoad64/Elasidel-Mod/wiki/Forgotten#pre-hardmode-1), a [Graycho](https://github.com/Technotoad64/Elasidel-Mod/wiki/Crafting-Materials#pre-hardmode), and a [Bottled Water](https://terraria.gamepedia.com/Bottled_Water) at a [Placed Bottle](https://terraria.gamepedia.com/Bottle_(crafting_station))/[Alchemy Table](https://terraria.gamepedia.com/Alchemy_Table) | [Silverpoint](https://github.com/Technotoad64/Elasidel-Mod/wiki/Buffs-and-Debuffs#buffs-from-potions) |
 </details>
 
 ## Accessories
