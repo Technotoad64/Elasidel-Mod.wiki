@@ -28,7 +28,7 @@ A Forgotten biome is a very large round cavern that generates underground when a
 
 | Image | Name | Value | Chance | Notes |
 | :---: | :--: | :---: | :----: | ----- |
-| ![]() | **Silverfish** | 15 ![Silver Coin](https://d1u5p3l4wpay3k.cloudfront.net/terraria_gamepedia/4/4e/Silver_Coin.png?version=ef6f4e800d43064edf4b37feb40e8fe7) | 1:24 | Used in [Silverpoint Potion](https://github.com/Technotoad64/Elasidel-Mod/wiki/Buffs-and-Debuffs) |
+| ![]() | **Silverfish** | 15 ![Silver Coin](https://d1u5p3l4wpay3k.cloudfront.net/terraria_gamepedia/4/4e/Silver_Coin.png?version=ef6f4e800d43064edf4b37feb40e8fe7) | 1:24 | Used in [Silverpoint Potion](https://github.com/Technotoad64/Elasidel-Mod/wiki/Artist-Class#potions) |
 | ![]() | **Kerokerosene** | 1 ![Gold Coin](https://d1u5p3l4wpay3k.cloudfront.net/terraria_gamepedia/1/1f/Gold_Coin.png?version=1d8ff35fcbace590318c748278310663) | 1:50 | TBA |
 </details>
 
