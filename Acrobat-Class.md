@@ -14,6 +14,9 @@ The main types of yoyo used in the acrobat class are **sleepers** (vanilla yoyos
 <details>
 
 ### Sleepers
+
+Sleepers function identically to vanilla yoyos.
+
 <details>
 
 #### Main Progression
@@ -21,7 +24,7 @@ The main types of yoyo used in the acrobat class are **sleepers** (vanilla yoyos
 
 | Image | Name | Obtaining | Other | Projectile |
 | :---: | :--: | --------- | ----- | :--------: |
-| ![](https://i.imgur.com/2T2JrnQ.png) | **Yomega Brain of Cthulhu** | Dropped by [Crimson Hearts](https://terraria.gamepedia.com/Crimson_Heart) | Has a chance to inflict [Confused](https://terraria.gamepedia.com/Confused) | ![](https://i.imgur.com/zCYKknS.png)
+| ![](https://i.imgur.com/2T2JrnQ.png) | **Yomega Brain of Cthulhu** | Dropped by [Crimson Hearts](https://terraria.gamepedia.com/Crimson_Heart) | Inflicts [Sickly](https://github.com/Technotoad64/Elasidel-Mod/wiki/Buffs-and-Debuffs#debuffs) | ![](https://i.imgur.com/zCYKknS.png)
 | ![]() | **Colour Out of Space** | 10 [Demonite Bars](https://terraria.gamepedia.com/Demonite_Bar) and 5 [Shadow Scales](https://terraria.gamepedia.com/Shadow_Scale) | Inflicts [Sickly](https://github.com/Technotoad64/Elasidel-Mod/wiki/Buffs-and-Debuffs#debuffs) | ![]()
 | ![](https://i.imgur.com/dc9SWf8.png) | **Natalicium**  | Crafted from a [Wooden Yoyo](https://terraria.gamepedia.com/Wooden_Yoyo) and [Confetti](https://terraria.gamepedia.com/Confetti) at a [Work Bench](https://terraria.gamepedia.com/Work_Bench) | Releases confetti projectiles while used | ![](https://i.imgur.com/si9kIcD.png)
 | ![](https://i.imgur.com/209mHsL.png) | **Mayday**  | Crafted from a [Wooden Yoyo](https://terraria.gamepedia.com/Wooden_Yoyo) and [Meteorite Bars](https://terraria.gamepedia.com/Meteorite_Bar) at a [Work Bench](https://terraria.gamepedia.com/Work_Bench) | Inflicts [On Fire](https://terraria.gamepedia.com/On_Fire!) |![](https://i.imgur.com/4ask7iT.png)
@@ -55,6 +58,9 @@ The yoyos on the table below are all crafted with a [bane](https://github.com/Te
 </details>
 
 ### Loopers
+
+Loopers constantly orbit the player while in use, with the radius of the orbit determined by the position of the cursor and limited by the player's string length. 
+
 <details>
 
 | Image | Name | Obtaining | Other | Projectile |
