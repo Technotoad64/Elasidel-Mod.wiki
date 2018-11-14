@@ -136,7 +136,8 @@ Illusionists have two main types of weapons: Fields and Barriers. The fields and
 
 | Image  | Name | Effect | Obtaining | Buff Name |
 | :----: | :--: | ------ | --------- | :-------: |
-| ![]() | **Barrier Potion** | Increases Barrier placement speed and reach | Bottled Water, [Light Bulb](https://github.com/Technotoad64/Elasidel-Mod/wiki/Crafting-Materials#pre-hardmode), [Moonglow](https://terraria.gamepedia.com/Moonglow), and [Blinkroot](https://terraria.gamepedia.com/Blinkroot) | [Barrier](https://github.com/Technotoad64/Elasidel-Mod/wiki/Buffs-and-Debuffs#buffs-from-potions) |
+| ![]() | **Barrier Potion** | Increases Barrier placement speed and reach | A [Bottled Water](https://terraria.gamepedia.com/Bottled_Water), a [Light Bulb](https://github.com/Technotoad64/Elasidel-Mod/wiki/Crafting-Materials#pre-hardmode), and a [Blinkroot](https://terraria.gamepedia.com/Blinkroot) at a [Placed Bottle](https://terraria.gamepedia.com/Bottle_(crafting_station)) or [Alchemy Table](https://terraria.gamepedia.com/Alchemy_Table) | [Barrier](https://github.com/Technotoad64/Elasidel-Mod/wiki/Buffs-and-Debuffs#buffs-from-potions) |
+| ![]() | **Field Potion** | Increases Field magnification and decreases decay speed | A [Bottled Water](https://terraria.gamepedia.com/Bottled_Water), a [--](), and a [Fireblossom](https://terraria.gamepedia.com/Fireblossom) at a [Placed Bottle](https://terraria.gamepedia.com/Bottle_(crafting_station)) or [Alchemy Table](https://terraria.gamepedia.com/Alchemy_Table) | [Field]() |
 </details>
 
 ## Accessories
