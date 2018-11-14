@@ -111,7 +111,7 @@ Loopers constantly orbit the player while in use, with the radius of the orbit d
 
 | Image  | Name | Effect | Obtaining | Buff Name |
 | :----: | :--: | ------ | --------- | :-------: |
-| ![]() | **TBA** | TBA | TBA | TBA |
+| ![]() | **Prestidigitation Potion** | Increased Acrobatic damage and Dexterity | A [Bottled Water](https://terraria.gamepedia.com/Bottled_Water), a [Daybloom](https://terraria.gamepedia.com/Daybloom), and a [Pyrope](https://github.com/Technotoad64/Elasidel-Mod/wiki/Crafting-Materials#pre-boss) or [Topaz](https://terraria.gamepedia.com/Topaz) at a [Placed Bottle](https://terraria.gamepedia.com/Bottle_(crafting_station)) or [Alchemy Table](https://terraria.gamepedia.com/Alchemy_Table) | Prestidigitation |
 </details>
 
 ## Accessories
