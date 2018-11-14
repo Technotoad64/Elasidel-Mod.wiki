@@ -1,6 +1,6 @@
 **Hermeticism** is based on three main parts: alchemy, astrology, and theurgy. Alchemy already has a class (though Tremor's interpretation is closer to modern chemistry than Hermeticism's alchemy), so we can't really use it by name. Hermetic alchemy mostly revolves around the processes of distillation and fermentation, which are considered alchemical representations of creation and destruction, or birth and death. Astrology would be somewhat difficult to implement as a weapon, so it would likely work best as a theme for buffs. Hermetic astrology is the belief that, while they don't directly dictate people's actions, the stars and planets have influences on the Earth which can be predicted with relative reliability, like a weather forecast. Lastly, hermetic theurgy says that there are two types of magic: Theurgy, a divine magic that relies on an alliance with divine spirits, and Goëtia, a black magic that relies on an alliance with evil spirits. Mostly, the Hermetic class runs on a combination of ritual magic and sympathetic magic. "As above, so below."
 
-**How to use wands**: Click and hold anywhere to perform a "ritual". A ritual is a continuous attack that releases medium-damage, medium-knockback, debuff-applying projectiles around you. The projectiles behave like [Demon Scythe](https://terraria.gamepedia.com/Demon_Scythe) projectiles, moving away from you radially and gaining speed over time. Right click anywhere to release a ----- on a player (yourself included) to give them a buff. Doing this afflicts you with Divine Limitation, a debuff that prevents you from buffing any players until it runs out, effectively putting your buffing capabilities on cooldown.
+**How to use wands**: Click and hold anywhere to perform a "ritual". A ritual is a continuous attack that releases medium-damage, medium-knockback, debuff-applying projectiles around you. The projectiles behave like [Demon Scythe](https://terraria.gamepedia.com/Demon_Scythe) projectiles, moving away from you radially and gaining speed over time. Right click anywhere to spawn a Blessing at the cursor's location. Blessings are projectiles that home in on the nearest player (yourself included), ignoring tiles, and provide a buff. Spawning a Blessing afflicts you with Divine Limitation, a debuff that prevents you from buffing any players until it runs out, effectively putting your buffing capabilities on cooldown.
 
 **How to use rods**: Click somewhere not occupied by a block to place a pentacle on the ground where you clicked. After an enemy gets on or directly above it, it detonates, sending high-damage, debuff-applying projectiles in a fountain upwards (Like a Geyser trap). Right click to detonate the pentacle manually. Unlike sentries, pentacles use no mana but must be replaced after each detonation.
 
@@ -8,9 +8,9 @@ The bane that wands and rods apply depend on which payload the player is using. 
 
 ### Stats
 
-* Potency: how long an applied effect lasts, in seconds. There's buff potency, debuff potency, and bane potency. These are usually raised or lowered as one stat, though they can sometimes be affected individually.
+* Potency: how long an applied effect lasts, in seconds. The different subtypes of potency are Blessing potency, debuff potency, and bane potency.
 
-* Impurity: how long you must wait in between uses of any wand to buff, in seconds. 
+* Impurity: how long you are afflicted with Divine Limitation upon spawning a Blessing, in seconds. 
 
 * Detonation power: how high and fast a rod's projectiles go when the pentacle detonates.
 
