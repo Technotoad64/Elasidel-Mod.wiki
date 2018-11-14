@@ -1,35 +1,16 @@
 The Terraformer class is a mini-class specialised for mining, terraforming, and exploration. Weapons for the Terraformer class deal Null damage.
 Weapons that deal Null damage include the [Flare Gun](https://terraria.gamepedia.com/Flare_Gun), [Sandgun](https://terraria.gamepedia.com/Sandgun), [Pickaxes](https://terraria.gamepedia.com/Pickaxes), [Drills](https://terraria.gamepedia.com/Drills), [Axes](https://terraria.gamepedia.com/Axes), [Chainsaws](https://terraria.gamepedia.com/Chainsaws), [Hammers](https://terraria.gamepedia.com/Hammers), [Staff of Regrowth](https://terraria.gamepedia.com/Staff_of_Regrowth), [Land Mine](https://terraria.gamepedia.com/Land_Mine), [Thrown Explosives](https://terraria.gamepedia.com/Explosives_(class)), and [Thrown Waters](https://terraria.gamepedia.com/Thrown_Water).
 
-## Tools
+## Weapons
 <details>
 
-### Pickaxes
+### Swung Tools
 <details>
 
-| Image  | Name | Obtaining | Behaviour |
-| :----: | :--: | --------- | --------- |
-| ![]() | **Pink-Noise Pick** | Noise Box (Pink) at a pre-hardmode anvil |  |
+| Image  | Name | Obtaining | Pickaxe Power | Hammer Power | Axe Power |
+| :----: | :--: | --------- | :-----------: | :----------: | :-------: |
+| ![]() | **Pink-Noise Pick** | Noise Box (Pink) at a pre-hardmode anvil | 55 | 0 | 0 |
 </details>
-
-
-### Axes
-<details>
-
-| Image  | Name | Obtaining | Behaviour |
-| :----: | :--: | --------- | --------- |
-| ![]() | ** ** |  |  |
-</details>
-
-
-### Hammers
-<details>
-
-| Image  | Name | Obtaining | Behaviour |
-| :----: | :--: | --------- | --------- |
-| ![]() | ** ** |  |  |
-</details>
-
 
 ### Drills
 <details>
