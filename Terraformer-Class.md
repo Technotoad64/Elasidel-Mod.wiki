@@ -12,20 +12,11 @@ Weapons that deal Null damage include the [Flare Gun](https://terraria.gamepedia
 | ![]() | **Pink-Noise Pick** | Noise Box (Pink) at a pre-hardmode anvil | 55 | 0 | 0 |
 </details>
 
-### Drills
+### Power Tools
 <details>
 
-| Image  | Name | Obtaining | Behaviour |
-| :----: | :--: | --------- | --------- |
-| ![]() | ** ** |  |  |
-</details>
-
-
-### Chainsaws
-<details>
-
-| Image  | Name | Obtaining | Behaviour |
-| :----: | :--: | --------- | --------- |
+| Image  | Name | Obtaining | Drill Power | Jackhammer Power | Chainsaw Power |
+| :----: | :--: | --------- | :---------: | :--------------: | :------------: |
 | ![]() | ** ** |  |  |
 </details>
 
@@ -35,8 +26,8 @@ Weapons that deal Null damage include the [Flare Gun](https://terraria.gamepedia
 
 | Image  | Name | Obtaining | Behaviour |
 | :----: | :--: | --------- | --------- |
-| ![]() | **Slush Gun** | [Illegal Gun Parts](https://terraria.gamepedia.com/Illegal_Gun_Parts), 10 [Antlion Mandibles](https://terraria.gamepedia.com/Antlion_Mandible) and 5 [Sapphires](https://terraria.gamepedia.com/Sapphire) at a [Furnace](https://terraria.gamepedia.com/Furnace) |  |
-| ![]() | **Silt Gun** | [Illegal Gun Parts](https://terraria.gamepedia.com/Illegal_Gun_Parts), 10 [Antlion Mandibles](https://terraria.gamepedia.com/Antlion_Mandible) and 5 [Diamonds](https://terraria.gamepedia.com/Diamond) at a [Furnace](https://terraria.gamepedia.com/Furnace) |  |
+| ![]() | **Slush Gun** | [Illegal Gun Parts](https://terraria.gamepedia.com/Illegal_Gun_Parts), 10 [Antlion Mandibles](https://terraria.gamepedia.com/Antlion_Mandible) and 5 [Sapphires](https://terraria.gamepedia.com/Sapphire) or [Rubies]() at a [Furnace](https://terraria.gamepedia.com/Furnace) |  |
+| ![]() | **Silt Gun** | [Illegal Gun Parts](https://terraria.gamepedia.com/Illegal_Gun_Parts), 10 [Antlion Mandibles](https://terraria.gamepedia.com/Antlion_Mandible) and 5 [Diamonds](https://terraria.gamepedia.com/Diamond) or [Graphite]() at a [Furnace](https://terraria.gamepedia.com/Furnace) |  |
 </details>
 
 
