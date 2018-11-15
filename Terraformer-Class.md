@@ -1,5 +1,5 @@
 The Terraformer class is a mini-class specialised for mining, terraforming, and exploration. Weapons for the Terraformer class deal Null damage.
-Weapons that deal Null damage include the [Flare Gun](https://terraria.gamepedia.com/Flare_Gun), [Sandgun](https://terraria.gamepedia.com/Sandgun), [Pickaxes](https://terraria.gamepedia.com/Pickaxes), [Drills](https://terraria.gamepedia.com/Drills), [Axes](https://terraria.gamepedia.com/Axes), [Chainsaws](https://terraria.gamepedia.com/Chainsaws), [Hammers](https://terraria.gamepedia.com/Hammers), [Staff of Regrowth](https://terraria.gamepedia.com/Staff_of_Regrowth), [Land Mine](https://terraria.gamepedia.com/Land_Mine), [Thrown Explosives](https://terraria.gamepedia.com/Explosives_(class)), and [Thrown Waters](https://terraria.gamepedia.com/Thrown_Water).
+Weapons that deal Null damage include the [Flare Gun](https://terraria.gamepedia.com/Flare_Gun), [Sandgun](https://terraria.gamepedia.com/Sandgun), [Pickaxes](https://terraria.gamepedia.com/Pickaxes), [Drills](https://terraria.gamepedia.com/Drills), [Axes](https://terraria.gamepedia.com/Axes), [Chainsaws](https://terraria.gamepedia.com/Chainsaws), [Hammers](https://terraria.gamepedia.com/Hammers), [Staff of Regrowth](https://terraria.gamepedia.com/Staff_of_Regrowth), [Land Mine](https://terraria.gamepedia.com/Land_Mine), [Thrown Explosives](https://terraria.gamepedia.com/Explosives_(class)), and [Thrown Waters](https://terraria.gamepedia.com/Thrown_Water). Null damage is never increased by a percentage, except by things that affect all weapon damage, such as Avenger Emblem or Wrath Potion.
 
 ## Weapons
 <details>
@@ -92,7 +92,7 @@ Weapons that deal Null damage include the [Flare Gun](https://terraria.gamepedia
 
 | Image  | Name | Effect | Obtaining | Notes |
 | :----: | :--: | ------ | --------- | ----- |
-| ![](https://i.imgur.com/of3bZA2.png) | **Terraformer Emblem** | All Null damage sources deal 30 additional damage per hit | Dropped by Wall of Flesh; Crafted from a Blank Emblem | _Null damage is never increased by a percentage, except by things that affect all weapon damage, such as Avenger Emblem or Wrath Potion_ |
+| ![](https://i.imgur.com/of3bZA2.png) | **Terraformer Emblem** | All Null damage sources deal 30 additional damage per hit | Dropped by Wall of Flesh; Crafted from a Blank Emblem |  |
 </details>
 
 ## Armor
