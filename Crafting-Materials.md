@@ -92,6 +92,7 @@ A crafting material is an item used to make one or more other items. Only items 
 
 ¹This item is dependant on [Battle Rods](https://github.com/JPANv2/UnuBattleRods/wiki) Mod
 </details>
+</details>
 
 ## Vanilla item recipes
 <details>
