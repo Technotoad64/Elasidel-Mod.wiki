@@ -35,6 +35,7 @@ Sleepers function identically to vanilla yoyos.
 | ![](https://i.imgur.com/yiZnJeV.png) | **Apostolic** | Crafted from 12 [Hallowed Bars](https://terraria.gamepedia.com/Hallowed_Bar) and 20 [Cobwebs](https://terraria.gamepedia.com/Cobweb) at a [Mythril](https://terraria.gamepedia.com/Hardmode_Anvils)/[Orichalcum](https://terraria.gamepedia.com/Hardmode_Anvils) Anvil |  | ![](https://i.imgur.com/t2t8UUV.png)
 | ![](https://i.imgur.com/X6ZprNe.png) | **Victorian**  | Crafted from a [Wooden Yoyo](https://terraria.gamepedia.com/Wooden_Yoyo) and [Cogs](https://terraria.gamepedia.com/Cog) at a [Work Bench](https://terraria.gamepedia.com/Work_Bench) | Spreads damaging cogs on the ground on hit | ![](https://i.imgur.com/6NYZyv1.png)
 | ![](https://i.imgur.com/cGmGrM8.png) | **Cyber**  | Crafted from a [Wooden Yoyo](https://terraria.gamepedia.com/Wooden_Yoyo) and [Nanites](https://terraria.gamepedia.com/Nanites) at a [Work Bench](https://terraria.gamepedia.com/Work_Bench) | Inflicts [Confused](https://terraria.gamepedia.com/Confused) | ![](https://i.imgur.com/rg7HE1E.png)
+| ![]() | **Phlegmatic** | TBA | TBA | ![]() |
 </details>
 
 #### Baneful Progression
@@ -76,6 +77,7 @@ Loopers constantly orbit the player while in use, with the radius of the orbit d
 | ![](https://i.imgur.com/63CPnO1.png) | **Lumen**  | Crafted from a [Phosphorous](https://github.com/Technotoad64/Elasidel-Mod/wiki/Others) at an [Axle Inserter](https://github.com/Technotoad64/Elasidel-Mod/wiki/Crafting-Stations#axle-inserter) | Emits very bright light |
 | ![](https://i.imgur.com/5Lx66ZG.png) | **Floral**  | Crafted from a [Flower Pow](https://terraria.gamepedia.com/Flower_Pow) at an [Axle Inserter](https://github.com/Technotoad64/Elasidel-Mod/wiki/Crafting-Stations#axle-inserter) | Can shoot damaging petals at the enemy every 4 seconds (Creates a spread of 3 petals after [Golem](https://terraria.gamepedia.com/Golem) has been defeated) | ![](https://i.imgur.com/8Vz9Sxx.png) |
 | ![](https://i.imgur.com/06rJeK1.png) | **The Outsider**  | Dropped by [Martian Saucer](https://terraria.gamepedia.com/Martian_Saucer) | Creates an [Electrosphere](https://terraria.gamepedia.com/Electrosphere_Launcher) around the player as a shield when used. | ![](https://i.imgur.com/2XpxycM.png) |
+| ![]() | **Sanguine** | TBA | TBA | ![]() |
 </details>
 
 ### Off-strings
@@ -89,6 +91,7 @@ Loopers constantly orbit the player while in use, with the radius of the orbit d
 | ![](https://i.imgur.com/n2URtDP.png) | **Opes Ex Glacies**  | Crafted from an [Ice Boomerang](https://terraria.gamepedia.com/Ice_Boomerang) at an [Axle Inserter](https://github.com/Technotoad64/Elasidel-Mod/wiki/Crafting-Stations#axle-inserter) |  | ![](https://i.imgur.com/aowYCKq.png) |
 | ![](https://i.imgur.com/fYNMO73.png) | **E Lucis Circulo**  | Crafted from a [Light Disc](https://terraria.gamepedia.com/Light_Disc) at an [Axle Inserter](https://github.com/Technotoad64/Elasidel-Mod/wiki/Crafting-Stations#axle-inserter) | Throws up to 3 yoyos | ![](https://i.imgur.com/1S725yR.png)
 | ![](https://i.imgur.com/BYPAFTe.png) | **Vivi Ex Luto**  | Crafted from a [Possessed Hatchet](https://terraria.gamepedia.com/Possessed_Hatchet) at an [Axle Inserter](https://github.com/Technotoad64/Elasidel-Mod/wiki/Crafting-Stations#axle-inserter) | Throws up to 3 yoyos which home in on enemies | ![](https://i.imgur.com/u96OsuF.png) |
+| ![]() | **Melancholic** | TBA | TBA | ![]() |
 </details>
 
 ### Freehands
@@ -102,6 +105,8 @@ Loopers constantly orbit the player while in use, with the radius of the orbit d
 | ![](https://i.imgur.com/ISUDEaC.png) | **Cirque du Monde**  | Crafted from a True Chasm and a True Apostolic at a [Mythril](https://terraria.gamepedia.com/Hardmode_Anvils)/[Orichalcum](https://terraria.gamepedia.com/Hardmode_Anvils) Anvil | Creates a [Terra Blade](https://terraria.gamepedia.com/Terra_Blade) sword beam every 2 seconds towards the cursor | ![](https://i.imgur.com/QkZbLxX.png) ![](https://i.imgur.com/ZqNegZw.png)
 | ![]() | **Sage Sage**  | Found in Forest biome chest in the Dungeon | TBA |
 | ![](https://i.imgur.com/yTYYwnI.png) | **Hydrargyrum**  | Crafted from 18 [Mercurial Fragments](https://github.com/Technotoad64/Elasidel-Mod/wiki/Pillars#-mercury--mercurial-pillar) at an [Ancient Manipulator](https://terraria.gamepedia.com/Ancient_Manipulator) | Inflicts [Mercury Sickness](https://github.com/Technotoad64/Elasidel-Mod/wiki/Buffs-and-Debuffs) every 5 hits | ![](https://i.imgur.com/qRF4onW.png) ![](https://i.imgur.com/dTyiSGQ.png) |
+| ![]() | **Humorous** | TBA | TBA | ![]() |
+| ![]() | **Temperamental** | TBA | TBA | ![]() |
 </details>
 </details>
 </details>
