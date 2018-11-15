@@ -7,16 +7,17 @@ Weapons that deal Null damage include the [Flare Gun](https://terraria.gamepedia
 ### Swung Tools
 <details>
 
-| Image  | Name | Obtaining | Pickaxe Power | Hammer Power | Axe Power |
-| :----: | :--: | --------- | :-----------: | :----------: | :-------: |
-| ![]() | **Pink-Noise Pick** | Noise Box (Pink) at a pre-hardmode anvil | 55 | 0 | 0 |
+| Image  | Name | Obtaining | Pickaxe | Hammer | Axe | Use Time | Mining Speed | Damage | Knockback | Notes |
+| :----: | :--: | --------- | :-----: | :----: | :-: | :------: | :----------: | :----: | :-------: | ----- |
+| ![]() | **Pink-Noise Pick** | Noise Box (Pink) at a pre-hardmode anvil | 55% | 0% | 0% | 15 | 16 | 9 | 1.5 |
+| ![]() | **Bone Axe** | Dropped by [Undead Lumberjack](https://github.com/Technotoad64/Elasidel-Mod/wiki/Solar-Flare#pre-hardmode) | 0% | 0% | 55% | 23 | 10 | 9 | 5 |
 </details>
 
 ### Power Tools
 <details>
 
-| Image  | Name | Obtaining | Drill Power | Jackhammer Power | Chainsaw Power |
-| :----: | :--: | --------- | :---------: | :--------------: | :------------: |
+| Image  | Name | Obtaining | Drill | Jackhammer | Chainsaw | Use Time | Mining Speed | Knockback | Notes |
+| :----: | :--: | --------- | :---------: | :--------------: | :------------: | :------: | :----------: | :-------: | ----- |
 | ![]() | ** ** |  |  |
 </details>
 
@@ -99,5 +100,7 @@ Weapons that deal Null damage include the [Flare Gun](https://terraria.gamepedia
 
 | Image | Worn | Name | Obtaining | Head | Chest | Legs | Set Bonus |
 | :---: | :--: | :--: | --------- | ---- | ----- | ---- | --------- |
+| ![]() | ![]() | **Lumberjack Armor** | Dropped by [Undead Lumberjack](https://github.com/Technotoad64/Elasidel-Mod/wiki/Solar-Flare#pre-hardmode) | 1 Defense, 25% increased axe power | 1 Defense | 1 Defense | Null damage increased by 7 |
+| ![](https://i.imgur.com/3IEIjMX.png)  | ![](https://i.imgur.com/Wcs9JLk.png) | **Spelunking Helmet** | A [Mining Helmet](https://terraria.gamepedia.com/Mining_armor) and 2 [Light Bulbs](https://github.com/Technotoad64/Elasidel-Mod/wiki/Crafting-Materials#pre-hardmode) at a [Pre-Hardmode Anvil](https://terraria.gamepedia.com/Pre-Hardmode_Anvils) | 1 Defense, provides light when worn (brighter than Mining Helmet) _"Light up the night with your noggin."_ | 1 Defense | 1 Defense | (With [Mining Shirt](https://terraria.gamepedia.com/Mining_armor) and [Mining Pants](https://terraria.gamepedia.com/Mining_armor)) 30% increased mining speed
 | ![]() | ![](https://i.imgur.com/AKHZ4ue.png) ![](https://i.imgur.com/H37iEYp.png) | **Subterranean Exploration Armor (Gold)** | [Arctic Diving Gear](https://terraria.gamepedia.com/Arctic_Diving_Gear) and Spelunking Helmet at a Tinkerer's Workshop (helmet); [Mining Armor](https://terraria.gamepedia.com/Mining_armor) and [Gold](https://terraria.gamepedia.com/Gold_armor) Armor (shirt and pants) | 4 Defense, greatly [extends underwater breathing](https://terraria.gamepedia.com/Diving_Helmet), provides light (bright as held [Torch](https://terraria.gamepedia.com/Torch)), grants the [ability to swim](https://terraria.gamepedia.com/Flipper) and [extra mobility on ice](https://terraria.gamepedia.com/Ice_Skates) | 6 Defense, Null damage increased by 10, consumable Null weapons have their explosion radius increased by 1 tile | 5 Defense, Null damage increase by 5 | Provides light (bright as held [Ultrabright](https://terraria.gamepedia.com/Torch#Ultrabright_Torch) torch), 30% increased mining speed
 | ![]() | ![](https://i.imgur.com/BIhpC9t.png) ![](https://i.imgur.com/pClTDd5.png) | **Subterranean Exploration Armor (Platinum)** | [Arctic Diving Gear](https://terraria.gamepedia.com/Arctic_Diving_Gear) and Spelunking Helmet at a Tinkerer's Workshop (helmet); [Mining Armor](https://terraria.gamepedia.com/Mining_armor) and [Platinum](https://terraria.gamepedia.com/Platinum_armor) Armor (shirt and pants) | 4 Defense, greatly [extends underwater breathing](https://terraria.gamepedia.com/Diving_Helmet), provides light (bright as held [Torch](https://terraria.gamepedia.com/Torch)), grants the [ability to swim](https://terraria.gamepedia.com/Flipper) and [extra mobility on ice](https://terraria.gamepedia.com/Ice_Skates) | 6 Defense, Null damage increased by 10, consumable Null weapons have their explosion radius increased by 1 tile | 5 Defense, Null damage increase by 5 | Provides light (bright as held [Ultrabright](https://terraria.gamepedia.com/Torch#Ultrabright_Torch) torch), 30% increased mining speed
