@@ -3,7 +3,7 @@ Below is a list of content added to Cavern-level environments by the Elasidel mo
 ## Boneyard
 <details>
 
-A Boneyard is a cave similar in size and shape to a Spider Cave, lined with Bone Blocks, and with a special background wall. that increases the proportional spawn rate of [Skeletons](https://terraria.gamepedia.com/Skeleton), [Skeleton Archers](https://terraria.gamepedia.com/Skeleton_Archer), [Undead Miners](https://terraria.gamepedia.com/Undead_Miner), [Armored Skeletons](https://terraria.gamepedia.com/Armored_Skeleton), [Tim](https://terraria.gamepedia.com/Tim), [Rune Wizards](https://terraria.gamepedia.com/Rune_Wizard), [Undead Vikings](https://terraria.gamepedia.com/Undead_Viking), [Armored Vikings](https://terraria.gamepedia.com/Armored_Viking), [Hoplites](https://terraria.gamepedia.com/Hoplite), and the [Skeleton Merchant](https://terraria.gamepedia.com/Skeleton_Merchant)
+A Boneyard is a cave similar in size and shape to a Spider Cave, lined with Bone Blocks, and with a special background wall. [Skeleton Archers](https://terraria.gamepedia.com/Skeleton_Archer), [Armored Skeletons](https://terraria.gamepedia.com/Armored_Skeleton), [Tim](https://terraria.gamepedia.com/Tim), [Rune Wizards](https://terraria.gamepedia.com/Rune_Wizard), [Undead Vikings](https://terraria.gamepedia.com/Undead_Viking), [Armored Vikings](https://terraria.gamepedia.com/Armored_Viking), [Hoplites](https://terraria.gamepedia.com/Hoplite), and the [Skeleton Merchant](https://terraria.gamepedia.com/Skeleton_Merchant)
 
 ### Enemies
 <details>
