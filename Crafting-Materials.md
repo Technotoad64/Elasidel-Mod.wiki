@@ -76,9 +76,6 @@ A crafting material is an item used to make one or more other items. Only items 
 | ![](https://i.imgur.com/LovJt4u.png) | **Black Blood** | Bought from Kishin or Maniac post-Plantera | [Vajra](https://github.com/Technotoad64/Elasidel-Mod/wiki/Throwing-Class-Expanded), [Uncanny Sword](https://github.com/Technotoad64/Elasidel-Mod/wiki/Others), [Rose Thorn Storm](https://github.com/Technotoad64/Elasidel-Mod/wiki/Others), and [Arachne Head](https://github.com/Technotoad64/Elasidel-Mod/wiki/Others) |  |
 | ![](https://i.imgur.com/ul4cfzI.png) | **Cursed Cloth** | Crafted with 5 [Ectoplasm](https://terraria.gamepedia.com/Ectoplasm) and 3 [Silk](https://terraria.gamepedia.com/Silk) at a [Loom](https://terraria.gamepedia.com/Loom) | [Stijlmeester Armor](https://github.com/Technotoad64/Elasidel-Mod/wiki/Artist-Class#armor) | Can be used on a [Cursed Painting](https://github.com/Technotoad64/Elasidel-Mod/wiki/Placeables#miscellaneous) to summon [Van Ghost](https://github.com/Technotoad64/Elasidel-Mod/wiki/Bosses) |
 | ![](https://i.imgur.com/HdZ8pPd.png) | **Spectoplasm** | 15-25 dropped by [Van Ghost](https://github.com/Technotoad64/Elasidel-Mod/wiki/Bosses) | [Stijlmeester Armor](https://github.com/Technotoad64/Elasidel-Mod/wiki/Artist-Class#armor), [Spectral Spirograph](https://github.com/Technotoad64/Elasidel-Mod/wiki/Artist-Class#accessories)
-
-
-¹This item is dependant on [Battle Rods](https://github.com/JPANv2/UnuBattleRods/wiki) Mod
 </details>
 
 ### Post-[Lunatic Cultist](https://terraria.gamepedia.com/Lunatic_Cultist)
@@ -91,4 +88,17 @@ A crafting material is an item used to make one or more other items. Only items 
 | ![](https://i.imgur.com/k9h9Z4m.png) | **Tesseract Fragment** | Dropped by Tesseract Pillar; crafted from three of any fragment | [Delirium](https://github.com/Technotoad64/Elasidel-Mod/wiki/Illusionist-Class), [Tesseract Armor](https://github.com/Technotoad64/Elasidel-Mod/wiki/Illusionist-Class#armor-sets) | Illusionist |
 | ![](https://i.imgur.com/iVWX9u8.png) | **Fusion Fragment** | Dropped by Fusion Pillar; crafted from three of any fragment | [Himalayan Salt](https://github.com/Technotoad64/Elasidel-Mod/wiki/Banes), [Fusion Armor](https://github.com/Technotoad64/Elasidel-Mod/wiki/Hermeticist-Class#armor) | Hermeticist |
 | ![](https://i.imgur.com/kfGdkqW.png) | **Gas Giant Fragment¹** | Dropped by Gas Giant Pillar; crafted from three of any fragment | [TBA] | Angler |
+
+
+¹This item is dependant on [Battle Rods](https://github.com/JPANv2/UnuBattleRods/wiki) Mod
+</details>
+
+## Vanilla item recipes
+<details>
+
+| Image | Name | Obtaining | Other |
+| :---: | :--: | --------- | :---: |
+| ![](https://d1u5p3l4wpay3k.cloudfront.net/terraria_gamepedia/6/6d/Aglet.png?version=a46b69e6e3ec8235af2b98b76cf8b35c) | **[Aglet](https://terraria.gamepedia.com/Aglet)** | 5 Plastic at a Work Bench |  |
+| ![](https://d1u5p3l4wpay3k.cloudfront.net/terraria_gamepedia/d/d0/Shiny_Red_Balloon.png?version=f1fba522bc29361dda3fe89460700091) | **[Shiny Red Balloon](https://terraria.gamepedia.com/Shiny_Red_Balloon)** | 5 Plastic and 30 [Cobweb](https://terraria.gamepedia.com/Cobweb) at a Work Bench |  |
+| ![](https://d1u5p3l4wpay3k.cloudfront.net/terraria_gamepedia/b/b3/Blue_Counterweight.png?version=970e3cda4e937adc92065dba7a2a21a3) | **[Counterweight](https://terraria.gamepedia.com/Counterweight)** | 5 Plastic and 3 Red, Green, Sky Blue, Purple, Black, or Yellow [Dye](https://terraria.gamepedia.com/Dyes#Basic_Dyes) at a Pre-Hardmode Anvil |  |
 </details>
