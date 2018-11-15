@@ -9,7 +9,6 @@ Below is a list of class-specific content added in the Elasidel mod that is not 
 | Image  | Name | Obtaining | Projectile (if any) | Notes |
 | :----: | :--: | --------- | :-----------------: | ----- |
 | ![]() | Wrap Assassin | 20 [Paper](https://github.com/Technotoad64/Elasidel-Mod/wiki/Crafting-Materials#pre-hardmode) and 6 [Glass](https://terraria.gamepedia.com/Glass) at a Work Bench | ![]() | Projectile inflicts [Bleeding](https://terraria.gamepedia.com/Bleeding) |
-| ![](https://i.imgur.com/VqKK7Mp.png) | Phosphorous | 3 [Light Bulbs](https://github.com/Technotoad64/Elasidel-Mod/wiki/Crafting-Materials#pre-hardmode) at a Pre-Hardmode Anvil | ![](https://i.imgur.com/wZakus0.png) |
 | ![](https://i.imgur.com/glA9VW9.png) | Orange Phaseblade | 15 [Meteorite Bars](https://terraria.gamepedia.com/Meteorite_Bar) and 10 [Amber](https://terraria.gamepedia.com/Amber) at a [Pre-Hardmode Anvil](https://terraria.gamepedia.com/Pre-Hardmode_Anvils) |
 | ![](https://i.imgur.com/3KPIigm.png) | Ochre Phaseblade | 15 [Meteorite Bars](https://terraria.gamepedia.com/Meteorite_Bar) and 10 [Citrine]() at a [Pre-Hardmode Anvil](https://terraria.gamepedia.com/Pre-Hardmode_Anvils) |
 | ![](https://i.imgur.com/i6RFqDW.png) | Lime Phaseblade | 15 [Meteorite Bars](https://terraria.gamepedia.com/Meteorite_Bar) and 10 [Limestone]() at a [Pre-Hardmode Anvil](https://terraria.gamepedia.com/Pre-Hardmode_Anvils) |
@@ -34,7 +33,8 @@ Below is a list of class-specific content added in the Elasidel mod that is not 
 | ![](https://i.imgur.com/mGLeJYG.png) | Silver Phasesaber¹ | 50 [Crystal Shard](https://terraria.gamepedia.com/Crystal_Shard) and a Silver Phaseblade at a [Hardmode Anvil](https://terraria.gamepedia.com/Hardmode_Anvils) |
 | ![](https://i.imgur.com/fQaE8cC.gif) | Neopolitan Phasesaber¹ | 50 [Crystal Shard](https://terraria.gamepedia.com/Crystal_Shard) and a Neopolitan Phaseblade at a [Hardmode Anvil](https://terraria.gamepedia.com/Hardmode_Anvils) |
 | ![]() | Osteoacutid | Dropped by [Osteoarachnids](https://github.com/Technotoad64/Elasidel-Mod/wiki/Cavern-Expansion#boneyard) | 
-| ![](https://i.imgur.com/w7WcwV2.png) | Hywelbane | 12 Lavendrite Bars at a [Hardmode Anvil](https://terraria.gamepedia.com/Hardmode_Anvils) |
+| ![](https://i.imgur.com/w7WcwV2.png) | Hywelbane | 12 [Lavendrite Bars](https://github.com/Technotoad64/Elasidel-Mod/wiki/Crafting-Materials#pre-plantera) at a [Hardmode Anvil](https://terraria.gamepedia.com/Hardmode_Anvils) |
+| ![](https://i.imgur.com/VqKK7Mp.png) | Phosphorous | 5 [Light Bulbs](https://github.com/Technotoad64/Elasidel-Mod/wiki/Crafting-Materials#pre-hardmode) and 10 [Macabre Memorium Bars](https://github.com/Technotoad64/Elasidel-Mod/wiki/Crafting-Materials#pre-plantera) at a Hardmode Anvil | ![](https://i.imgur.com/wZakus0.png) |
 | ![]() | Shackle Spear | Dropped by [Ares](https://github.com/Technotoad64/Elasidel-Mod/wiki/Olympian-Invasion) |
 | ![](https://i.imgur.com/vvaLuXD.png) | Uncanny Sword | 5 Black Blood and a [Muramasa](https://terraria.gamepedia.com/Muramasa) at a [Hardmode Anvil](https://terraria.gamepedia.com/Hardmode_Anvils) | ![](https://i.imgur.com/PYFiAwo.gif) 
 | ![]() | Earthen Claymore | Found in Caverns biome chest in the Dungeon |
