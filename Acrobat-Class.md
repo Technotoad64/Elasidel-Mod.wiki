@@ -58,6 +58,21 @@ The yoyos on the table below are all crafted with a [bane](https://github.com/Te
 </details>
 </details>
 
+### Freehands
+<details>
+
+| Image | Name | Obtaining | Other | Projectiles |
+| :---: | :--: | --------- | ----- | :---------: |
+| ![](https://i.imgur.com/Hj4WrLt.png) | **Amnesia**  | TBA | | ![](https://i.imgur.com/ZBUYuN3.png) ![](https://i.imgur.com/CpdEWuq.png)
+| ![](https://i.imgur.com/TqrIsFD.png) | **True Chasm**  | Crafted from a [Broken Hero Sword](https://terraria.gamepedia.com/Broken_Hero_Sword) and a Chasm at a [Mythril](https://terraria.gamepedia.com/Hardmode_Anvils)/[Orichalcum](https://terraria.gamepedia.com/Hardmode_Anvils) Anvil | Creates a [True Night's Edge](https://terraria.gamepedia.com/True_Night%27s_Edge) sword beam every 5 seconds towards the cursor | ![](https://i.imgur.com/2UPia1A.png) ![](https://i.imgur.com/8RrAsbI.png)
+| ![](https://i.imgur.com/SnPeLpO.png) | **True Apostolic**  | Crafted from a [Broken Hero Sword](https://terraria.gamepedia.com/Broken_Hero_Sword) and an Apostolic at a [Mythril](https://terraria.gamepedia.com/Hardmode_Anvils)/[Orichalcum](https://terraria.gamepedia.com/Hardmode_Anvils) Anvil | Creates a [True Excalibur](https://terraria.gamepedia.com/True_Excalibur) sword beam every 4 seconds towards the cursor | ![](https://i.imgur.com/qFF6wYR.png) ![](https://i.imgur.com/E2sQ8nb.png)
+| ![](https://i.imgur.com/ISUDEaC.png) | **Cirque du Monde**  | Crafted from a True Chasm and a True Apostolic at a [Mythril](https://terraria.gamepedia.com/Hardmode_Anvils)/[Orichalcum](https://terraria.gamepedia.com/Hardmode_Anvils) Anvil | Creates a [Terra Blade](https://terraria.gamepedia.com/Terra_Blade) sword beam every 2 seconds towards the cursor | ![](https://i.imgur.com/QkZbLxX.png) ![](https://i.imgur.com/ZqNegZw.png)
+| ![]() | **Sage Sage**  | Found in Forest biome chest in the Dungeon | TBA |
+| ![](https://i.imgur.com/yTYYwnI.png) | **Hydrargyrum**  | Crafted from 18 [Mercurial Fragments](https://github.com/Technotoad64/Elasidel-Mod/wiki/Pillars#-mercury--mercurial-pillar) at an [Ancient Manipulator](https://terraria.gamepedia.com/Ancient_Manipulator) | Inflicts [Mercury Sickness](https://github.com/Technotoad64/Elasidel-Mod/wiki/Buffs-and-Debuffs) every 5 hits | ![](https://i.imgur.com/qRF4onW.png) ![](https://i.imgur.com/dTyiSGQ.png) |
+| ![]() | **Humorous** | TBA | TBA | ![]() |
+| ![]() | **Temperamental** | TBA | TBA | ![]() |
+</details>
+
 ### Loopers
 
 Loopers constantly orbit the player while in use, with the radius of the orbit determined by the position of the cursor and limited by the player's string length. 
@@ -66,8 +81,6 @@ Loopers constantly orbit the player while in use, with the radius of the orbit d
 
 | Image | Name | Obtaining | Other | Projectile |
 | :---: | :--: | --------- | ----- | :--------: |
-| ![]() | **Whirligig Buzzer** | 20 [Paper](https://github.com/Technotoad64/Elasidel-Mod/wiki/Crafting-Materials#pre-hardmode) at a Work Bench | Inflicts [Bleeding](https://terraria.gamepedia.com/Bleeding) | ![]() |
-| ![]() | **Blue-Noise Bola**  | Crafted from a [Noise Box (Blue)]() at a [Pre-Hardmode anvil]() |  | ![]() |
 | ![](https://i.imgur.com/aSQmxnL.png) | **Shadow Orbit**  | Crafted from a [Ball O' Hurt](https://terraria.gamepedia.com/Ball_O%27_Hurt) at an [Axle Inserter](https://github.com/Technotoad64/Elasidel-Mod/wiki/Crafting-Stations#axle-inserter) |  | ![](https://i.imgur.com/An0rVUZ.png) |
 | ![](https://i.imgur.com/FxAoQyk.png) | **Die Schnitzel**  | Crafted from a [The Meatball](https://terraria.gamepedia.com/The_Meatball) at an [Axle Inserter](https://github.com/Technotoad64/Elasidel-Mod/wiki/Crafting-Stations#axle-inserter) |  | ![](https://i.imgur.com/mpGC76x.png)
 | ![](https://i.imgur.com/6gkGXh5.png) | **Duolunic**  | Crafted from a [Blue Moon](https://terraria.gamepedia.com/Blue_Moon) at an [Axle Inserter](https://github.com/Technotoad64/Elasidel-Mod/wiki/Crafting-Stations#axle-inserter) | Emits Light | ![](https://i.imgur.com/MtO4nYX.png) |
@@ -94,20 +107,13 @@ Loopers constantly orbit the player while in use, with the radius of the orbit d
 | ![]() | **Melancholic** | TBA | TBA | ![]() |
 </details>
 
-### Freehands
+### Slings
 <details>
 
-| Image | Name | Obtaining | Other | Projectiles |
-| :---: | :--: | --------- | ----- | :---------: |
-| ![](https://i.imgur.com/Hj4WrLt.png) | **Amnesia**  | TBA | | ![](https://i.imgur.com/ZBUYuN3.png) ![](https://i.imgur.com/CpdEWuq.png)
-| ![](https://i.imgur.com/TqrIsFD.png) | **True Chasm**  | Crafted from a [Broken Hero Sword](https://terraria.gamepedia.com/Broken_Hero_Sword) and a Chasm at a [Mythril](https://terraria.gamepedia.com/Hardmode_Anvils)/[Orichalcum](https://terraria.gamepedia.com/Hardmode_Anvils) Anvil | Creates a [True Night's Edge](https://terraria.gamepedia.com/True_Night%27s_Edge) sword beam every 5 seconds towards the cursor | ![](https://i.imgur.com/2UPia1A.png) ![](https://i.imgur.com/8RrAsbI.png)
-| ![](https://i.imgur.com/SnPeLpO.png) | **True Apostolic**  | Crafted from a [Broken Hero Sword](https://terraria.gamepedia.com/Broken_Hero_Sword) and an Apostolic at a [Mythril](https://terraria.gamepedia.com/Hardmode_Anvils)/[Orichalcum](https://terraria.gamepedia.com/Hardmode_Anvils) Anvil | Creates a [True Excalibur](https://terraria.gamepedia.com/True_Excalibur) sword beam every 4 seconds towards the cursor | ![](https://i.imgur.com/qFF6wYR.png) ![](https://i.imgur.com/E2sQ8nb.png)
-| ![](https://i.imgur.com/ISUDEaC.png) | **Cirque du Monde**  | Crafted from a True Chasm and a True Apostolic at a [Mythril](https://terraria.gamepedia.com/Hardmode_Anvils)/[Orichalcum](https://terraria.gamepedia.com/Hardmode_Anvils) Anvil | Creates a [Terra Blade](https://terraria.gamepedia.com/Terra_Blade) sword beam every 2 seconds towards the cursor | ![](https://i.imgur.com/QkZbLxX.png) ![](https://i.imgur.com/ZqNegZw.png)
-| ![]() | **Sage Sage**  | Found in Forest biome chest in the Dungeon | TBA |
-| ![](https://i.imgur.com/yTYYwnI.png) | **Hydrargyrum**  | Crafted from 18 [Mercurial Fragments](https://github.com/Technotoad64/Elasidel-Mod/wiki/Pillars#-mercury--mercurial-pillar) at an [Ancient Manipulator](https://terraria.gamepedia.com/Ancient_Manipulator) | Inflicts [Mercury Sickness](https://github.com/Technotoad64/Elasidel-Mod/wiki/Buffs-and-Debuffs) every 5 hits | ![](https://i.imgur.com/qRF4onW.png) ![](https://i.imgur.com/dTyiSGQ.png) |
-| ![]() | **Humorous** | TBA | TBA | ![]() |
-| ![]() | **Temperamental** | TBA | TBA | ![]() |
-</details>
+| Image | Name | Obtaining | Other | Projectile |
+| :---: | :--: | --------- | ----- | :--------: |
+| ![]() | **Whirligig Buzzer** | 20 [Paper](https://github.com/Technotoad64/Elasidel-Mod/wiki/Crafting-Materials#pre-hardmode) at a Work Bench | Inflicts [Bleeding](https://terraria.gamepedia.com/Bleeding) | ![]() |
+| ![]() | **Blue-Noise Bola**  | Crafted from a [Noise Box (Blue)]() at a [Pre-Hardmode anvil]() |  | ![]() |
 </details>
 </details>
 
