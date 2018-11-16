@@ -95,6 +95,7 @@ Loopers constantly orbit the player while in use, with the radius of the orbit d
 
 | Image | Name | Obtaining | Other | Projectile |
 | :---: | :--: | --------- | ----- | :--------: |
+| ![]() | **Alaskan**  | Crafted from 5 [Rotten Chunks](https://terraria.gamepedia.com/Rotten_Chunk)/[Vertebrae](https://terraria.gamepedia.com/Vertebrae) | Two projectiles orbit in opposite directions | ![](https://i.imgur.com/An0rVUZ.png) |
 | ![](https://i.imgur.com/aSQmxnL.png) | **Shadow Orbit**  | Crafted from a [Ball O' Hurt](https://terraria.gamepedia.com/Ball_O%27_Hurt) at an [Axle Inserter](https://github.com/Technotoad64/Elasidel-Mod/wiki/Crafting-Stations#axle-inserter) |  | ![](https://i.imgur.com/An0rVUZ.png) |
 | ![](https://i.imgur.com/FxAoQyk.png) | **Die Schnitzel**  | Crafted from a [The Meatball](https://terraria.gamepedia.com/The_Meatball) at an [Axle Inserter](https://github.com/Technotoad64/Elasidel-Mod/wiki/Crafting-Stations#axle-inserter) |  | ![](https://i.imgur.com/mpGC76x.png)
 | ![](https://i.imgur.com/6gkGXh5.png) | **Duolunic**  | Crafted from a [Blue Moon](https://terraria.gamepedia.com/Blue_Moon) at an [Axle Inserter](https://github.com/Technotoad64/Elasidel-Mod/wiki/Crafting-Stations#axle-inserter) | Emits Light | ![](https://i.imgur.com/MtO4nYX.png) |
@@ -116,6 +117,7 @@ Loopers constantly orbit the player while in use, with the radius of the orbit d
 | ![](https://i.imgur.com/Rsfe0Kz.png) | **Timor Tredecim**  | Crafted from a [Bloody Machete](https://terraria.gamepedia.com/Bloody_Machete) at an [Axle Inserter](https://github.com/Technotoad64/Elasidel-Mod/wiki/Crafting-Stations#axle-inserter) |  | ![](https://i.imgur.com/1JIPv0g.png) |
 | ![](https://i.imgur.com/OAsjRjd.png) | **Cantata**  | Crafted from an [Enchanted Boomerang](https://terraria.gamepedia.com/Enchanted_Boomerang) at an [Axle Inserter](https://github.com/Technotoad64/Elasidel-Mod/wiki/Crafting-Stations#axle-inserter) |  | ![](https://i.imgur.com/fFGdZbB.png) |
 | ![](https://i.imgur.com/n2URtDP.png) | **Opes Ex Glacies**  | Crafted from an [Ice Boomerang](https://terraria.gamepedia.com/Ice_Boomerang) at an [Axle Inserter](https://github.com/Technotoad64/Elasidel-Mod/wiki/Crafting-Stations#axle-inserter) |  | ![](https://i.imgur.com/aowYCKq.png) |
+| ![]() | **Annular**  | Dropped by [Frankenstein](https://terraria.gamepedia.com/Frankenstein) (2.5% chance) | Throws up to 3 juggling rings | ![](https://i.imgur.com/1S725yR.png)
 | ![](https://i.imgur.com/fYNMO73.png) | **E Lucis Circulo**  | Crafted from a [Light Disc](https://terraria.gamepedia.com/Light_Disc) at an [Axle Inserter](https://github.com/Technotoad64/Elasidel-Mod/wiki/Crafting-Stations#axle-inserter) | Throws up to 3 yoyos | ![](https://i.imgur.com/1S725yR.png)
 | ![](https://i.imgur.com/BYPAFTe.png) | **Vivi Ex Luto**  | Crafted from a [Possessed Hatchet](https://terraria.gamepedia.com/Possessed_Hatchet) at an [Axle Inserter](https://github.com/Technotoad64/Elasidel-Mod/wiki/Crafting-Stations#axle-inserter) | Throws up to 3 yoyos which home in on enemies | ![](https://i.imgur.com/u96OsuF.png) |
 | ![]() | **Melancholic** | TBA | TBA | ![]() |
