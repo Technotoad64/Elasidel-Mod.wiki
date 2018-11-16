@@ -81,7 +81,7 @@ Spinners travel along the floor [... one-block climbs slope run... two-or-more-b
 
 | Image | Name | Obtaining | Other | Projectiles |
 | :---: | :--: | --------- | ----- | :---------: |
-
+| ![]() | **Choleric** | TBA | TBA | ![]() |
 </details>
 
 ### Loopers
@@ -125,6 +125,7 @@ Loopers constantly orbit the player while in use, with the radius of the orbit d
 | :---: | :--: | --------- | ----- | :--------: |
 | ![]() | **Whirligig Buzzer** | 20 [Paper](https://github.com/Technotoad64/Elasidel-Mod/wiki/Crafting-Materials#pre-hardmode) at a Work Bench | Inflicts [Bleeding](https://terraria.gamepedia.com/Bleeding) | ![]() |
 | ![]() | **Blue-Noise Bola**  | Crafted from a [Noise Box (Blue)]() at a [Pre-Hardmode anvil]() |  | ![]() |
+| ![]() | **Spider Bola**  | Dropped by [Black Recluse](https://terraria.gamepedia.com/Black_Recluse) (2.5% chance) | Inflicts [Webbed](https://terraria.gamepedia.com/Webbed) | ![]() |
 </details>
 </details>
 
