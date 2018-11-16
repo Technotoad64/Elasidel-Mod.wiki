@@ -81,6 +81,9 @@ Spinners travel along the floor [... one-block climbs slope run... two-or-more-b
 
 | Image | Name | Obtaining | Other | Projectiles |
 | :---: | :--: | --------- | ----- | :---------: |
+| ![]() | **Ceramic Spinning-Plate** | A [Bowl](https://terraria.gamepedia.com/Bowl) and 1 [Wood](https://terraria.gamepedia.com/Wood) at an [Axle Inserter](https://github.com/Technotoad64/Elasidel-Mod/wiki/Placeables#axle-inserter) | TBA | ![]() |
+| ![]() | **Glass Spinning-Plate** | A [Glass Bowl](https://terraria.gamepedia.com/Bowl) and 1 [Wood](https://terraria.gamepedia.com/Wood) at an [Axle Inserter](https://github.com/Technotoad64/Elasidel-Mod/wiki/Placeables#axle-inserter) | TBA | ![]() |
+| ![]() | **Dynasty Spinning-Plate** | A [Dynasty Bowl](https://terraria.gamepedia.com/Bowl) and 1 [Wood](https://terraria.gamepedia.com/Wood) at an [Axle Inserter](https://github.com/Technotoad64/Elasidel-Mod/wiki/Placeables#axle-inserter) | TBA | ![]() |
 | ![]() | **Choleric** | TBA | TBA | ![]() |
 </details>
 
