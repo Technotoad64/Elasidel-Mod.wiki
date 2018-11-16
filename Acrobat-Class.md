@@ -73,6 +73,17 @@ The yoyos on the table below are all crafted with a [bane](https://github.com/Te
 | ![]() | **Temperamental** | TBA | TBA | ![]() |
 </details>
 
+### Spinners
+
+Spinners travel along the floor [... one-block climbs slope run... two-or-more-block bounce and u-turn...]
+
+<details>
+
+| Image | Name | Obtaining | Other | Projectiles |
+| :---: | :--: | --------- | ----- | :---------: |
+
+</details>
+
 ### Loopers
 
 Loopers constantly orbit the player while in use, with the radius of the orbit determined by the position of the cursor and limited by the player's string length. 
