@@ -63,9 +63,9 @@ A crafting material is an item used to make one or more other items. Only items 
 | ![](https://i.imgur.com/9wnsXtz.png) | **Lavendrite Bar** | Crafted from a [Demonite Bar](https://terraria.gamepedia.com/Demonite_Bar), [Crimtane Bar](https://terraria.gamepedia.com/Crimtane_Bar), and [Hallowed Bar](https://terraria.gamepedia.com/Hallowed_Bar) | [Hywelbane](https://github.com/Technotoad64/Elasidel-Mod/wiki/Others)
 | ![](https://i.imgur.com/9Szcd6W.png) | **Blue Thread** | Crafted with 3 [Hallowed Seeds](https://terraria.gamepedia.com/Hallowed_Seeds) at a [Loom](https://terraria.gamepedia.com/Loom) | Blue Glove |  |
 | ![](https://i.imgur.com/t3wAIwW.png) | **Scorching Memorium Bar** | TBA | [Memorium Kaleidoscope](https://github.com/Technotoad64/Elasidel-Mod/wiki/Artist-Class#accessories) |  |
-| ![](https://i.imgur.com/bOMd08F.png) | **Frigid Memorium Bar** | TBA | [Memorium Kaleidoscope](https://github.com/Technotoad64/Elasidel-Mod/wiki/Artist-Class#accessories) |  |
+| ![](https://i.imgur.com/bOMd08F.png) | **Frigid Memorium Bar** | TBA | [Memorium Kaleidoscope](https://github.com/Technotoad64/Elasidel-Mod/wiki/Artist-Class#accessories), [Alaskan](https://github.com/Technotoad64/Elasidel-Mod/wiki/Acrobat-Class#loopers) |  |
 | ![](https://i.imgur.com/p7eDr6o.png) | **Verdant Memorium Bar** | TBA | [Memorium Kaleidoscope](https://github.com/Technotoad64/Elasidel-Mod/wiki/Artist-Class#accessories) |  |
-| ![](https://i.imgur.com/ojHOHOv.png) | **Macabre Memorium Bar** | TBA | [Memorium Kaleidoscope](https://github.com/Technotoad64/Elasidel-Mod/wiki/Artist-Class#accessories) |  |
+| ![](https://i.imgur.com/ojHOHOv.png) | **Macabre Memorium Bar** | TBA | [Memorium Kaleidoscope](https://github.com/Technotoad64/Elasidel-Mod/wiki/Artist-Class#accessories), [Phosphorous](https://github.com/Technotoad64/Elasidel-Mod/wiki/Other-Classes#melee) |  |
 </details>
 
 ### Post-[Plantera](https://terraria.gamepedia.com/Plantera)
