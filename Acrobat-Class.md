@@ -8,7 +8,7 @@
 
 The acrobat class takes the yoyos out of melee and expands on them, similarly to Expanded Sentries taking the sentries out of summoning. The acrobat class's yoyos include yoyos that are used to do techniques (other than "sleeping", which is when the yoyo is kept spinning at the end of its uncoiled string and is how Terraria yoyos are used normally) such as looping (where the yoyo is kept in constant revolution around the hand), off-string (where the yoyo is not tied directly to the string, allowing the yoyo to be thrown from the string and then caught on the string again) or freehand (where the yoyo's string ends in a counterweight instead of being tied to the user's hand, allowing the counterweight to be thrown from hand to hand). The acrobat class also features some things that are similar to yoyos, such as diabolos (which is like a combination of yoyo and juggling, and involves the manipulation of two sticks).
 
-The main types of yoyo used in the acrobat class are **sleepers** (vanilla yoyos), **loopers** (which revolve around the player), **off-string** (which behave like chakram, except they are affected by gravity), and **freehands** (which closely revolve around a counterweight that behaves like a sleeper).
+The main types of yoyo used in the acrobat class are **sleepers** (vanilla yoyos), **loopers** (which revolve around the player), **off-string** (), and **freehands** (which closely revolve around a counterweight that behaves like a sleeper).
 
 ## Weapons
 <details>
@@ -59,6 +59,9 @@ The yoyos on the table below are all crafted with a [bane](https://github.com/Te
 </details>
 
 ### Freehands
+
+Freehands function like sleepers, except the cursor-controlled projectile has the appearance and damage of a counterweight and the "real" main projectile very closely orbits it.
+
 <details>
 
 | Image | Name | Obtaining | Other | Projectiles |
@@ -68,47 +71,49 @@ The yoyos on the table below are all crafted with a [bane](https://github.com/Te
 | ![](https://i.imgur.com/SnPeLpO.png) | **True Apostolic**  | Crafted from a [Broken Hero Sword](https://terraria.gamepedia.com/Broken_Hero_Sword) and an Apostolic at a [Mythril](https://terraria.gamepedia.com/Hardmode_Anvils)/[Orichalcum](https://terraria.gamepedia.com/Hardmode_Anvils) Anvil | Creates a [True Excalibur](https://terraria.gamepedia.com/True_Excalibur) sword beam every 4 seconds towards the cursor | ![](https://i.imgur.com/qFF6wYR.png) ![](https://i.imgur.com/E2sQ8nb.png)
 | ![](https://i.imgur.com/ISUDEaC.png) | **Cirque du Monde**  | Crafted from a True Chasm and a True Apostolic at a [Mythril](https://terraria.gamepedia.com/Hardmode_Anvils)/[Orichalcum](https://terraria.gamepedia.com/Hardmode_Anvils) Anvil | Creates a [Terra Blade](https://terraria.gamepedia.com/Terra_Blade) sword beam every 2 seconds towards the cursor | ![](https://i.imgur.com/QkZbLxX.png) ![](https://i.imgur.com/ZqNegZw.png)
 | ![]() | **Sage Sage**  | Found in Forest biome chest in the Dungeon | TBA |
-| ![](https://i.imgur.com/yTYYwnI.png) | **Hydrargyrum**  | Crafted from 18 [Mercurial Fragments](https://github.com/Technotoad64/Elasidel-Mod/wiki/Pillars#-mercury--mercurial-pillar) at an [Ancient Manipulator](https://terraria.gamepedia.com/Ancient_Manipulator) | Inflicts [Mercury Sickness](https://github.com/Technotoad64/Elasidel-Mod/wiki/Buffs-and-Debuffs) every 5 hits | ![](https://i.imgur.com/qRF4onW.png) ![](https://i.imgur.com/dTyiSGQ.png) |
+| ![](https://i.imgur.com/yTYYwnI.png) | **Hydrargyrum**  | Crafted from 18 [Mercurial Fragments](https://github.com/Technotoad64/Elasidel-Mod/wiki/Crafting-Materials#post-lunatic-cultist) at an [Ancient Manipulator](https://terraria.gamepedia.com/Ancient_Manipulator) | Inflicts [Mercury Sickness](https://github.com/Technotoad64/Elasidel-Mod/wiki/Buffs-and-Debuffs) every 5 hits | ![](https://i.imgur.com/qRF4onW.png) ![](https://i.imgur.com/dTyiSGQ.png) |
 | ![]() | **Humorous** | TBA | TBA | ![]() |
 | ![]() | **Temperamental** | TBA | TBA | ![]() |
 </details>
 
 ### Spinners
 
-Spinners travel along the floor [... one-block climbs slope run... two-or-more-block bounce and u-turn...]
-
-<details>
-
-| Image | Name | Obtaining | Other | Projectiles |
-| :---: | :--: | --------- | ----- | :---------: |
-| ![]() | **Ceramic Spinning-Plate** | A [Bowl](https://terraria.gamepedia.com/Bowl) and 1 [Wood](https://terraria.gamepedia.com/Wood) at an [Axle Inserter](https://github.com/Technotoad64/Elasidel-Mod/wiki/Placeables#axle-inserter) | TBA | ![]() |
-| ![]() | **Glass Spinning-Plate** | A [Glass Bowl](https://terraria.gamepedia.com/Bowl) and 1 [Wood](https://terraria.gamepedia.com/Wood) at an [Axle Inserter](https://github.com/Technotoad64/Elasidel-Mod/wiki/Placeables#axle-inserter) | TBA | ![]() |
-| ![]() | **Dynasty Spinning-Plate** | A [Dynasty Bowl](https://terraria.gamepedia.com/Bowl) and 1 [Wood](https://terraria.gamepedia.com/Wood) at an [Axle Inserter](https://github.com/Technotoad64/Elasidel-Mod/wiki/Placeables#axle-inserter) | TBA | ![]() |
-| ![]() | **Choleric** | TBA | TBA | ![]() |
-</details>
-
-### Loopers
-
-Loopers constantly orbit the player while in use, with the radius of the orbit determined by the position of the cursor and limited by the player's string length. 
+Spinners are deployed on click, traveling along the floor, whether solid tile or platform, in a straight line. If a spinner meets a slope or one-tile ascent, it will climb it. If a spinner meets a two-tiles-or-more ascent, it will begin traveling in the opposite direction. Other weapons can be used while a spinner is still deployed.
 
 <details>
 
 | Image | Name | Obtaining | Other | Projectile |
 | :---: | :--: | --------- | ----- | :--------: |
-| ![]() | **Alaskan**  | Crafted from 5 [Rotten Chunks](https://terraria.gamepedia.com/Rotten_Chunk)/[Vertebrae](https://terraria.gamepedia.com/Vertebrae) | Two projectiles orbit in opposite directions | ![](https://i.imgur.com/An0rVUZ.png) |
-| ![](https://i.imgur.com/aSQmxnL.png) | **Shadow Orbit**  | Crafted from a [Ball O' Hurt](https://terraria.gamepedia.com/Ball_O%27_Hurt) at an [Axle Inserter](https://github.com/Technotoad64/Elasidel-Mod/wiki/Crafting-Stations#axle-inserter) |  | ![](https://i.imgur.com/An0rVUZ.png) |
-| ![](https://i.imgur.com/FxAoQyk.png) | **Die Schnitzel**  | Crafted from a [The Meatball](https://terraria.gamepedia.com/The_Meatball) at an [Axle Inserter](https://github.com/Technotoad64/Elasidel-Mod/wiki/Crafting-Stations#axle-inserter) |  | ![](https://i.imgur.com/mpGC76x.png)
-| ![](https://i.imgur.com/6gkGXh5.png) | **Duolunic**  | Crafted from a [Blue Moon](https://terraria.gamepedia.com/Blue_Moon) at an [Axle Inserter](https://github.com/Technotoad64/Elasidel-Mod/wiki/Crafting-Stations#axle-inserter) | Emits Light | ![](https://i.imgur.com/MtO4nYX.png) |
-| ![](https://i.imgur.com/Kx565i0.png) | **Heliorage**  | Crafted from a [Sunfury](https://terraria.gamepedia.com/Sunfury) at an [Axle Inserter](https://github.com/Technotoad64/Elasidel-Mod/wiki/Crafting-Stations#axle-inserter) | Emits light and has a 10% chance to inflict [On Fire!](https://terraria.gamepedia.com/On_Fire!) | ![](https://i.imgur.com/Xro5ytL.png)
-| ![](https://cdn.discordapp.com/attachments/415678470417416202/423593145499123713/De_Wae.png) | **Sebonzakura**  | Crafted from a [Dao of Pow](https://terraria.gamepedia.com/Dao_of_Pow) at an [Axle Inserter](https://github.com/Technotoad64/Elasidel-Mod/wiki/Crafting-Stations#axle-inserter) | 1/7 chance to inflict [Confused](https://terraria.gamepedia.com/Confused) on hit | ![](https://i.imgur.com/IHXlZUP.png) |
-| ![]() | **Olympic Hammer**  | Dropped by [Hermes](https://github.com/Technotoad64/Elasidel-Mod/wiki/Olympian-Invasion) |  |
-| ![](https://i.imgur.com/63CPnO1.png) | **Lumen**  | Crafted from a [Phosphorous](https://github.com/Technotoad64/Elasidel-Mod/wiki/Others) at an [Axle Inserter](https://github.com/Technotoad64/Elasidel-Mod/wiki/Crafting-Stations#axle-inserter) | Emits very bright light |
-| ![](https://i.imgur.com/5Lx66ZG.png) | **Floral**  | Crafted from a [Flower Pow](https://terraria.gamepedia.com/Flower_Pow) at an [Axle Inserter](https://github.com/Technotoad64/Elasidel-Mod/wiki/Crafting-Stations#axle-inserter) | Can shoot damaging petals at the enemy every 4 seconds (Creates a spread of 3 petals after [Golem](https://terraria.gamepedia.com/Golem) has been defeated) | ![](https://i.imgur.com/8Vz9Sxx.png) |
-| ![](https://i.imgur.com/06rJeK1.png) | **The Outsider**  | Dropped by [Martian Saucer](https://terraria.gamepedia.com/Martian_Saucer) | Creates an [Electrosphere](https://terraria.gamepedia.com/Electrosphere_Launcher) around the player as a shield when used. | ![](https://i.imgur.com/2XpxycM.png) |
-| ![]() | **Sanguine** | TBA | TBA | ![]() |
+| ![]() | **Ceramic Spinning-Plate** | A [Bowl](https://terraria.gamepedia.com/Bowl) and 1 [Wood](https://terraria.gamepedia.com/Wood) at an [Axle Inserter](https://github.com/Technotoad64/Elasidel-Mod/wiki/Placeables#axle-inserter) | Two tiles tall | ![](https://i.imgur.com/SM39A0s.gif) |
+| ![]() | **Glass Spinning-Plate** | A [Glass Bowl](https://terraria.gamepedia.com/Bowl) and 1 [Wood](https://terraria.gamepedia.com/Wood) at an [Axle Inserter](https://github.com/Technotoad64/Elasidel-Mod/wiki/Placeables#axle-inserter) | Two tiles tall | ![](https://i.imgur.com/GbHuwAA.gif) |
+| ![]() | **Dynasty Spinning-Plate** | A [Dynasty Bowl](https://terraria.gamepedia.com/Bowl) and 1 [Wood](https://terraria.gamepedia.com/Wood) at an [Axle Inserter](https://github.com/Technotoad64/Elasidel-Mod/wiki/Placeables#axle-inserter) | Two tiles tall | ![](https://i.imgur.com/4pFGigQ.gif) |
+| ![]() | **Choleric** | TBA | TBA | ![]() |
+</details>
+
+### Loopers
+
+Loopers constantly orbit the player while in use, with the radius of the orbit determined by the position of the cursor and limited by the player's string length. Loopers have infinite pierce and ignore tile collisions.
+
+<details>
+
+| Image | Name | Obtaining | Other | Projectiles |
+| :---: | :--: | --------- | ----- | :---------: |
+| ![](https://i.imgur.com/aSQmxnL.png) | **Shadow Orbit**  | Crafted from a [Ball O' Hurt](https://terraria.gamepedia.com/Ball_O%27_Hurt) at an [Axle Inserter](https://github.com/Technotoad64/Elasidel-Mod/wiki/Crafting-Stations#axle-inserter) |  | 1 ![](https://i.imgur.com/An0rVUZ.png) |
+| ![](https://i.imgur.com/FxAoQyk.png) | **Die Schnitzel**  | Crafted from a [The Meatball](https://terraria.gamepedia.com/The_Meatball) at an [Axle Inserter](https://github.com/Technotoad64/Elasidel-Mod/wiki/Crafting-Stations#axle-inserter) |  | 1 ![](https://i.imgur.com/mpGC76x.png)
+| ![](https://i.imgur.com/6gkGXh5.png) | **Duolunic**  | Crafted from a [Blue Moon](https://terraria.gamepedia.com/Blue_Moon) at an [Axle Inserter](https://github.com/Technotoad64/Elasidel-Mod/wiki/Crafting-Stations#axle-inserter) | Emits Light | 2 ![](https://i.imgur.com/MtO4nYX.png) |
+| ![](https://i.imgur.com/Kx565i0.png) | **Heliorage**  | Crafted from a [Sunfury](https://terraria.gamepedia.com/Sunfury) at an [Axle Inserter](https://github.com/Technotoad64/Elasidel-Mod/wiki/Crafting-Stations#axle-inserter) | Emits light and has a 10% chance to inflict [On Fire!](https://terraria.gamepedia.com/On_Fire!) | 3 ![](https://i.imgur.com/Xro5ytL.png)
+| ![](https://cdn.discordapp.com/attachments/415678470417416202/423593145499123713/De_Wae.png) | **Sebonzakura**  | Crafted from a [Dao of Pow](https://terraria.gamepedia.com/Dao_of_Pow) at an [Axle Inserter](https://github.com/Technotoad64/Elasidel-Mod/wiki/Crafting-Stations#axle-inserter) | 15% chance to inflict [Confused](https://terraria.gamepedia.com/Confused) on hit | 2 ![](https://i.imgur.com/IHXlZUP.png) |
+| ![]() | **Alaskan** | Crafted from 10 [Rotten Chunks](https://terraria.gamepedia.com/Rotten_Chunk)/[Vertebrae](https://terraria.gamepedia.com/Vertebrae) | Projectiles orbit in opposite directions | 3 ![](https://i.imgur.com/An0rVUZ.png) |
+| ![](https://i.imgur.com/63CPnO1.png) | **Lumen**  | Crafted from a [Phosphorous](https://github.com/Technotoad64/Elasidel-Mod/wiki/Other-Classes) at an [Axle Inserter](https://github.com/Technotoad64/Elasidel-Mod/wiki/Crafting-Stations#axle-inserter) | Emits very bright light | 3 ![]() |
+| ![](https://i.imgur.com/5Lx66ZG.png) | **Floral**  | Crafted from a [Flower Pow](https://terraria.gamepedia.com/Flower_Pow) at an [Axle Inserter](https://github.com/Technotoad64/Elasidel-Mod/wiki/Crafting-Stations#axle-inserter) | Can shoot damaging petals at the enemy every 4 seconds (Creates a spread of 3 petals after [Golem](https://terraria.gamepedia.com/Golem) has been defeated) | 3 ![](https://i.imgur.com/8Vz9Sxx.png) |
+| ![](https://i.imgur.com/06rJeK1.png) | **The Outsider**  | Dropped by [Martian Saucer](https://terraria.gamepedia.com/Martian_Saucer) | Creates an [Electrosphere](https://terraria.gamepedia.com/Electrosphere_Launcher) around the player as a shield when used. | 1 ![](https://i.imgur.com/2XpxycM.png) |
+| ![](https://i.imgur.com/lqIIfKw.png) | **Sanguine** | TBA | TBA | 4 ![]() |
 </details>
 
 ### Off-strings
+
+Off-strings are thrown and cannot be used again until they return, like boomerangs. Unlike boomerangs, off-strings obey gravity and bounce from tiles an unlimited number of times. Off-strings return to the player once their spin time has elapsed or their net distance from the player exceeds their string length. Other weapons can be used while a spinner is still deployed.
+
 <details>
 
 | Image | Name | Obtaining | Other | Projectile |
@@ -124,13 +129,18 @@ Loopers constantly orbit the player while in use, with the radius of the orbit d
 </details>
 
 ### Slings
+
+Slings act as loopers on left-click and off-strings on right-click. For slings with multiple projectiles, the limit is a total of projectiles both looping and thrown. (If a sling has three projectiles, and the player holds left click, three projectiles will be orbiting the player. If the player then right-clicks twice, there will be only one projectile orbiting until the thrown projectiles return.)
+
 <details>
 
 | Image | Name | Obtaining | Other | Projectile |
 | :---: | :--: | --------- | ----- | :--------: |
 | ![]() | **Whirligig Buzzer** | 20 [Paper](https://github.com/Technotoad64/Elasidel-Mod/wiki/Crafting-Materials#pre-hardmode) at a Work Bench | Inflicts [Bleeding](https://terraria.gamepedia.com/Bleeding) | ![]() |
 | ![]() | **Blue-Noise Bola**  | Crafted from a [Noise Box (Blue)]() at a [Pre-Hardmode anvil]() |  | ![]() |
-| ![]() | **Spider Bola**  | Dropped by [Black Recluse](https://terraria.gamepedia.com/Black_Recluse) (2.5% chance) | Inflicts [Webbed](https://terraria.gamepedia.com/Webbed) | ![]() |
+| ![]() | **Olympic Meteor-Hammer**  | Dropped by [Hermes](https://github.com/Technotoad64/Elasidel-Mod/wiki/Olympian-Invasion) |  |
+| ![]() | **Spider Bola**  | Dropped by [Black Recluse](https://terraria.gamepedia.com/Black_Recluse) (2.5% chance) | Inflicts [Webbed](https://terraria.gamepedia.com/Webbed) for 1 second | ![]() |
+| ![]() | **Quicksilver Sling**  | Crafted from 18 [Mercurial Fragments](https://github.com/Technotoad64/Elasidel-Mod/wiki/Crafting-Materials#post-lunatic-cultist) at an [Ancient Manipulator](https://terraria.gamepedia.com/Ancient_Manipulator) | Inflicts [Mercury Sickness](https://github.com/Technotoad64/Elasidel-Mod/wiki/Buffs-and-Debuffs) every 5 hits | ![]() |
 </details>
 </details>
 
