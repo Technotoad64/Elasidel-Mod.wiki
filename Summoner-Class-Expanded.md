@@ -45,7 +45,7 @@ Below is a list of all summoner-related content added in the Elasidel mod.
 | ![]() | Drone Staff | Dropped by [Martian Saucer](https://terraria.gamepedia.com/Martian_Saucer) | Martian Drone | ![]() |  | ![]() |
 </details>
 
-### Other minions
+### Others
 <details>
 
 | Image  | Name | Obtaining | Summons | Behaviour | Minion Image | Notes | Walking | Charging | Flying |
@@ -54,6 +54,14 @@ Below is a list of all summoner-related content added in the Elasidel mod.
 | ![]() | True Light's Steed | A Light's Steed and a [Broken Hero Sword](https://terraria.gamepedia.com/Broken_Hero_Sword) at a [Hardmode Anvil](https://terraria.gamepedia.com/Hardmode_Anvils) | Winged Unicorn | Unicorn AI if target is within 15 tiles, Hovering AI (ID 22) otherwise | ![](https://i.imgur.com/lY8K1Fp.png) |
 | ![](https://i.imgur.com/viFyU0I.png) | Mater Terra Vult | A True Light's Steed and a True Night's Beast at a [Hardmode Anvil](https://terraria.gamepedia.com/Hardmode_Anvils) | Draconequus | Unicorn AI if target is within 15 tiles, Flying AI (ID 5) otherwise
 | ![]() | Tome of the Unknown Soldier | Found in Forgotten biome chest in the Dungeon | Forgotten Warrior
+| ![]() | Enthrallment Staff | Found in Forgotten biome chest in the Dungeon | Slime Thrall, Fighter Thrall, Flying Thrall, Worm Thrall, Caster Thrall, Bat Thrall, Swimming Thrall, Hovering Thrall, Unicorn Thrall, or Tortoise Thrall¹² | Herpling AI (41), Fighter AI (3), Flying AI (5) with a projectile attack, Worm AI (6), Caster AI (8), Bat AI (14), Swimming AI (16), Hovering AI (22) (slower than Fighter Thrall), Unicorn AI (26), and Tortoise AI (39), respectively |  | Thralls are summoned by killing enemies with minions summoned by this staff.³ Using the staff summons a single Slime Thrall if the player currently has no minions from this staff summoned  |
+
+¹Each type of thrall uses a separate minion buff, letting the player easily dismiss unwanted ones
+
+²The Slime Thrall, Fighter Thrall, Flying Thrall, Worm Thrall, Caster Thrall, Bat Thrall, Swimming Thrall, Hovering Thrall, Unicorn Thrall, and Tortoise Thrall [Buffs](https://github.com/Technotoad64/Elasidel-Mod/wiki/Buffs-and-Debuffs#buffs-from-summoner-staves) act as debuffs that prevent the use of the Enthrallment Staff to summon minions
+
+³Killing an enemy with AIs 1 or 41 yields a Slime Thrall, AIs 3, 25, 38, 40, 42, and 107 yield a Fighter Thrall, AIs 2, 5, 10, 17, 49, 62, and 96 yield a Flying Thrall, AIs 6, 13, 19, and 103 yield a Worm Thrall, AIs 8 and 97 yield a Caster Thrall, AIs 14, 44, 56, 63, 74, 85, and 108 yield a Bat Thrall, AIs 16 and 18 yield a Swimming Thrall, AIs 22, 91, and 111 yield a Hovering Thrall, AIs 26 and 75 yield a Unicorn Thrall, and AIs 23 and 39 yield a Tortoise Thrall
+
 </details>
 
 ## Armor
