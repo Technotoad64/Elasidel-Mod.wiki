@@ -88,11 +88,9 @@ NPCs can live in Carnage, as Carnage tiles do not contribute to a house's "[Corr
 
 | Dropped | Placed | Name | Replaces |
 | :-----: | :----: | :--: | -------- |
-| ![](https://i.imgur.com/mK1MxyZ.png) | ![](https://i.imgur.com/7Gg5Pa6.png) | **Penumbrawood** | Wood or Shadewood
 | ![](https://i.imgur.com/U3t9bEf.png) | ![](https://i.imgur.com/H9U6B9d.png) | **Carnalstone** | Stone or Crimstone
 | ![](https://i.imgur.com/ciqb2rb.png) | ![](https://i.imgur.com/gnssncx.png) | **Carnalsand** | Sand or Crimsand
 | ![]() | ![]() | **Hardened Carnalsand** | Hardened Sand or Hardened Crimsand
 | ![]() | ![]() | **Carnalsandstone** | Sandstone or Crimsandstone
-| ![](https://i.imgur.com/rYpP4vx.png) | ![](https://i.imgur.com/TcuVunr.png) | **Carnalsand Brick** | Sandstone Brick
 | ![](https://i.imgur.com/DUwHcu7.png) | ![](https://i.imgur.com/3KTnUHy.png) | **Reddish Ice** | Ice or Red Ice
 </details>
