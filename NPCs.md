@@ -20,6 +20,10 @@ The Coffee Machine is functionally an NPC (in that it sells items), though it mo
 * (A sign posted on it says, "Request 'iced tea and lemonade' - 'Arnold Palmer' will fail. Refer to Document SCP-294a, Addendum [SCP-294ag]")
 * (A sign posted on it says, "Request 'ginger ale with grenadine' - 'Shirley Temple' will fail. Refer to Document SCP-294a, Addendum [SCP-294ag]")
 * OUT OF RANGE
+* OUT ON RANGE (when in desert)
+* OUR RANGE (when Cup of Vodka is being sold)
+* OUTRAGE (when below half health)
+* OUTAGE (during a Solar Flare)
 * PLEASE INSERT CHANGE
 * PLEASE ENTER NAME OF DESIRED BEVERAGE
 </details>
@@ -66,8 +70,8 @@ The Coffee Machine is functionally an NPC (in that it sells items), though it mo
 | ![]() | **Cup of Life Water¹** | Restores 120 hp, [Life Water's Gift](https://thoriummod.gamepedia.com/Life_Water) | _Fuelled with instense life-giving properties_ | 10 ![Silver Coins](https://d1u5p3l4wpay3k.cloudfront.net/terraria_gamepedia/4/4e/Silver_Coin.png?version=ef6f4e800d43064edf4b37feb40e8fe7) | Hardmode
 | ![]() | **Cup of Christ's Blood¹** | [Holy Power](https://thoriummod.gamepedia.com/Holy_Potion) (2 min 25s) | _"Hic est enim Calix Sánguinis mei"_ | 75 ![Silver Coins](https://d1u5p3l4wpay3k.cloudfront.net/terraria_gamepedia/4/4e/Silver_Coin.png?version=ef6f4e800d43064edf4b37feb40e8fe7) | Hallow Biome
 | ![]() | **Cup of Dungeon Spirit²** | [Drunk](https://spiritmod.gamepedia.com/Dungeon_Spirit_(Potion)) (7 min 50s) | _"It has had millennia to mature"_ | 75 ![Silver Coins](https://d1u5p3l4wpay3k.cloudfront.net/terraria_gamepedia/4/4e/Silver_Coin.png?version=ef6f4e800d43064edf4b37feb40e8fe7) | Night, after Plantera has been defeated |
-| ![]() | **Cup of Red Roast** | [Swiftness](https://terraria.gamepedia.com/Swiftness_Potion) (3 min), [Defender](https://forums.terraria.org/index.php?threads/expanded-sentries.63170/) (5 min) | _Brewed in the Badlands_ |  | Desert, at night, after Skeletron has been defeated
-| ![]() | **Cup of Blu Streak** | [Tipsy](https://terraria.gamepedia.com/Tipsy) (3 min), [Defender](https://forums.terraria.org/index.php?threads/expanded-sentries.63170/) (5 min) | _Brewed in the Badlands_ |  | Desert, during day, after Skeletron has been defeated
+| ![]() | **Cup of Red Roast** | [Swiftness](https://terraria.gamepedia.com/Swiftness_Potion) (3 min), [Defender](https://forums.terraria.org/index.php?threads/expanded-sentries.63170/) (5 min) | _"Brewed in the Badlands"_ |  | Desert, at night, after Skeletron has been defeated
+| ![]() | **Cup of Blu Streak** | [Tipsy](https://terraria.gamepedia.com/Tipsy) (3 min), [Defender](https://forums.terraria.org/index.php?threads/expanded-sentries.63170/) (5 min) | _"Brewed in the Badlands"_ |  | Desert, during day, after Skeletron has been defeated
 
 
 ¹This item is dependant on [Thorium](http://thoriummod.gamepedia.com) Mod
