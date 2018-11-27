@@ -165,10 +165,6 @@ Below is a list of class-specific content added in the Elasidel mod that is not 
 
 | Image  | Worn | Name | Effect | Obtaining | Notes |
 | :----: | :--: | :--: | ------ | --------- | ----- |
-| ![]() | ![]() | **Rabbit's Foot** | +5% Critical Strike Chance | Dropped by [Skin Zombie](https://github.com/Technotoad64/Elasidel-Mod/wiki/Solar-Flare#pre-hardmode) and [Skin Crawler](https://github.com/Technotoad64/Elasidel-Mod/wiki/Solar-Flare#pre-hardmode) |
-| ![]() | ![]() | **Four-Leaf Clover** | 5% chance to dodge damage | Harvested from Grass (extremely rarely) |
-| ![]() | ![]() | **Preserved Paws** | +5% Critical Strike Chance, increased jump speed, and autojump | Rabbit's Foot and [Frog Leg](https://terraria.gamepedia.com/Frog_Leg) at a Tinkerer's Workshop |
-| ![]() | ![]() | **String of Knick-Knacks** | +5% Critical Strike Chance, increased jump speed, provides autojump, and +10% fishing power | Preserved Paws and [Angler Earring](https://terraria.gamepedia.com/Angler_Earring) at a Tinkerer's Workshop |
 | ![]() | ![]() | **Magnifying Goggles** |  1 Defense, increase view range by holding right-click | [Goggles](https://terraria.gamepedia.com/Goggles) and [Binoculars](https://terraria.gamepedia.com/Binoculars) at a Tinkerer's Workshop |
 | ![]() | ![]() | **Reconnaissance Visor** | 3 Defense, increase view range by holding right-click, increased night vision | Magnifying Goggles and [Night Vision Helmet](https://terraria.gamepedia.com/Night_Vision_Helmet) at a Tinkerer's Workshop |
 | ![]() | ![]() | **Heavy Horseshoe** | 2 Defense, negates fall damage, grants immunity to fire blocks, and provides normal movement underwater and in space | [Obsidian Horseshoe](https://terraria.gamepedia.com/Obsidian_Horseshoe) and 8 [Iron](https://terraria.gamepedia.com/Iron_Bar)/[Lead](https://terraria.gamepedia.com/Lead_Bar) Bars at a Tinkerer's Workshop | |
@@ -182,13 +178,27 @@ Below is a list of class-specific content added in the Elasidel mod that is not 
 
 | Image  | Worn | Name | Effect | Obtaining | Notes |
 | :----: | :--: | :--: | ------ | --------- | ----- |
+| ![]() | ![]() | **Scorching Memorium Wings** | 3 second flight time, 85-tile maximum height, 120% horizontal speed bonus | Crafted from 10 Scorching Memorium Bars and 20 [Souls of Flight](https://terraria.gamepedia.com/Soul_of_Flight) at a Hardmode Anvil | _Burning suspension by disbelief_ |
+| ![]() | ![]() | **Frigid Memorium Wings** | 3 second flight time, 85-tile maximum height, 120% horizontal speed bonus | Crafted from 10 Frigid Memorium Bars and 20 [Souls of Flight](https://terraria.gamepedia.com/Soul_of_Flight) at a Hardmode Anvil | _Chilling suspension by disbelief_ |
+| ![]() | ![]() | **Verdant Memorium Wings** | 3 second flight time, 85-tile maximum height, 120% horizontal speed bonus | Crafted from 10 Verdant Memorium Bars and 20 [Souls of Flight](https://terraria.gamepedia.com/Soul_of_Flight) at a Hardmode Anvil | _Growing suspension by disbelief_ |
+| ![]() | ![]() | **Macabre Memorium Wings** | 3 second flight time, 85-tile maximum height, 120% horizontal speed bonus | Crafted from 10 Macabre Memorium Bars and 20 [Souls of Flight](https://terraria.gamepedia.com/Soul_of_Flight) at a Hardmode Anvil | _Glowing suspension by disbelief_ |
+</details>
+
+### Serendipity components
+<details>
+
+| Image  | Worn | Name | Effect | Obtaining | Notes |
+| :----: | :--: | :--: | ------ | --------- | ----- |
+| ![]() | ![]() | **Rabbit's Foot** | +5% Critical Strike Chance | Dropped by [Skin Zombie](https://github.com/Technotoad64/Elasidel-Mod/wiki/Solar-Flare#pre-hardmode) and [Skin Crawler](https://github.com/Technotoad64/Elasidel-Mod/wiki/Solar-Flare#pre-hardmode) |
+| ![]() | ![]() | **Four-Leaf Clover** | 5% chance to dodge damage | Harvested from Grass (extremely rarely) |
+| ![]() | ![]() | **Preserved Paws** | +5% Critical Strike Chance, increased jump speed, and autojump | Rabbit's Foot and [Frog Leg](https://terraria.gamepedia.com/Frog_Leg) at a Tinkerer's Workshop |
+| ![]() | ![]() | **String of Knick-Knacks** | +5% Critical Strike Chance, increased jump speed, provides autojump, and +10% fishing power | Preserved Paws and [Angler Earring](https://terraria.gamepedia.com/Angler_Earring) at a Tinkerer's Workshop |
 | ![]() | ![]() | **Coin of Myths** | Chance of enemies dropping extra coins and hearts, increased life regen, and reduced potion cooldown | [Lucky Coin](https://terraria.gamepedia.com/Lucky_Coin) and [Charm of Myths](https://terraria.gamepedia.com/Charm_of_Myths) |
 | ![]() | ![]() | **Superstitious Paraphernalia** | Chance of enemies dropping extra coins and hearts, increased life regen, reduced potion cooldown, +5% Critical Strike Chance, increased jump speed, provides autojump, and +10% fishing power | Coin of Myths and String of Knick-Knacks |
 | ![]() | ![]() | **Disco Necklace** | 7 Defense, absorbs 25% of damage done to players on your team (only active above 25% life), increases movement speed after being struck, causes stars to fall and increases length of invincibility after taking damage, and gives a 10% chance to ignore fatal damage (if his happens, the player is healed by 200 health) | Paladin's Shield, Panic Necklace, Star Veil, and Disco Ball at a Tinkerer's Workshop | _"I write sins, not tragedies"_ |
 | ![]() | ![]() | **Lucky Charm Bracelet** | +1 health-per-second, +10 mana-per-second, +3 imagination-per-second; 5% chance to dodge damage, immunity to fall damage, increased jump height, stars fall when injured, and turns you into a werewolf at night | A [Heart Lantern](https://terraria.gamepedia.com/Heart_Lantern), a [Star Cloak](https://terraria.gamepedia.com/Star_Cloak), a [Lucky Horseshoe](https://terraria.gamepedia.com/Lucky_Horseshoe), a Four-Leaf Clover, a [Moon Charm](https://terraria.gamepedia.com/Moon_Charm), an [Enchanted Sundial](https://terraria.gamepedia.com/Enchanted_Sundial), 30 [Rainbow Brick](https://terraria.gamepedia.com/Rainbow_Brick), and a [Shiny Red Balloon](https://terraria.gamepedia.com/Shiny_Red_Balloon) at a Tinkerer's Workshop | _You seem plenty "lucky" already_
 | ![]() | ![]() | **Blissful Ignorance** | 5% critical strike chance, +1 health-per-second, +10 mana-per-second, +3 imagination-per-second, and 10% fishing power; 5% chance to dodge damage, immune to fall damage, stars fall when injured, provides autojump and increased jump height and speed, turns you into a werewolf at night, chance of enemies dropping extra coins and hearts, and reduced potion cooldown | Lucky Charm Bracelet and Superstitious Paraphernalia at a Tinkerer's Workshop | _You really have a thing for trinkets_
 | ![]() | ![]() | **Serendipity** | 7 Defense, 5% critical strike chance, +7 health-per-second, +10 mana-per-second, +3 imagination-per-second, and 10% fishing power; absorbs 25% of damage done to players on your team (only active above 25% life); increases movement speed, causes stars to fall, and increases length of invincibility after taking damage; 7% chance to dodge damage, immune to fall damage, and 10% chance to ignore fatal damage (if his happens, you are healed by 200 health); provides autojump and increased jump height and speed, turns you into a werewolf at night, chance of enemies dropping extra coins and hearts, and reduced potion cooldown. NPCs will comment on how time-consuming this accessory is to obtain | Disco Necklace and Blissful Ignorance at a Tinkerer's Workshop | _"Pure, Unadulterated Serendipity"... Congratulations! You can stop now!_
-</details>
 </details>
 
 ## Armor
