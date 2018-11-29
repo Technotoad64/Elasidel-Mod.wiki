@@ -72,6 +72,19 @@ Below is the list of all buffs and debuffs added in the Elasidel mod.
 | ![]() | **Church Grim** |  _The Church Grim will protect your immortal soul_ | Kyrkogrim Staff
 </details>
 
+### Buffs from Artist [Armor](https://github.com/Technotoad64/Elasidel-Mod/wiki/Artist-Class#armor)
+<details>
+
+| Icon | Name | Description | Tooltip | Armor Name |
+| :--: | :--: | ----------- | :-----: | :--------: |
+| ![]() | **Linear Perspective** | Boss presence increases Imagination regeneration as the Boss(es)' health gets lower (caps at +5%) per boss (caps at 4 bosses), and normal enemy presence increases it by +0.5% per enemy on screen (caps at +10%) | _Extra Imagination against bosses and crowds_ | [Landscape Armor](https://github.com/Technotoad64/Elasidel-Mod/wiki/Artist-Class#armor) set bonus |
+| ![]() | **Atmospheric Perspective** | Time of day increases Imagination regeneration (highest at sunrise/sunset, lowest at noon/midnight), [Rain](https://terraria.gamepedia.com/Rain) increases it more than normal, and [Sandstorms](https://terraria.gamepedia.com/Sandstorm) increase it instead of decreasing it | _Extra Imagination during dawn, dusk, and weather_ | [Landscape Armor](https://github.com/Technotoad64/Elasidel-Mod/wiki/Artist-Class#armor) set bonus |
+| ![Impressionism buff icon](https://i.imgur.com/jvRNmVm.png) | **Impressionism** | Imagination regen is more heavily influenced by biomes and events | _Extra Imagination regen in pleasant circumstances_ | [Stijlmeester Armor](https://github.com/Technotoad64/Elasidel-Mod/wiki/Artist-Class#armor) set bonus |
+| ![Surrealism buff icon](https://i.imgur.com/l5u6okS.png) | **Surrealism** | Imagination regen is increased by biomes and events that normally decrease it, but decreased by biomes and events that normally increase it | _Extra Imagination regen in eerie circumstances_ | [Stijlmeester Armor](https://github.com/Technotoad64/Elasidel-Mod/wiki/Artist-Class#armor) set bonus |
+| ![]() | **Ice Tail** | TBA | _TBA_ | [Comet Tail Armor](https://github.com/Technotoad64/Elasidel-Mod/wiki/Artist-Class#armor) set bonus |
+| ![]() | **Gas Tail** | TBA | _TBA_ | [Comet Tail Armor](https://github.com/Technotoad64/Elasidel-Mod/wiki/Artist-Class#armor) set bonus |
+</details>
+
 ### Buffs from other sources
 <details>
 
@@ -80,12 +93,6 @@ Below is the list of all buffs and debuffs added in the Elasidel mod.
 | ![]() | **Prepare The Woosh!** | Right-clicking grants the player The Woosh!; [Wind](https://terraria.gamepedia.com/Wind) speed increases rapidly and stays at the player's back | _Right-click to release The Woosh!_ | TBA |
 | ![]() | **The Woosh!** | Null-damage sand projectiles stream from the player in the direction the [Wind](https://terraria.gamepedia.com/Wind) blows; [Wind](https://terraria.gamepedia.com/Wind) speed increases rapidly and stays at the player's back | _Woosh!_ | Right-clicking with Prepare The Woosh! active |
 | ![](https://i.imgur.com/ydlLdYl.png) | **Cozy Hearth** | Increases health regeneration | _Life regen is significantly increased_ | Olympian Hearth, Hearthfire Wand |
-| ![]() | **Linear Perspective** | Boss presence increases Imagination regeneration as the Boss(es)' health gets lower (caps at +5%) per boss (caps at 4 bosses), and normal enemy presence increases it by +0.5% per enemy on screen (caps at +10%) | _Extra Imagination against bosses and crowds_ | [Landscape Armor](https://github.com/Technotoad64/Elasidel-Mod/wiki/Artist-Class#armor) set bonus |
-| ![]() | **Atmospheric Perspective** | Time of day increases Imagination regeneration (highest at sunrise/sunset, lowest at noon/midnight), [Rain](https://terraria.gamepedia.com/Rain) increases it more than normal, and [Sandstorms](https://terraria.gamepedia.com/Sandstorm) increase it instead of decreasing it | _Extra Imagination during dawn, dusk, and weather_ | [Landscape Armor](https://github.com/Technotoad64/Elasidel-Mod/wiki/Artist-Class#armor) set bonus |
-| ![Impressionism buff icon](https://i.imgur.com/jvRNmVm.png) | **Impressionism** | Imagination regen is more heavily influenced by biomes and events | _Extra Imagination regen in pleasant circumstances_ | [Stijlmeester Armor](https://github.com/Technotoad64/Elasidel-Mod/wiki/Artist-Class#armor) set bonus |
-| ![Surrealism buff icon](https://i.imgur.com/l5u6okS.png) | **Surrealism** | Imagination regen is increased by biomes and events that normally decrease it, but decreased by biomes and events that normally increase it | _Extra Imagination regen in eerie circumstances_ | [Stijlmeester Armor](https://github.com/Technotoad64/Elasidel-Mod/wiki/Artist-Class#armor) set bonus |
-| ![]() | **Ice Tail** | TBA | _TBA_ | [Comet Tail Armor](https://github.com/Technotoad64/Elasidel-Mod/wiki/Artist-Class#armor) set bonus |
-| ![]() | **Gas Tail** | TBA | _TBA_ | [Comet Tail Armor](https://github.com/Technotoad64/Elasidel-Mod/wiki/Artist-Class#armor) set bonus |
 </details>
 </details>
 
