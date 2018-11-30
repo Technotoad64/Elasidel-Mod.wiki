@@ -75,6 +75,9 @@ Crafted from 15 [**Wood**](Terraria.gamepedia.com/Wood) (any), 15 [**Wire**](htt
 ## House Furniture
 <details>
 
+### Taupewood
+<details>
+
 | Icon | Placed | Name | Dimensions | Obtaining | Other |
 | :--: | :----: | :--: | :--------: | --------- | ----- |
 | ![]() | ![]() | Taupewood Bathtub | 4 wide × 2 high | 14 Taupewood at a [Pre-Hardmode Anvil](https://terraria.gamepedia.com/Pre-Hardmode_Anvils)
@@ -96,6 +99,13 @@ Crafted from 15 [**Wood**](Terraria.gamepedia.com/Wood) (any), 15 [**Wire**](htt
 | ![]() | ![]() | Taupewood Sofa | 3 wide × 2 high | 5 Taupewood and 2 [Silk](https://terraria.gamepedia.com/Silk) at a [Sawmill](https://terraria.gamepedia.com/Sawmill)
 | ![]() | ![]() | Taupewood Table | 2 wide × 2 high | 8 Taupewood at a [Work Bench](https://terraria.gamepedia.com/Work_Bench)
 | ![]() | ![]() | Taupewood Work Bench | 2 wide × 1 high | 10 Taupewood [by hand](https://terraria.gamepedia.com/By_Hand)
+</details>
+
+### Penumbrawood
+<details>
+
+| Icon | Placed | Name | Dimensions | Obtaining | Other |
+| :--: | :----: | :--: | :--------: | --------- | ----- |
 | ![]() | ![]() | Penumbrawood Bathtub | 4 wide × 2 high | 14 Penumbrawood at a [Pre-Hardmode Anvil](https://terraria.gamepedia.com/Pre-Hardmode_Anvils)
 | ![]() | ![]() | Penumbrawood Bed | 4 wide × 2 high | 15 Penumbrawood and 5 [Silk](https://terraria.gamepedia.com/Silk) at a [Sawmill](https://terraria.gamepedia.com/Sawmill)
 | ![]() | ![]() | Penumbrawood Bookcase | 3 wide × 4 high | 20 Penumbrawood and 10 [Books](https://terraria.gamepedia.com/Book) at a [Sawmill](https://terraria.gamepedia.com/Sawmill)
@@ -115,6 +125,13 @@ Crafted from 15 [**Wood**](Terraria.gamepedia.com/Wood) (any), 15 [**Wire**](htt
 | ![]() | ![]() | Penumbrawood Sofa | 3 wide × 2 high | 5 Penumbrawood and 2 [Silk](https://terraria.gamepedia.com/Silk) at a [Sawmill](https://terraria.gamepedia.com/Sawmill)
 | ![]() | ![]() | Penumbrawood Table | 2 wide × 2 high | 8 Penumbrawood at a [Work Bench](https://terraria.gamepedia.com/Work_Bench)
 | ![]() | ![]() | Penumbrawood Work Bench | 2 wide × 1 high | 10 Penumbrawood [by hand](https://terraria.gamepedia.com/By_Hand)
+</details>
+
+### Osteostalactite
+<details>
+
+| Icon | Placed | Name | Dimensions | Obtaining | Other |
+| :--: | :----: | :--: | :--------: | --------- | ----- |
 | ![]() | ![]() | Osteostalactite Bathtub | 4 wide × 2 high | 14 Osteostalactites at a [Pre-Hardmode Anvil](https://terraria.gamepedia.com/Pre-Hardmode_Anvils)
 | ![]() | ![]() | Osteostalactite Bed | 4 wide × 2 high | 15 Osteostalactites and 5 [Silk](https://terraria.gamepedia.com/Silk) at a [Furnace](https://terraria.gamepedia.com/Furnace)
 | ![]() | ![]() | Osteostalactite Bookcase | 3 wide × 4 high | 20 Osteostalactites and 10 [Books](https://terraria.gamepedia.com/Book) at a [Furnace](https://terraria.gamepedia.com/Furnace)
@@ -134,6 +151,7 @@ Crafted from 15 [**Wood**](Terraria.gamepedia.com/Wood) (any), 15 [**Wire**](htt
 | ![]() | ![]() | Osteostalactite Sofa | 3 wide × 2 high | 5 Osteostalactites and 2 [Silk](https://terraria.gamepedia.com/Silk) at a [Furnace](https://terraria.gamepedia.com/Furnace)
 | ![]() | ![]() | Osteostalactite Table | 2 wide × 2 high | 8 Osteostalactites at a [Work Bench](https://terraria.gamepedia.com/Work_Bench)
 | ![]() | ![]() | Osteostalactite Work Bench | 2 wide × 1 high | 10 Osteostalactite [by hand](https://terraria.gamepedia.com/By_Hand)
+</details>
 </details>
 
 ## Blocks
