@@ -68,7 +68,7 @@ NPCs can live in Wither, as Withered tiles do not contribute to a house's "[Corr
 | ![](https://i.imgur.com/NqThbaw.png) | **Withertree** | Wither Grass (top) | Forest | Taupewood | Starts as Wither Sapling |
 | ![](https://i.imgur.com/PkMLYi6.png) | **Withered Mushroom** | Wither Grass (top) | Forest | [Withered Mushroom](https://github.com/Technotoad64/Elasidel-Mod/wiki/Crafting-Materials#pre-hardmode)
 | ![](https://i.imgur.com/SdlUSSF.png) | **Duskweed** | Wither Grass (top) | Forest | [Duskweed](https://github.com/Technotoad64/Elasidel-Mod/wiki/Crafting-Materials#pre-hardmode)
-| ![](https://i.imgur.com/ifIXwGj.png) | **Withered Cactus** | Taupesand | Desert | [Cactus](https://terraria.gamepedia.com/Cactus#Cactus_item) |
+| ![](https://i.imgur.com/ifIXwGj.png) | **Withered Cactus** | Taupesand (top) | Desert | [Cactus](https://terraria.gamepedia.com/Cactus#Cactus_item) |
 | ![]() | **Withered Moss** | Taupestone | Underground | None |
 </details>
 
