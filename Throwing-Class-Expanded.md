@@ -51,6 +51,7 @@ Below is a list of all throwing-related content added in the Elasidel mod.
 | ![](https://i.imgur.com/D27cVZh.png) | Stake Javelin | One from one [Stake](https://terraria.gamepedia.com/Stake) at a Work Bench |
 | ![]() | Osteodory | Two from one [Osteostalactite](https://github.com/Technotoad64/Elasidel-Mod/wiki/Crafting-Materials#early-hardmode) | Functions like [Bone Javelin](https://terraria.gamepedia.com/Bone_Javelin) |
 | ![]() | Arcing Thunderbolt | 75-100 dropped by [Zeus](https://github.com/Technotoad64/Elasidel-Mod/wiki/Olympian-Invasion) | Bounces between enemies like a Crystal Dart |
+| ![]() | Konjac Stalk | 75-100 dropped by [Plantera](https://terraria.gamepedia.com/Plantera) | Killing an enemy releases a Konjac Jack, which behaves as a caltrop |
 | ![](https://i.imgur.com/2ffUNwA.png) | Stynger Javelin | One from one [Stynger Bolt](https://terraria.gamepedia.com/Stynger_Bolt) at a Work Bench |
 | ![](https://i.imgur.com/nn0potA.png) | South Pole | One from one [North Pole](https://terraria.gamepedia.com/North_Pole) at a Work Bench | Not consumed on use
 </details>
