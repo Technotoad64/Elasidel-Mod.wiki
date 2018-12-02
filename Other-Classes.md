@@ -202,6 +202,7 @@ Below is a list of class-specific content added in the Elasidel mod that is not 
 | ![]() | ![]() | **Blissful Ignorance** | 5% critical strike chance, +1 health-per-second, +10 mana-per-second, +3 imagination-per-second, and 10% fishing power; 5% chance to dodge damage, immune to fall damage, stars fall when injured, provides autojump and increased jump height and speed, turns you into a werewolf at night, chance of enemies dropping extra coins and hearts, and reduced potion cooldown | Lucky Charm Bracelet and Superstitious Paraphernalia at a Tinkerer's Workshop | _You really have a thing for trinkets_
 | ![]() | ![]() | **Serendipity** | 7 Defense, 5% critical strike chance, +7 health-per-second, +10 mana-per-second, +3 imagination-per-second, and 10% fishing power; absorbs 25% of damage done to players on your team (only active above 25% life); increases movement speed, causes stars to fall, and increases length of invincibility after taking damage; 7% chance to dodge damage, immune to fall damage, and 10% chance to ignore fatal damage (if his happens, you are healed by 200 health); provides autojump and increased jump height and speed, turns you into a werewolf at night, chance of enemies dropping extra coins and hearts, and reduced potion cooldown. NPCs will comment on how time-consuming this accessory is to obtain | Disco Necklace and Blissful Ignorance at a Tinkerer's Workshop | _"Pure, Unadulterated Serendipity"... Congratulations! You can stop now!_
 </details>
+</details>
 
 ## Armor
 <details>
