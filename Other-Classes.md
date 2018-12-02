@@ -178,6 +178,8 @@ Below is a list of class-specific content added in the Elasidel mod that is not 
 
 | Image  | Worn | Name | Effect | Obtaining | Notes |
 | :----: | :--: | :--: | ------ | --------- | ----- |
+| ![]() | ![]() | **Brass Knuckles** | 7 Defense, increased enemy aggro, spreads damaging cogs on the ground on melee hit (cogs behave like thrown [Spiky Balls](https://terraria.gamepedia.com/Spiky_Ball))| [Flesh Knuckles](https://terraria.gamepedia.com/Flesh_Knuckles) and 20 [Cogs](https://terraria.gamepedia.com/Cog) at a Hardmode Anvil |
+| ![]() | ![]() | **Spiked Gauntlet** | Increased melee knockback, inflicts On Fire! and spreads damaging cogs on the ground on attack, 10% increased melee damage and speed, 7 Defense, increased enemy aggro | [Flesh Knuckles](https://terraria.gamepedia.com/Flesh_Knuckles) and 20 [Cogs](https://terraria.gamepedia.com/Cog) at a Hardmode Anvil |
 | ![]() | ![]() | **Scorching Memorium Wings** | 3 second flight time, 85-tile maximum height, 120% horizontal speed bonus | Crafted from 10 Scorching Memorium Bars and 20 [Souls of Flight](https://terraria.gamepedia.com/Soul_of_Flight) at a Hardmode Anvil | _Burning suspension by disbelief_ |
 | ![]() | ![]() | **Frigid Memorium Wings** | 3 second flight time, 85-tile maximum height, 120% horizontal speed bonus | Crafted from 10 Frigid Memorium Bars and 20 [Souls of Flight](https://terraria.gamepedia.com/Soul_of_Flight) at a Hardmode Anvil | _Chilling suspension by disbelief_ |
 | ![]() | ![]() | **Verdant Memorium Wings** | 3 second flight time, 85-tile maximum height, 120% horizontal speed bonus | Crafted from 10 Verdant Memorium Bars and 20 [Souls of Flight](https://terraria.gamepedia.com/Soul_of_Flight) at a Hardmode Anvil | _Growing suspension by disbelief_ |
