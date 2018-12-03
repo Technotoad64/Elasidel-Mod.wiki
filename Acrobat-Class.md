@@ -33,7 +33,7 @@ Sleepers function identically to vanilla yoyos.
 | ![](https://i.imgur.com/yiZnJeV.png) | **Apostolic** | Crafted from 12 [Hallowed Bars](https://terraria.gamepedia.com/Hallowed_Bar) and 20 [Cobwebs](https://terraria.gamepedia.com/Cobweb) at a [Mythril](https://terraria.gamepedia.com/Hardmode_Anvils)/[Orichalcum](https://terraria.gamepedia.com/Hardmode_Anvils) Anvil |  | ![](https://i.imgur.com/t2t8UUV.png)
 | ![](https://i.imgur.com/X6ZprNe.png) | **Victorian**  | Crafted from a [Wooden Yoyo](https://terraria.gamepedia.com/Wooden_Yoyo) and [Cogs](https://terraria.gamepedia.com/Cog) at a [Work Bench](https://terraria.gamepedia.com/Work_Bench) | Spreads damaging cogs on the ground on hit | ![](https://i.imgur.com/6NYZyv1.png)
 | ![](https://i.imgur.com/cGmGrM8.png) | **Cyber**  | Crafted from a [Wooden Yoyo](https://terraria.gamepedia.com/Wooden_Yoyo) and [Nanites](https://terraria.gamepedia.com/Nanites) at a [Work Bench](https://terraria.gamepedia.com/Work_Bench) | Inflicts [Confused](https://terraria.gamepedia.com/Confused) | ![](https://i.imgur.com/rg7HE1E.png)
-| ![]() | **Phlegmatic** | 10 [Frigid Memorium Bars](https://github.com/Technotoad64/Elasidel-Mod/wiki/Crafting-Materials#pre-plantera) at a Hardmode Anvil | TBA | ![]() |
+| ![]() | **Phlegmatic** | TBA at an [Ancient Manipulator](https://terraria.gamepedia.com/Ancient_Manipulator) | TBA | ![]() |
 </details>
 
 #### Baneful Progression
@@ -85,7 +85,7 @@ Spinners are deployed on click, traveling along the floor, whether solid tile or
 | ![]() | **Ceramic Spinning-Plate** | A [Bowl](https://terraria.gamepedia.com/Bowl) and 1 [Wood](https://terraria.gamepedia.com/Wood) at an [Axle Inserter](https://github.com/Technotoad64/Elasidel-Mod/wiki/Placeables#axle-inserter) | Two tiles tall | ![](https://i.imgur.com/SM39A0s.gif) |
 | ![]() | **Glass Spinning-Plate** | A [Glass Bowl](https://terraria.gamepedia.com/Bowl) and 1 [Wood](https://terraria.gamepedia.com/Wood) at an [Axle Inserter](https://github.com/Technotoad64/Elasidel-Mod/wiki/Placeables#axle-inserter) | Two tiles tall | ![](https://i.imgur.com/GbHuwAA.gif) |
 | ![]() | **Dynasty Spinning-Plate** | A [Dynasty Bowl](https://terraria.gamepedia.com/Bowl) and 1 [Wood](https://terraria.gamepedia.com/Wood) at an [Axle Inserter](https://github.com/Technotoad64/Elasidel-Mod/wiki/Placeables#axle-inserter) | Two tiles tall | ![](https://i.imgur.com/4pFGigQ.gif) |
-| ![]() | **Choleric** | 10 [Scorching Memorium Bars](https://github.com/Technotoad64/Elasidel-Mod/wiki/Crafting-Materials#pre-plantera) at a Hardmode Anvil | TBA | ![]() |
+| ![]() | **Choleric** | TBA at an [Ancient Manipulator](https://terraria.gamepedia.com/Ancient_Manipulator) | TBA | ![]() |
 </details>
 
 ### Loopers
@@ -101,11 +101,11 @@ Loopers constantly orbit the player while in use, with the radius of the orbit d
 | ![](https://i.imgur.com/6gkGXh5.png) | **Duolunic**  | Crafted from a [Blue Moon](https://terraria.gamepedia.com/Blue_Moon) at an [Axle Inserter](https://github.com/Technotoad64/Elasidel-Mod/wiki/Crafting-Stations#axle-inserter) | Emits Light | 2 ![](https://i.imgur.com/MtO4nYX.png) |
 | ![](https://i.imgur.com/Kx565i0.png) | **Heliorage**  | Crafted from a [Sunfury](https://terraria.gamepedia.com/Sunfury) at an [Axle Inserter](https://github.com/Technotoad64/Elasidel-Mod/wiki/Crafting-Stations#axle-inserter) | Emits light and has a 10% chance to inflict [On Fire!](https://terraria.gamepedia.com/On_Fire!) | 3 ![](https://i.imgur.com/Xro5ytL.png)
 | ![](https://cdn.discordapp.com/attachments/415678470417416202/423593145499123713/De_Wae.png) | **Sebonzakura**  | Crafted from a [Dao of Pow](https://terraria.gamepedia.com/Dao_of_Pow) at an [Axle Inserter](https://github.com/Technotoad64/Elasidel-Mod/wiki/Crafting-Stations#axle-inserter) | 15% chance to inflict [Confused](https://terraria.gamepedia.com/Confused) on hit | 2 ![](https://i.imgur.com/IHXlZUP.png) |
-| ![]() | **Alaskan** | Crafted from 10 [Frigid Memorium Bars](https://github.com/Technotoad64/Elasidel-Mod/wiki/Crafting-Materials#pre-plantera) and 10 [Rotten Chunks](https://terraria.gamepedia.com/Rotten_Chunk)/[Vertebrae](https://terraria.gamepedia.com/Vertebrae) | Projectiles orbit in opposite directions | 3 ![](https://i.imgur.com/An0rVUZ.png) |
+| ![]() | **Alaskan** | Crafted from 10 [Frigid Memorium Bars](https://github.com/Technotoad64/Elasidel-Mod/wiki/Crafting-Materials#pre-plantera) at a Hardmode Anvil | Projectiles orbit in opposite directions | 3 ![](https://i.imgur.com/An0rVUZ.png) |
 | ![](https://i.imgur.com/63CPnO1.png) | **Luminous**  | Crafted from a [Phosphorous](https://github.com/Technotoad64/Elasidel-Mod/wiki/Other-Classes) at an [Axle Inserter](https://github.com/Technotoad64/Elasidel-Mod/wiki/Crafting-Stations#axle-inserter) | Emits very bright light | 3 ![]() |
 | ![](https://i.imgur.com/5Lx66ZG.png) | **Floral**  | Crafted from a [Flower Pow](https://terraria.gamepedia.com/Flower_Pow) at an [Axle Inserter](https://github.com/Technotoad64/Elasidel-Mod/wiki/Crafting-Stations#axle-inserter) | Can shoot damaging petals at the enemy every 4 seconds (Creates a spread of 3 petals after [Golem](https://terraria.gamepedia.com/Golem) has been defeated) | 3 ![](https://i.imgur.com/8Vz9Sxx.png) |
 | ![](https://i.imgur.com/06rJeK1.png) | **The Outsider**  | Dropped by [Martian Saucer](https://terraria.gamepedia.com/Martian_Saucer) | Creates an [Electrosphere](https://terraria.gamepedia.com/Electrosphere_Launcher) around the player as a shield when used. | 1 ![](https://i.imgur.com/2XpxycM.png) |
-| ![](https://i.imgur.com/lqIIfKw.png) | **Sanguine** | 10 [Verdant Memorium Bars](https://github.com/Technotoad64/Elasidel-Mod/wiki/Crafting-Materials#pre-plantera) at a Hardmode Anvil | TBA | 4 ![]() |
+| ![](https://i.imgur.com/lqIIfKw.png) | **Sanguine** | TBA at an [Ancient Manipulator](https://terraria.gamepedia.com/Ancient_Manipulator) | TBA | 4 ![]() |
 </details>
 
 ### Off-strings
@@ -121,9 +121,9 @@ Off-strings are thrown and cannot be used again until they return, like boomeran
 | ![](https://i.imgur.com/OAsjRjd.png) | **Cantata**  | Crafted from an [Enchanted Boomerang](https://terraria.gamepedia.com/Enchanted_Boomerang) at an [Axle Inserter](https://github.com/Technotoad64/Elasidel-Mod/wiki/Crafting-Stations#axle-inserter) |  | 1 ![](https://i.imgur.com/fFGdZbB.png) |
 | ![](https://i.imgur.com/n2URtDP.png) | **Opes Ex Glacies**  | Crafted from an [Ice Boomerang](https://terraria.gamepedia.com/Ice_Boomerang) at an [Axle Inserter](https://github.com/Technotoad64/Elasidel-Mod/wiki/Crafting-Stations#axle-inserter) |  | 1 ![](https://i.imgur.com/aowYCKq.png) |
 | ![]() | **Annular**  | Dropped by [Frankenstein](https://terraria.gamepedia.com/Frankenstein) (2.5% chance) | Larger and lighter than other off-strings | 2 ![](https://i.imgur.com/mCwoAnA.png)
-| ![]() | **Melancholic** | 10 [Macabre Memorium Bars](https://github.com/Technotoad64/Elasidel-Mod/wiki/Crafting-Materials#pre-plantera) at a Hardmode Anvil | Larger and lighter than other off-strings | 2 ![]() |
 | ![](https://i.imgur.com/fYNMO73.png) | **E Lucis Circulo**  | Crafted from a [Light Disc](https://terraria.gamepedia.com/Light_Disc) at an [Axle Inserter](https://github.com/Technotoad64/Elasidel-Mod/wiki/Crafting-Stations#axle-inserter) |  | 3 ![](https://i.imgur.com/1S725yR.png)
 | ![](https://i.imgur.com/BYPAFTe.png) | **Vivi Ex Luto**  | Crafted from a [Possessed Hatchet](https://terraria.gamepedia.com/Possessed_Hatchet) at an [Axle Inserter](https://github.com/Technotoad64/Elasidel-Mod/wiki/Crafting-Stations#axle-inserter) | Homes in on enemies | 3 ![](https://i.imgur.com/u96OsuF.png) |
+| ![]() | **Melancholic** | TBA at an [Ancient Manipulator](https://terraria.gamepedia.com/Ancient_Manipulator) | Larger and lighter than other off-strings | 2 ![]() |
 </details>
 
 ### Slings
