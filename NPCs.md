@@ -111,7 +111,7 @@ The **Folklorist** is an NPC that moves into any available housing after being r
 * The sun is mass of incandescent gas, a gigantic nuclear furnace, where hydrogen - sorry, I keep thinking of that song every time it gets this bright. (during a Solar Flare)
 * Not a sports page, not a magazine, but a book, \*\*\*\*\*! A \*\*\*\*in' book, \*\*\*\*\*! (during a Blood Moon)
 * \<Name of Tavernkeep\> knows some very interesting legends from Etheria. \<Name of Dryad\> has a story to tell, too; she found herself visiting, somehow!
-* \<Name of Angler\> once told me that he '[has] a story about the time [he] caught a fish thiiiiis big!' Children have such active imaginations.
+* \<Name of Angler\> once told me that he 'has a story about the time he caught a fish *thiiiiis* big!' Children have such active imaginations.
 * I've been trying to translate some ballads written by \<Name of Witch Doctor\>'s people. It's not easy keeping the rhyme and meter intact.
 * Wow, that's a lot of tchotchkes. There's a story behind every single one, I bet! (If the player has [Serendipity](https://github.com/Technotoad64/Elasidel-Mod/wiki/Other-Classes#hardmode))
 </details>
@@ -141,12 +141,23 @@ The **Folklorist** is an NPC that moves into any available housing after being r
 ## ![]() Broker
 <details>
 
-The **Broker** is an NPC that moves into any available housing if the player has a [Defender Medal](https://terraria.gamepedia.com/Defender_Medal), [Vanquisher Medal¹](https://thoriummod.gamepedia.com/Vanquisher_Medal), [Blank Glyph²](https://spiritmod.gamepedia.com/Blank_Glyph), or [Lunar Coin³](https://sacredtools.gamepedia.com/Lunar_Coin), and there are at least 3 NPCs in the world. The Broker will attack nearby enemies with his Iodine Pen to defend himself.
+The **Broker** is an NPC that moves into any available housing if the player has a [Defender Medal](https://terraria.gamepedia.com/Defender_Medal), [Vanquisher Medal¹](https://thoriummod.gamepedia.com/Vanquisher_Medal), [Blank Glyph²](https://spiritmod.gamepedia.com/Blank_Glyph), or [Lunar Coin³](https://sacredtools.gamepedia.com/Lunar_Coin), and there are at least 3 NPCs in the world. Selecting the "Exchange" option in the dialogue window will have the Broker give the player one of the aforementioned currencies at the cost of one gold coin. This can only be done once per in-game day, and the player will only receive a currency that at least one living NPC will accept. The Broker will attack nearby enemies with his Iodine Pen to defend himself.
 
 ### Possible Names
 <details>
 
 * Ray
+* Jacob
+* John D.
+* Andrew
+* Henry
+* John J.
+* Stephen
+* Jeff
+* Bill
+* Warren
+* Bernard
+* Mark
 </details>
 
 ### Quotes
