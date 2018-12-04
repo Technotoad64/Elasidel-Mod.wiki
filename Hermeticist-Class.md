@@ -14,8 +14,10 @@ The bane that wands and rods apply depend on which payload the player is using. 
 
 * Detonation power: how high and fast a rod's projectiles go when the pentacle detonates.
 
-## Wands
+## Weapons
+<details>
 
+### Wands
 <details>
 
 | Image | Name | Obtaining | Buff | Notes | Ritual | Projectile |
@@ -41,11 +43,9 @@ The bane that wands and rods apply depend on which payload the player is using. 
 | ![]() | **True Day's Ferocity** | A Day's Ferocity and a Broken Hero Sword at a [Mythril](https://terraria.gamepedia.com/Hardmode_Anvils)/[Orichalcum](https://terraria.gamepedia.com/Hardmode_Anvils) Anvil | [Yang Current](https://github.com/Technotoad64/Elasidel-Mod/wiki/Buffs-and-Debuffs#buffs-from-hermeticist-wands) | Projectiles home in on enemies
 | ![](https://i.imgur.com/tOVQCiH.png) | **Lung Mei** | A True Night's Calm and a True Day's Ferocity at a [Mythril](https://terraria.gamepedia.com/Hardmode_Anvils)/[Orichalcum](https://terraria.gamepedia.com/Hardmode_Anvils) Anvil | [Dragon Current](https://github.com/Technotoad64/Elasidel-Mod/wiki/Buffs-and-Debuffs#buffs-from-hermeticist-wands) | Projectiles home in on enemies
 | ![]() | **Tidal Wand** | Dropped by Duke Fishron | [Fishron Scales](https://github.com/Technotoad64/Elasidel-Mod/wiki/Buffs-and-Debuffs#buffs-from-hermeticist-wands)
-
 </details>
 
-## Rods
-
+### Rods
 <details>
 
 | Image | Name | Obtaining | Debuff | Notes | Projectile |
@@ -64,11 +64,10 @@ The bane that wands and rods apply depend on which payload the player is using. 
 | ![]() | **Amesha-Spenta Rod** | Made with 12 [Souls of Light](https://terraria.gamepedia.com/Soul_of_Light) and 16 [Crystal Shards](https://terraria.gamepedia.com/Crystal_Shards) | [Confused](https://terraria.gamepedia.com/Confused)
 | ![]() | **GOLB Rod** | Made from a Dark/Red Angra-Mainyu Rod and an Undead Rod | [Cursed Inferno](https://terraria.gamepedia.com/Cursed_Inferno), [Ichor](https://terraria.gamepedia.com/Ichor_(debuff)), and [Broken Armor](https://terraria.gamepedia.com/Broken_Armor) | _"In every crevice where chaos lurks..."_ |
 | ![]() | **Nuclear Rod** | Found in Space biome chest in the Dungeon | [Cosmic Rays](https://github.com/Technotoad64/Elasidel-Mod/wiki/Buffs-and-Debuffs#debuffs)
-
+</details>
 </details>
 
 ## Payloads
-
 <details>
 
 | Image  | Name | Crafting Ingredients |
@@ -91,7 +90,6 @@ The bane that wands and rods apply depend on which payload the player is using. 
 | ![](https://i.imgur.com/Ck6kiRz.png) | **Hydrochloric Payload** | 15 Hydrochloric Acid |
 | ![](https://i.imgur.com/L8yM83g.png) | **Himalayan Payload** | 15 Himalayan Salt |
 | ![](https://i.imgur.com/oz9ojDi.png) | **Somniferum Payload** | 15 Incense of Somniferum |
-
 </details>
 
 ## Potions
