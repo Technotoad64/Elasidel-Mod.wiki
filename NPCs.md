@@ -70,8 +70,9 @@ The Coffee Machine is functionally an NPC (in that it sells items), though it mo
 | ![]() | **Cup of Life Water¹** | Restores 120 hp, [Life Water's Gift](https://thoriummod.gamepedia.com/Life_Water) | _Fuelled with instense life-giving properties_ | 10 ![Silver Coins](https://d1u5p3l4wpay3k.cloudfront.net/terraria_gamepedia/4/4e/Silver_Coin.png?version=ef6f4e800d43064edf4b37feb40e8fe7) | Hardmode
 | ![]() | **Cup of Christ's Blood¹** | [Holy Power](https://thoriummod.gamepedia.com/Holy_Potion) (2 min 25s) | _"Hic est enim Calix Sánguinis mei"_ | 75 ![Silver Coins](https://d1u5p3l4wpay3k.cloudfront.net/terraria_gamepedia/4/4e/Silver_Coin.png?version=ef6f4e800d43064edf4b37feb40e8fe7) | Hallow Biome
 | ![]() | **Cup of Dungeon Spirit²** | [Drunk](https://spiritmod.gamepedia.com/Dungeon_Spirit_(Potion)) (7 min 50s) | _"It has had millennia to mature"_ | 75 ![Silver Coins](https://d1u5p3l4wpay3k.cloudfront.net/terraria_gamepedia/4/4e/Silver_Coin.png?version=ef6f4e800d43064edf4b37feb40e8fe7) | Night, after Plantera has been defeated |
-| ![]() | **Cup of Red Roast** | [Swiftness](https://terraria.gamepedia.com/Swiftness_Potion) (3 min), [Defender](https://forums.terraria.org/index.php?threads/expanded-sentries.63170/) (5 min) | _"Brewed in the Badlands"_ |  | Desert, at night, after Skeletron has been defeated
-| ![]() | **Cup of Blu Streak** | [Tipsy](https://terraria.gamepedia.com/Tipsy) (3 min), [Defender](https://forums.terraria.org/index.php?threads/expanded-sentries.63170/) (5 min) | _"Brewed in the Badlands"_ |  | Desert, during day, after Skeletron has been defeated
+| ![]() | **Cup of Wind Resistance²** | [One with the Storm](https://sacredtools.gamepedia.com/Wind_Resistance_Potion) (6 min) | _The wind seems to blow through you_ | 75 ![Silver Coins](https://d1u5p3l4wpay3k.cloudfront.net/terraria_gamepedia/4/4e/Silver_Coin.png?version=ef6f4e800d43064edf4b37feb40e8fe7) | In desert, during a sandstorm |
+| ![]() | **Cup of Red Roast⁵** | [Swiftness](https://terraria.gamepedia.com/Swiftness_Potion) (3 min), [Defender](https://forums.terraria.org/index.php?threads/expanded-sentries.63170/) (5 min) | _"Brewed in the Badlands"_ |  | Desert, at night, after Skeletron has been defeated
+| ![]() | **Cup of Blu Streak⁵** | [Tipsy](https://terraria.gamepedia.com/Tipsy) (3 min), [Defender](https://forums.terraria.org/index.php?threads/expanded-sentries.63170/) (5 min) | _"Brewed in the Badlands"_ |  | Desert, during day, after Skeletron has been defeated
 
 
 ¹This item is dependant on [Thorium](http://thoriummod.gamepedia.com) Mod
@@ -132,7 +133,7 @@ The **Folklorist** is an NPC that moves into any available housing after being r
 
 | Image  | Name | Cost | Availability |
 | :----: | :--: | :--: | ------------ |
-| ![]() | **Ancient Pillar** | TBA | Hardmode |
+| ![]() | ** Pillar** | TBA | Hardmode |
 
 ¹This item is dependant on [Calamity](https://calamitymod.gamepedia.com) Mod
 </details>
@@ -330,14 +331,14 @@ The **Traveling Painter** is an NPC that randomly spawns on the Overworld. The T
 | ![](https://d1u5p3l4wpay3k.cloudfront.net/terraria_gamepedia/d/dc/Do_Not_Step_on_the_Grass.png) | **Do Not Step on the Grass** | 1 ![](https://d1u5p3l4wpay3k.cloudfront.net/terraria_gamepedia/1/1f/Gold_Coin.png) | While in the [Jungle](https://terraria.gamepedia.com/Jungle) |
 | ![](https://d1u5p3l4wpay3k.cloudfront.net/terraria_gamepedia/a/a5/Deadland_Comes_Alive.png) | **Deadland Comes Alive** | 1 ![](https://d1u5p3l4wpay3k.cloudfront.net/terraria_gamepedia/1/1f/Gold_Coin.png) | While in the [Crimson](https://terraria.gamepedia.com/The_Crimson) |
 | ![](https://d1u5p3l4wpay3k.cloudfront.net/terraria_gamepedia/f/f1/Lightless_Chasms.png) | **Lightless Chasms** | 1 ![](https://d1u5p3l4wpay3k.cloudfront.net/terraria_gamepedia/1/1f/Gold_Coin.png) | While in the [Corruption](https://terraria.gamepedia.com/The_Corruption) |
-| ![](https://d1u5p3l4wpay3k.cloudfront.net/terraria_gamepedia/3/37/Place_Above_the_Clouds.png) | **Place Above the Clouds** | 1 ![](https://d1u5p3l4wpay3k.cloudfront.net/terraria_gamepedia/1/1f/Gold_Coin.png) | While in [Space](https://terraria.gamepedia.com/Space) |
+| ![](https://d1u5p3l4wpay3k.cloudfront.net/terraria_gamepedia/3/37/Place_Above_the_Clouds.png) | **Place Above the Clouds** | 1 ![](https://d1u5p3l4wpay3k.cloudfront.net/terraria_gamepedia/1/1f/Gold_Coin.png) | While in [](https://terraria.gamepedia.com/) |
 | ![](https://d1u5p3l4wpay3k.cloudfront.net/terraria_gamepedia/9/9b/Evil_Presence.png) | **Evil Presence** | 1 ![](https://d1u5p3l4wpay3k.cloudfront.net/terraria_gamepedia/1/1f/Gold_Coin.png) | During a [Blood Moon](https://terraria.gamepedia.com/Blood_Moon) |
 | ![](https://d1u5p3l4wpay3k.cloudfront.net/terraria_gamepedia/2/22/Flowing_Magma_%28placed%29.png?version=d527fdd38822ae543b6a025f8154e2ae) | **Flowing Magma** | 1 ![](https://d1u5p3l4wpay3k.cloudfront.net/terraria_gamepedia/1/1f/Gold_Coin.png) | During a [Blood Moon](https://terraria.gamepedia.com/Blood_Moon) |
-| ![](https://d1u5p3l4wpay3k.cloudfront.net/terraria_gamepedia/3/37/Place_Above_the_Clouds.png) | **Place Above the Clouds** | 1 ![](https://d1u5p3l4wpay3k.cloudfront.net/terraria_gamepedia/1/1f/Gold_Coin.png) | While in [Space](https://terraria.gamepedia.com/Space) |
+| ![](https://d1u5p3l4wpay3k.cloudfront.net/terraria_gamepedia/3/37/Place_Above_the_Clouds.png) | **Place Above the Clouds** | 1 ![](https://d1u5p3l4wpay3k.cloudfront.net/terraria_gamepedia/1/1f/Gold_Coin.png) | While in [](https://terraria.gamepedia.com/) |
 | ![]() | **Calm Waters** | 1 ![](https://d1u5p3l4wpay3k.cloudfront.net/terraria_gamepedia/1/1f/Gold_Coin.png) | While in, on, or at the [Ocean](https://terraria.gamepedia.com/Ocean) |
 | ![]() | **Take Me to Funkytown** | 1 ![](https://d1u5p3l4wpay3k.cloudfront.net/terraria_gamepedia/1/1f/Gold_Coin.png) | While in a [Mushroom Biome](https://terraria.gamepedia.com/Mushroom_Biome) |
 | ![](https://d1u5p3l4wpay3k.cloudfront.net/terraria_gamepedia/0/08/The_Land_of_Deceiving_Looks.png) | **The Land of Deceiving Looks** | 1 ![](https://d1u5p3l4wpay3k.cloudfront.net/terraria_gamepedia/1/1f/Gold_Coin.png) | While in the [Hallow](https://terraria.gamepedia.com/The_Hallow) during [Hardmode](https://terraria.gamepedia.com/Hardmode) |
-| ![](https://d1u5p3l4wpay3k.cloudfront.net/terraria_gamepedia/b/b9/Sky_Guardian.png) | **Sky Guardian** | 1 ![](https://d1u5p3l4wpay3k.cloudfront.net/terraria_gamepedia/1/1f/Gold_Coin.png) | While in [Space](https://terraria.gamepedia.com/Space) during [Hardmode](https://terraria.gamepedia.com/Hardmode) |
+| ![](https://d1u5p3l4wpay3k.cloudfront.net/terraria_gamepedia/b/b9/Sky_Guardian.png) | **Sky Guardian** | 1 ![](https://d1u5p3l4wpay3k.cloudfront.net/terraria_gamepedia/1/1f/Gold_Coin.png) | While in [](https://terraria.gamepedia.com/) during [Hardmode](https://terraria.gamepedia.com/Hardmode) |
 | ![](https://i.imgur.com/ge33VBB.png) | **Arid Winds** | 1 ![](https://d1u5p3l4wpay3k.cloudfront.net/terraria_gamepedia/1/1f/Gold_Coin.png) | While in the [Desert](https://terraria.gamepedia.com/Desert) during [Hardmode](https://terraria.gamepedia.com/Hardmode) |
 | ![]() | **Frozen Giant** | 1 ![](https://d1u5p3l4wpay3k.cloudfront.net/terraria_gamepedia/1/1f/Gold_Coin.png) | While in the [Snow Biome](https://terraria.gamepedia.com/Snow_Biome) during [Hardmode](https://terraria.gamepedia.com/Hardmode) |
 | ![]() | **Nature's New Bounty** | 1 ![](https://d1u5p3l4wpay3k.cloudfront.net/terraria_gamepedia/1/1f/Gold_Coin.png) | While in the [Jungle](https://terraria.gamepedia.com/Jungle) during [Hardmode](https://terraria.gamepedia.com/Hardmode) |
@@ -484,7 +485,7 @@ The **Maniac** is an NPC that moves into a vacant house built in the Carnage bio
 
 | NPC | Quote | Condition |
 | --- | ----- | --------- |
-| **Wizard** | Did you know that sixty years ago, I invented the Magic Power Potion? I should've patented it like the Greater Mana Potion. | The player is carrying a Magic Power Potion, during day |
+| **Wizard** | Did you know that sixty  ago, I invented the Magic Power Potion? I should've patented it like the Greater Mana Potion. | The player is carrying a Magic Power Potion, during day |
 | **Guide** | Giant bulbous eye... it still can't find me somehow... what a loser, right? | Before defeating Eye of Cthulhu |
 | **Guide** | You can tell a Solar Flare has hit when the sun gets really bright. There is something about it that puts me in a *great* mood! | During a Solar Flare |
 | **Guide** | If you were to look up, you'd probably go blind right now, but who needs vision, right? | During a Solar Flare |
@@ -500,7 +501,7 @@ The **Maniac** is an NPC that moves into a vacant house built in the Carnage bio
 | **Clothier** | Ain't no sun making me loopy! I'm protected, sees? I gotta HAT! | During a Solar Flare |
 | **Wizard** | I'm fit as a fiddle, see? Watch what my hip can do! \*click, whirl, CRACK\* Nevermind, I broke it. | During a Solar Flare |
 | **Pirate** | I'm gonna plunder all the booty in the world, ya hearr me? Allllllll the booty! All of it! | During a Solar Flare |
-| **Cyborg** | ERROR: Global positioning system offline... locomotion compromised... main() {cout << "Help!";} | During a Solar Flare |
+| **Cyborg** | ERROR:  positioning system offline... locomotion compromised... main() {cout << "Help!";} | During a Solar Flare |
 | **Tavernkeep** | That shiny thing there would be great goblin bait, and I mean both kinds of goblin! | The player is carrying Electrum or an Electrum Payload |
 | **Pirate** | That's a fine bit o' booty! Be it for sale? | The player is carrying Electrum or an Electrum Payload |
 | **Skeleton Merchant** | My joints are achin'! Either this sack's getting heavy, or somebody's plotting something... | The player is carrying Cadmium or a Cadmium Payload |
