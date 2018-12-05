@@ -206,10 +206,11 @@ Below is a list of class-specific content added in the Elasidel mod that is not 
 
 ### Heart of the Crypt
 <details>
+The Heart of the Crypt is an accessory that removes auto-reuse, sets all weapons' damage to an amount dependant on boss progression, sets all weapons' use time to 10, reduces 
 
 | Image  | Worn | Name | Effect | Obtaining | Notes |
 | :----: | :--: | :--: | ------ | --------- | ----- |
-| ![]() | ![]() | Heart of the Crypt | Sets all of the player's weapons to a specific damage and use time | Crafted from nothing at an [Altar](https://terraria.gamepedia.com/Altar?rdfrom=https%3A%2F%2Fcalamitymod.gamepedia.com%2Findex.php%3Ftitle%3DAltar%26redirect%3Dno)
+| ![]() | ![]() | Heart of the Crypt | Attacks must follow the music's rhythm | Crafted from nothing at an [Altar](https://terraria.gamepedia.com/Altar?rdfrom=https%3A%2F%2Fcalamitymod.gamepedia.com%2Findex.php%3Ftitle%3DAltar%26redirect%3Dno)
 </details>
 </details>
 
