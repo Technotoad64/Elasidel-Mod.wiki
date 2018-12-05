@@ -19,6 +19,7 @@ The Coffee Machine is functionally an NPC (in that it sells items), though it mo
 * (A sign posted on it says, "Dispensing of abstract concepts is RESTRICTED")
 * (A sign posted on it says, "Request 'iced tea and lemonade' - 'Arnold Palmer' will fail. Refer to Document SCP-294a, Addendum [SCP-294ag]")
 * (A sign posted on it says, "Request 'ginger ale with grenadine' - 'Shirley Temple' will fail. Refer to Document SCP-294a, Addendum [SCP-294ag]")
+* (A sign written in pink says, "donut steel my booze oar else!") (if Calamity Mod is enabled)
 * OUT OF RANGE
 * OUT ON RANGE (when in desert)
 * OUR RANGE (when Cup of Vodka is being sold)
@@ -34,10 +35,10 @@ The Coffee Machine is functionally an NPC (in that it sells items), though it mo
 | Image | Name | Effect | Tooltip | Cost | Availability |
 | :---: | :--: | :----: | ------- | ---- | ------------ |
 | ![]() | **Cup of Water** | Heals 20hp | _Well, that was refreshing_ | 20 ![Copper Coins](https://d1u5p3l4wpay3k.cloudfront.net/terraria_gamepedia/4/43/Copper_Coin.png?version=2f785f0e29f3f6fc551c874e5e7f5f82) | Always
-| ![]() | **Cup of Americano** | [Swiftness](https://terraria.gamepedia.com/Swiftness_Potion) | _Your average plain coffee_ |  | When no other coffee is being sold
-| ![]() | **Cup of Espresso** | [Swiftness](https://terraria.gamepedia.com/Swiftness_Potion), [Dangersense](https://terraria.gamepedia.com/Dangersense_Potion) | _Very strong black coffee_ |  | At night
-| ![]() | **Cup of Affogato** | [Swiftness](https://terraria.gamepedia.com/Swiftness_Potion), [Cool](https://github.com/Technotoad64/Elasidel-Mod/wiki/Buffs-and-Debuffs#buffs-from-potions) | _Ice \< ice cream_ |  | Desert Biome
-| ![]() | **Cup of Mocha** | [Swiftness](https://terraria.gamepedia.com/Swiftness_Potion), [Warmth](https://terraria.gamepedia.com/Warmth_Potion) | _Like hot chocolate, but caffeinated_ |  | Snow Biome
+| ![]() | **Cup of Americano** | [Caffeinated](https://github.com/Technotoad64/Elasidel-Mod/wiki/Buffs-and-Debuffs#buffs-from-potions) | _Your average plain coffee_ |  | When no other coffee is being sold
+| ![]() | **Cup of Espresso** | [Caffeinated](https://github.com/Technotoad64/Elasidel-Mod/wiki/Buffs-and-Debuffs#buffs-from-potions), [Swiftness](https://terraria.gamepedia.com/Swiftness_Potion) | _Very strong black coffee_ |  | At night
+| ![]() | **Cup of Affogato** | [Caffeinated](https://github.com/Technotoad64/Elasidel-Mod/wiki/Buffs-and-Debuffs#buffs-from-potions), [Cool](https://github.com/Technotoad64/Elasidel-Mod/wiki/Buffs-and-Debuffs#buffs-from-potions) | _Ice \< ice cream_ |  | Desert Biome
+| ![]() | **Cup of Mocha** | [Caffeinated](https://github.com/Technotoad64/Elasidel-Mod/wiki/Buffs-and-Debuffs#buffs-from-potions), [Warmth](https://terraria.gamepedia.com/Warmth_Potion) | _Like hot chocolate, but caffeinated_ |  | Snow Biome
 | ![]() | **Cup of Vodka** | [Tipsy](https://terraria.gamepedia.com/Tipsy) (3 min) | _Чики-брики!_ | 5 ![Silver Coins](https://d1u5p3l4wpay3k.cloudfront.net/terraria_gamepedia/4/4e/Silver_Coin.png?version=ef6f4e800d43064edf4b37feb40e8fe7) | When no other alcohol is being sold
 | ![]() | **Cup of Omiki** | [Tipsy](https://terraria.gamepedia.com/Tipsy) (3 min), [Purity](https://github.com/Technotoad64/Elasidel-Mod/wiki/Hermeticist-Class#potions) | _"Snake? Snake! Saaaaake."_ | At night |
 | ![]() | **Cup of Tequila** | [Tipsy](https://terraria.gamepedia.com/Tipsy) (3 min), [Cool](https://github.com/Technotoad64/Elasidel-Mod/wiki/Buffs-and-Debuffs#buffs-from-potions) | _¡Desde Guadalajara!_ |  | Desert Biome
@@ -70,8 +71,9 @@ The Coffee Machine is functionally an NPC (in that it sells items), though it mo
 | ![]() | **Cup of Life Water¹** | Restores 120 hp, [Life Water's Gift](https://thoriummod.gamepedia.com/Life_Water) | _Fuelled with instense life-giving properties_ | 10 ![Silver Coins](https://d1u5p3l4wpay3k.cloudfront.net/terraria_gamepedia/4/4e/Silver_Coin.png?version=ef6f4e800d43064edf4b37feb40e8fe7) | Hardmode
 | ![]() | **Cup of Christ's Blood¹** | [Holy Power](https://thoriummod.gamepedia.com/Holy_Potion) (2 min 25s) | _"Hic est enim Calix Sánguinis mei"_ | 75 ![Silver Coins](https://d1u5p3l4wpay3k.cloudfront.net/terraria_gamepedia/4/4e/Silver_Coin.png?version=ef6f4e800d43064edf4b37feb40e8fe7) | Hallow Biome
 | ![]() | **Cup of Dungeon Spirit²** | [Drunk](https://spiritmod.gamepedia.com/Dungeon_Spirit_(Potion)) (7 min 50s) | _"It has had millennia to mature"_ | 75 ![Silver Coins](https://d1u5p3l4wpay3k.cloudfront.net/terraria_gamepedia/4/4e/Silver_Coin.png?version=ef6f4e800d43064edf4b37feb40e8fe7) | Night, after Plantera has been defeated |
-| ![]() | **Cup of Wind Resistance²** | [One with the Storm](https://sacredtools.gamepedia.com/Wind_Resistance_Potion) (6 min) | _The wind seems to blow through you_ | 75 ![Silver Coins](https://d1u5p3l4wpay3k.cloudfront.net/terraria_gamepedia/4/4e/Silver_Coin.png?version=ef6f4e800d43064edf4b37feb40e8fe7) | In desert, during a sandstorm |
-| ![]() | **Cup of Red Roast⁵** | [Swiftness](https://terraria.gamepedia.com/Swiftness_Potion) (3 min), [Defender](https://forums.terraria.org/index.php?threads/expanded-sentries.63170/) (5 min) | _"Brewed in the Badlands"_ |  | Desert, at night, after Skeletron has been defeated
+| ![]() | **Cup of Aerodynamics³** | [One with the Storm](https://sacredtools.gamepedia.com/Wind_Resistance_Potion) (6 min) | _The wind seems to blow through you_ | 5 ![Gold Coins](https://d1u5p3l4wpay3k.cloudfront.net/terraria_gamepedia/1/1f/Gold_Coin.png?version=1d8ff35fcbace590318c748278310663) | In desert, during a sandstorm |
+| ![]() | **Cup of Witch's Brew⁴** | [Abyssal Weapon](https://calamitymod.gamepedia.com/Calamitas%27_Brew) (4 min 50s) | _Adds abyssal flames to your melee weapons_ | 75 ![Silver Coins](https://d1u5p3l4wpay3k.cloudfront.net/terraria_gamepedia/4/4e/Silver_Coin.png?version=ef6f4e800d43064edf4b37feb40e8fe7) | Night, after [Calamitas](https://calamitymod.gamepedia.com/Calamitas) has been defeated |
+| ![]() | **Cup of Red Roast⁵** | [Caffeinated](https://github.com/Technotoad64/Elasidel-Mod/wiki/Buffs-and-Debuffs#buffs-from-potions) (3 min), [Defender](https://forums.terraria.org/index.php?threads/expanded-sentries.63170/) (5 min) | _"Brewed in the Badlands"_ |  | Desert, at night, after Skeletron has been defeated
 | ![]() | **Cup of Blu Streak⁵** | [Tipsy](https://terraria.gamepedia.com/Tipsy) (3 min), [Defender](https://forums.terraria.org/index.php?threads/expanded-sentries.63170/) (5 min) | _"Brewed in the Badlands"_ |  | Desert, during day, after Skeletron has been defeated
 
 
