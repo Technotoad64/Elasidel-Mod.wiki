@@ -8,6 +8,7 @@ Below is the list of all buffs and debuffs added in the Elasidel mod.
 
 | Icon | Name | Description | Tooltip | Potion Name |
 | :--: | :--: | ----------- | :-----: | ----------- |
+| ![]()  | **Caffeinated** | Increases critical strike chance by 2% and movement speed by 10%, but reduces defense by 4 | _Increased speed and crit chance, lowered defense_ | [Coffee](https://github.com/Technotoad64/Elasidel-Mod/wiki/Other-Classes#potions)
 | ![]()  | **Cool** | Reduces damage from heat-themed enemies (anything that can inflict [On Fire!](https://terraria.gamepedia.com/On_Fire!), as well as [Hellbats](https://terraria.gamepedia.com/Hellbat), [Lava Slimes](https://terraria.gamepedia.com/Lava_Slime), and [Lava Bats](https://terraria.gamepedia.com/Lava_Bat)) by 30% | _Reduced damage from heat sources_ | [Cool Potion](https://github.com/Technotoad64/Elasidel-Mod/wiki/Other-Classes#potions)
 | ![]()  | **Vitality** | 40 increased maximum hp | _40 additional maximum hp_ | [Vitality Potion](https://github.com/Technotoad64/Elasidel-Mod/wiki/Other-Classes#potions)
 | ![]()  | **Marksmanship** | Projectile velocity and damage from bullet-consuming ranged weapons is increased by 20% | _20% increased bullet speed and damage_ | [Marksmanship Potion](https://github.com/Technotoad64/Elasidel-Mod/wiki/Other-Classes#potions)
