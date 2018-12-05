@@ -206,11 +206,43 @@ Below is a list of class-specific content added in the Elasidel mod that is not 
 
 ### Heart of the Crypt
 <details>
-The Heart of the Crypt is an accessory that removes auto-reuse, sets all weapons' damage to an amount dependant on boss progression, sets all weapons' use time to 10, reduces 
+The Heart of the Crypt is an accessory that removes auto-reuse, sets all weapons' base damage to an amount dependent on boss progression, sets all weapons' use time to 10, and reduces all damage by 99%, but increases all damage by 100% if the player clicks and the time since their most recent previous click is equal to (1/x), where x is the beats-per-second of the music track currently playing.
 
 | Image  | Worn | Name | Effect | Obtaining | Notes |
 | :----: | :--: | :--: | ------ | --------- | ----- |
-| ![]() | ![]() | Heart of the Crypt | Attacks must follow the music's rhythm | Crafted from nothing at an [Altar](https://terraria.gamepedia.com/Altar?rdfrom=https%3A%2F%2Fcalamitymod.gamepedia.com%2Findex.php%3Ftitle%3DAltar%26redirect%3Dno)
+| ![]() | ![]() | Heart of the Crypt | Attacks must follow the music's rhythm | Crafted for free at an [Altar](https://terraria.gamepedia.com/Altar?rdfrom=https%3A%2F%2Fcalamitymod.gamepedia.com%2Findex.php%3Ftitle%3DAltar%26redirect%3Dno) | See above |
+
+| Track | Beats-per-second | Plays In |
+| :---: | :--------------: | -------- |
+| Overworld Day |  | [Forest](https://terraria.gamepedia.com/Forest), Day |
+| Alt Overworld Day |  | [Forest](https://terraria.gamepedia.com/Forest), Day |
+| Night |  | [Forest](https://terraria.gamepedia.com/Forest) and [Hallow](https://terraria.gamepedia.com/The_Hallow), Night |
+| Rain |  | [Forest](https://terraria.gamepedia.com/Forest), [Rain](https://terraria.gamepedia.com/Rain) |
+| Snow |  | [Snow](https://terraria.gamepedia.com/Snow_Biome)
+| Ice |  | [Underground Snow](https://terraria.gamepedia.com/Underground_Snow) |
+| Desert |  | [Desert](https://terraria.gamepedia.com/Desert) |
+| Ocean |  | [Ocean](https://terraria.gamepedia.com/Ocean) |
+| Space |  | [Space](https://terraria.gamepedia.com/Space) |
+| Underground |  | [Underground](https://terraria.gamepedia.com/Underground), [Caverns](https://terraria.gamepedia.com/Cavern) |
+| Alt Underground |  | [Underground](https://terraria.gamepedia.com/Underground), [Caverns](https://terraria.gamepedia.com/Cavern) |
+| Mushrooms |  | [Mushroom Biome](https://terraria.gamepedia.com/Mushroom_Biome) |
+| Jungle |  | [Jungle](https://terraria.gamepedia.com/Jungle), [Underground Jungle](https://terraria.gamepedia.com/Underground_Jungle) |
+| Corruption |  | [Corruption](https://terraria.gamepedia.com/The_Corruption) |
+| Underground Corruption |  | [Underground Corruption](https://terraria.gamepedia.com/Underground_Corruption) |
+| Crimson |  | [Crimson](https://terraria.gamepedia.com/The_Crimson) |
+| Underground Crimson |  | [Underground Crimson](https://terraria.gamepedia.com/Underground_Crimson) |
+| The Hallow |  | [Hallow](https://terraria.gamepedia.com/The_Hallow) |
+| Underground Hallow |  | [Underground Hallow](https://terraria.gamepedia.com/Underground_Hallow)|
+| Hell |  | [Underworld](https://terraria.gamepedia.com/The_Underworld) |
+| Dungeon |  | [Dungeon](https://terraria.gamepedia.com/Dungeon) |
+| Temple |  | [Jungle Temple](https://terraria.gamepedia.com/Jungle_Temple) |
+| Boss 1 |  | [King Slime](https://terraria.gamepedia.com/King_Slime), [Eye of Cthulhu](https://terraria.gamepedia.com/Eye_of_Cthulhu), [Eater of Worlds](https://terraria.gamepedia.com/Eater_of_Worlds), [Skeletron](https://terraria.gamepedia.com/Skeletron), [Skeletron Prime](https://terraria.gamepedia.com/Skeletron_Prime), [Duke Fishron](https://terraria.gamepedia.com/Duke_Fishron) |
+| Boss 2 |  | [Wall of Flesh](https://terraria.gamepedia.com/Wall_of_Flesh), [The Twins](https://terraria.gamepedia.com/The_Twins) |
+| Boss 3 |  | [The Destroyer](https://terraria.gamepedia.com/The_Destroyer), [Brain of Cthulhu](https://terraria.gamepedia.com/Brain_of_Cthulhu), [Frost Legion](https://terraria.gamepedia.com/Frost_Legion) |
+| Boss 4 |  | [Golem](https://terraria.gamepedia.com/Golem), [Lunatic Cultist](https://terraria.gamepedia.com/Lunatic_Cultist) |
+| Boss 5 |  | [Queen Bee](https://terraria.gamepedia.com/Queen_Bee) |
+| Plantera |  | [Plantera](https://terraria.gamepedia.com/Plantera) | 
+| Eerie |  | 
 </details>
 </details>
 
