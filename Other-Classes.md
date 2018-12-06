@@ -126,11 +126,11 @@ Below is a list of class-specific content added in the Elasidel mod that is not 
 
 | Image  | Name | Obtaining | Damage | Velocity | Knockback | Hits | Recovery | Notes |
 | :----: | :--: | --------- | :----: | :------: | :-------: | ---- | -------- | ----- |
-| ![]() | Paper Dart | 100 from 4 [Paper](https://github.com/Technotoad64/Elasidel-Mod/wiki/Crafting-Materials#pre-hardmode) at a [Work Bench](https://terraria.gamepedia.com/Work_Bench) | 10 | 1.5 | 2 | 5 | 40% | Inflicts [Bleeding](https://terraria.gamepedia.com/Bleeding); _"I fly like paper, get high like planes"_
-| ![](https://i.imgur.com/SzEuSHG.png) | Steel-Tipped Arrow | 60 from 3 [Wood](https://terraria.gamepedia.com/Wood) and 1 [Iron](https://terraria.gamepedia.com/Iron_Bar)/[Lead](https://terraria.gamepedia.com/Lead_Bar) Bar at a [Pre-Hardmode Anvil](https://terraria.gamepedia.com/Pre-Hardmode_Anvils) | 10 | 4 | 7 | 2 | 75% |
-| ![](https://i.imgur.com/DGu7T7q.png) | Tungsten Bullet | 70 from 70 [Musket Balls](https://terraria.gamepedia.com/Musket_Ball) and one [Tungsten Bar](https://terraria.gamepedia.com/Tungsten_Bar) at a [Pre-Hardmode Anvil](https://terraria.gamepedia.com/Pre-Hardmode_Anvils); bought from [Arms Dealer](https://terraria.gamepedia.com/Arms_Dealer) during a Solar Flare or at any time in Hardmode | 10 | 4.5 | 3 | 1 | 0% |
-| ![](https://i.imgur.com/I23n2tx.png) | Blood Arrow | 5 from 5 [Wooden Arrows](https://terraria.gamepedia.com/Wooden_Arrow) and one [Crawler Fang](https://github.com/Technotoad64/Elasidel-Mod/wiki/Crafting-Materials) at a [Pre-Hardmode Anvil](https://terraria.gamepedia.com/Pre-Hardmode_Anvils); dropped by [Eye of Cthulhu](https://terraria.gamepedia.com/Eye_of_Cthulhu); bought from [Arms Dealer](https://terraria.gamepedia.com/Arms_Dealer) post-[EoW](https://terraria.gamepedia.com/Eater_of_Worlds)/[BoC](https://terraria.gamepedia.com/Brain_of_Cthulhu) at [night](https://terraria.gamepedia.com/Day_and_night_cycle) | 13 | 3.5 | 3 | 5 | 25% |
-| ![]() | Buckshot Round | 50 from 50 [Empty Bullets](https://terraria.gamepedia.com/Empty_Bullet) and 250 [Musket Balls](https://terraria.gamepedia.com/Musket_Ball) at a [Work Bench](https://terraria.gamepedia.com/Work_Bench) | 7-35 | 4 | 2-10 | 1 | 0% | Fires a close spread of five [Musket Balls](https://terraria.gamepedia.com/Musket_Ball) |
+| ![]() | **Paper Dart** | 100 from 4 [Paper](https://github.com/Technotoad64/Elasidel-Mod/wiki/Crafting-Materials#pre-hardmode) at a [Work Bench](https://terraria.gamepedia.com/Work_Bench) | 10 | 1.5 | 2 | 5 | 40% | Inflicts [Bleeding](https://terraria.gamepedia.com/Bleeding); _"I fly like paper, get high like planes"_
+| ![](https://i.imgur.com/SzEuSHG.png) | **Steel-Tipped Arrow** | 60 from 3 [Wood](https://terraria.gamepedia.com/Wood) and 1 [Iron](https://terraria.gamepedia.com/Iron_Bar)/[Lead](https://terraria.gamepedia.com/Lead_Bar) Bar at a [Pre-Hardmode Anvil](https://terraria.gamepedia.com/Pre-Hardmode_Anvils) | 10 | 4 | 7 | 2 | 75% |
+| ![](https://i.imgur.com/DGu7T7q.png) | **Tungsten Bullet** | 70 from 70 [Musket Balls](https://terraria.gamepedia.com/Musket_Ball) and one [Tungsten Bar](https://terraria.gamepedia.com/Tungsten_Bar) at a [Pre-Hardmode Anvil](https://terraria.gamepedia.com/Pre-Hardmode_Anvils); bought from [Arms Dealer](https://terraria.gamepedia.com/Arms_Dealer) during a Solar Flare or at any time in Hardmode | 10 | 4.5 | 3 | 1 | 0% |
+| ![](https://i.imgur.com/I23n2tx.png) | **Blood Arrow** | 5 from 5 [Wooden Arrows](https://terraria.gamepedia.com/Wooden_Arrow) and one [Crawler Fang](https://github.com/Technotoad64/Elasidel-Mod/wiki/Crafting-Materials) at a [Pre-Hardmode Anvil](https://terraria.gamepedia.com/Pre-Hardmode_Anvils); dropped by [Eye of Cthulhu](https://terraria.gamepedia.com/Eye_of_Cthulhu); bought from [Arms Dealer](https://terraria.gamepedia.com/Arms_Dealer) post-[EoW](https://terraria.gamepedia.com/Eater_of_Worlds)/[BoC](https://terraria.gamepedia.com/Brain_of_Cthulhu) at [night](https://terraria.gamepedia.com/Day_and_night_cycle) | 13 | 3.5 | 3 | 5 | 25% |
+| ![]() | **Buckshot Round** | 50 from 50 [Empty Bullets](https://terraria.gamepedia.com/Empty_Bullet) and 250 [Musket Balls](https://terraria.gamepedia.com/Musket_Ball) at a [Work Bench](https://terraria.gamepedia.com/Work_Bench) | 7-35 | 4 | 2-10 | 1 | 0% | Fires a close spread of five [Musket Balls](https://terraria.gamepedia.com/Musket_Ball) |
 </details>
 
 ### Baneful Progression
@@ -138,23 +138,23 @@ Below is a list of class-specific content added in the Elasidel mod that is not 
 
 | Image  | Name | Obtaining | Applies |
 | :----: | :--: | --------- | ------- |
-| ![](https://i.imgur.com/LsIMANM.png) | Desiccant-Tipped Arrow | 150 from 150 Steel-Tipped Arrows and a [Fast-acting Desiccant](https://github.com/Technotoad64/Elasidel-Mod/wiki/Banes#bane-list) at an [Electroplater](https://github.com/Technotoad64/Elasidel-Mod/wiki/Placeables#electroplater) | Bane of Moisture |
-| ![](https://i.imgur.com/ZLcNmU6.png) | Thermite-Tipped Arrow | 150 from 150 Steel-Tipped Arrows and a [Thermite](https://github.com/Technotoad64/Elasidel-Mod/wiki/Banes#bane-list) at an [Electroplater](https://github.com/Technotoad64/Elasidel-Mod/wiki/Placeables#electroplater) | Bane of Cold |
-| ![](https://i.imgur.com/Bm3Uvp2.png) | Anti-Zombie Bullet | 70 from 70 [Musket Balls](https://terraria.gamepedia.com/Musket_Ball) and one [Purified Silver](https://github.com/Technotoad64/Elasidel-Mod/wiki/Banes#bane-list) at an [Electroplater](https://github.com/Technotoad64/Elasidel-Mod/wiki/Placeables#electroplater) | Bane of the Undead |
-| ![](https://i.imgur.com/t0Hjqzo.png) | Anti-Goblin Bullet | 70 from 70 [Musket Balls](https://terraria.gamepedia.com/Musket_Ball) and one [Electrum](https://github.com/Technotoad64/Elasidel-Mod/wiki/Banes#bane-list) at an [Electroplater](https://github.com/Technotoad64/Elasidel-Mod/wiki/Placeables#electroplater) | Bane of Greed |
-| ![](https://i.imgur.com/RlkbQea.png) | Anti-Air Bullet | 70 from 70 [Musket Balls](https://terraria.gamepedia.com/Musket_Ball) and one [Osmium](https://github.com/Technotoad64/Elasidel-Mod/wiki/Banes#bane-list) at an [Electroplater](https://github.com/Technotoad64/Elasidel-Mod/wiki/Placeables#electroplater) | Bane of the Airborne |
-| ![](https://i.imgur.com/qkIBfpK.png) | Allicin-Tipped Arrow | 150 from 150 Steel-Tipped Arrows and a [Concentrated Allicin](https://github.com/Technotoad64/Elasidel-Mod/wiki/Banes#bane-list) at an [Electroplater](https://github.com/Technotoad64/Elasidel-Mod/wiki/Placeables#electroplater) | Bane of Disease |
-| ![](https://i.imgur.com/ue4WSXT.png) | Ferrous Sulfate-Tipped Arrow | 150 from 150 Steel-Tipped Arrows and a [Ferrous Sulfate](https://github.com/Technotoad64/Elasidel-Mod/wiki/Banes#bane-list) at an [Electroplater](https://github.com/Technotoad64/Elasidel-Mod/wiki/Placeables#electroplater) | Bane of Blood |
-| ![](https://i.imgur.com/h10LhoG.png) | Diatomite-Tipped Arrow | 150 from 150 Steel-Tipped Arrows and a [Diatomaceous Earth](https://github.com/Technotoad64/Elasidel-Mod/wiki/Banes#bane-list) at an [Electroplater](https://github.com/Technotoad64/Elasidel-Mod/wiki/Placeables#electroplater) | Bane of Arthropods |
-| ![](https://i.imgur.com/iOktvxh.png) | Anti-Skeleton Bullet | 70 from 70 [Musket Balls](https://terraria.gamepedia.com/Musket_Ball) and one [Cadmium](https://github.com/Technotoad64/Elasidel-Mod/wiki/Banes#bane-list) at an [Electroplater](https://github.com/Technotoad64/Elasidel-Mod/wiki/Placeables#electroplater) | Bane of Bones |
-| ![](https://i.imgur.com/fMdjf6y.png) | Liquid Air-Tipped Arrow | 150 from 150 Steel-Tipped Arrows and a [Liquid Air](https://github.com/Technotoad64/Elasidel-Mod/wiki/Banes#bane-list) at an [Electroplater](https://github.com/Technotoad64/Elasidel-Mod/wiki/Placeables#electroplater) | Bane of Heat |
-| ![]() | Anti-Slime Round | 50 from 50 [Empty Bullets](https://terraria.gamepedia.com/Empty_Bullet) and one [Fast-acting Desiccant](https://github.com/Technotoad64/Elasidel-Mod/wiki/Banes#bane-list) at an [Electroplater](https://github.com/Technotoad64/Elasidel-Mod/wiki/Placeables#electroplater) | Bane of Moisture |
-| ![]() | Anti-Ice Round | 50 from 50 [Empty Bullets](https://terraria.gamepedia.com/Empty_Bullet) and one [Thermite](https://github.com/Technotoad64/Elasidel-Mod/wiki/Banes#bane-list) at an [Electroplater](https://github.com/Technotoad64/Elasidel-Mod/wiki/Placeables#electroplater) | Bane of Cold |
-| ![]() | Anti-Bug Round | 50 from 50 [Empty Bullets](https://terraria.gamepedia.com/Empty_Bullet) and one [Diatomaceous Earth](https://github.com/Technotoad64/Elasidel-Mod/wiki/Banes#bane-list) at an [Electroplater](https://github.com/Technotoad64/Elasidel-Mod/wiki/Placeables#electroplater) | Bane of Arthropods |
-| ![](https://i.imgur.com/4CCfwoK.png) | Anti-Fairy Bullet | 70 from 70 [Musket Balls](https://terraria.gamepedia.com/Musket_Ball) and one [Cold-Wrought Steel](https://github.com/Technotoad64/Elasidel-Mod/wiki/Banes#bane-list) at an [Electroplater](https://github.com/Technotoad64/Elasidel-Mod/wiki/Placeables#electroplater) | Bane of the Fair Folk |
-| ![](https://cdn.discordapp.com/attachments/415293860759994370/422477384323956736/AcidTippedArrow.png) | Acid-Tipped Arrow | 150 from 150 Steel-Tipped Arrows and a [Hydrochloric Acid](https://github.com/Technotoad64/Elasidel-Mod/wiki/Banes#bane-list) at an [Electroplater](https://github.com/Technotoad64/Elasidel-Mod/wiki/Placeables#electroplater) | Bane of Ancients |
-| ![]() | Anti-Alien Round | 50 from 50 [Empty Bullets](https://terraria.gamepedia.com/Empty_Bullet) and one [Himalayan Salt](https://github.com/Technotoad64/Elasidel-Mod/wiki/Banes#bane-list) at an [Electroplater](https://github.com/Technotoad64/Elasidel-Mod/wiki/Placeables#electroplater) | Bane of the Otherworldly |
-| ![](https://i.imgur.com/Yu4nPmY.png) | Himalayan-Tipped Arrow | 150 from 150 Steel-Tipped Arrows and a [Himalayan Salt](https://github.com/Technotoad64/Elasidel-Mod/wiki/Banes#bane-list) at an [Electroplater](https://github.com/Technotoad64/Elasidel-Mod/wiki/Placeables#electroplater) | Bane of the Otherworldly |
+| ![](https://i.imgur.com/LsIMANM.png) | **Desiccant-Tipped Arrow** | 150 from 150 Steel-Tipped Arrows and a [Fast-acting Desiccant](https://github.com/Technotoad64/Elasidel-Mod/wiki/Banes#bane-list) at an [Electroplater](https://github.com/Technotoad64/Elasidel-Mod/wiki/Placeables#electroplater) | Bane of Moisture |
+| ![](https://i.imgur.com/ZLcNmU6.png) | **Thermite-Tipped Arrow** | 150 from 150 Steel-Tipped Arrows and a [Thermite](https://github.com/Technotoad64/Elasidel-Mod/wiki/Banes#bane-list) at an [Electroplater](https://github.com/Technotoad64/Elasidel-Mod/wiki/Placeables#electroplater) | Bane of Cold |
+| ![](https://i.imgur.com/Bm3Uvp2.png) | **Anti-Zombie Bullet** | 70 from 70 [Musket Balls](https://terraria.gamepedia.com/Musket_Ball) and one [Purified Silver](https://github.com/Technotoad64/Elasidel-Mod/wiki/Banes#bane-list) at an [Electroplater](https://github.com/Technotoad64/Elasidel-Mod/wiki/Placeables#electroplater) | Bane of the Undead |
+| ![](https://i.imgur.com/t0Hjqzo.png) | **Anti-Goblin Bullet** | 70 from 70 [Musket Balls](https://terraria.gamepedia.com/Musket_Ball) and one [Electrum](https://github.com/Technotoad64/Elasidel-Mod/wiki/Banes#bane-list) at an [Electroplater](https://github.com/Technotoad64/Elasidel-Mod/wiki/Placeables#electroplater) | Bane of Greed |
+| ![](https://i.imgur.com/RlkbQea.png) | **Anti-Air Bullet** | 70 from 70 [Musket Balls](https://terraria.gamepedia.com/Musket_Ball) and one [Osmium](https://github.com/Technotoad64/Elasidel-Mod/wiki/Banes#bane-list) at an [Electroplater](https://github.com/Technotoad64/Elasidel-Mod/wiki/Placeables#electroplater) | Bane of the Airborne |
+| ![](https://i.imgur.com/qkIBfpK.png) | **Allicin-Tipped Arrow** | 150 from 150 Steel-Tipped Arrows and a [Concentrated Allicin](https://github.com/Technotoad64/Elasidel-Mod/wiki/Banes#bane-list) at an [Electroplater](https://github.com/Technotoad64/Elasidel-Mod/wiki/Placeables#electroplater) | Bane of Disease |
+| ![](https://i.imgur.com/ue4WSXT.png) | **Ferrous Sulfate-Tipped Arrow** | 150 from 150 Steel-Tipped Arrows and a [Ferrous Sulfate](https://github.com/Technotoad64/Elasidel-Mod/wiki/Banes#bane-list) at an [Electroplater](https://github.com/Technotoad64/Elasidel-Mod/wiki/Placeables#electroplater) | Bane of Blood |
+| ![](https://i.imgur.com/h10LhoG.png) | **Diatomite-Tipped Arrow** | 150 from 150 Steel-Tipped Arrows and a [Diatomaceous Earth](https://github.com/Technotoad64/Elasidel-Mod/wiki/Banes#bane-list) at an [Electroplater](https://github.com/Technotoad64/Elasidel-Mod/wiki/Placeables#electroplater) | Bane of Arthropods |
+| ![](https://i.imgur.com/iOktvxh.png) | **Anti-Skeleton Bullet* | 70 from 70 [Musket Balls](https://terraria.gamepedia.com/Musket_Ball) and one [Cadmium](https://github.com/Technotoad64/Elasidel-Mod/wiki/Banes#bane-list) at an [Electroplater](https://github.com/Technotoad64/Elasidel-Mod/wiki/Placeables#electroplater) | Bane of Bones |
+| ![](https://i.imgur.com/fMdjf6y.png) | **Liquid Air-Tipped Arrow** | 150 from 150 Steel-Tipped Arrows and a [Liquid Air](https://github.com/Technotoad64/Elasidel-Mod/wiki/Banes#bane-list) at an [Electroplater](https://github.com/Technotoad64/Elasidel-Mod/wiki/Placeables#electroplater) | Bane of Heat |
+| ![]() | **Anti-Slime Round** | 50 from 50 [Empty Bullets](https://terraria.gamepedia.com/Empty_Bullet) and one [Fast-acting Desiccant](https://github.com/Technotoad64/Elasidel-Mod/wiki/Banes#bane-list) at an [Electroplater](https://github.com/Technotoad64/Elasidel-Mod/wiki/Placeables#electroplater) | Bane of Moisture |
+| ![]() | **Anti-Ice Round** | 50 from 50 [Empty Bullets](https://terraria.gamepedia.com/Empty_Bullet) and one [Thermite](https://github.com/Technotoad64/Elasidel-Mod/wiki/Banes#bane-list) at an [Electroplater](https://github.com/Technotoad64/Elasidel-Mod/wiki/Placeables#electroplater) | Bane of Cold |
+| ![]() | **Anti-Bug Round** | 50 from 50 [Empty Bullets](https://terraria.gamepedia.com/Empty_Bullet) and one [Diatomaceous Earth](https://github.com/Technotoad64/Elasidel-Mod/wiki/Banes#bane-list) at an [Electroplater](https://github.com/Technotoad64/Elasidel-Mod/wiki/Placeables#electroplater) | Bane of Arthropods |
+| ![](https://i.imgur.com/4CCfwoK.png) | **Anti-Fairy Bullet** | 70 from 70 [Musket Balls](https://terraria.gamepedia.com/Musket_Ball) and one [Cold-Wrought Steel](https://github.com/Technotoad64/Elasidel-Mod/wiki/Banes#bane-list) at an [Electroplater](https://github.com/Technotoad64/Elasidel-Mod/wiki/Placeables#electroplater) | Bane of the Fair Folk |
+| ![](https://cdn.discordapp.com/attachments/415293860759994370/422477384323956736/AcidTippedArrow.png) | **Acid-Tipped Arrow** | 150 from 150 Steel-Tipped Arrows and a [Hydrochloric Acid](https://github.com/Technotoad64/Elasidel-Mod/wiki/Banes#bane-list) at an [Electroplater](https://github.com/Technotoad64/Elasidel-Mod/wiki/Placeables#electroplater) | Bane of Ancients |
+| ![]() | **Anti-Alien Round** | 50 from 50 [Empty Bullets](https://terraria.gamepedia.com/Empty_Bullet) and one [Himalayan Salt](https://github.com/Technotoad64/Elasidel-Mod/wiki/Banes#bane-list) at an [Electroplater](https://github.com/Technotoad64/Elasidel-Mod/wiki/Placeables#electroplater) | Bane of the Otherworldly |
+| ![](https://i.imgur.com/Yu4nPmY.png) | **Himalayan-Tipped Arrow** | 150 from 150 Steel-Tipped Arrows and a [Himalayan Salt](https://github.com/Technotoad64/Elasidel-Mod/wiki/Banes#bane-list) at an [Electroplater](https://github.com/Technotoad64/Elasidel-Mod/wiki/Placeables#electroplater) | Bane of the Otherworldly |
 </details>
 </details>
 
@@ -210,10 +210,11 @@ The Heart of the Crypt is an accessory that removes auto-reuse, sets all weapons
 
 | Image  | Worn | Name | Effect | Obtaining | Notes |
 | :----: | :--: | :--: | ------ | --------- | ----- |
-| ![]() | ![]() | Heart of the Crypt | Attacks must follow the music's rhythm | Crafted for free at an [Altar](https://terraria.gamepedia.com/Altar?rdfrom=https%3A%2F%2Fcalamitymod.gamepedia.com%2Findex.php%3Ftitle%3DAltar%26redirect%3Dno) | See above |
+| ![]() | ![]() | **Heart of the Crypt** | Attacks must follow the music's rhythm | Crafted for free at an [Altar](https://terraria.gamepedia.com/Altar?rdfrom=https%3A%2F%2Fcalamitymod.gamepedia.com%2Findex.php%3Ftitle%3DAltar%26redirect%3Dno) | See above |
+
 
 | Track | Beats-per-second | Plays In |
-| :---: | :--------------: | -------- |
+| ----: | :--------------: | :------- |
 | Overworld Day |  | [Forest](https://terraria.gamepedia.com/Forest), Day |
 | Alt Overworld Day |  | [Forest](https://terraria.gamepedia.com/Forest), Day |
 | Night |  | [Forest](https://terraria.gamepedia.com/Forest) and [Hallow](https://terraria.gamepedia.com/The_Hallow), Night |
@@ -242,7 +243,18 @@ The Heart of the Crypt is an accessory that removes auto-reuse, sets all weapons
 | Boss 4 |  | [Golem](https://terraria.gamepedia.com/Golem), [Lunatic Cultist](https://terraria.gamepedia.com/Lunatic_Cultist) |
 | Boss 5 |  | [Queen Bee](https://terraria.gamepedia.com/Queen_Bee) |
 | Plantera |  | [Plantera](https://terraria.gamepedia.com/Plantera) | 
-| Eerie |  | 
+| Eerie |  | [Meteorite](https://terraria.gamepedia.com/Meteorite_(biome)), [Blood Moon](https://terraria.gamepedia.com/Blood_Moon)
+| Eclipse |  | [Solar Eclipse](https://terraria.gamepedia.com/Solar_Eclipse) |
+| Goblin Invasion |  | [Goblin Invasion](https://terraria.gamepedia.com/Goblin_Invasion) |
+| Pirate Invasion |  | [Pirate Invasion](https://terraria.gamepedia.com/Pirate_Invasion) |
+| Martian Madness |  | [Martian Madness](https://terraria.gamepedia.com/Martian_Madness) |
+| Pumpkin Moon |  | [Pumpkin Moon](https://terraria.gamepedia.com/Pumpkin_Moon) |
+| Frost Moon |  | [Frost Moon](https://terraria.gamepedia.com/Frost_Moon) |
+| The Towers |  | [Lunar Events](https://terraria.gamepedia.com/Lunar_Events) |
+| Lunar Boss |  | [Moon Lord](https://terraria.gamepedia.com/Moon_Lord) |
+| Sandstorm |  | Desert, during a [Sandstorm](https://terraria.gamepedia.com/Sandstorm) |
+| Old One's Army |  | [Old One's Army](https://terraria.gamepedia.com/Old_One%27s_Army) |
+| Title |  | Only from crafted [Music Box](https://terraria.gamepedia.com/Music_Boxes) |
 </details>
 </details>
 
