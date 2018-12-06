@@ -113,7 +113,7 @@ Below is a list of class-specific content added in the Elasidel mod that is not 
 | ![]() | **Flask of Ferrous Sulfate** | Melee attacks inflict Bane of Blood | A [Bottled Water](https://terraria.gamepedia.com/Bottled_Water) and a [Ferrous Sulfate](https://github.com/Technotoad64/Elasidel-Mod/wiki/Banes#bane-list) at an [Imbuing Station](https://terraria.gamepedia.com/Imbuing_Station) | [Weapon Imbue Ferrous Sulfate](https://github.com/Technotoad64/Elasidel-Mod/wiki/Buffs-and-Debuffs#buffs-from-potions) |
 | ![]() | **Flask of Diatoms** | Melee attacks inflict Bane of Arthropods | A [Bottled Water](https://terraria.gamepedia.com/Bottled_Water) and a [Diatomaceous Earth](https://github.com/Technotoad64/Elasidel-Mod/wiki/Banes#bane-list) at an [Imbuing Station](https://terraria.gamepedia.com/Imbuing_Station) | [Weapon Imbue Diatoms](https://github.com/Technotoad64/Elasidel-Mod/wiki/Buffs-and-Debuffs#buffs-from-potions) |
 | ![]() | **Flask of Liquid Air** | Melee attacks inflict Bane of Heat | A [Bottled Water](https://terraria.gamepedia.com/Bottled_Water) and a [Liquid Air](https://github.com/Technotoad64/Elasidel-Mod/wiki/Banes#bane-list) at an [Imbuing Station](https://terraria.gamepedia.com/Imbuing_Station) | [Weapon Imbue Liquid Air](https://github.com/Technotoad64/Elasidel-Mod/wiki/Buffs-and-Debuffs#buffs-from-potions) |
-| ![]() | **Flask of Hydrochloric Acid** | Melee attacks inflict Bane of Ancients | A [Bottled Water](https://terraria.gamepedia.com/Bottled_Water) and a [Hydrochloric Acid](https://github.com/Technotoad64/Elasidel-Mod/wiki/Banes#bane-list) at an [Imbuing Station](https://terraria.gamepedia.com/Imbuing_Station) | [Weapon Imbue Hydrochloric Acid](https://github.com/Technotoad64/Elasidel-Mod/wiki/Buffs-and-Debuffs#buffs-from-potions) |
+| ![]() | **Flask of Hydrochloric Acid** | Melee attacks inflict Bane of s | A [Bottled Water](https://terraria.gamepedia.com/Bottled_Water) and a [Hydrochloric Acid](https://github.com/Technotoad64/Elasidel-Mod/wiki/Banes#bane-list) at an [Imbuing Station](https://terraria.gamepedia.com/Imbuing_Station) | [Weapon Imbue Hydrochloric Acid](https://github.com/Technotoad64/Elasidel-Mod/wiki/Buffs-and-Debuffs#buffs-from-potions) |
 | ![]() | **Flask of Himalayan Salt** | Melee attacks inflict Bane of the Otherworldly | A [Bottled Water](https://terraria.gamepedia.com/Bottled_Water) and a [Himalayan Salt](https://github.com/Technotoad64/Elasidel-Mod/wiki/Banes#bane-list) at an [Imbuing Station](https://terraria.gamepedia.com/Imbuing_Station) | [Weapon Imbue Himalayan Salt](https://github.com/Technotoad64/Elasidel-Mod/wiki/Buffs-and-Debuffs#buffs-from-potions) |
 </details>
 </details>
@@ -152,7 +152,7 @@ Below is a list of class-specific content added in the Elasidel mod that is not 
 | ![]() | **Anti-Ice Round** | 50 from 50 [Empty Bullets](https://terraria.gamepedia.com/Empty_Bullet) and one [Thermite](https://github.com/Technotoad64/Elasidel-Mod/wiki/Banes#bane-list) at an [Electroplater](https://github.com/Technotoad64/Elasidel-Mod/wiki/Placeables#electroplater) | Bane of Cold |
 | ![]() | **Anti-Bug Round** | 50 from 50 [Empty Bullets](https://terraria.gamepedia.com/Empty_Bullet) and one [Diatomaceous Earth](https://github.com/Technotoad64/Elasidel-Mod/wiki/Banes#bane-list) at an [Electroplater](https://github.com/Technotoad64/Elasidel-Mod/wiki/Placeables#electroplater) | Bane of Arthropods |
 | ![](https://i.imgur.com/4CCfwoK.png) | **Anti-Fairy Bullet** | 70 from 70 [Musket Balls](https://terraria.gamepedia.com/Musket_Ball) and one [Cold-Wrought Steel](https://github.com/Technotoad64/Elasidel-Mod/wiki/Banes#bane-list) at an [Electroplater](https://github.com/Technotoad64/Elasidel-Mod/wiki/Placeables#electroplater) | Bane of the Fair Folk |
-| ![](https://cdn.discordapp.com/attachments/415293860759994370/422477384323956736/AcidTippedArrow.png) | **Acid-Tipped Arrow** | 150 from 150 Steel-Tipped Arrows and a [Hydrochloric Acid](https://github.com/Technotoad64/Elasidel-Mod/wiki/Banes#bane-list) at an [Electroplater](https://github.com/Technotoad64/Elasidel-Mod/wiki/Placeables#electroplater) | Bane of Ancients |
+| ![](https://cdn.discordapp.com/attachments/415293860759994370/422477384323956736/AcidTippedArrow.png) | **Acid-Tipped Arrow** | 150 from 150 Steel-Tipped Arrows and a [Hydrochloric Acid](https://github.com/Technotoad64/Elasidel-Mod/wiki/Banes#bane-list) at an [Electroplater](https://github.com/Technotoad64/Elasidel-Mod/wiki/Placeables#electroplater) | Bane of s |
 | ![]() | **Anti-Alien Round** | 50 from 50 [Empty Bullets](https://terraria.gamepedia.com/Empty_Bullet) and one [Himalayan Salt](https://github.com/Technotoad64/Elasidel-Mod/wiki/Banes#bane-list) at an [Electroplater](https://github.com/Technotoad64/Elasidel-Mod/wiki/Placeables#electroplater) | Bane of the Otherworldly |
 | ![](https://i.imgur.com/Yu4nPmY.png) | **Himalayan-Tipped Arrow** | 150 from 150 Steel-Tipped Arrows and a [Himalayan Salt](https://github.com/Technotoad64/Elasidel-Mod/wiki/Banes#bane-list) at an [Electroplater](https://github.com/Technotoad64/Elasidel-Mod/wiki/Placeables#electroplater) | Bane of the Otherworldly |
 </details>
@@ -168,7 +168,7 @@ Below is a list of class-specific content added in the Elasidel mod that is not 
 | :----: | :--: | :--: | ------ | --------- | ----- |
 | ![]() | ![]() | **Magnifying Goggles** |  1 Defense, increase view range by holding right-click | [Goggles](https://terraria.gamepedia.com/Goggles) and [Binoculars](https://terraria.gamepedia.com/Binoculars) at a Tinkerer's Workshop |
 | ![]() | ![]() | **Reconnaissance Visor** | 3 Defense, increase view range by holding right-click, increased night vision | Magnifying Goggles and [Night Vision Helmet](https://terraria.gamepedia.com/Night_Vision_Helmet) at a Tinkerer's Workshop |
-| ![]() | ![]() | **Heavy Horseshoe** | 2 Defense, negates fall damage, grants immunity to fire blocks, and provides normal movement underwater and in space | [Obsidian Horseshoe](https://terraria.gamepedia.com/Obsidian_Horseshoe) and 8 [Iron](https://terraria.gamepedia.com/Iron_Bar)/[Lead](https://terraria.gamepedia.com/Lead_Bar) Bars at a Tinkerer's Workshop | |
+| ![]() | ![]() | **Heavy Horseshoe** | 2 Defense, negates fall damage, grants immunity to fire blocks, and provides normal movement underwater and in  | [Obsidian Horseshoe](https://terraria.gamepedia.com/Obsidian_Horseshoe) and 8 [Iron](https://terraria.gamepedia.com/Iron_Bar)/[Lead](https://terraria.gamepedia.com/Lead_Bar) Bars at a Tinkerer's Workshop | |
 | ![]() | ![]() | **Spiked Choker** | Increases armor penetration by 5 and allows the ability to climb walls | [Shark Tooth Necklace](https://terraria.gamepedia.com/Shark_Tooth_Necklace), and [Tiger Climbing Gear](https://terraria.gamepedia.com/Tiger_Climbing_Gear) at a Tinkerer's Workshop | |
 | ![]() | ![]() | **Obsidian Cuffs** | 2 Defense, grants immunity to fire blocks, reduces damage from touching lava, and inflicts fire damage on attack | [Shackle](https://terraria.gamepedia.com/Shackle), [Obsidian Skull](https://terraria.gamepedia.com/Obsidian_Skull), [Obsidian Rose](https://terraria.gamepedia.com/Obsidian_Rose), and [Magma Stone](https://terraria.gamepedia.com/Magma_Stone) at a Tinkerer's Workshop | |
 | ![]() | ![]() | **Obsidian Bracing** | 2 Defense, increases armor penetration by 5, allows the ability to climb walls, grants immunity to fire blocks, reduces damage from touching lava, and inflicts fire damage on attack | Spiked Choker and Obsidian Cuffs at a Tinkerer's Workshop | _"Gwahahaha!"_ |
@@ -216,15 +216,15 @@ The following is a list of Terraria's [music tracks](https://terraria.gamepedia.
 
 | Track | Beats per second | Plays: |
 | ----: | :--------------: | :----- |
-| Overworld Day |  | [Forest](https://terraria.gamepedia.com/Forest), Day |
-| Alt Overworld Day |  | [Forest](https://terraria.gamepedia.com/Forest), Day |
-| Night |  | [Forest](https://terraria.gamepedia.com/Forest) and [Hallow](https://terraria.gamepedia.com/The_Hallow), Night |
+| Overworld Day | 2.49 | [Forest](https://terraria.gamepedia.com/Forest), Day |
+| Alt Overworld Day | 2.52 | [Forest](https://terraria.gamepedia.com/Forest), Day |
+| Night | 2.03 | [Forest](https://terraria.gamepedia.com/Forest) and [Hallow](https://terraria.gamepedia.com/The_Hallow), Night |
 | Rain |  | [Forest](https://terraria.gamepedia.com/Forest), [Rain](https://terraria.gamepedia.com/Rain) |
 | Snow |  | [Snow](https://terraria.gamepedia.com/Snow_Biome)
 | Ice |  | [Underground Snow](https://terraria.gamepedia.com/Underground_Snow) |
 | Desert |  | [Desert](https://terraria.gamepedia.com/Desert) |
 | Ocean |  | [Ocean](https://terraria.gamepedia.com/Ocean) |
-| Space |  | [Space](https://terraria.gamepedia.com/Space) |
+|  |  | [](https://terraria.gamepedia.com/) |
 | Underground |  | [Underground](https://terraria.gamepedia.com/Underground), [Caverns](https://terraria.gamepedia.com/Cavern) |
 | Alt Underground |  | [Underground](https://terraria.gamepedia.com/Underground), [Caverns](https://terraria.gamepedia.com/Cavern) |
 | Mushrooms |  | [Mushroom Biome](https://terraria.gamepedia.com/Mushroom_Biome) |
@@ -235,26 +235,26 @@ The following is a list of Terraria's [music tracks](https://terraria.gamepedia.
 | Underground Crimson |  | [Underground Crimson](https://terraria.gamepedia.com/Underground_Crimson) |
 | The Hallow |  | [Hallow](https://terraria.gamepedia.com/The_Hallow) |
 | Underground Hallow |  | [Underground Hallow](https://terraria.gamepedia.com/Underground_Hallow)|
-| Hell |  | [Underworld](https://terraria.gamepedia.com/The_Underworld) |
+| Hell | 2.34 | [Underworld](https://terraria.gamepedia.com/The_Underworld) |
 | Dungeon |  | [Dungeon](https://terraria.gamepedia.com/Dungeon) |
 | Temple |  | [Jungle Temple](https://terraria.gamepedia.com/Jungle_Temple) |
-| Boss 1 |  | [King Slime](https://terraria.gamepedia.com/King_Slime), [Eye of Cthulhu](https://terraria.gamepedia.com/Eye_of_Cthulhu), [Eater of Worlds](https://terraria.gamepedia.com/Eater_of_Worlds), [Skeletron](https://terraria.gamepedia.com/Skeletron), [Skeletron Prime](https://terraria.gamepedia.com/Skeletron_Prime), [Duke Fishron](https://terraria.gamepedia.com/Duke_Fishron) |
+| Boss 1 | 2.34 | [King Slime](https://terraria.gamepedia.com/King_Slime), [Eye of Cthulhu](https://terraria.gamepedia.com/Eye_of_Cthulhu), [Eater of Worlds](https://terraria.gamepedia.com/Eater_of_Worlds), [Skeletron](https://terraria.gamepedia.com/Skeletron), [Skeletron Prime](https://terraria.gamepedia.com/Skeletron_Prime), [Duke Fishron](https://terraria.gamepedia.com/Duke_Fishron) |
 | Boss 2 |  | [Wall of Flesh](https://terraria.gamepedia.com/Wall_of_Flesh), [The Twins](https://terraria.gamepedia.com/The_Twins) |
 | Boss 3 |  | [The Destroyer](https://terraria.gamepedia.com/The_Destroyer), [Brain of Cthulhu](https://terraria.gamepedia.com/Brain_of_Cthulhu), [Frost Legion](https://terraria.gamepedia.com/Frost_Legion) |
 | Boss 4 |  | [Golem](https://terraria.gamepedia.com/Golem), [Lunatic Cultist](https://terraria.gamepedia.com/Lunatic_Cultist) |
 | Boss 5 |  | [Queen Bee](https://terraria.gamepedia.com/Queen_Bee) |
-| Plantera |  | [Plantera](https://terraria.gamepedia.com/Plantera) | 
+| Plantera | 1.68 | [Plantera](https://terraria.gamepedia.com/Plantera) | 
 | Eerie |  | [Meteorite](https://terraria.gamepedia.com/Meteorite_(biome)), [Blood Moon](https://terraria.gamepedia.com/Blood_Moon)
-| Eclipse |  | [Solar Eclipse](https://terraria.gamepedia.com/Solar_Eclipse) |
+| Eclipse | 1.75 | [Solar Eclipse](https://terraria.gamepedia.com/Solar_Eclipse) |
 | Goblin Invasion |  | [Goblin Invasion](https://terraria.gamepedia.com/Goblin_Invasion) |
 | Pirate Invasion |  | [Pirate Invasion](https://terraria.gamepedia.com/Pirate_Invasion) |
 | Martian Madness |  | [Martian Madness](https://terraria.gamepedia.com/Martian_Madness) |
 | Pumpkin Moon |  | [Pumpkin Moon](https://terraria.gamepedia.com/Pumpkin_Moon) |
-| Frost Moon |  | [Frost Moon](https://terraria.gamepedia.com/Frost_Moon) |
+| Frost Moon | 2.12 | [Frost Moon](https://terraria.gamepedia.com/Frost_Moon) |
 | The Towers |  | [Lunar Events](https://terraria.gamepedia.com/Lunar_Events) |
 | Lunar Boss |  | [Moon Lord](https://terraria.gamepedia.com/Moon_Lord) |
 | Sandstorm |  | Desert, during a [Sandstorm](https://terraria.gamepedia.com/Sandstorm) |
-| Old One's Army |  | [Old One's Army](https://terraria.gamepedia.com/Old_One%27s_Army) |
+| Old One's Army | 2.26 | [Old One's Army](https://terraria.gamepedia.com/Old_One%27s_Army) |
 | Title |  | Only from crafted [Music Box](https://terraria.gamepedia.com/Music_Boxes) |
 </details>
 </details>
