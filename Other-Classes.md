@@ -212,9 +212,10 @@ The Heart of the Crypt is an accessory that removes auto-reuse, sets all weapons
 | :----: | :--: | :--: | ------ | --------- | ----- |
 | ![]() | ![]() | **Heart of the Crypt** | Attacks must follow the music's rhythm | Crafted for free at an [Altar](https://terraria.gamepedia.com/Altar?rdfrom=https%3A%2F%2Fcalamitymod.gamepedia.com%2Findex.php%3Ftitle%3DAltar%26redirect%3Dno) | See above |
 
+The following is a list of Terraria's [music tracks](https://terraria.gamepedia.com/Music)
 
-| Track | Beats-per-second | Plays In |
-| ----: | :--------------: | :------- |
+| Track | Beats per second | Plays: |
+| ----: | :--------------: | :----- |
 | Overworld Day |  | [Forest](https://terraria.gamepedia.com/Forest), Day |
 | Alt Overworld Day |  | [Forest](https://terraria.gamepedia.com/Forest), Day |
 | Night |  | [Forest](https://terraria.gamepedia.com/Forest) and [Hallow](https://terraria.gamepedia.com/The_Hallow), Night |
