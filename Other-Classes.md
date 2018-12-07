@@ -212,7 +212,7 @@ The Heart of the Crypt is an accessory that removes auto-reuse, sets all weapons
 | :----: | :--: | :--: | ------ | --------- | ----- |
 | ![]() | ![]() | **Heart of the Crypt** | Attacks must follow the music's rhythm | Crafted for free at an [Altar](https://terraria.gamepedia.com/Altar?rdfrom=https%3A%2F%2Fcalamitymod.gamepedia.com%2Findex.php%3Ftitle%3DAltar%26redirect%3Dno) | See above |
 
-The following is a list of Terraria's [music tracks](https://terraria.gamepedia.com/Music)
+The following is a list of Terraria's [music tracks](https://terraria.gamepedia.com/Music) and their beats per second.
 
 | Track | Beats per second | Plays: |
 | ----: | :--------------: | :----- |
@@ -229,33 +229,33 @@ The following is a list of Terraria's [music tracks](https://terraria.gamepedia.
 | Alt Underground | 2.01 | [Underground](https://terraria.gamepedia.com/Underground), [Caverns](https://terraria.gamepedia.com/Cavern) |
 | Mushrooms | 1.85 | [Mushroom Biome](https://terraria.gamepedia.com/Mushroom_Biome) |
 | Jungle | 1.67 | [Jungle](https://terraria.gamepedia.com/Jungle), [Underground Jungle](https://terraria.gamepedia.com/Underground_Jungle) |
-| Corruption |  | [Corruption](https://terraria.gamepedia.com/The_Corruption) |
-| Underground Corruption |  | [Underground Corruption](https://terraria.gamepedia.com/Underground_Corruption) |
-| Crimson |  | [Crimson](https://terraria.gamepedia.com/The_Crimson) |
-| Underground Crimson |  | [Underground Crimson](https://terraria.gamepedia.com/Underground_Crimson) |
-| The Hallow |  | [Hallow](https://terraria.gamepedia.com/The_Hallow) |
-| Underground Hallow |  | [Underground Hallow](https://terraria.gamepedia.com/Underground_Hallow)|
+| Corruption | 1.72 | [Corruption](https://terraria.gamepedia.com/The_Corruption) |
+| Underground Corruption | 1.94 | [Underground Corruption](https://terraria.gamepedia.com/Underground_Corruption) |
+| Crimson | 1.84 | [Crimson](https://terraria.gamepedia.com/The_Crimson) |
+| Underground Crimson | 1.85 | [Underground Crimson](https://terraria.gamepedia.com/Underground_Crimson) |
+| The Hallow | 2.22 | [Hallow](https://terraria.gamepedia.com/The_Hallow) |
+| Underground Hallow | 2.12 | [Underground Hallow](https://terraria.gamepedia.com/Underground_Hallow)|
 | Hell | 2.34 | [Underworld](https://terraria.gamepedia.com/The_Underworld) |
-| Dungeon |  | [Dungeon](https://terraria.gamepedia.com/Dungeon) |
-| Temple |  | [Jungle Temple](https://terraria.gamepedia.com/Jungle_Temple) |
+| Dungeon | 1.90 | [Dungeon](https://terraria.gamepedia.com/Dungeon) |
+| Temple | 1.78 | [Jungle Temple](https://terraria.gamepedia.com/Jungle_Temple) |
 | Boss 1 | 2.34 | [King Slime](https://terraria.gamepedia.com/King_Slime), [Eye of Cthulhu](https://terraria.gamepedia.com/Eye_of_Cthulhu), [Eater of Worlds](https://terraria.gamepedia.com/Eater_of_Worlds), [Skeletron](https://terraria.gamepedia.com/Skeletron), [Skeletron Prime](https://terraria.gamepedia.com/Skeletron_Prime), [Duke Fishron](https://terraria.gamepedia.com/Duke_Fishron) |
-| Boss 2 |  | [Wall of Flesh](https://terraria.gamepedia.com/Wall_of_Flesh), [The Twins](https://terraria.gamepedia.com/The_Twins) |
-| Boss 3 |  | [The Destroyer](https://terraria.gamepedia.com/The_Destroyer), [Brain of Cthulhu](https://terraria.gamepedia.com/Brain_of_Cthulhu), [Frost Legion](https://terraria.gamepedia.com/Frost_Legion) |
-| Boss 4 |  | [Golem](https://terraria.gamepedia.com/Golem), [Lunatic Cultist](https://terraria.gamepedia.com/Lunatic_Cultist) |
-| Boss 5 |  | [Queen Bee](https://terraria.gamepedia.com/Queen_Bee) |
+| Boss 2 | 2.54 | [Wall of Flesh](https://terraria.gamepedia.com/Wall_of_Flesh), [The Twins](https://terraria.gamepedia.com/The_Twins) |
+| Boss 3 | 1.54 | [The Destroyer](https://terraria.gamepedia.com/The_Destroyer), [Brain of Cthulhu](https://terraria.gamepedia.com/Brain_of_Cthulhu), [Frost Legion](https://terraria.gamepedia.com/Frost_Legion) |
+| Boss 4 | 2.52 | [Golem](https://terraria.gamepedia.com/Golem), [Lunatic Cultist](https://terraria.gamepedia.com/Lunatic_Cultist) |
+| Boss 5 | 2.48 | [Queen Bee](https://terraria.gamepedia.com/Queen_Bee) |
 | Plantera | 1.68 | [Plantera](https://terraria.gamepedia.com/Plantera) | 
 | Eerie | 1.68 | [Meteorite](https://terraria.gamepedia.com/Meteorite_(biome)), [Blood Moon](https://terraria.gamepedia.com/Blood_Moon)
 | Eclipse | 1.75 | [Solar Eclipse](https://terraria.gamepedia.com/Solar_Eclipse) |
-| Goblin Invasion |  | [Goblin Invasion](https://terraria.gamepedia.com/Goblin_Invasion) |
-| Pirate Invasion |  | [Pirate Invasion](https://terraria.gamepedia.com/Pirate_Invasion) |
-| Martian Madness |  | [Martian Madness](https://terraria.gamepedia.com/Martian_Madness) |
-| Pumpkin Moon |  | [Pumpkin Moon](https://terraria.gamepedia.com/Pumpkin_Moon) |
+| Goblin Invasion | 1.68 | [Goblin Invasion](https://terraria.gamepedia.com/Goblin_Invasion) |
+| Pirate Invasion | 2.21 | [Pirate Invasion](https://terraria.gamepedia.com/Pirate_Invasion) |
+| Martian Madness | 2.35 | [Martian Madness](https://terraria.gamepedia.com/Martian_Madness) |
+| Pumpkin Moon | 1.68 | [Pumpkin Moon](https://terraria.gamepedia.com/Pumpkin_Moon) |
 | Frost Moon | 2.12 | [Frost Moon](https://terraria.gamepedia.com/Frost_Moon) |
-| The Towers |  | [Lunar Events](https://terraria.gamepedia.com/Lunar_Events) |
-| Lunar Boss |  | [Moon Lord](https://terraria.gamepedia.com/Moon_Lord) |
-| Sandstorm |  | Desert, during a [Sandstorm](https://terraria.gamepedia.com/Sandstorm) |
+| The Towers | 2.26 | [Lunar Events](https://terraria.gamepedia.com/Lunar_Events) |
+| Lunar Boss | 2.34 | [Moon Lord](https://terraria.gamepedia.com/Moon_Lord) |
+| Sandstorm | 2.28 | Desert, during a [Sandstorm](https://terraria.gamepedia.com/Sandstorm) |
 | Old One's Army | 2.26 | [Old One's Army](https://terraria.gamepedia.com/Old_One%27s_Army) |
-| Title |  | Only from crafted [Music Box](https://terraria.gamepedia.com/Music_Boxes) |
+| Title | 1.68 | Only from crafted [Music Box](https://terraria.gamepedia.com/Music_Boxes) |
 </details>
 </details>
 
