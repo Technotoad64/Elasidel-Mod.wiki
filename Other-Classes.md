@@ -219,16 +219,16 @@ The following is a list of Terraria's [music tracks](https://terraria.gamepedia.
 | Overworld Day | 2.49 | [Forest](https://terraria.gamepedia.com/Forest), Day |
 | Alt Overworld Day | 2.52 | [Forest](https://terraria.gamepedia.com/Forest), Day |
 | Night | 2.03 | [Forest](https://terraria.gamepedia.com/Forest) and [Hallow](https://terraria.gamepedia.com/The_Hallow), Night |
-| Rain |  | [Forest](https://terraria.gamepedia.com/Forest), [Rain](https://terraria.gamepedia.com/Rain) |
-| Snow |  | [Snow](https://terraria.gamepedia.com/Snow_Biome)
-| Ice |  | [Underground Snow](https://terraria.gamepedia.com/Underground_Snow) |
-| Desert |  | [Desert](https://terraria.gamepedia.com/Desert) |
-| Ocean |  | [Ocean](https://terraria.gamepedia.com/Ocean) |
-|  |  | [](https://terraria.gamepedia.com/) |
-| Underground |  | [Underground](https://terraria.gamepedia.com/Underground), [Caverns](https://terraria.gamepedia.com/Cavern) |
-| Alt Underground |  | [Underground](https://terraria.gamepedia.com/Underground), [Caverns](https://terraria.gamepedia.com/Cavern) |
-| Mushrooms |  | [Mushroom Biome](https://terraria.gamepedia.com/Mushroom_Biome) |
-| Jungle |  | [Jungle](https://terraria.gamepedia.com/Jungle), [Underground Jungle](https://terraria.gamepedia.com/Underground_Jungle) |
+| Rain | 2.51 | [Forest](https://terraria.gamepedia.com/Forest), [Rain](https://terraria.gamepedia.com/Rain) |
+| Snow | 1.88 | [Snow](https://terraria.gamepedia.com/Snow_Biome)
+| Ice | 2.10 | [Underground Snow](https://terraria.gamepedia.com/Underground_Snow) |
+| Desert | 2.50 | [Desert](https://terraria.gamepedia.com/Desert) |
+| Ocean | 1.55 | [Ocean](https://terraria.gamepedia.com/Ocean) |
+| Space | 1.60 | [Space](https://terraria.gamepedia.com/Space) |
+| Underground | 2.00 | [Underground](https://terraria.gamepedia.com/Underground), [Caverns](https://terraria.gamepedia.com/Cavern) |
+| Alt Underground | 2.01 | [Underground](https://terraria.gamepedia.com/Underground), [Caverns](https://terraria.gamepedia.com/Cavern) |
+| Mushrooms | 1.85 | [Mushroom Biome](https://terraria.gamepedia.com/Mushroom_Biome) |
+| Jungle | 1.67 | [Jungle](https://terraria.gamepedia.com/Jungle), [Underground Jungle](https://terraria.gamepedia.com/Underground_Jungle) |
 | Corruption |  | [Corruption](https://terraria.gamepedia.com/The_Corruption) |
 | Underground Corruption |  | [Underground Corruption](https://terraria.gamepedia.com/Underground_Corruption) |
 | Crimson |  | [Crimson](https://terraria.gamepedia.com/The_Crimson) |
@@ -244,7 +244,7 @@ The following is a list of Terraria's [music tracks](https://terraria.gamepedia.
 | Boss 4 |  | [Golem](https://terraria.gamepedia.com/Golem), [Lunatic Cultist](https://terraria.gamepedia.com/Lunatic_Cultist) |
 | Boss 5 |  | [Queen Bee](https://terraria.gamepedia.com/Queen_Bee) |
 | Plantera | 1.68 | [Plantera](https://terraria.gamepedia.com/Plantera) | 
-| Eerie |  | [Meteorite](https://terraria.gamepedia.com/Meteorite_(biome)), [Blood Moon](https://terraria.gamepedia.com/Blood_Moon)
+| Eerie | 1.68 | [Meteorite](https://terraria.gamepedia.com/Meteorite_(biome)), [Blood Moon](https://terraria.gamepedia.com/Blood_Moon)
 | Eclipse | 1.75 | [Solar Eclipse](https://terraria.gamepedia.com/Solar_Eclipse) |
 | Goblin Invasion |  | [Goblin Invasion](https://terraria.gamepedia.com/Goblin_Invasion) |
 | Pirate Invasion |  | [Pirate Invasion](https://terraria.gamepedia.com/Pirate_Invasion) |
