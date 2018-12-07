@@ -208,6 +208,7 @@ Below is a list of class-specific content added in the Elasidel mod that is not 
 <details>
 The Heart of the Crypt is an accessory that removes auto-reuse, sets all weapons' base damage to an amount dependent on boss progression, sets all weapons' use time to 10, and reduces all damage by 99%, but increases all damage by 100% if the player clicks and the time since their most recent previous click is equal to (1/x), where x is the beats-per-second of the music track currently playing.
 
+
 | Image  | Worn | Name | Effect | Obtaining | Notes |
 | :----: | :--: | :--: | ------ | --------- | ----- |
 | ![]() | ![]() | **Heart of the Crypt** | Attacks must follow the music's rhythm | Crafted for free at an [Altar](https://terraria.gamepedia.com/Altar?rdfrom=https%3A%2F%2Fcalamitymod.gamepedia.com%2Findex.php%3Ftitle%3DAltar%26redirect%3Dno) | See above |
