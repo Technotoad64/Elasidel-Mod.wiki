@@ -214,6 +214,7 @@ The Heart of the Crypt is an accessory that removes auto-reuse, sets all weapons
 | ![]() | ![]() | **Heart of the Crypt** | Attacks must follow the music's rhythm | Crafted for free at an [Altar](https://terraria.gamepedia.com/Altar?rdfrom=https%3A%2F%2Fcalamitymod.gamepedia.com%2Findex.php%3Ftitle%3DAltar%26redirect%3Dno) | See above |
 
 The following is a list of Terraria's [music tracks](https://terraria.gamepedia.com/Music) and their beats per second.
+<details>
 
 | Track | Beats per second | Plays: |
 | ----: | :--------------: | :----- |
@@ -257,6 +258,29 @@ The following is a list of Terraria's [music tracks](https://terraria.gamepedia.
 | Sandstorm | 2.28 | Desert, during a [Sandstorm](https://terraria.gamepedia.com/Sandstorm) |
 | Old One's Army | 2.26 | [Old One's Army](https://terraria.gamepedia.com/Old_One%27s_Army) |
 | Title | 1.68 | Only from crafted [Music Box](https://terraria.gamepedia.com/Music_Boxes) |
+
+The following is a list of the music tracks of Elasidel's dependencies and their beats per second. Only tracks that have a corresponding music box will be listed.
+<details>
+
+| Mod | Track | Beats per second | Plays: |
+| :-: | ----: | :--------------: | :----- |
+| [Thorium](https://thoriummod.gamepedia.com/Music_Box) | Aquatic Depths |  | [Aquatic Depths](https://thoriummod.gamepedia.com/Aquatic_Depths) |
+| Thorium | The Grand Thunder Bird |  | [Grand Thunder Bird](https://thoriummod.gamepedia.com/The_Grand_Thunder_Bird) |
+| Thorium | Borean Strider |  | [Borean Strider](https://thoriummod.gamepedia.com/Borean_Strider) |
+| Thorium | Fallen Beholder |  | [Coznix](https://thoriummod.gamepedia.com/Coznix,_The_Fallen_Beholder) |
+| Thorium | Viscount |  | [Viscount](https://thoriummod.gamepedia.com/Viscount) |
+| [SacredTools](https://sacredtools.gamepedia.com/Music_Box) | Burning Horror | [Flaming Pumpkin](https://sacredtools.gamepedia.com/The_Flaming_Pumpkin) |
+| SacredTools | Winged Wrath |  | [Jensen](https://sacredtools.gamepedia.com/Jensen) |
+| SacredTools | Queen's Dawn |  | [Raynare](https://sacredtools.gamepedia.com/Harpy_Queen,_Raynare) |
+| SacredTools | Insomnia |  | [Abaddon](https://sacredtools.gamepedia.com/Abaddon,_the_Emissary_of_Nightmares) |
+| SacredTools | Phoenixlands |  | [Flame Razed Forest](https://sacredtools.gamepedia.com/Flame_Razed_Forest) |
+| SacredTools | Thermal Beat |  | [Fiery Caves](https://sacredtools.gamepedia.com/Fiery_Caves) |
+| SacredTools | Fate forged in Flame |  | [Araghur](https://sacredtools.gamepedia.com/Araghur,_the_Flare_Serpent) (first phase) |
+| SacredTools | The Dark Guardian of Flames |  | [Araghur](https://sacredtools.gamepedia.com/Araghur,_the_Flare_Serpent) (second phase) |
+| SacredTools | High on Selenium |  | [The Lunarians](https://sacredtools.gamepedia.com/The_Lunarians) |
+| [Calamity](https://calamitymod.gamepedia.com/Music_Box) | Outcast of the Sulphurous Seas |  | [Aquatic Scourge](https://calamitymod.gamepedia.com/Aquatic_Scourge) | 
+| Calamity | Cosmic Disgust |  | [Astrum Aureus](https://calamitymod.gamepedia.com/Astrum_Aureus)
+
 </details>
 </details>
 
