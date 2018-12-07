@@ -258,6 +258,7 @@ The following is a list of Terraria's [music tracks](https://terraria.gamepedia.
 | Sandstorm | 2.28 | Desert, during a [Sandstorm](https://terraria.gamepedia.com/Sandstorm) |
 | Old One's Army | 2.26 | [Old One's Army](https://terraria.gamepedia.com/Old_One%27s_Army) |
 | Title | 1.68 | Only from crafted [Music Box](https://terraria.gamepedia.com/Music_Boxes) |
+</details>
 
 The following is a list of the music tracks of Elasidel's dependencies and their beats per second. Only tracks that have a corresponding music box will be listed.
 <details>
@@ -269,7 +270,7 @@ The following is a list of the music tracks of Elasidel's dependencies and their
 | Thorium | Borean Strider |  | [Borean Strider](https://thoriummod.gamepedia.com/Borean_Strider) |
 | Thorium | Fallen Beholder |  | [Coznix](https://thoriummod.gamepedia.com/Coznix,_The_Fallen_Beholder) |
 | Thorium | Viscount |  | [Viscount](https://thoriummod.gamepedia.com/Viscount) |
-| [SacredTools](https://sacredtools.gamepedia.com/Music_Box) | Burning Horror | [Flaming Pumpkin](https://sacredtools.gamepedia.com/The_Flaming_Pumpkin) |
+| [SacredTools](https://sacredtools.gamepedia.com/Music_Box) | Burning Horror |  | [Flaming Pumpkin](https://sacredtools.gamepedia.com/The_Flaming_Pumpkin) |
 | SacredTools | Winged Wrath |  | [Jensen](https://sacredtools.gamepedia.com/Jensen) |
 | SacredTools | Queen's Dawn |  | [Raynare](https://sacredtools.gamepedia.com/Harpy_Queen,_Raynare) |
 | SacredTools | Insomnia |  | [Abaddon](https://sacredtools.gamepedia.com/Abaddon,_the_Emissary_of_Nightmares) |
@@ -280,7 +281,7 @@ The following is a list of the music tracks of Elasidel's dependencies and their
 | SacredTools | High on Selenium |  | [The Lunarians](https://sacredtools.gamepedia.com/The_Lunarians) |
 | [Calamity](https://calamitymod.gamepedia.com/Music_Box) | Outcast of the Sulphurous Seas |  | [Aquatic Scourge](https://calamitymod.gamepedia.com/Aquatic_Scourge) | 
 | Calamity | Cosmic Disgust |  | [Astrum Aureus](https://calamitymod.gamepedia.com/Astrum_Aureus)
-
+</details>
 </details>
 </details>
 
