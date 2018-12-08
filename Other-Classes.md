@@ -265,7 +265,7 @@ The following is a list of the music tracks of Elasidel's dependencies and their
 
 | Mod | Track | Beats per second | Plays: |
 | :-: | ----: | :--------------: | :----- |
-| [Thorium](https://thoriummod.gamepedia.com/Music_Box) | Aquatic Depths |  | [Aquatic Depths](https://thoriummod.gamepedia.com/Aquatic_Depths) |
+| [Thorium](https://thoriummod.gamepedia.com/Music_Box) | Aquatic Depths | 2.68 | [Aquatic Depths](https://thoriummod.gamepedia.com/Aquatic_Depths) |
 | Thorium | The Grand Thunder Bird |  | [Grand Thunder Bird](https://thoriummod.gamepedia.com/The_Grand_Thunder_Bird) |
 | Thorium | Borean Strider |  | [Borean Strider](https://thoriummod.gamepedia.com/Borean_Strider) |
 | Thorium | Fallen Beholder |  | [Coznix](https://thoriummod.gamepedia.com/Coznix,_The_Fallen_Beholder) |
