@@ -7,17 +7,25 @@ Weapons that deal Null damage include the [Flare Gun](https://terraria.gamepedia
 ### Swung Tools
 <details>
 
-| Image  | Name | Obtaining | Pickaxe | Hammer | Axe | Use Time | Mining Speed | Damage | Knockback | Notes |
-| :----: | :--: | --------- | :-----: | :----: | :-: | :------: | :----------: | :----: | :-------: | ----- |
+| Image  | Name | Obtaining | Pickaxe | Hammer | Axe | Use Time | Tool Speed | Damage | Knockback | Notes |
+| :----: | :--: | --------- | :-----: | :----: | :-: | :------: | :--------: | :----: | :-------: | ----- |
 | ![]() | **Pink-Noise Pick** | Noise Box (Pink) at a pre-hardmode anvil | 55% | 0% | 0% | 15 | 16 | 9 | 1.5 |
 | ![]() | **Bone Axe** | Dropped by [Undead Lumberjack](https://github.com/Technotoad64/Elasidel-Mod/wiki/Solar-Flare#pre-hardmode) | 0% | 0% | 55% | 23 | 10 | 9 | 5 |
+| ![]() | **Mercurial Pickaxe** | 12 [Mercurial Fragments](https://github.com/Technotoad64/Elasidel-Mod/wiki/Crafting-Materials#post-lunatic-cultist) and 10 [Luminite Bars](https://terraria.gamepedia.com/Luminite_Bar) at an [Ancient Manipulator](https://terraria.gamepedia.com/Ancient_Manipulator) | 225% | 0% | 0% | 11 | 6 | 80 | 5.5 | +4 Range |
+| ![]() | **Comet Tail Pickaxe** | 12 [Comet Fragments](https://github.com/Technotoad64/Elasidel-Mod/wiki/Crafting-Materials#post-lunatic-cultist) and 10 [Luminite Bars](https://terraria.gamepedia.com/Luminite_Bar) at an [Ancient Manipulator](https://terraria.gamepedia.com/Ancient_Manipulator) | 225% | 0% | 0% | 11 | 6 | 80 | 5.5 | +4 Range |
+| ![]() | **Tesseract Pickaxe** | 12 [Tesseract Fragments](https://github.com/Technotoad64/Elasidel-Mod/wiki/Crafting-Materials#post-lunatic-cultist) and 10 [Luminite Bars](https://terraria.gamepedia.com/Luminite_Bar) at an [Ancient Manipulator](https://terraria.gamepedia.com/Ancient_Manipulator) | 225% | 0% | 0% | 11 | 6 | 80 | 5.5 | +4 Range |
+| ![]() | **Fusion Pickaxe** | 12 [Fusion Fragments](https://github.com/Technotoad64/Elasidel-Mod/wiki/Crafting-Materials#post-lunatic-cultist) and 10 [Luminite Bars](https://terraria.gamepedia.com/Luminite_Bar) at an [Ancient Manipulator](https://terraria.gamepedia.com/Ancient_Manipulator) | 225% | 0% | 0% | 11 | 6 | 80 | 5.5 | +4 Range |
+| ![]() | **Mercurial Hamaxe** | 14 [Mercurial Fragments](https://github.com/Technotoad64/Elasidel-Mod/wiki/Crafting-Materials#post-lunatic-cultist) and 12 [Luminite Bars](https://terraria.gamepedia.com/Luminite_Bar) at an [Ancient Manipulator](https://terraria.gamepedia.com/Ancient_Manipulator) | 0% | 100% | 150% | 27 | 7 | 60 | 7 | +4 Range |
+| ![]() | **Comet Tail Hamaxe** | 14 [Comet Fragments](https://github.com/Technotoad64/Elasidel-Mod/wiki/Crafting-Materials#post-lunatic-cultist) and 12 [Luminite Bars](https://terraria.gamepedia.com/Luminite_Bar) at an [Ancient Manipulator](https://terraria.gamepedia.com/Ancient_Manipulator) | 0% | 100% | 150% | 27 | 7 | 60 | 7 | +4 Range |
+| ![]() | **Tesseract Hamaxe** | 14 [Tesseract Fragments](https://github.com/Technotoad64/Elasidel-Mod/wiki/Crafting-Materials#post-lunatic-cultist) and 12 [Luminite Bars](https://terraria.gamepedia.com/Luminite_Bar) at an [Ancient Manipulator](https://terraria.gamepedia.com/Ancient_Manipulator) | 0% | 100% | 150% | 27 | 7 | 60 | 7 | +4 Range |
+| ![]() | **Fusion Hamaxe** | 14 [Fusion Fragments](https://github.com/Technotoad64/Elasidel-Mod/wiki/Crafting-Materials#post-lunatic-cultist) and 12 [Luminite Bars](https://terraria.gamepedia.com/Luminite_Bar) at an [Ancient Manipulator](https://terraria.gamepedia.com/Ancient_Manipulator) | 0% | 100% | 150% | 27 | 7 | 60 | 7 | +4 Range |
 </details>
 
 ### Power Tools
 <details>
 
 | Image  | Name | Obtaining | Drill | Jackhammer | Chainsaw | Use Time | Mining Speed | Knockback | Notes |
-| :----: | :--: | --------- | :---------: | :--------------: | :------------: | :------: | :----------: | :-------: | ----- |
+| :----: | :--: | --------- | :---: | :--------: | :------: | :------: | :----------: | :-------: | ----- |
 | ![]() | ** ** |  |  |
 </details>
 
