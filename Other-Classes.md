@@ -79,6 +79,7 @@ Below is a list of class-specific content added in the Elasidel mod that is not 
 | ![](https://i.imgur.com/Z3rnUrA.png) | Ω-Corundum Blaster | A Corundum Dual-Staff, an α-Corundum Dual-Staff, and 25 [Crystal Shard](https://terraria.gamepedia.com/Crystal_Shard) at a pre-hardmode anvil | ![]() |
 | ![](https://i.imgur.com/B1QddPN.png) | Silicon Blaster | A Quartz Dual-Staff, a Nesosil Dual-Staff, and 25 [Crystal Shard](https://terraria.gamepedia.com/Crystal_Shard) at a pre-hardmode anvil | ![]() |
 | ![](https://i.imgur.com/4ImHe9a.png) | Cyclosil Blaster | A Beryl Dual-Staff, a Carbon Dual-Staff, and 25 [Crystal Shard](https://terraria.gamepedia.com/Crystal_Shard) at a pre-hardmode anvil | ![]() |
+| ![]() | Tome of the Unknown Soldier | TBA | ![]() |
 | ![]() | Book of Omichles | Dropped by [Hecate](https://github.com/Technotoad64/Elasidel-Mod/wiki/Olympian-Invasion) |
 | ![](https://i.imgur.com/KmwnPxR.png) | Rose Thorn Storm | 5 Black Blood and a [Nettle Burst](https://terraria.gamepedia.com/Nettle_Burst) at a [Hardmode Anvil](https://terraria.gamepedia.com/Hardmode_Anvils) | 
 | ![](https://i.imgur.com/0Sh4CEv.png) | Arachne Head | 5 Black Blood and a [Medusa Head](https://terraria.gamepedia.com/Medusa_Head) at a [Hardmode Anvil](https://terraria.gamepedia.com/Hardmode_Anvils) |
