@@ -217,48 +217,48 @@ The Heart of the Crypt is an accessory that removes auto-reuse, sets all weapons
 The following is a list of Terraria's [music tracks](https://terraria.gamepedia.com/Music) and their beats per second.
 <details>
 
-| Track | Beats per second | Plays: |
-| ----: | :--------------: | :----- |
+| Track Name | Beats per second | Plays: | Music Box |
+| ---------: | :--------------: | :----- | --------: |
 | Overworld Day | 2.49 | [Forest](https://terraria.gamepedia.com/Forest), Day |
-| Alt Overworld Day | 2.52 | [Forest](https://terraria.gamepedia.com/Forest), Day |
-| Night | 2.03 | [Forest](https://terraria.gamepedia.com/Forest) and [Hallow](https://terraria.gamepedia.com/The_Hallow), Night |
-| Rain | 2.51 | [Forest](https://terraria.gamepedia.com/Forest), [Rain](https://terraria.gamepedia.com/Rain) |
-| Snow | 1.88 | [Snow](https://terraria.gamepedia.com/Snow_Biome)
-| Ice | 2.10 | [Underground Snow](https://terraria.gamepedia.com/Underground_Snow) |
-| Desert | 2.50 | [Desert](https://terraria.gamepedia.com/Desert) |
-| Ocean | 1.55 | [Ocean](https://terraria.gamepedia.com/Ocean) |
-| Space | 1.60 | [Space](https://terraria.gamepedia.com/Space) |
+| Eerie | 1.68 | [Meteorite](https://terraria.gamepedia.com/Meteorite_(biome)), [Blood Moon](https://terraria.gamepedia.com/Blood_Moon)
+| Overworld Night | 2.03 | [Forest](https://terraria.gamepedia.com/Forest) and [Hallow](https://terraria.gamepedia.com/The_Hallow), Night |
+| Title Screen | 1.68 | Only from crafted [Music Box](https://terraria.gamepedia.com/Music_Boxes) |
 | Underground | 2.00 | [Underground](https://terraria.gamepedia.com/Underground), [Caverns](https://terraria.gamepedia.com/Cavern) |
-| Alt Underground | 2.01 | [Underground](https://terraria.gamepedia.com/Underground), [Caverns](https://terraria.gamepedia.com/Cavern) |
-| Mushrooms | 1.85 | [Mushroom Biome](https://terraria.gamepedia.com/Mushroom_Biome) |
+| Boss 1 | 2.34 | [King Slime](https://terraria.gamepedia.com/King_Slime), [Eye of Cthulhu](https://terraria.gamepedia.com/Eye_of_Cthulhu), [Eater of Worlds](https://terraria.gamepedia.com/Eater_of_Worlds), [Skeletron](https://terraria.gamepedia.com/Skeletron), [Skeletron Prime](https://terraria.gamepedia.com/Skeletron_Prime), [Duke Fishron](https://terraria.gamepedia.com/Duke_Fishron) |
 | Jungle | 1.67 | [Jungle](https://terraria.gamepedia.com/Jungle), [Underground Jungle](https://terraria.gamepedia.com/Underground_Jungle) |
 | Corruption | 1.72 | [Corruption](https://terraria.gamepedia.com/The_Corruption) |
 | Underground Corruption | 1.94 | [Underground Corruption](https://terraria.gamepedia.com/Underground_Corruption) |
-| Crimson | 1.84 | [Crimson](https://terraria.gamepedia.com/The_Crimson) |
-| Underground Crimson | 1.85 | [Underground Crimson](https://terraria.gamepedia.com/Underground_Crimson) |
 | The Hallow | 2.22 | [Hallow](https://terraria.gamepedia.com/The_Hallow) |
-| Underground Hallow | 2.12 | [Underground Hallow](https://terraria.gamepedia.com/Underground_Hallow)|
-| Hell | 2.34 | [Underworld](https://terraria.gamepedia.com/The_Underworld) |
-| Dungeon | 1.90 | [Dungeon](https://terraria.gamepedia.com/Dungeon) |
-| Temple | 1.78 | [Jungle Temple](https://terraria.gamepedia.com/Jungle_Temple) |
-| Boss 1 | 2.34 | [King Slime](https://terraria.gamepedia.com/King_Slime), [Eye of Cthulhu](https://terraria.gamepedia.com/Eye_of_Cthulhu), [Eater of Worlds](https://terraria.gamepedia.com/Eater_of_Worlds), [Skeletron](https://terraria.gamepedia.com/Skeletron), [Skeletron Prime](https://terraria.gamepedia.com/Skeletron_Prime), [Duke Fishron](https://terraria.gamepedia.com/Duke_Fishron) |
 | Boss 2 | 2.54 | [Wall of Flesh](https://terraria.gamepedia.com/Wall_of_Flesh), [The Twins](https://terraria.gamepedia.com/The_Twins) |
+| Underground Hallow | 2.12 | [Underground Hallow](https://terraria.gamepedia.com/Underground_Hallow)|
 | Boss 3 | 1.54 | [The Destroyer](https://terraria.gamepedia.com/The_Destroyer), [Brain of Cthulhu](https://terraria.gamepedia.com/Brain_of_Cthulhu), [Frost Legion](https://terraria.gamepedia.com/Frost_Legion) |
-| Boss 4 | 2.52 | [Golem](https://terraria.gamepedia.com/Golem), [Lunatic Cultist](https://terraria.gamepedia.com/Lunatic_Cultist) |
-| Boss 5 | 2.48 | [Queen Bee](https://terraria.gamepedia.com/Queen_Bee) |
-| Plantera | 1.68 | [Plantera](https://terraria.gamepedia.com/Plantera) | 
-| Eerie | 1.68 | [Meteorite](https://terraria.gamepedia.com/Meteorite_(biome)), [Blood Moon](https://terraria.gamepedia.com/Blood_Moon)
+| Ocean | 1.55 | [Ocean](https://terraria.gamepedia.com/Ocean) |
 | Eclipse | 1.75 | [Solar Eclipse](https://terraria.gamepedia.com/Solar_Eclipse) |
-| Goblin Invasion | 1.68 | [Goblin Invasion](https://terraria.gamepedia.com/Goblin_Invasion) |
+| Rain | 2.51 | [Forest](https://terraria.gamepedia.com/Forest), [Rain](https://terraria.gamepedia.com/Rain) |
+| Alternate Day | 2.52 | [Forest](https://terraria.gamepedia.com/Forest), Day |
+| Space | 1.60 | [Space](https://terraria.gamepedia.com/Space) |
+| Golem | 2.52 | [Golem](https://terraria.gamepedia.com/Golem), [Lunatic Cultist](https://terraria.gamepedia.com/Lunatic_Cultist) |
+| Mushrooms | 1.85 | [Mushroom Biome](https://terraria.gamepedia.com/Mushroom_Biome) |
+| Crimson | 1.84 | [Crimson](https://terraria.gamepedia.com/The_Crimson) |
+| Lihzahrd | 1.78 | [Jungle Temple](https://terraria.gamepedia.com/Jungle_Temple) |
+| Ice | 1.88 | [Snow](https://terraria.gamepedia.com/Snow_Biome)
+| Plantera | 1.68 | [Plantera](https://terraria.gamepedia.com/Plantera) | 
+| Dungeon | 1.90 | [Dungeon](https://terraria.gamepedia.com/Dungeon) |
+| Lunar Boss | 2.26 | [Lunar Events](https://terraria.gamepedia.com/Lunar_Events) |
+| Alternate Underground | 2.01 | [Underground](https://terraria.gamepedia.com/Underground), [Caverns](https://terraria.gamepedia.com/Cavern) |
+| Underground Crimson | 1.85 | [Underground Crimson](https://terraria.gamepedia.com/Underground_Crimson) |
+| Goblin Army | 1.68 | [Goblin Invasion](https://terraria.gamepedia.com/Goblin_Invasion) |
+| Moon Lord | 2.34 | [Moon Lord](https://terraria.gamepedia.com/Moon_Lord) |
+| Underground Ice | 2.10 | [Underground Snow](https://terraria.gamepedia.com/Underground_Snow) |
+| Hell | 2.34 | [Underworld](https://terraria.gamepedia.com/The_Underworld) |
+| Boss 5 | 2.48 | [Queen Bee](https://terraria.gamepedia.com/Queen_Bee) |
 | Pirate Invasion | 2.21 | [Pirate Invasion](https://terraria.gamepedia.com/Pirate_Invasion) |
 | Martian Madness | 2.35 | [Martian Madness](https://terraria.gamepedia.com/Martian_Madness) |
 | Pumpkin Moon | 1.68 | [Pumpkin Moon](https://terraria.gamepedia.com/Pumpkin_Moon) |
 | Frost Moon | 2.12 | [Frost Moon](https://terraria.gamepedia.com/Frost_Moon) |
-| The Towers | 2.26 | [Lunar Events](https://terraria.gamepedia.com/Lunar_Events) |
-| Lunar Boss | 2.34 | [Moon Lord](https://terraria.gamepedia.com/Moon_Lord) |
+| Desert | 2.50 | [Desert](https://terraria.gamepedia.com/Desert) |
 | Sandstorm | 2.28 | Desert, during a [Sandstorm](https://terraria.gamepedia.com/Sandstorm) |
 | Old One's Army | 2.26 | [Old One's Army](https://terraria.gamepedia.com/Old_One%27s_Army) |
-| Title | 1.68 | Only from crafted [Music Box](https://terraria.gamepedia.com/Music_Boxes) |
 </details>
 
 The following is a list of the music tracks of Elasidel's dependencies and their beats per second. Only tracks that have a corresponding music box will be listed.
