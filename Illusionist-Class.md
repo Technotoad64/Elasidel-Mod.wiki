@@ -83,7 +83,7 @@ Illusionists have two main types of weapons: Fields and Barriers. The fields and
 | ![](https://i.imgur.com/T4nb5en.png) | **Dantean Drivers** | TBA |
 | ![](https://i.imgur.com/MHi19CT.png) | **Blue Glove** | 3 Blue Thread and 10 [Silk](https://terraria.gamepedia.com/Silk) at a [Loom](https://terraria.gamepedia.com/Loom)|
 | ![](https://i.imgur.com/KMUkdjr.png) | **Mummified Hand** | 3 [Ancient Cloth](https://terraria.gamepedia.com/Ancient_Cloth) and 10 [Silk](https://terraria.gamepedia.com/Silk) at a [Loom](https://terraria.gamepedia.com/Loom) |
-| ![](https://i.imgur.com/PC0w4FC.png) | **Handschoenen van Ghost** | TBA |
+| ![](https://i.imgur.com/PC0w4FC.png) | **Haunted Handschoenen** | TBA |
 </details>
 </details>
 
