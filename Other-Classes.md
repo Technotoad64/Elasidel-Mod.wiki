@@ -208,7 +208,7 @@ Below is a list of class-specific content added in the Elasidel mod that is not 
 
 ### Heart of the Crypt
 <details>
-The Heart of the Crypt is an accessory that removes auto-reuse, sets all weapons' base damage to an amount dependent on boss progression, sets all weapons' use time to 10, and reduces all damage by 99%, but increases all damage by 100% if the player clicks and the time since their most recent previous click is equal to (1/x), where x is the beats-per-second of the music track currently playing.
+The Heart of the Crypt is an accessory that removes auto-reuse, sets all weapons' base damage to an amount dependent on boss progression, sets all weapons' use time to 10, and reduces all damage by 99%, but increases all damage by 100% if the player clicks and the time since their most recent previous click is within 25% of (1/x), where x is the beats-per-second of the music track currently playing.
 
 
 | Image  | Worn | Name | Effect | Obtaining | Notes |
