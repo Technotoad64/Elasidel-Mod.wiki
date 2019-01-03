@@ -170,7 +170,7 @@ Slings act as loopers on left-click and off-strings on right-click. For slings w
 
 | Image | Worn | Name | Obtaining | Head | Chest | Legs | Set Bonus | Notes |
 | :---: | :--: | :--: | --------- | ---- | ----- | ---- | --------- | ----- |
-| ![]() | ![]() | **Lathery Armor** | XX [Soap](https://github.com/Technotoad64/Elasidel-Mod/wiki/Crafting-Materials#pre-boss) at a [Pre-Hardmode Anvil](https://terraria.gamepedia.com/Pre-Hardmode_Anvils) |  |  |  | 
+| ![]() | ![]() | **Lathery Armor** | XX [Soap](https://github.com/Technotoad64/Elasidel-Mod/wiki/Crafting-Materials#pre-boss) at a [Pre-Hardmode Anvil](https://terraria.gamepedia.com/Pre-Hardmode_Anvils) |  |  |  | Double tap [Up/Down] to activate or deactivate Soap Skates | Soap Skates increase movement speed by 35%, but make the player move as if standing on [Frozen Slime](https://terraria.gamepedia.com/Frozen_Slime_Block) |
 | ![]() | ![]() | **Cobalt Headband** | 10 [Cobalt Bar](https://terraria.gamepedia.com/Cobalt_Bar)s at a [Pre-Hardmode Anvil](https://terraria.gamepedia.com/Pre-Hardmode_Anvils) | TBA |  |  | TBA
 | ![]()  | ![]() | **Palladium Headband** | 12 [Palladium Bar](https://terraria.gamepedia.com/Palladium_Bar)s at a [Pre-Hardmode Anvil](https://terraria.gamepedia.com/Pre-Hardmode_Anvils) | TBA |  |  | Greatly increases life regeneration after striking an enemy
 | ![]()  | ![]() | **Mythril Headband** | 10 [Mythril Bar](https://terraria.gamepedia.com/Mythril_Bar)s at a [Hardmode Anvil](https://terraria.gamepedia.com/Hardmode_Anvils) | TBA |  |  | TBA
