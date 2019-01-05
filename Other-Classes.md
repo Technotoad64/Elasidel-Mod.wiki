@@ -290,8 +290,8 @@ The following is a list of the music tracks of Elasidel's dependencies and their
 ## Armor
 <details>
 
-| Image | Worn | Name | Obtaining | Head | Chest | Legs | Set Bonus |
-| :---: | :--: | :--: | --------- | ---- | ----- | ---- | --------- |
+| Image | Worn | Name | Head Recipe | Head Effects | Chest Recipe | Chest Effects | Legs Recipe | Legs Effects | Set Bonus | Notes |
+| :---: | :--: | :--: | ----------- | ------------ | ------------ | ------------- | ----------- | ------------ | --------- | ----- |
 | ![]() | ![]() | **Taupewood Armor** | 75 [Taupewood](https://github.com/Technotoad64/Elasidel-Mod/wiki/Crafting-Materials#pre-boss) (Helmet: 20, Breastplate: 30, Greaves: 25) at a [Work Bench](https://terraria.gamepedia.com/Work_Benches) | 1 Defense | 2 Defense | 1 Defense | 1 Defense |
 | ![]() | ![]() | **Penumbrawood Armor** | 75 [Penumbrawood](https://github.com/Technotoad64/Elasidel-Mod/wiki/Crafting-Materials#pre-boss) (Helmet: 20, Breastplate: 30, Greaves: 25) at a [Work Bench](https://terraria.gamepedia.com/Work_Benches) | 1 Defense | 2 Defense | 1 Defense | 1 Defense |
 | ![]() | ![](https://i.imgur.com/lGyjolM.png) | **Pine Armor** | 75 [Pine Tree Blocks](https://terraria.gamepedia.com/Pine_Tree_Block) (Helmet: 20, Breastplate: 30, Greaves: 25) at a [Work Bench](https://terraria.gamepedia.com/Work_Benches) | 2 Defense | 3 Defense | 2 Defense | 10% increased damage |
