@@ -153,7 +153,13 @@ The Artist class has two main types of weapons: Scribblers and Painters. All wea
 
 | Image  | Name | Obtaining | Tooltip | Projectile |
 | :----: | :--: | --------- | ------- | :--------: |
-| ![]() | **TBA**  | TBA | |
+| ![]() | **Cobalt Pencil**  | TBA | |
+| ![]() | **Palladium Pencil**  | TBA | |
+| ![]() | **Mythril Pencil**  | TBA | |
+| ![]() | **Orichalcum Pencil**  | TBA | |
+| ![]() | **Adamantite Pencil**  | TBA | |
+| ![]() | **Titanium Pencil**  | TBA | |
+| ![]() | **Hallowed Pencil**  | TBA | |
 </details>
 
 #### Colored Pencils
