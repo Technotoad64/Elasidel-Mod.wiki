@@ -230,6 +230,17 @@ The Artist class has two main types of weapons: Scribblers and Painters. All wea
 </details>
 </details>
 
+### Rollers
+
+**Rollers** coat the ground with a layer of pigment that deals damage to enemies that stand in it. A roller's primary projectile behaves like a sleeper yoyo, with the secondary projectiles falling to the ground and persisting. (Primary projectiles go through platforms, while the secondary projectiles do not.)
+
+<details>
+
+| Image  | Name | Obtaining | Projectile |
+| :----: | :--: | --------- | :--------: |
+| ![]() | **** |  |  |
+</details>
+
 ### Sprayers
 
 **Sprayers** create a lingering cloud of spray that coats enemies to do damage and inflict debuffs. The cloud of spray starts at the player's location, extending towards the cursor. The individual projectiles in the cloud dissipate after a certain number of enemies are hit, instead of over time.
@@ -244,8 +255,6 @@ The Artist class has two main types of weapons: Scribblers and Painters. All wea
 | ![](https://i.imgur.com/PiTz7oK.png) | **Skeletron Primer**  | 20 [Souls of Fright](https://terraria.gamepedia.com/Soul_of_Fright), 18 [Hallowed Bars](https://terraria.gamepedia.com/Hallowed_Bar), and 15 [Wire](https://terraria.gamepedia.com/Wire) | [Primer](https://github.com/Technotoad64/Jon-gedel-Nu-telkoltak-Mod/wiki/Buffs-and-Debuffs#debuffs) |
 </details>
 </details>
-
-
 </details>
 
 ## Potions
@@ -275,7 +284,7 @@ The Artist class has two main types of weapons: Scribblers and Painters. All wea
 | ![]() | **Bonefolder** | Non ink-based scribblers and painters' projectiles are "reflected" (ⴻ) in relation to the player, consuming a total of two times as much imagination | 50 [Eldritch Ivory](https://github.com/Technotoad64/Elasidel-Mod/wiki/Crafting-Materials#pre-plantera) and a Palette Knife | "Reflected" projectiles imitate the primary projectiles regardless of line-of-sight, homing properties, or tile collision |
 | ![]() | **The Rorschach** | Scribblers and painters' projectiles are "reflected and mirrored" (+) in relation to the player, consuming a total of four times as much imagination | A Blotting Roll and a Bonefolder at a Tinkerer's Workshop | _"I'm not locked up in here with you..."_ |
 | ![]() | **Memorium Kaleidoscope** | Scribblers and painters' projectiles are "reflected and mirrored", then copied again at a 45° angle (❋) in relation to the player, consuming a total of eight times as much imagination; stroke length is reduced by 50% | The Rorschach and 5 of any [Memorium Bar](https://github.com/Technotoad64/Elasidel-Mod/wiki/Crafting-Materials#pre-plantera) at a Hardmode Anvil |  |
-| ![]() | **Octarin** | If Imagination reaches 0, Mana will be drained to refill it; Imagination must reach minimum then maximum naturally at least once before this can happen again | From [Van Ghost](https://github.com/Technotoad64/Elasidel-Mod/wiki/Bosses#van-ghost) Treasure Bag | Inflicts [Silenced](https://terraria.gamepedia.com/Silenced) and [Mana Sickness](https://terraria.gamepedia.com/Mana_Sickness) until unequipped |
+| ![]() | **Octarin** | If Imagination reaches 0, Mana will be instantly drained to instantly refill Imagination by an amount depending on how much was drained; Imagination must reach minimum, then maximum, naturally at least once before this can happen again | From [Van Ghost](https://github.com/Technotoad64/Elasidel-Mod/wiki/Bosses#van-ghost) Treasure Bag | Inflicts [Silenced](https://terraria.gamepedia.com/Silenced) and [Mana Sickness](https://terraria.gamepedia.com/Mana_Sickness) until unequipped |
 | ![]() | **Spectral Spirograph** | Scribblers' projectiles are "reflected and mirrored", copied again at a 45° angle, and copied again at a 22.5° angle (✺) in relation to the player, consuming a total of sixteen times as much imagination; stroke length is reduced by 50% | The Rorschach and 10 [Spectoplasm](https://github.com/Technotoad64/Elasidel-Mod/wiki/Crafting-Materials#post-plantera) at a Hardmode Anvil |
 </details>
 
