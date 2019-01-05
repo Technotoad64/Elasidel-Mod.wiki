@@ -104,8 +104,8 @@ The bane that wands and rods apply depend on which payload the player is using. 
 ## Armor
 <details>
 
-| Image | Worn | Name | Obtaining | Head | Chest | Legs | Set Bonus |
-| :---: | :--: | :--: | --------- | ---- | ----- | ---- | --------- |
+| Image | Worn | Name | Head Recipe | Head Effects | Chest Recipe | Chest Effects | Legs Recipe | Legs Effects | Set Bonus | Notes |
+| :---: | :--: | :--: | ----------- | ------------ | ------------ | ------------- | ----------- | ------------ | --------- | ----- |
 | ![]() | ![]() | **Ligninium Armor** | Crafted with [Ligninium Bars](https://github.com/Technotoad64/Elasidel-Mod/wiki/Crafting-Materials) at a Pre-Hardmode Anvil | TBA |  |  | TBA
 | ![]() | ![]() | **Hazardous Armor** | Crafted with 48 [Boulder](https://terraria.gamepedia.com/Boulder)s, 48 [Spike](https://terraria.gamepedia.com/Spike)s and 3 [Dart Trap](https://terraria.gamepedia.com/Dart_Trap)s at a Pre-Hardmode Anvil | TBA |  |  | TBA
 | ![]() | ![]() | **Chessmaster Armor** | Crafted with 25 [Chiseled Marble Chunk](https://github.com/Technotoad64/Elasidel-Mod/wiki/Crafting-Materials#pre-hardmode)s and 25 [Chiseled Granite Chunk](https://github.com/Technotoad64/Elasidel-Mod/wiki/Crafting-Materials#pre-hardmode)s at a Pre-Hardmode Anvil | TBA |  |  | TBA
