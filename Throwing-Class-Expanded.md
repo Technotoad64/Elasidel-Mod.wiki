@@ -86,8 +86,8 @@ Below is a list of all throwing-related content added in the Elasidel mod.
 ## Armor
 <details>
 
-| Image | Worn | Name | Obtaining | Head | Chest | Legs | Set Bonus |
-| :---: | :--: | :--: | --------- | ---- | ----- | ---- | --------- |
+| Image | Worn | Name | Head Recipe | Head Effects | Chest Recipe | Chest Effects | Legs Recipe | Legs Effects | Set Bonus | Notes |
+| :---: | :--: | :--: | ----------- | ------------ | ------------ | ------------- | ----------- | ------------ | --------- | ----- |
 | ![]() | ![]() | Osteopanoplia Armor | 36 [Osteostalactites](https://github.com/Technotoad64/Elasidel-Mod/wiki/Crafting-Materials#early-hardmode) at a [Pre-Hardmode Anvil](https://terraria.gamepedia.com/Pre-Hardmode_Anvils) | 17% chance not to consume thrown item, increases throwing damage by 6% | 17% chance not to consume thrown item, increases throwing damage by 6% | 17% chance not to consume thrown item, increases throwing damage by 6% | Increases throwing damage by 12%
 | ![](https://i.imgur.com/5xt4yGH.png) | ![](https://i.imgur.com/Pe8Tspv.png) | Cobalt Cowl | 10 [Cobalt Bar](https://terraria.gamepedia.com/Cobalt_Bar)s at a [Pre-Hardmode Anvil](https://terraria.gamepedia.com/Pre-Hardmode_Anvils) | 5 Defense; 25% increased throwing velocity, 15% increased throwing damage, and 20% increased throwing critical strike chance |  |  | 50% chance to not consume thrown item
 | ![](https://i.imgur.com/OjEYiVE.png) | ![](https://i.imgur.com/dYsjYcO.png) | Palladium Cowl | 12 [Palladium Bar](https://terraria.gamepedia.com/Palladium_Bar)s at a [Pre-Hardmode Anvil](https://terraria.gamepedia.com/Pre-Hardmode_Anvils) |  6 Defense; |  |  | Greatly increases life regeneration after striking an enemy
