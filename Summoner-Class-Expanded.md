@@ -5,8 +5,8 @@ Below is a list of all summoner-related content added in the Elasidel mod.
 ### Stationary [AI](https://terraria.gamepedia.com/AI) (ID 0) minions (Sentries)
 <details>
 
-| Image  | Name | Obtaining | Summons | Minion Image | Notes | Base | Head |
-| :----: | :--: | --------- | ------- | :----------: | ----- | :--: | :--: |
+| Image | Name | Obtaining | Summons | Minion Image | Notes | Base | Head |
+| :---: | :--: | --------- | ------- | :----------: | ----- | :--: | :--: |
 | ![]() | Pyroclastic Cane | Dropped by [Hephaestus](https://github.com/Technotoad64/Elasidel-Mod/wiki/Olympian-Invasion) | Tectonic Turret | ![]() | Attacks using flamethrower if target is within 24 tiles, attacks using fast but innacurate slag minigun otherwise |
 | ![](https://i.imgur.com/cVJZiqV.png) | Red Mini-Sentry Staff | 12 [Wire](https://terraria.gamepedia.com/Wire), a [Red Wrench](https://terraria.gamepedia.com/Wrench), a [Junction Box](https://terraria.gamepedia.com/Junction_Box), and a [Wire Bulb](https://terraria.gamepedia.com/Wire_Bulb) at an [Anvil](https://terraria.gamepedia.com/Pre-Hardmode_Anvils) | Mini-Sentry (RED) | ![](https://i.imgur.com/zbRokaj.png) | Cannot aim any more than 45° up or down | ![](https://i.imgur.com/OOSjU5G.png) | ![](https://i.imgur.com/XLGGSRB.png) |
 | ![](https://i.imgur.com/nbcBmnb.png) | Blue Mini-Sentry Staff | 12 [Wire](https://terraria.gamepedia.com/Wire), a [Red Wrench](https://terraria.gamepedia.com/Wrench), a [Junction Box](https://terraria.gamepedia.com/Junction_Box), and a [Wire Bulb](https://terraria.gamepedia.com/Wire_Bulb) at an [Anvil](https://terraria.gamepedia.com/Pre-Hardmode_Anvils) | Mini-Sentry (BLU) | ![](https://i.imgur.com/ezIVpTH.png) | Cannot aim any more than 45° up or down |
@@ -66,8 +66,8 @@ Below is a list of all summoner-related content added in the Elasidel mod.
 ## Armor
 <details>
 
-| Image | Worn | Name | Obtaining | Head | Chest | Legs | Set Bonus |
-| :---: | :--: | :--: | --------- | ---- | ----- | ---- | --------- |
+| Image | Worn | Name | Head Recipe | Head Effects | Chest Recipe | Chest Effects | Legs Recipe | Legs Effects | Set Bonus | Notes |
+| :---: | :--: | :--: | ----------- | ------------ | ------------ | ------------- | ----------- | ------------ | --------- | ----- |
 | ![](https://i.imgur.com/Fz1stMF.png) | ![](https://i.imgur.com/Kbe4Yzu.png) | **Tattered Clothes** | Hat: 5 [Tattered Cloth](https://terraria.gamepedia.com/Tattered_Cloth) at a [Loom](https://terraria.gamepedia.com/Loom), Helmet: 2 [Tattered Cloth](https://terraria.gamepedia.com/Tattered_Cloth) and 8 [Iron](https://terraria.gamepedia.com/Iron_Bar)/[Lead](https://terraria.gamepedia.com/Lead_Bar) Bars at a [Pre-Hardmode Anvil](https://terraria.gamepedia.com/Pre-Hardmode_Anvils), Shirt: 4 [Tattered Cloth](https://terraria.gamepedia.com/Tattered_Cloth) at a [Loom](https://terraria.gamepedia.com/Loom), Shoes: 3 [Tattered Cloth](https://terraria.gamepedia.com/Tattered_Cloth) at a [Loom](https://terraria.gamepedia.com/Loom) | Tattered Hat: 3 defense, 5% increased summon damage; Tattered Helmet: 6 defense, 3% increased summon damage | Tattered Shirt: 4 defense, 4% increased summon damage | Tattered Shoes: 3 defense, 3% increased summon damage | Increases max number of minions by 1 |
 | ![](https://i.imgur.com/tZFNsj5.png) | ![](https://i.imgur.com/yfGK5Xp.png) | **Cobalt Crown** | 10 [Cobalt Bar](https://terraria.gamepedia.com/Cobalt_Bar)s at a [Pre-Hardmode Anvil](https://terraria.gamepedia.com/Pre-Hardmode_Anvils) | TBA |  |  | TBA
 | ![](https://i.imgur.com/JL7Wba9.png)  | ![](https://i.imgur.com/uSuF0La.png) | **Palladium Crown** | 12 [Palladium Bar](https://terraria.gamepedia.com/Palladium_Bar)s at a [Pre-Hardmode Anvil](https://terraria.gamepedia.com/Pre-Hardmode_Anvils) | TBA |  |  | Greatly increases life regeneration after striking an enemy
