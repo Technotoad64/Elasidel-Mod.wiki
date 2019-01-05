@@ -291,8 +291,8 @@ The Artist class has two main types of weapons: Scribblers and Painters. All wea
 ## Armor
 <details>
 
-| Image | Worn | Name | Obtaining | Head | Chest | Legs | Set Bonus |
-| :---: | :--: | :--: | --------- | ---- | ----- | ---- | --------- |
+| Image | Worn | Name | Head Recipe | Head Effects | Chest Recipe | Chest Effects | Legs Recipe | Legs Effects | Set Bonus | Notes |
+| :---: | :--: | :--: | ----------- | ------------ | ------------ | ------------- | ----------- | ------------ | --------- | ----- |
 | ![]() | ![]() | **Landscape Armor** | 120 [Canvas](https://github.com/Technotoad64/Elasidel-Mod/wiki/Crafting-Materials#pre-hardmode) and TBA | TBA |  |  | Double tap [▼ Down/▲ Up] to switch between [Perspectives](https://github.com/Technotoad64/Elasidel-Mod/wiki/Buffs-and-Debuffs#buffs-from-other-sources); Increased Artistic damage scaling on Imagination regen rate |
 | ![]() | ![]() | **Cobalt Beret** | 10 [Cobalt Bar](https://terraria.gamepedia.com/Cobalt_Bar)s at a [Pre-Hardmode Anvil](https://terraria.gamepedia.com/Pre-Hardmode_Anvils) | TBA |  |  | TBA
 | ![]()  | ![]() | **Palladium Beret** | 12 [Palladium Bar](https://terraria.gamepedia.com/Palladium_Bar)s at a [Pre-Hardmode Anvil](https://terraria.gamepedia.com/Pre-Hardmode_Anvils) | TBA |  |  | Greatly increases life regeneration after striking an enemy
