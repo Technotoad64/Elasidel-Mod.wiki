@@ -44,10 +44,8 @@ The Artist class has two main types of weapons: Scribblers and Painters. All wea
 | Image  | Name | Obtaining | Notes | Tooltip | Projectile | Fluidity | Permanence | Setting Time |
 | :----: | :--: | --------- | :---: | ------- | :--------: | -------- | ---------- | ------------ |
 | ![]() | **India Ink Brush**  | TBA | | | | High | High | High |
-| ![]() | **Squid-Ink Brush**  | TBA | | _"Woomy!"_ | | Medium | Low | High |
-| ![]() | **Octobrush**  | TBA | | _"Veemo!"_ | | Medium | Low | Medium |
 | ![]() | **Fude Pen** | Sold by Traveling Merchant | | _A strange hybrid of pen and brush_ | | High | High | High |
-| ![]() | **SCP-067** | TBA | Independently seeks out furthest enemy within 100 tiles, returns to player, and repeats the process until Setting Time or Imagination runs out | _Just needs to borrow control of your arm for a bit..._ | | High | High | High |
+| ![]() | **SCP-067** | TBA | Independently seeks out furthest enemy within 100 tiles, returns to player, and repeats the process until Setting Time or Imagination runs out | _Just needs to borrow your arm for a bit..._ | | High | High | High |
 | ![]() | **Flaming Quill**  | A [Fire Feather](https://terraria.gamepedia.com/Fire_Feather) and a [Silver or Tungsten Nib](https://github.com/Technotoad64/Elasidel-Mod/wiki/Crafting-Materials#pre-hardmode) | | | | High | Medium | High |
 | ![]() | **Harpy Quill**  | A [Giant Harpy Feather](https://terraria.gamepedia.com/Giant_Harpy_Feather) and a [Silver or Tungsten Nib](https://github.com/Technotoad64/Elasidel-Mod/wiki/Crafting-Materials#pre-hardmode) | | | | High | Medium | High |
 | ![]() | **Bony Quill**  | A [Bone Feather](https://terraria.gamepedia.com/Bone_Feather) and a [Silver or Tungsten Nib](https://github.com/Technotoad64/Elasidel-Mod/wiki/Crafting-Materials#pre-hardmode) | | | | High | Medium | High |
@@ -132,7 +130,7 @@ The Artist class has two main types of weapons: Scribblers and Painters. All wea
 | ![](https://cdn.discordapp.com/attachments/414091742841798666/422185195542937601/EbonwoodPencil.png) | **Ebonwood Pencil**  | Crafted with 12 [Ebonwood](https://terraria.gamepedia.com/Ebonwood) and 5 [Iron](https://terraria.gamepedia.com/Iron_Bar)/[Lead](https://terraria.gamepedia.com/Lead_Bar) Bars  |  | _7H, specialised for linework_ | ![](https://i.imgur.com/o8jDOYO.png)
 | ![]() | **Penumbrawood Pencil**  | Crafted with 12 [Penumbrawood](https://github.com/Technotoad64/Elasidel-Mod/wiki/Carnage) and 5 [Iron](https://terraria.gamepedia.com/Iron_Bar)/[Lead](https://terraria.gamepedia.com/Lead_Bar) Bars  |  | _2B, great for shading_ | ![](https://i.imgur.com/y73A7VW.png)
 | ![](https://cdn.discordapp.com/attachments/414091742841798666/422183716253728778/ShadewoodPencil.png) | **Shadewood Pencil**  | Crafted with 12 [Shadewood](https://terraria.gamepedia.com/Shadewood) and 5 [Iron](https://terraria.gamepedia.com/Iron_Bar)/[Lead](https://terraria.gamepedia.com/Lead_Bar) Bars  |  | _7B, specialized for shading_ | ![](https://i.imgur.com/PSfsfqC.png)
-| ![](https://i.imgur.com/aL3vlLb.png) | **Dynasty Pencil**  | Crafted with 12 [Dynasty Wood](https://terraria.gamepedia.com/Dynasty_Wood) and 5 [Iron](https://terraria.gamepedia.com/Iron_Bar)/[Lead](https://terraria.gamepedia.com/Lead_Bar) Bars  |  | _"Only the fanciest"_ |
+| ![](https://i.imgur.com/e2uqaPB.png) | **Dynasty Pencil**  | Crafted with 12 [Dynasty Wood](https://terraria.gamepedia.com/Dynasty_Wood) and 5 [Iron](https://terraria.gamepedia.com/Iron_Bar)/[Lead](https://terraria.gamepedia.com/Lead_Bar) Bars  |  | _"Only the fanciest"_ |
 | ![](https://i.imgur.com/Zz1mC5m.png) | **Pearlwood Pencil** | Crafted with 12 [Pearlwood](https://terraria.gamepedia.com/Pearlwood) and 5 [Iron](https://terraria.gamepedia.com/Iron_Bar)/[Lead](https://terraria.gamepedia.com/Lead_Bar) Bars |  | _If only it came with a Pearl eraser..._ | ![](https://i.imgur.com/YsfpSsG.png)
 | ![]() | **Charowood Pencil**  | Crafted with 12 [Charowood](https://github.com/Technotoad64/Elasidel-Mod/wiki/Lavender) and 5 [Iron](https://terraria.gamepedia.com/Iron_Bar)/[Lead](https://terraria.gamepedia.com/Lead_Bar) Bars  |  | _Great for writing in cursive_ | ![](https://i.imgur.com/AXJFgVJ.png)
 | ![]() | **Olive-Wood Pencil**  | Dropped by [Athena](https://github.com/Technotoad64/Elasidel-Mod/wiki/Olympian-Invasion)  |  | _Sketch out a battle plan!_ |
@@ -236,9 +234,10 @@ The Artist class has two main types of weapons: Scribblers and Painters. All wea
 
 <details>
 
-| Image  | Name | Obtaining | Projectile |
-| :----: | :--: | --------- | :--------: |
-| ![]() | **** |  |  |
+| Image  | Name | Obtaining | Other | Tooltip | Projectile | Fluidity | Permanence | Setting Time |
+| :----: | :--: | --------- | :---: | ------- | :--------: | -------- | ---------- | ------------ |
+| ![]() | **Squidbrush** | TBA | | _"Woomy!"_ | | Medium | Low | High |
+| ![]() | **Octobrush** | TBA | | _"Veemo!"_ | | Medium | Low | Medium |
 </details>
 
 ### Sprayers
