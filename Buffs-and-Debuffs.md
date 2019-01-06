@@ -136,4 +136,37 @@ Below is the list of all buffs and debuffs added in the Elasidel mod.
 | ![]()  | **Salty**  | Bane potency reduced to 0 seconds | _Hermeticist weapons can't apply banes_ | Duke Fishron (contact) | No
 | ![](https://i.imgur.com/GQLlPOb.png)  | **Disillusioned**  | +20% Decay and dissipation speed, -10% magnification, and -3 reach | _Illusory abilities are decreased_ |  | No
 </details>
+
+### Banes
+<details>
+
+| Name | Affects: | Effects: |
+| :--: | :------: | -------- |
+| Bane of the Dry | [Desert](https://terraria.gamepedia.com/Desert) enemies |
+| Bane of Moisture | [Slimes](https://terraria.gamepedia.com/Slime) and [Ocean](https://terraria.gamepedia.com/Ocean) enemies |
+| Bane of Cold | [Snow](https://terraria.gamepedia.com/https://terraria.gamepedia.com/Snow_biome) and [Frost Moon](https://terraria.gamepedia.com/Frost_Moon) enemies |
+| Bane of Darkness | [Underground](https://terraria.gamepedia.com/Underground) enemies |
+| Bane of the Undead | [Undead](https://terraria.gamepedia.com/Category:Undead_Enemy_NPCs) enemies (and Werewolves) |
+| Bane of Greed | Greedy¹ enemies | [Gold](https://terraria.gamepedia.com/Gold_Bar)/[Platinum Bars](https://terraria.gamepedia.com/Platinum_Bar) and [Spiky Balls](https://terraria.gamepedia.com/Spiky_Ball) |
+| Bane of the Airborne | [Flying](https://terraria.gamepedia.com/Category:_Flying_Enemy_NPCs) enemies |
+| Bane of Disease | [Corruption](https://terraria.gamepedia.com/The_Corruption) enemies |
+| Bane of Blood | [Crimson](https://terraria.gamepedia.com/The_Crimson) enemies |
+| Bane of Arthropods | Arthropods² |
+| Bane of Bones | Skeletal enemies |
+| Bane of Heat | [Underworld](https://terraria.gamepedia.com/The_Underworld) and heat-themed³ enemies |
+| Bane of the Fair Folk | [Hallow](https://terraria.gamepedia.com/The_Hallow) enemies |
+| Bane of Machines | Mechanical enemies |
+| Bane of Life | [Jungle](https://terraria.gamepedia.com/Jungle) Enemies |
+| Bane of Ancients | [Lihzahrd Temple](https://terraria.gamepedia.com/Jungle_Temple) enemies |
+| Bane of the Otherworldly | Otherworldly⁴ enemies |
+| Bane of the Eldritch | Post-[Moon Lord](https://terraria.gamepedia.com/Moon_Lord) enemies |
+
+¹[Goblins](https://terraria.gamepedia.com/Goblin_Army), [pirates](https://terraria.gamepedia.com/Pirate_Invasion), and enemies from the [Old One's Army](https://terraria.gamepedia.com/Old_One's_Army) event
+
+²Insects, arachnids, and crustaceans
+
+³Anything that can inflict [On Fire!](https://terraria.gamepedia.com/On_Fire!), as well as [Hellbats](https://terraria.gamepedia.com/Hellbat), [Lava Slimes](https://terraria.gamepedia.com/Lava_Slime), and [Lava Bats](https://terraria.gamepedia.com/Lava_Bat)
+
+⁴Aliens, ghosts, and [Lunar pillar](https://terraria.gamepedia.com/Celestial_Pillar) enemies
+</details>
 </details>
