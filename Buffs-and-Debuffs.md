@@ -131,7 +131,7 @@ Below is the list of all buffs and debuffs added in the Elasidel mod.
 | :--: | :--: | ----------- | :-----: | ------- | :------------: |
 | ![](https://i.imgur.com/e2jAcsA.png) | **Divine Limitation** | Cannot use hermetic wands to buff players | _Your buffing capabilities are on cooldown_ | Using a Hermeticist wand to buff a player | No
 | ![](https://i.imgur.com/YZPk3v5.png) | **Smoky** | Emit cosmetic smoke particles | _You feel like sneezing_ | Charred Rod | Yes
-| ![](https://i.imgur.com/JXlXKDL.png) | **Bees!** | Any enemy or player that dies with this debuff active will release Bee projectiles | _Infested with Bees!_ | Saccharine Rod | Yes
+| ![](https://i.imgur.com/JXlXKDL.png) | **Bees!** | Any enemy or player that dies with this debuff active will release Bee projectiles | _Infested with Bees!_ | Saccharine Rod, Queen Bee (expert mode) | Yes
 | ![](https://i.imgur.com/WIlvjNl.png)  | **Primer**  | Enemies affected take 15% increased damage from Artist weapons | _Vulnerable to Artistic damage_ | Skeletron Primer | Yes
 | ![]()  | **Salty**  | Bane potency reduced to 0 seconds | _Hermeticist weapons can't apply banes_ | Duke Fishron (contact) | No
 | ![](https://i.imgur.com/GQLlPOb.png)  | **Disillusioned**  | +20% Decay and dissipation speed, -10% magnification, and -3 reach | _Illusory abilities are decreased_ |  | No
