@@ -58,11 +58,11 @@ The bane that wands and rods apply depend on which payload the player is using. 
 | ![]() | **Savage Rod** | Found in [Ivy Chests](https://terraria.gamepedia.com/Ivy_Chest) | [Poisoned](https://terraria.gamepedia.com/Poisoned)
 | ![]() | **Saccharine Rod** | Dropped by Queen Bee | [Bees!](https://github.com/Technotoad64/Elasidel-Mod/wiki/Buffs-and-Debuffs#debuffs)
 | ![]() | **Hellbent Rod** | Found in [Shadow Chests](https://terraria.gamepedia.com/Shadow_Chest) | [On Fire!](https://terraria.gamepedia.com/On_Fire!)
-| ![]() | **Undead Rod** | Dropped by [Lich](https://github.com/Technotoad64/Elasidel-Mod/wiki/Solar-Flare#hardmode) | [Weak](https://terraria.gamepedia.com/Weak) | _"FALL."_
+| ![]() | **Undead Rod** | Dropped by [Lich](https://github.com/Technotoad64/Elasidel-Mod/wiki/Solar-Flare#hardmode) | [Weak](https://terraria.gamepedia.com/Weak) | 
 | ![]() | **Dark Angra-Mainyu Rod** | Made with a Dark Daeva Rod, 12 [Souls of Night](https://terraria.gamepedia.com/Soul_of_Night), and 16 [Cursed Flames](https://terraria.gamepedia.com/Cursed_Flame) | [Cursed Inferno](https://terraria.gamepedia.com/Cursed_Inferno)
 | ![]() | **Red Angra-Mainyu Rod** | Made with a Dark Daeva Rod, 12 [Souls of Night](https://terraria.gamepedia.com/Soul_of_Night), and 16 [Ichor](https://terraria.gamepedia.com/Ichor) | [Ichor](https://terraria.gamepedia.com/Ichor_(debuff))
 | ![]() | **Amesha-Spenta Rod** | Made with 12 [Souls of Light](https://terraria.gamepedia.com/Soul_of_Light) and 16 [Crystal Shards](https://terraria.gamepedia.com/Crystal_Shards) | [Confused](https://terraria.gamepedia.com/Confused)
-| ![]() | **GOLB Rod** | Made from a Dark/Red Angra-Mainyu Rod and an Undead Rod | [Cursed Inferno](https://terraria.gamepedia.com/Cursed_Inferno), [Ichor](https://terraria.gamepedia.com/Ichor_(debuff)), and [Broken Armor](https://terraria.gamepedia.com/Broken_Armor) | _"In every crevice where chaos lurks..."_ |
+| ![]() | **GOLB Rod** | Made from a Dark/Red Angra-Mainyu Rod and an Undead Rod | [Broken Armor](https://terraria.gamepedia.com/Broken_Armor) |  |
 | ![]() | **Nuclear Rod** | Found in Space biome chest in the Dungeon | [Cosmic Rays](https://github.com/Technotoad64/Elasidel-Mod/wiki/Buffs-and-Debuffs#debuffs)
 </details>
 </details>
