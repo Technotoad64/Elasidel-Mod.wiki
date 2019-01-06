@@ -123,7 +123,8 @@ Below is the list of all buffs and debuffs added in the Elasidel mod.
 | ![](https://i.imgur.com/RhZH6WJ.png) | **Inverted** | Similar to [Gravitation](https://terraria.gamepedia.com/Gravitation), but gravity stays inverted and can't return to normal until the debuff runs out | _Falling towards the sky_ | Negative Pen, Van Ghost (expert only) | Nothing
 | ![]()  | **Obsidified** | Combination of [Stoned](https://terraria.gamepedia.com/Stoned) and [On Fire!](https://terraria.gamepedia.com/On_Fire!) | _Enveloped by obsidian_ | Reflective Obsidian Pen | On Fire
 | ![](https://i.imgur.com/OEGeEYD.png)  | **Blinding Blizzard** | Combination of [Chilled](https://terraria.gamepedia.com/Chilled) and [Frostburn](https://terraria.gamepedia.com/Frostburn) | _Enveloped by frost_ | Whiteout | Frostburn
-| ![](https://forums.terraria.org/index.php?attachments/magnetized-png.193705/) | **Magnetized** | Combination of [Electrified](https://terraria.gamepedia.com/Electrified) and [Slow](https://terraria.gamepedia.com/Slow) | _Iron is being pulled from your blood_ | (Pulsar Pillar enemy, TBA) | Electrified
+| ![](https://forums.terraria.org/index.php?attachments/magnetized-png.193705) | **Magnetized** | Combination of [Electrified](https://terraria.gamepedia.com/Electrified) and [Slow](https://terraria.gamepedia.com/Slow) | _Iron is being pulled from your blood_ | (Pulsar Pillar enemy, TBA) | Electrified
+| ![]() | **Bane of Terrarians** | Combination of [Cursed Inferno](https://terraria.gamepedia.com/Cursed_Inferno) and [Cursed](https://terraria.gamepedia.com/Cursed) | _You're coming apart_ | (Fusion Pillar enemy, TBA) | Cursed Inferno
 </details>
 
 ### Others
