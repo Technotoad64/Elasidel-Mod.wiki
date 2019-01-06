@@ -102,7 +102,12 @@ The Artist class has two main types of weapons: Scribblers and Painters. All wea
 
 | Image  | Name | Obtaining | Other | Tooltip | Projectile | Fluidity | Permanence | Setting Time |
 | :----: | :--: | --------- | :---: | ------- | :--------: | -------- | ---------- | ------------ |
-| ![]() | **Beeswax Crayon**  | 14 [Bee Wax](https://terraria.gamepedia.com/Bee_Wax) and a Yellow Dye | Trail steadily releases Bees | | | Low | Medium | Medium |
+| ![]() | **Carnauba Crayon**  | Palm Wood and Jungle Spores | | | | Low | Medium | Medium |
+| ![]() | **Paraffin Crayon**  | [Paraffin](https://github.com/Technotoad64/Elasidel-Mod/wiki/Crafting-Materials#post-boss) | | | | Low | Medium | Medium |
+| ![]() | **Red Shellac Crayon**  | [Red Husk](https://terraria.gamepedia.com/Red_Husk) | | | | Low | Medium | Medium |
+| ![]() | **Cyan Shellac Crayon**  | [Cyan Husk](https://terraria.gamepedia.com/Cyan_Husk) | | | | Low | Medium | Medium |
+| ![]() | **Violet Shellac Crayon**  | [Violet Husk](https://terraria.gamepedia.com/Violet_Husk) | | | | Low | Medium | Medium |
+| ![]() | **Beeswax Crayon**  | 14 [Bee Wax](https://terraria.gamepedia.com/Bee_Wax) | Trail steadily releases Bees | | | Low | Medium | Medium |
 </details>
 </details>
 
