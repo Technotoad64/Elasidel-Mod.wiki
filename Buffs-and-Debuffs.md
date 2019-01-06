@@ -146,8 +146,8 @@ Below is the list of all buffs and debuffs added in the Elasidel mod.
 | Bane of Moisture | [Slimes](https://terraria.gamepedia.com/Slime) and [Ocean](https://terraria.gamepedia.com/Ocean) enemies |
 | Bane of Cold | [Snow](https://terraria.gamepedia.com/https://terraria.gamepedia.com/Snow_biome) and [Frost Moon](https://terraria.gamepedia.com/Frost_Moon) enemies |
 | Bane of Darkness | [Underground](https://terraria.gamepedia.com/Underground) enemies |
-| Bane of the Undead | [Undead](https://terraria.gamepedia.com/Category:Undead_Enemy_NPCs) enemies (and Werewolves) |
-| Bane of Greed | Greedy¹ enemies | [Gold](https://terraria.gamepedia.com/Gold_Bar)/[Platinum Bars](https://terraria.gamepedia.com/Platinum_Bar) and [Spiky Balls](https://terraria.gamepedia.com/Spiky_Ball) |
+| Bane of the Undead | [Undead](https://terraria.gamepedia.com/Category:Undead_Enemy_NPCs) enemies (and [Werewolves](https://terraria.gamepedia.com/Werewolf)) |
+| Bane of Greed | Greedy¹ enemies |
 | Bane of the Airborne | [Flying](https://terraria.gamepedia.com/Category:_Flying_Enemy_NPCs) enemies |
 | Bane of Disease | [Corruption](https://terraria.gamepedia.com/The_Corruption) enemies |
 | Bane of Blood | [Crimson](https://terraria.gamepedia.com/The_Crimson) enemies |
