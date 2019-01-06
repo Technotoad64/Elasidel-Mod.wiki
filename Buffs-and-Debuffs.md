@@ -94,6 +94,8 @@ Below is the list of all buffs and debuffs added in the Elasidel mod.
 | ![]() | **Prepare The Woosh!** | Right-clicking grants the player The Woosh!; [Wind](https://terraria.gamepedia.com/Wind) speed increases rapidly and stays at the player's back | _Right-click to release The Woosh!_ | TBA |
 | ![]() | **The Woosh!** | Null-damage sand projectiles stream from the player in the direction the [Wind](https://terraria.gamepedia.com/Wind) blows; [Wind](https://terraria.gamepedia.com/Wind) speed increases rapidly and stays at the player's back | _Woosh!_ | Right-clicking with Prepare The Woosh! active |
 | ![](https://i.imgur.com/ydlLdYl.png) | **Cozy Hearth** | Increases health regeneration | _Life regen is significantly increased_ | Olympian Hearth, Hearthfire Wand |
+| ![]() | **Madeline** | TBA | _Madeline is leading_ | Mountain Climber Armor
+| ![]() | **Badeline** | TBA | _Badeline is leading_ | Mountain Climber Armor
 </details>
 </details>
 
