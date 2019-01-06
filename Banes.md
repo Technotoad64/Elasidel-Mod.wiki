@@ -1,4 +1,4 @@
-Besides each class's main progression, there is also a chain of "banes", materials used to make weapons that apply powerful [debuffs]() to specific types of enemies and bosses. Bosses have a partial weakness to a certain bane that is available before fighting them, and a full weakness to a bane that is available directly after defeating them.
+Besides each class's main progression, there is also a chain of "banes", materials used to make weapons that apply powerful [debuffs](https://github.com/Technotoad64/Elasidel-Mod/wiki/Buffs-and-Debuffs#banes) to specific types of enemies and bosses. Bosses have a partial weakness to a certain bane that is available before fighting them, and a full weakness to a bane that is available directly after defeating them.
 
 Each bane is either classified as liquid, solid, powder, or metal. The Hermeticist class has full access to the banes, while other classes have access to two or three types of bane.
 
