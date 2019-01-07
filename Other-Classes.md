@@ -8,36 +8,36 @@ Below is a list of class-specific content added in the Elasidel mod that is not 
 
 | Image  | Name | Obtaining | Projectile (if any) | Notes |
 | :----: | :--: | --------- | :-----------------: | ----- |
-| ![]() | Wrap Assassin | 20 [Paper](https://github.com/Technotoad64/Elasidel-Mod/wiki/Crafting-Materials#pre-hardmode) and 6 [Glass](https://terraria.gamepedia.com/Glass) at a Work Bench | ![]() | Projectile inflicts [Bleeding](https://terraria.gamepedia.com/Bleeding) |
-| ![](https://i.imgur.com/glA9VW9.png) | Orange Phaseblade | 15 [Meteorite Bars](https://terraria.gamepedia.com/Meteorite_Bar) and 10 [Amber](https://terraria.gamepedia.com/Amber) at a [Pre-Hardmode Anvil](https://terraria.gamepedia.com/Pre-Hardmode_Anvils) |
-| ![](https://i.imgur.com/3KPIigm.png) | Ochre Phaseblade | 15 [Meteorite Bars](https://terraria.gamepedia.com/Meteorite_Bar) and 10 [Citrine]() at a [Pre-Hardmode Anvil](https://terraria.gamepedia.com/Pre-Hardmode_Anvils) |
-| ![](https://i.imgur.com/i6RFqDW.png) | Lime Phaseblade | 15 [Meteorite Bars](https://terraria.gamepedia.com/Meteorite_Bar) and 10 [Limestone]() at a [Pre-Hardmode Anvil](https://terraria.gamepedia.com/Pre-Hardmode_Anvils) |
-| ![](https://i.imgur.com/rjejDlY.png) | Teal Phaseblade | 15 [Meteorite Bars](https://terraria.gamepedia.com/Meteorite_Bar) and 10 [Aquamarine]() at a [Pre-Hardmode Anvil](https://terraria.gamepedia.com/Pre-Hardmode_Anvils) |
-| ![](https://i.imgur.com/EW8ZpCU.png) | Grey Phaseblade | 15 [Meteorite Bars](https://terraria.gamepedia.com/Meteorite_Bar) and 10 [Graphite]() at a [Pre-Hardmode Anvil](https://terraria.gamepedia.com/Pre-Hardmode_Anvils) |
-| ![](https://i.imgur.com/UsRoakJ.png) | Brown Phaseblade | 15 [Meteorite Bars](https://terraria.gamepedia.com/Meteorite_Bar) and 10 [Pyrope]() at a [Pre-Hardmode Anvil](https://terraria.gamepedia.com/Pre-Hardmode_Anvils) |
-| ![](https://i.imgur.com/vaO4gY3.png) | Spectrum Phaseblade | A [Red Phaseblade](https://terraria.gamepedia.com/Phaseblade), an Orange Phaseblade, an Ochre Phaseblade, a [Yellow Phaseblade](https://terraria.gamepedia.com/Phaseblade), a Lime Phaseblade, a [Green Phaseblade](https://terraria.gamepedia.com/Phaseblade), a Teal Phaseblade, a [Blue Phaseblade](https://terraria.gamepedia.com/Phaseblade), and a Purple Phaseblade at a [Pre-Hardmode Anvil](https://terraria.gamepedia.com/Pre-Hardmode_Anvils) |
-| ![](https://i.imgur.com/fINDN8w.png) | Black Phaseblade¹ | 15 [Meteorite Bars](https://terraria.gamepedia.com/Meteorite_Bar) and 10 [Onyx](https://thoriummod.gamepedia.com/Onyx) at a [Pre-Hardmode Anvil](https://terraria.gamepedia.com/Pre-Hardmode_Anvils) |
-| ![](https://i.imgur.com/z7UYoQu.png) | Pink Phaseblade¹ | 15 [Meteorite Bars](https://terraria.gamepedia.com/Meteorite_Bar) and 10 [Opal](https://thoriummod.gamepedia.com/Opal) at a [Pre-Hardmode Anvil](https://terraria.gamepedia.com/Pre-Hardmode_Anvils) |
-| ![](https://i.imgur.com/tPKXIFm.png) | Silver Phaseblade¹ | 15 [Meteorite Bars](https://terraria.gamepedia.com/Meteorite_Bar) and 10 [Pearls](https://thoriummod.gamepedia.com/Pearl) at a [Pre-Hardmode Anvil](https://terraria.gamepedia.com/Pre-Hardmode_Anvils) |
-| ![](https://i.imgur.com/9HvtL3e.png) | Neopolitan Phaseblade¹ | A Grey Phaseblade, a Brown Phaseblade, a Black Phaseblade, a Pink Phaseblade, a Silver Phaseblade, and a [White Phaseblade](https://terraria.gamepedia.com/Phaseblade) at a [Pre-Hardmode Anvil](https://terraria.gamepedia.com/Pre-Hardmode_Anvils) |
-| ![]() | Red-Noise Razor | Noise Box (Red) at a [Pre-Hardmode Anvil](https://terraria.gamepedia.com/Pre-Hardmode_Anvils) |
-| ![](https://i.imgur.com/7BisCPq.png) | Orange Phasesaber | 50 [Crystal Shard](https://terraria.gamepedia.com/Crystal_Shard) and an Orange Phaseblade at a [Hardmode Anvil](https://terraria.gamepedia.com/Hardmode_Anvils) |
-| ![](https://i.imgur.com/Z3Txc26.png) | Ochre Phasesaber | 50 [Crystal Shard](https://terraria.gamepedia.com/Crystal_Shard) and an Ochre Phaseblade at a [Hardmode Anvil](https://terraria.gamepedia.com/Hardmode_Anvils) |
-| ![](https://i.imgur.com/Mto42Al.png) | Lime Phasesaber | 50 [Crystal Shard](https://terraria.gamepedia.com/Crystal_Shard) and a Lime Phaseblade at a [Hardmode Anvil](https://terraria.gamepedia.com/Hardmode_Anvils) |
-| ![](https://i.imgur.com/1pSGqKG.png) | Teal Phasesaber | 50 [Crystal Shard](https://terraria.gamepedia.com/Crystal_Shard) and a Teal Phaseblade at a [Hardmode Anvil](https://terraria.gamepedia.com/Hardmode_Anvils) |
-| ![](https://i.imgur.com/SvMP3Lm.png) | Grey Phasesaber | 50 [Crystal Shard](https://terraria.gamepedia.com/Crystal_Shard) and a Grey Phaseblade at a [Hardmode Anvil](https://terraria.gamepedia.com/Hardmode_Anvils) |
-| ![](https://i.imgur.com/yDZtdV5.png) | Brown Phasesaber | 50 [Crystal Shard](https://terraria.gamepedia.com/Crystal_Shard) and a Brown Phaseblade at a [Hardmode Anvil](https://terraria.gamepedia.com/Hardmode_Anvils) |
-| ![](https://i.imgur.com/yDOBYqE.gif) | Spectrum Phasesaber | 50 [Crystal Shard](https://terraria.gamepedia.com/Crystal_Shard) and a Spectrum Phaseblade at a [Hardmode Anvil](https://terraria.gamepedia.com/Hardmode_Anvils) |
-| ![](https://i.imgur.com/mOxeZyw.png) | Black Phasesaber¹ | 50 [Crystal Shard](https://terraria.gamepedia.com/Crystal_Shard) and a Black Phaseblade at a [Hardmode Anvil](https://terraria.gamepedia.com/Hardmode_Anvils) |
-| ![](https://i.imgur.com/mZyfgfm.png) | Pink Phasesaber¹ | 50 [Crystal Shard](https://terraria.gamepedia.com/Crystal_Shard) and a Pink Phaseblade at a [Hardmode Anvil](https://terraria.gamepedia.com/Hardmode_Anvils) |
-| ![](https://i.imgur.com/mGLeJYG.png) | Silver Phasesaber¹ | 50 [Crystal Shard](https://terraria.gamepedia.com/Crystal_Shard) and a Silver Phaseblade at a [Hardmode Anvil](https://terraria.gamepedia.com/Hardmode_Anvils) |
-| ![](https://i.imgur.com/fQaE8cC.gif) | Neopolitan Phasesaber¹ | 50 [Crystal Shard](https://terraria.gamepedia.com/Crystal_Shard) and a Neopolitan Phaseblade at a [Hardmode Anvil](https://terraria.gamepedia.com/Hardmode_Anvils) |
-| ![]() | Osteoacutid | Dropped by [Osteoarachnids](https://github.com/Technotoad64/Elasidel-Mod/wiki/Cavern-Expansion#boneyard) | 
-| ![](https://i.imgur.com/w7WcwV2.png) | Hywelbane | 12 [Lavendrite Bars](https://github.com/Technotoad64/Elasidel-Mod/wiki/Crafting-Materials#pre-plantera) at a [Hardmode Anvil](https://terraria.gamepedia.com/Hardmode_Anvils) |
-| ![](https://i.imgur.com/VqKK7Mp.png) | Phosphorous | 5 [Light Bulbs](https://github.com/Technotoad64/Elasidel-Mod/wiki/Crafting-Materials#pre-hardmode) and 10 [Macabre Memorium Bars](https://github.com/Technotoad64/Elasidel-Mod/wiki/Crafting-Materials#pre-plantera) at a Hardmode Anvil | ![](https://i.imgur.com/wZakus0.png) |
-| ![]() | Shackle Spear | Dropped by [Ares](https://github.com/Technotoad64/Elasidel-Mod/wiki/Olympian-Invasion) |
+| ![]() | **Wrap Assassin** | 20 [Paper](https://github.com/Technotoad64/Elasidel-Mod/wiki/Crafting-Materials#pre-hardmode) and 6 [Glass](https://terraria.gamepedia.com/Glass) at a Work Bench | ![]() | Projectile inflicts [Bleeding](https://terraria.gamepedia.com/Bleeding) |
+| ![](https://i.imgur.com/glA9VW9.png) | **Orange Phaseblade** | 15 [Meteorite Bars](https://terraria.gamepedia.com/Meteorite_Bar) and 10 [Amber](https://terraria.gamepedia.com/Amber) at a [Pre-Hardmode Anvil](https://terraria.gamepedia.com/Pre-Hardmode_Anvils) |
+| ![](https://i.imgur.com/3KPIigm.png) | **Ochre Phaseblade** | 15 [Meteorite Bars](https://terraria.gamepedia.com/Meteorite_Bar) and 10 [Citrine]() at a [Pre-Hardmode Anvil](https://terraria.gamepedia.com/Pre-Hardmode_Anvils) |
+| ![](https://i.imgur.com/i6RFqDW.png) | **Lime Phaseblade** | 15 [Meteorite Bars](https://terraria.gamepedia.com/Meteorite_Bar) and 10 [Limestone]() at a [Pre-Hardmode Anvil](https://terraria.gamepedia.com/Pre-Hardmode_Anvils) |
+| ![](https://i.imgur.com/rjejDlY.png) | **Teal Phaseblade** | 15 [Meteorite Bars](https://terraria.gamepedia.com/Meteorite_Bar) and 10 [Aquamarine]() at a [Pre-Hardmode Anvil](https://terraria.gamepedia.com/Pre-Hardmode_Anvils) |
+| ![](https://i.imgur.com/EW8ZpCU.png) | **Grey Phaseblade** | 15 [Meteorite Bars](https://terraria.gamepedia.com/Meteorite_Bar) and 10 [Graphite]() at a [Pre-Hardmode Anvil](https://terraria.gamepedia.com/Pre-Hardmode_Anvils) |
+| ![](https://i.imgur.com/UsRoakJ.png) | **Brown Phaseblade** | 15 [Meteorite Bars](https://terraria.gamepedia.com/Meteorite_Bar) and 10 [Pyrope]() at a [Pre-Hardmode Anvil](https://terraria.gamepedia.com/Pre-Hardmode_Anvils) |
+| ![](https://i.imgur.com/vaO4gY3.png) | **Spectrum Phaseblade** | A [Red Phaseblade](https://terraria.gamepedia.com/Phaseblade), an Orange Phaseblade, an Ochre Phaseblade, a [Yellow Phaseblade](https://terraria.gamepedia.com/Phaseblade), a Lime Phaseblade, a [Green Phaseblade](https://terraria.gamepedia.com/Phaseblade), a Teal Phaseblade, a [Blue Phaseblade](https://terraria.gamepedia.com/Phaseblade), and a Purple Phaseblade at a [Pre-Hardmode Anvil](https://terraria.gamepedia.com/Pre-Hardmode_Anvils) |
+| ![](https://i.imgur.com/fINDN8w.png) | **Black Phaseblade**¹ | 15 [Meteorite Bars](https://terraria.gamepedia.com/Meteorite_Bar) and 10 [Onyx](https://thoriummod.gamepedia.com/Onyx) at a [Pre-Hardmode Anvil](https://terraria.gamepedia.com/Pre-Hardmode_Anvils) |
+| ![](https://i.imgur.com/z7UYoQu.png) | **Pink Phaseblade**¹ | 15 [Meteorite Bars](https://terraria.gamepedia.com/Meteorite_Bar) and 10 [Opal](https://thoriummod.gamepedia.com/Opal) at a [Pre-Hardmode Anvil](https://terraria.gamepedia.com/Pre-Hardmode_Anvils) |
+| ![](https://i.imgur.com/tPKXIFm.png) | **Silver Phaseblade**¹ | 15 [Meteorite Bars](https://terraria.gamepedia.com/Meteorite_Bar) and 10 [Pearls](https://thoriummod.gamepedia.com/Pearl) at a [Pre-Hardmode Anvil](https://terraria.gamepedia.com/Pre-Hardmode_Anvils) |
+| ![](https://i.imgur.com/9HvtL3e.png) | **Neopolitan Phaseblade**¹ | A Grey Phaseblade, a Brown Phaseblade, a Black Phaseblade, a Pink Phaseblade, a Silver Phaseblade, and a [White Phaseblade](https://terraria.gamepedia.com/Phaseblade) at a [Pre-Hardmode Anvil](https://terraria.gamepedia.com/Pre-Hardmode_Anvils) |
+| ![]() | **Red-Noise Razor** | Noise Box (Red) at a [Pre-Hardmode Anvil](https://terraria.gamepedia.com/Pre-Hardmode_Anvils) |
+| ![](https://i.imgur.com/7BisCPq.png) | **Orange Phasesaber** | 50 [Crystal Shard](https://terraria.gamepedia.com/Crystal_Shard) and an Orange Phaseblade at a [Hardmode Anvil](https://terraria.gamepedia.com/Hardmode_Anvils) |
+| ![](https://i.imgur.com/Z3Txc26.png) | **Ochre Phasesaber** | 50 [Crystal Shard](https://terraria.gamepedia.com/Crystal_Shard) and an Ochre Phaseblade at a [Hardmode Anvil](https://terraria.gamepedia.com/Hardmode_Anvils) |
+| ![](https://i.imgur.com/Mto42Al.png) | **Lime Phasesaber** | 50 [Crystal Shard](https://terraria.gamepedia.com/Crystal_Shard) and a Lime Phaseblade at a [Hardmode Anvil](https://terraria.gamepedia.com/Hardmode_Anvils) |
+| ![](https://i.imgur.com/1pSGqKG.png) | **Teal Phasesaber** | 50 [Crystal Shard](https://terraria.gamepedia.com/Crystal_Shard) and a Teal Phaseblade at a [Hardmode Anvil](https://terraria.gamepedia.com/Hardmode_Anvils) |
+| ![](https://i.imgur.com/SvMP3Lm.png) | **Grey Phasesaber** | 50 [Crystal Shard](https://terraria.gamepedia.com/Crystal_Shard) and a Grey Phaseblade at a [Hardmode Anvil](https://terraria.gamepedia.com/Hardmode_Anvils) |
+| ![](https://i.imgur.com/yDZtdV5.png) | **Brown Phasesaber** | 50 [Crystal Shard](https://terraria.gamepedia.com/Crystal_Shard) and a Brown Phaseblade at a [Hardmode Anvil](https://terraria.gamepedia.com/Hardmode_Anvils) |
+| ![](https://i.imgur.com/yDOBYqE.gif) | **Spectrum Phasesaber** | 50 [Crystal Shard](https://terraria.gamepedia.com/Crystal_Shard) and a Spectrum Phaseblade at a [Hardmode Anvil](https://terraria.gamepedia.com/Hardmode_Anvils) |
+| ![](https://i.imgur.com/mOxeZyw.png) | **Black Phasesaber**¹ | 50 [Crystal Shard](https://terraria.gamepedia.com/Crystal_Shard) and a Black Phaseblade at a [Hardmode Anvil](https://terraria.gamepedia.com/Hardmode_Anvils) |
+| ![](https://i.imgur.com/mZyfgfm.png) | **Pink Phasesaber**¹ | 50 [Crystal Shard](https://terraria.gamepedia.com/Crystal_Shard) and a Pink Phaseblade at a [Hardmode Anvil](https://terraria.gamepedia.com/Hardmode_Anvils) |
+| ![](https://i.imgur.com/mGLeJYG.png) | **Silver Phasesaber**¹ | 50 [Crystal Shard](https://terraria.gamepedia.com/Crystal_Shard) and a Silver Phaseblade at a [Hardmode Anvil](https://terraria.gamepedia.com/Hardmode_Anvils) |
+| ![](https://i.imgur.com/fQaE8cC.gif) | **Neopolitan Phasesaber**¹ | 50 [Crystal Shard](https://terraria.gamepedia.com/Crystal_Shard) and a Neopolitan Phaseblade at a [Hardmode Anvil](https://terraria.gamepedia.com/Hardmode_Anvils) |
+| ![]() | **Osteoacutid** | Dropped by [Osteoarachnids](https://github.com/Technotoad64/Elasidel-Mod/wiki/Cavern-Expansion#boneyard) | 
+| ![](https://i.imgur.com/w7WcwV2.png) | **Hywelbane** | 12 [Lavendrite Bars](https://github.com/Technotoad64/Elasidel-Mod/wiki/Crafting-Materials#pre-plantera) at a [Hardmode Anvil](https://terraria.gamepedia.com/Hardmode_Anvils) |
+| ![](https://i.imgur.com/VqKK7Mp.png) | **Phosphorous** | 5 [Light Bulbs](https://github.com/Technotoad64/Elasidel-Mod/wiki/Crafting-Materials#pre-hardmode) and 10 [Macabre Memorium Bars](https://github.com/Technotoad64/Elasidel-Mod/wiki/Crafting-Materials#pre-plantera) at a Hardmode Anvil | ![](https://i.imgur.com/wZakus0.png) |
+| ![]() | **Shackle Spear** | Dropped by [Ares](https://github.com/Technotoad64/Elasidel-Mod/wiki/Olympian-Invasion) |
 | ![](https://i.imgur.com/vvaLuXD.png) | Uncanny Sword | 5 Black Blood and a [Muramasa](https://terraria.gamepedia.com/Muramasa) at a [Hardmode Anvil](https://terraria.gamepedia.com/Hardmode_Anvils) | ![](https://i.imgur.com/PYFiAwo.gif) 
-| ![]() | Earthen Claymore | Found in Caverns biome chest in the Dungeon |
+| ![]() | **Earthen Claymore** | Found in Caverns biome chest in the Dungeon |
 
 ¹This item is dependant on [Thorium Mod](https://thoriummod.gamepedia.com)
 </details>
@@ -47,10 +47,11 @@ Below is a list of class-specific content added in the Elasidel mod that is not 
 
 | Image  | Name | Obtaining | Ammo | Notes |
 | :----: | :--: | --------- | ---- | ----- |
-| ![](https://i.imgur.com/lSTZWzl.png) | Weed Burner | [Illegal Gun Parts](https://terraria.gamepedia.com/Illegal_Gun_Parts), 25 [Pink Gel](https://terraria.gamepedia.com/Pink_Gel), and 15 [Iron](https://terraria.gamepedia.com/Iron_Bar) or [Lead](https://terraria.gamepedia.com/Lead_Bar) Bars at a [Pre-Hardmode Anvil](https://terraria.gamepedia.com/Pre-Hardmode_Anvils) | [Gel](https://terraria.gamepedia.com/Gel)
-| ![]() | Green-Noise Gatling | Noise Box (Green) at a [Pre-Hardmode Anvil](https://terraria.gamepedia.com/Pre-Hardmode_Anvils) |
-| ![]() | Duck Launcher | [Illegal Gun Parts](https://terraria.gamepedia.com/Illegal_Gun_Parts), 25 [Feather](https://terraria.gamepedia.com/Feather)s, and 5 [Souls of Flight](https://terraria.gamepedia.com/Soul_of_Flight) at a [Hardmode Anvil](https://terraria.gamepedia.com/Hardmode_Anvils) | [Duck](https://terraria.gamepedia.com/Duck)s or [Mallard Duck](https://terraria.gamepedia.com/Mallard_Duck)s
-| ![]() | Moonlight Bow | Dropped by [Artemis](https://github.com/Technotoad64/Elasidel-Mod/wiki/Olympian-Invasion) | Converts arrows to Moonlight Arrows |
+| ![](https://i.imgur.com/lSTZWzl.png) | **Weed Burner** | [Illegal Gun Parts](https://terraria.gamepedia.com/Illegal_Gun_Parts), 25 [Pink Gel](https://terraria.gamepedia.com/Pink_Gel), and 15 [Iron](https://terraria.gamepedia.com/Iron_Bar) or [Lead](https://terraria.gamepedia.com/Lead_Bar) Bars at a [Pre-Hardmode Anvil](https://terraria.gamepedia.com/Pre-Hardmode_Anvils) | [Gel](https://terraria.gamepedia.com/Gel)
+| ![]() | **Green-Noise Gatling** | Noise Box (Green) at a [Pre-Hardmode Anvil](https://terraria.gamepedia.com/Pre-Hardmode_Anvils) |
+| ![]() | **L1 XM Striker** |
+| ![]() | **Duck Launcher** | [Illegal Gun Parts](https://terraria.gamepedia.com/Illegal_Gun_Parts), 25 [Feather](https://terraria.gamepedia.com/Feather)s, and 5 [Souls of Flight](https://terraria.gamepedia.com/Soul_of_Flight) at a [Hardmode Anvil](https://terraria.gamepedia.com/Hardmode_Anvils) | [Duck](https://terraria.gamepedia.com/Duck)s or [Mallard Duck](https://terraria.gamepedia.com/Mallard_Duck)s
+| ![]() | **Moonlight Bow** | Dropped by [Artemis](https://github.com/Technotoad64/Elasidel-Mod/wiki/Olympian-Invasion) | Converts arrows to Moonlight Arrows |
 </details>
 
 ### Magic
@@ -58,32 +59,32 @@ Below is a list of class-specific content added in the Elasidel mod that is not 
 
 | Image  | Name | Obtaining | Projectile |
 | :----: | :--: | --------- | :--------: |
-| ![]() | Fiery Embers | [Unbound Spell Tome](https://github.com/Technotoad64/Elasidel-Mod/wiki/Crafting-Materials#pre-hardmode) and 15 [Pink Gel](https://terraria.gamepedia.com/Pink_Gel) at a [Work Bench](https://terraria.gamepedia.com/Work_Bench) |
-| ![]() | Flying Gashes | [Unbound Spell Tome](https://github.com/Technotoad64/Elasidel-Mod/wiki/Crafting-Materials#pre-hardmode) and 5 [Fallen Stars](https://terraria.gamepedia.com/Fallen_Star) at a [Work Bench](https://terraria.gamepedia.com/Work_Bench) |
-| ![]() | Caustic Stream | [Unbound Spell Tome](https://github.com/Technotoad64/Elasidel-Mod/wiki/Crafting-Materials#pre-hardmode) and 2 [Lye](https://github.com/Technotoad64/Elasidel-Mod/wiki/Crafting-Materials#pre-hardmode) at a [Work Bench](https://terraria.gamepedia.com/Work_Bench) |
-| ![]() | White-Noise Washout | Noise Box (White) at a [Pre-Hardmode Anvil](https://terraria.gamepedia.com/Pre-Hardmode_Anvils) |
-| ![](https://i.imgur.com/Zvvt0DR.png) | Pyrope Staff | 10 [Pyrope](https://github.com/Technotoad64/Elasidel-Mod/wiki/Crafting-Materials) and 8 [Tin Bars](https://terraria.gamepedia.com/Tin_Bar) at a pre-hardmode anvil | ![]() |
-| ![](https://i.imgur.com/DJJ4qfg.png) | Nesosil Dual-Staff | A Pyrope Staff and a [Topaz Staff](https://terraria.gamepedia.com/Topaz_Staff) at a pre-hardmode anvil | ![]() |
-| ![](https://i.imgur.com/jdD7Ltw.png) | Citrine Staff | 10 [Citrine](https://github.com/Technotoad64/Elasidel-Mod/wiki/Crafting-Materials) and 8 [Copper Bars](https://terraria.gamepedia.com/Copper_Bar) at a pre-hardmode anvil | ![]() |
-| ![](https://i.imgur.com/BWfBKrF.png) | Quartz Dual-Staff | A Citrine Staff and an [Amethyst Staff](https://terraria.gamepedia.com/Amethyst_Staff) at a pre-hardmode anvil | ![]() |
-| ![](https://i.imgur.com/t4xRIfv.png) | Aquamarine Staff | 10 [Aquamarine](https://github.com/Technotoad64/Elasidel-Mod/wiki/Crafting-Materials) and 8 [Tungsten Bars](https://terraria.gamepedia.com/Tungsten_Bar) at a pre-hardmode anvil | ![]() |
-| ![](https://i.imgur.com/EfufReZ.png) | Beryl Dual-Staff | An Aquamarine Staff and an [Emerald](https://terraria.gamepedia.com/Emerald_Staff) Staff at a pre-hardmode anvil | ![]() |
-| ![](https://i.imgur.com/MYFGTjE.png) | α-Ruby Staff | 10 [Ruby](https://terraria.gamepedia.com/Ruby) and 8 [Silver Bars](https://terraria.gamepedia.com/Silver_Bar) at a pre-hardmode anvil | ![]() |
-| ![](https://i.imgur.com/8GjiUxy.png) | Corundum Dual-Staff | A [Ruby Staff](https://terraria.gamepedia.com/Ruby_Staff) and a [Sapphire Staff](https://terraria.gamepedia.com/Sapphire_Staff) at a pre-hardmode anvil | ![]() |
-| ![](https://i.imgur.com/4wN4wFv.png) | Graphite Staff | 10 [Graphite](https://github.com/Technotoad64/Elasidel-Mod/wiki/Crafting-Materials) and 8 [Platinum Bars](https://terraria.gamepedia.com/Platinum_Bar) at a pre-hardmode anvil | ![]() |
-| ![](https://i.imgur.com/sOEVAVV.png) | Carbon Dual-Staff | A Graphite Staff and a Diamond Staff at a pre-hardmode anvil | ![]() |
-| ![](https://i.imgur.com/MoAjrEt.png) | α-Sapphire Staff | 10 [Sapphire](https://terraria.gamepedia.com/Sapphire) and 8 [Gold Bars](https://terraria.gamepedia.com/Gold_bar) at a pre-hardmode anvil | ![]() |
-| ![](https://i.imgur.com/B8ID0tB.png) | α-Corundum Dual-Staff | An α-Ruby Staff and an α-Sapphire Staff at a pre-hardmode anvil | ![]() |
-| ![](https://i.imgur.com/hBzuuU3.png) | Limestone Staff | 10 [Limestone](https://github.com/Technotoad64/Elasidel-Mod/wiki/Crafting-Materials) and 15 [Sturdy Fossil](https://terraria.gamepedia.com/Sturdy_Fossil) at a pre-hardmode anvil | ![]() |
-| ![](https://i.imgur.com/D7oa1jW.png) | Fossil Dual-Staff | A Limestone Staff and an [Amber Staff](https://terraria.gamepedia.com/Amber_Staff) at a pre-hardmode anvil | ![]() |
-| ![](https://i.imgur.com/Z3rnUrA.png) | Ω-Corundum Blaster | A Corundum Dual-Staff, an α-Corundum Dual-Staff, and 25 [Crystal Shard](https://terraria.gamepedia.com/Crystal_Shard) at a pre-hardmode anvil | ![]() |
-| ![](https://i.imgur.com/B1QddPN.png) | Silicon Blaster | A Quartz Dual-Staff, a Nesosil Dual-Staff, and 25 [Crystal Shard](https://terraria.gamepedia.com/Crystal_Shard) at a pre-hardmode anvil | ![]() |
-| ![](https://i.imgur.com/4ImHe9a.png) | Cyclosil Blaster | A Beryl Dual-Staff, a Carbon Dual-Staff, and 25 [Crystal Shard](https://terraria.gamepedia.com/Crystal_Shard) at a pre-hardmode anvil | ![]() |
-| ![]() | Tome of the Unknown Soldier | TBA | ![]() |
-| ![]() | Book of Omichles | Dropped by [Hecate](https://github.com/Technotoad64/Elasidel-Mod/wiki/Olympian-Invasion) |
-| ![](https://i.imgur.com/KmwnPxR.png) | Rose Thorn Storm | 5 Black Blood and a [Nettle Burst](https://terraria.gamepedia.com/Nettle_Burst) at a [Hardmode Anvil](https://terraria.gamepedia.com/Hardmode_Anvils) | 
-| ![](https://i.imgur.com/0Sh4CEv.png) | Arachne Head | 5 Black Blood and a [Medusa Head](https://terraria.gamepedia.com/Medusa_Head) at a [Hardmode Anvil](https://terraria.gamepedia.com/Hardmode_Anvils) |
-| ![]() | Tortured Tome | Found in Hell biome chest in the Dungeon |
+| ![]() | **Fiery Embers** | [Unbound Spell Tome](https://github.com/Technotoad64/Elasidel-Mod/wiki/Crafting-Materials#pre-hardmode) and 15 [Pink Gel](https://terraria.gamepedia.com/Pink_Gel) at a [Work Bench](https://terraria.gamepedia.com/Work_Bench) |
+| ![]() | **Flying Gashes** | [Unbound Spell Tome](https://github.com/Technotoad64/Elasidel-Mod/wiki/Crafting-Materials#pre-hardmode) and 5 [Fallen Stars](https://terraria.gamepedia.com/Fallen_Star) at a [Work Bench](https://terraria.gamepedia.com/Work_Bench) |
+| ![]() | **Caustic Stream** | [Unbound Spell Tome](https://github.com/Technotoad64/Elasidel-Mod/wiki/Crafting-Materials#pre-hardmode) and 2 [Lye](https://github.com/Technotoad64/Elasidel-Mod/wiki/Crafting-Materials#pre-hardmode) at a [Work Bench](https://terraria.gamepedia.com/Work_Bench) |
+| ![]() | **White-Noise Washout** | Noise Box (White) at a [Pre-Hardmode Anvil](https://terraria.gamepedia.com/Pre-Hardmode_Anvils) |
+| ![](https://i.imgur.com/Zvvt0DR.png) | **Pyrope Staff** | 10 [Pyrope](https://github.com/Technotoad64/Elasidel-Mod/wiki/Crafting-Materials) and 8 [Tin Bars](https://terraria.gamepedia.com/Tin_Bar) at a pre-hardmode anvil | ![]() |
+| ![](https://i.imgur.com/DJJ4qfg.png) | **Nesosil Dual-Staff** | A Pyrope Staff and a [Topaz Staff](https://terraria.gamepedia.com/Topaz_Staff) at a pre-hardmode anvil | ![]() |
+| ![](https://i.imgur.com/jdD7Ltw.png) | **Citrine Staff** | 10 [Citrine](https://github.com/Technotoad64/Elasidel-Mod/wiki/Crafting-Materials) and 8 [Copper Bars](https://terraria.gamepedia.com/Copper_Bar) at a pre-hardmode anvil | ![]() |
+| ![](https://i.imgur.com/BWfBKrF.png) | **Quartz Dual-Staff** | A Citrine Staff and an [Amethyst Staff](https://terraria.gamepedia.com/Amethyst_Staff) at a pre-hardmode anvil | ![]() |
+| ![](https://i.imgur.com/t4xRIfv.png) | **Aquamarine Staff** | 10 [Aquamarine](https://github.com/Technotoad64/Elasidel-Mod/wiki/Crafting-Materials) and 8 [Tungsten Bars](https://terraria.gamepedia.com/Tungsten_Bar) at a pre-hardmode anvil | ![]() |
+| ![](https://i.imgur.com/EfufReZ.png) | **Beryl Dual-Staff** | An Aquamarine Staff and an [Emerald](https://terraria.gamepedia.com/Emerald_Staff) Staff at a pre-hardmode anvil | ![]() |
+| ![](https://i.imgur.com/MYFGTjE.png) | **α-Ruby Staff** | 10 [Ruby](https://terraria.gamepedia.com/Ruby) and 8 [Silver Bars](https://terraria.gamepedia.com/Silver_Bar) at a pre-hardmode anvil | ![]() |
+| ![](https://i.imgur.com/8GjiUxy.png) | **Corundum Dual-Staff** | A [Ruby Staff](https://terraria.gamepedia.com/Ruby_Staff) and a [Sapphire Staff](https://terraria.gamepedia.com/Sapphire_Staff) at a pre-hardmode anvil | ![]() |
+| ![](https://i.imgur.com/4wN4wFv.png) | **Graphite Staff** | 10 [Graphite](https://github.com/Technotoad64/Elasidel-Mod/wiki/Crafting-Materials) and 8 [Platinum Bars](https://terraria.gamepedia.com/Platinum_Bar) at a pre-hardmode anvil | ![]() |
+| ![](https://i.imgur.com/sOEVAVV.png) | **Carbon Dual-Staff** | A Graphite Staff and a Diamond Staff at a pre-hardmode anvil | ![]() |
+| ![](https://i.imgur.com/MoAjrEt.png) | **α-Sapphire Staff** | 10 [Sapphire](https://terraria.gamepedia.com/Sapphire) and 8 [Gold Bars](https://terraria.gamepedia.com/Gold_bar) at a pre-hardmode anvil | ![]() |
+| ![](https://i.imgur.com/B8ID0tB.png) | **α-Corundum Dual-Staff** | An α-Ruby Staff and an α-Sapphire Staff at a pre-hardmode anvil | ![]() |
+| ![](https://i.imgur.com/hBzuuU3.png) | **Limestone Staff** | 10 [Limestone](https://github.com/Technotoad64/Elasidel-Mod/wiki/Crafting-Materials) and 15 [Sturdy Fossil](https://terraria.gamepedia.com/Sturdy_Fossil) at a pre-hardmode anvil | ![]() |
+| ![](https://i.imgur.com/D7oa1jW.png) | **Fossil Dual-Staff** | A Limestone Staff and an [Amber Staff](https://terraria.gamepedia.com/Amber_Staff) at a pre-hardmode anvil | ![]() |
+| ![](https://i.imgur.com/Z3rnUrA.png) | **Ω-Corundum Blaster** | A Corundum Dual-Staff, an α-Corundum Dual-Staff, and 25 [Crystal Shard](https://terraria.gamepedia.com/Crystal_Shard) at a pre-hardmode anvil | ![]() |
+| ![](https://i.imgur.com/B1QddPN.png) | **Silicon Blaster** | A Quartz Dual-Staff, a Nesosil Dual-Staff, and 25 [Crystal Shard](https://terraria.gamepedia.com/Crystal_Shard) at a pre-hardmode anvil | ![]() |
+| ![](https://i.imgur.com/4ImHe9a.png) | **Cyclosil Blaster** | A Beryl Dual-Staff, a Carbon Dual-Staff, and 25 [Crystal Shard](https://terraria.gamepedia.com/Crystal_Shard) at a pre-hardmode anvil | ![]() |
+| ![]() | **Tome of the Unknown Soldier** | TBA | ![]() |
+| ![]() | **Book of Omichles** | Dropped by [Hecate](https://github.com/Technotoad64/Elasidel-Mod/wiki/Olympian-Invasion) |
+| ![](https://i.imgur.com/KmwnPxR.png) | **Rose Thorn Storm** | 5 Black Blood and a [Nettle Burst](https://terraria.gamepedia.com/Nettle_Burst) at a [Hardmode Anvil](https://terraria.gamepedia.com/Hardmode_Anvils) | 
+| ![](https://i.imgur.com/0Sh4CEv.png) | **Arachne Head** | 5 Black Blood and a [Medusa Head](https://terraria.gamepedia.com/Medusa_Head) at a [Hardmode Anvil](https://terraria.gamepedia.com/Hardmode_Anvils) |
+| ![]() | **Tortured Tome** | Found in Hell biome chest in the Dungeon |
 </details>
 </details>
 
