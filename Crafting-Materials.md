@@ -44,6 +44,7 @@ A crafting material is an item used to make one or more other items. Only items 
 
 | Image  | Name | Obtaining | Used to Craft | Other |
 | :----: | :--: | --------- | :-----------: | :---: |
+| ![]() | **Exotic Mana Cube** | Sold by Agent NPC | XM Round, TBA
 | ![](https://i.imgur.com/0I73WJw.png) | **Ancient Cobalt Bar** | Crafted from any [Dungeon](https://terraria.gamepedia.com/Dungeon) Chest item at a [Hellforge](https://terraria.gamepedia.com/Hellforge) | Any Dungeon Chest item, including [Paradise Brush](https://github.com/Technotoad64/Elasidel-Mod/wiki/Artist-Class#painters), [Lion Staff](https://github.com/Technotoad64/Elasidel-Mod/wiki/Others), and [Heraldic Wand](https://github.com/Technotoad64/Elasidel-Mod/wiki/Hermeticist-class#wands) |  |
 | ![]() | **Fungal Chitin** | Dropped by [Lord Chitin](https://github.com/Technotoad64/Elasidel-Mod/wiki/Bosses#lord-chitin) (15-25, 100% chance) | [Chitinous Armor](https://github.com/Technotoad64/Elasidel-Mod/wiki/Illusionist-Class#armor), [Fungal Gauntlet](https://github.com/Technotoad64/Elasidel-Mod/wiki/Illusionist-Class#tactile-barriers) |  |
 | ![]() | **Petroleum** | Dropped by [TBA] | Plastic, Paraffin, [Lamp-Black Pencil](https://github.com/Technotoad64/Elasidel-Mod/wiki/Artist-Class#other-pencils)
