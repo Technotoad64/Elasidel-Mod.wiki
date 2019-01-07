@@ -85,6 +85,7 @@ Spinners are deployed on click, traveling along the floor, whether solid tile or
 | ![]() | **Ceramic Spinning-Plate** | A [Bowl](https://terraria.gamepedia.com/Bowl) and 1 [Wood](https://terraria.gamepedia.com/Wood) at an [Axle Inserter](https://github.com/Technotoad64/Elasidel-Mod/wiki/Placeables#axle-inserter) | Two tiles tall | ![](https://i.imgur.com/SM39A0s.gif) |
 | ![]() | **Glass Spinning-Plate** | A [Glass Bowl](https://terraria.gamepedia.com/Bowl) and 1 [Wood](https://terraria.gamepedia.com/Wood) at an [Axle Inserter](https://github.com/Technotoad64/Elasidel-Mod/wiki/Placeables#axle-inserter) | Two tiles tall | ![](https://i.imgur.com/GbHuwAA.gif) |
 | ![]() | **Dynasty Spinning-Plate** | A [Dynasty Bowl](https://terraria.gamepedia.com/Bowl) and 1 [Wood](https://terraria.gamepedia.com/Wood) at an [Axle Inserter](https://github.com/Technotoad64/Elasidel-Mod/wiki/Placeables#axle-inserter) | Two tiles tall | ![](https://i.imgur.com/4pFGigQ.gif) |
+| ![]() | **L1 XM Spinner** | Sold by Agent NPC |
 | ![]() | **Choleric** | TBA at an [ Manipulator](https://terraria.gamepedia.com/Ancient_Manipulator) | TBA | ![]() |
 </details>
 
