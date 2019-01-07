@@ -21,6 +21,7 @@ Below is a list of class-specific content added in the Elasidel mod that is not 
 | ![](https://i.imgur.com/tPKXIFm.png) | **Silver Phaseblade**¹ | 15 [Meteorite Bars](https://terraria.gamepedia.com/Meteorite_Bar) and 10 [Pearls](https://thoriummod.gamepedia.com/Pearl) at a [Pre-Hardmode Anvil](https://terraria.gamepedia.com/Pre-Hardmode_Anvils) |
 | ![](https://i.imgur.com/9HvtL3e.png) | **Neopolitan Phaseblade**¹ | A Grey Phaseblade, a Brown Phaseblade, a Black Phaseblade, a Pink Phaseblade, a Silver Phaseblade, and a [White Phaseblade](https://terraria.gamepedia.com/Phaseblade) at a [Pre-Hardmode Anvil](https://terraria.gamepedia.com/Pre-Hardmode_Anvils) |
 | ![]() | **Red-Noise Razor** | Noise Box (Red) at a [Pre-Hardmode Anvil](https://terraria.gamepedia.com/Pre-Hardmode_Anvils) |
+| ![]() | **L1 XM Cutter** | Sold by Agent NPC |
 | ![](https://i.imgur.com/7BisCPq.png) | **Orange Phasesaber** | 50 [Crystal Shard](https://terraria.gamepedia.com/Crystal_Shard) and an Orange Phaseblade at a [Hardmode Anvil](https://terraria.gamepedia.com/Hardmode_Anvils) |
 | ![](https://i.imgur.com/Z3Txc26.png) | **Ochre Phasesaber** | 50 [Crystal Shard](https://terraria.gamepedia.com/Crystal_Shard) and an Ochre Phaseblade at a [Hardmode Anvil](https://terraria.gamepedia.com/Hardmode_Anvils) |
 | ![](https://i.imgur.com/Mto42Al.png) | **Lime Phasesaber** | 50 [Crystal Shard](https://terraria.gamepedia.com/Crystal_Shard) and a Lime Phaseblade at a [Hardmode Anvil](https://terraria.gamepedia.com/Hardmode_Anvils) |
@@ -49,7 +50,7 @@ Below is a list of class-specific content added in the Elasidel mod that is not 
 | :----: | :--: | --------- | ---- | ----- |
 | ![](https://i.imgur.com/lSTZWzl.png) | **Weed Burner** | [Illegal Gun Parts](https://terraria.gamepedia.com/Illegal_Gun_Parts), 25 [Pink Gel](https://terraria.gamepedia.com/Pink_Gel), and 15 [Iron](https://terraria.gamepedia.com/Iron_Bar) or [Lead](https://terraria.gamepedia.com/Lead_Bar) Bars at a [Pre-Hardmode Anvil](https://terraria.gamepedia.com/Pre-Hardmode_Anvils) | [Gel](https://terraria.gamepedia.com/Gel)
 | ![]() | **Green-Noise Gatling** | Noise Box (Green) at a [Pre-Hardmode Anvil](https://terraria.gamepedia.com/Pre-Hardmode_Anvils) |
-| ![]() | **L1 XM Striker** |
+| ![]() | **L1 XM Striker** | Sold by Agent NPC | XM Round | Fires a laser, similarly to the [Space Gun](https://terraria.gamepedia.com/Space_Gun), but deals ranged damage |
 | ![]() | **Duck Launcher** | [Illegal Gun Parts](https://terraria.gamepedia.com/Illegal_Gun_Parts), 25 [Feather](https://terraria.gamepedia.com/Feather)s, and 5 [Souls of Flight](https://terraria.gamepedia.com/Soul_of_Flight) at a [Hardmode Anvil](https://terraria.gamepedia.com/Hardmode_Anvils) | [Duck](https://terraria.gamepedia.com/Duck)s or [Mallard Duck](https://terraria.gamepedia.com/Mallard_Duck)s
 | ![]() | **Moonlight Bow** | Dropped by [Artemis](https://github.com/Technotoad64/Elasidel-Mod/wiki/Olympian-Invasion) | Converts arrows to Moonlight Arrows |
 </details>
@@ -77,6 +78,7 @@ Below is a list of class-specific content added in the Elasidel mod that is not 
 | ![](https://i.imgur.com/B8ID0tB.png) | **α-Corundum Dual-Staff** | An α-Ruby Staff and an α-Sapphire Staff at a pre-hardmode anvil | ![]() |
 | ![](https://i.imgur.com/hBzuuU3.png) | **Limestone Staff** | 10 [Limestone](https://github.com/Technotoad64/Elasidel-Mod/wiki/Crafting-Materials) and 15 [Sturdy Fossil](https://terraria.gamepedia.com/Sturdy_Fossil) at a pre-hardmode anvil | ![]() |
 | ![](https://i.imgur.com/D7oa1jW.png) | **Fossil Dual-Staff** | A Limestone Staff and an [Amber Staff](https://terraria.gamepedia.com/Amber_Staff) at a pre-hardmode anvil | ![]() |
+| ![]() | **L1 XM Pulse Burster** | Sold by Agent NPC | ![]() |
 | ![](https://i.imgur.com/Z3rnUrA.png) | **Ω-Corundum Blaster** | A Corundum Dual-Staff, an α-Corundum Dual-Staff, and 25 [Crystal Shard](https://terraria.gamepedia.com/Crystal_Shard) at a pre-hardmode anvil | ![]() |
 | ![](https://i.imgur.com/B1QddPN.png) | **Silicon Blaster** | A Quartz Dual-Staff, a Nesosil Dual-Staff, and 25 [Crystal Shard](https://terraria.gamepedia.com/Crystal_Shard) at a pre-hardmode anvil | ![]() |
 | ![](https://i.imgur.com/4ImHe9a.png) | **Cyclosil Blaster** | A Beryl Dual-Staff, a Carbon Dual-Staff, and 25 [Crystal Shard](https://terraria.gamepedia.com/Crystal_Shard) at a pre-hardmode anvil | ![]() |
