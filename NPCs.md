@@ -3,7 +3,7 @@ Below is a list of all NPCs added in the Elasidel mod.
 ## ![]() Agent
 <details>
 
-The **Agent** is an NPC that moves into any available housing after any boss is defeated. Selecting the "Mission" option in the dialogue window without any type of Scanner in the inventory will give the player an Unactivated Scanner, which can then be crafted into an Enlightenment Scanner or Resistance Scanner by hand. The differences between the two are purely cosmetic. The Agent will attack nearby enemies with an [L2 XM Striker](https://github.com/Technotoad64/Elasidel-Mod/wiki/Other-Classes#ranged) to defend himself. In Hardmode, he will upgrade to an [L6 XM Striker](https://github.com/Technotoad64/Elasidel-Mod/wiki/Other-Classes#ranged).
+The **Agent** is an NPC that moves into any available housing after any boss is defeated. Without any type of Scanner in the inventory, the only items available for sale are the Enlightenment Scanner and Resistance Scanner. The differences between the two are purely cosmetic. The Agent will attack nearby enemies with an [L2 XM Striker](https://github.com/Technotoad64/Elasidel-Mod/wiki/Other-Classes#ranged) to defend himself. In Hardmode, he will upgrade to an [L6 XM Striker](https://github.com/Technotoad64/Elasidel-Mod/wiki/Other-Classes#ranged).
 
 ### Possible Names
 <details>
