@@ -7,6 +7,7 @@ Below is a list of all summoner-related content added in the Elasidel mod.
 
 | Image | Name | Obtaining | Summons | Minion Image | Notes | Base | Head |
 | :---: | :--: | --------- | ------- | :----------: | ----- | :--: | :--: |
+| ![]() | **L1 XM Defender** | Sold by Agent NPC |
 | ![]() | Pyroclastic Cane | Dropped by [Hephaestus](https://github.com/Technotoad64/Elasidel-Mod/wiki/Olympian-Invasion) | Tectonic Turret | ![]() | Attacks using flamethrower if target is within 24 tiles, attacks using fast but innacurate slag minigun otherwise |
 | ![](https://i.imgur.com/cVJZiqV.png) | Red Mini-Sentry Staff | 12 [Wire](https://terraria.gamepedia.com/Wire), a [Red Wrench](https://terraria.gamepedia.com/Wrench), a [Junction Box](https://terraria.gamepedia.com/Junction_Box), and a [Wire Bulb](https://terraria.gamepedia.com/Wire_Bulb) at an [Anvil](https://terraria.gamepedia.com/Pre-Hardmode_Anvils) | Mini-Sentry (RED) | ![](https://i.imgur.com/zbRokaj.png) | Cannot aim any more than 45° up or down | ![](https://i.imgur.com/OOSjU5G.png) | ![](https://i.imgur.com/XLGGSRB.png) |
 | ![](https://i.imgur.com/nbcBmnb.png) | Blue Mini-Sentry Staff | 12 [Wire](https://terraria.gamepedia.com/Wire), a [Red Wrench](https://terraria.gamepedia.com/Wrench), a [Junction Box](https://terraria.gamepedia.com/Junction_Box), and a [Wire Bulb](https://terraria.gamepedia.com/Wire_Bulb) at an [Anvil](https://terraria.gamepedia.com/Pre-Hardmode_Anvils) | Mini-Sentry (BLU) | ![](https://i.imgur.com/ezIVpTH.png) | Cannot aim any more than 45° up or down |
