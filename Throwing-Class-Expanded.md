@@ -80,7 +80,7 @@ Below is a list of all throwing-related content added in the Elasidel mod.
 
 | Image  | Worn | Name | Effect | Obtaining | Notes |
 | :----: | :--: | :--: | ------ | --------- | ----- |
-| ![](https://i.imgur.com/FvNIVhu.png) | ![]() | Ninja Emblem | Increases Throwing damage by 15% | Dropped by [Wall of Flesh](https://terraria.gamepedia.com/Wall_of_Flesh) or crafted from a [Blank Emblem](https://github.com/Technotoad64/Elasidel-Mod/wiki/Crafting-Materials#pre-plantera) at a [Tinkerer's Workshop](https://terraria.gamepedia.com/Tinkerer%27s_Workshop) | Will not drop from Wall of Flesh if Spirit, SacredTools, or Thorium mods are present, but will still be craftable
+| ![](https://i.imgur.com/FvNIVhu.png) | ![]() | Ninja Emblem | Increases Throwing damage by 15% | Dropped by [Wall of Flesh](https://terraria.gamepedia.com/Wall_of_Flesh) or crafted from a [Blank Emblem](https://github.com/Technotoad64/Elasidel-Mod/wiki/Crafting-Materials#pre-plantera) at a [Tinkerer's Workshop](https://terraria.gamepedia.com/Tinkerer%27s_Workshop) | Will not drop from Wall of Flesh if Thorium, Calamity, Spirit, or SacredTools mods are present, but will still be craftable
 </details>
 
 ## Armor
