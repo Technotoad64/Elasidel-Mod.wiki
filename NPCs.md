@@ -3,7 +3,7 @@ Below is a list of all NPCs added in the Elasidel mod.
 ## ![]() Agent
 <details>
 
-The **Agent** is an NPC that moves into any available housing after any boss is defeated. Selecting the "Mission" option in the dialogue window without any type of Scanner in the inventory will give the player an Unactivated Scanner, which can then be crafted into an Enlightenment Scanner or Resistance Scanner by hand. The differences between the two are purely cosmetic, up until the Lunar Slums generate. The Agent will attack nearby enemies with an [L2 XM Striker]() to defend himself. In Hardmode, he will upgrade to an [L6 XM Striker]().
+The **Agent** is an NPC that moves into any available housing after any boss is defeated. Selecting the "Mission" option in the dialogue window without any type of Scanner in the inventory will give the player an Unactivated Scanner, which can then be crafted into an Enlightenment Scanner or Resistance Scanner by hand. The differences between the two are purely cosmetic. The Agent will attack nearby enemies with an [L2 XM Striker](https://github.com/Technotoad64/Elasidel-Mod/wiki/Other-Classes#ranged) to defend himself. In Hardmode, he will upgrade to an [L6 XM Striker](https://github.com/Technotoad64/Elasidel-Mod/wiki/Other-Classes#ranged).
 
 ### Possible Names
 <details>
@@ -29,16 +29,15 @@ The **Agent** is an NPC that moves into any available housing after any boss is 
 
 | Image  | Name | Cost | Availability |
 | :----: | :--: | :--: | ------------ |
-| ![]() | **L1 XM Pulse Burster** | 
+| ![]() | **L1 XM Cutter** | 
 | ![]() | **L1 XM Striker** | 
+| ![]() | **L1 XM Burster** | 
+| ![]() | **L1 XM Defender** | 
+| ![]() | **L1 XM Spinner** | 
+| ![]() | **L1 XM Painter** | 
 | ![]() | **L1 XM Resonator** | 
-| ![]() | **L1 XM Turret** | 
-| ![]() | **L1 XM Shield** | 
-| ![]() | **L1 XM Force Amp** | 
-| ![]() | **L1 XM Heat Sink** | 
-| ![]() | **Exotic Mana Cube** | 
-| ![]() | **Exotic Mana Capsule** | 
-| ![]() | **Exotic Mana Fracker** | 
+| ![]() | **L1 XM Refactor** | 
+
 </details>
 </details>
 
@@ -58,7 +57,7 @@ The Coffee Machine is functionally an NPC (in that it sells items), though it mo
 
 * (A sign posted on it says, "Only personnel with LEVEL 2 OR HIGHER security clearance permitted")
 * (A sign posted on it says, "Dispensing of spontaneously reactive substances is STRICTLY FORBIDDEN")
-* (A sign posted on it says, "Dispensing of abstract concepts is RESTRICTED")
+* (A sign posted on it says, "Dispensing of abstract concepts is restricted to EMERGENCIES ONLY")
 * (A sign posted on it says, "Request 'iced tea and lemonade' - 'Arnold Palmer' will fail. Refer to Document SCP-294a, Addendum [SCP-294ag]")
 * (A sign posted on it says, "Request 'ginger ale with grenadine' - 'Shirley Temple' will fail. Refer to Document SCP-294a, Addendum [SCP-294ag]")
 * (A sign written in pink says, "dont steal my booze or else!!!") (if Calamity Mod is enabled)
