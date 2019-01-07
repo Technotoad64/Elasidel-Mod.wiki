@@ -1,5 +1,47 @@
 Below is a list of all NPCs added in the Elasidel mod.
 
+## ![]() Agent
+<details>
+
+The **Agent** is an NPC that moves into any available housing after any boss is defeated. Selecting the "Mission" option in the dialogue window without any type of Scanner in the inventory will give the player an Unactivated Scanner, which can then be crafted into an Enlightenment Scanner or Resistance Scanner by hand. The differences between the two are purely cosmetic, up until the Lunar Slums generate. The Agent will attack nearby enemies with an [L2 XM Striker]() to defend himself. In Hardmode, he will upgrade to an [L6 XM Striker]().
+
+### Possible Names
+<details>
+* 
+</details>
+
+### Quotes
+<details>
+
+#### Enlightenment
+<details>
+* 
+</details>
+
+#### Resistance
+<details>
+* 
+</details>
+</details>
+
+### Items Sold
+<details>
+
+| Image  | Name | Cost | Availability |
+| :----: | :--: | :--: | ------------ |
+| ![]() | **L1 XM Pulse Burster** | 
+| ![]() | **L1 XM Striker** | 
+| ![]() | **L1 XM Resonator** | 
+| ![]() | **L1 XM Turret** | 
+| ![]() | **L1 XM Shield** | 
+| ![]() | **L1 XM Force Amp** | 
+| ![]() | **L1 XM Heat Sink** | 
+| ![]() | **Exotic Mana Cube** | 
+| ![]() | **Exotic Mana Capsule** | 
+| ![]() | **Exotic Mana Fracker** | 
+</details>
+</details>
+
 ## ![]() Coffee Machine
 <details>
 
@@ -19,7 +61,7 @@ The Coffee Machine is functionally an NPC (in that it sells items), though it mo
 * (A sign posted on it says, "Dispensing of abstract concepts is RESTRICTED")
 * (A sign posted on it says, "Request 'iced tea and lemonade' - 'Arnold Palmer' will fail. Refer to Document SCP-294a, Addendum [SCP-294ag]")
 * (A sign posted on it says, "Request 'ginger ale with grenadine' - 'Shirley Temple' will fail. Refer to Document SCP-294a, Addendum [SCP-294ag]")
-* (A sign written in pink says, "donut steel my booze oar else!") (if Calamity Mod is enabled)
+* (A sign written in pink says, "dont steal my booze or else!!!") (if Calamity Mod is enabled)
 * OUT OF RANGE
 * OUT ON RANGE (when in desert)
 * OUR RANGE (when Cup of Vodka is being sold)
