@@ -1,4 +1,4 @@
-TBA
+### [TBA page] nts: [GoI list](http://investigate.ingress.com/persons-of-interest/#the-niantic-project)
 
 | ![]() | **Exotic Mana Cube** | 
 | ![]() | **Exotic Mana Capsule** | 
