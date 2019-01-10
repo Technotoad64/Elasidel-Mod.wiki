@@ -113,6 +113,7 @@ Below is the list of all buffs and debuffs added in the Elasidel mod.
 | ![]()  | **Ossifying** | Combination of [Venom](https://terraria.gamepedia.com/Venom) and [Weak](https://terraria.gamepedia.com/Weak) | _Flesh is turning to bone_ | Osteoarachnid (stab attack) | Yes
 | ![](https://i.imgur.com/fvnkBGA.png)  | **Hellenic Flames**  | Defense reduced by 15 and -5 hp per second | _Reduced defence and losing life_ | Hades Pen (and upgrades) | Yes
 | ![](https://i.imgur.com/dEhSNVH.png) | **Mercury Sickness** | Inflicts 4 damage per second and can stack up to 5 times per enemy (only stacks on player in expert mode) | _Mercury spreads through your veins_ | (Mecurial Pillar enemy, TBA) | Yes
+| ![]() | **Bane of Terrarians** | Combination of [Cursed Inferno](https://terraria.gamepedia.com/Cursed_Inferno) and [Cursed](https://terraria.gamepedia.com/Cursed) | _You're coming apart_ | (Fusion Pillar enemy, TBA) | No
 </details>
 
 ### Movement
@@ -124,7 +125,6 @@ Below is the list of all buffs and debuffs added in the Elasidel mod.
 | ![]()  | **Obsidified** | Combination of [Stoned](https://terraria.gamepedia.com/Stoned) and [On Fire!](https://terraria.gamepedia.com/On_Fire!) | _Enveloped by obsidian_ | Reflective Obsidian Pen | On Fire
 | ![](https://i.imgur.com/OEGeEYD.png)  | **Blinding Blizzard** | Combination of [Chilled](https://terraria.gamepedia.com/Chilled) and [Frostburn](https://terraria.gamepedia.com/Frostburn) | _Enveloped by frost_ | Whiteout | Frostburn
 | ![](https://forums.terraria.org/index.php?attachments/magnetized-png.193705) | **Magnetized** | Combination of [Electrified](https://terraria.gamepedia.com/Electrified) and [Slow](https://terraria.gamepedia.com/Slow) | _Iron is being pulled from your blood_ | (Pulsar Pillar enemy, TBA) | Electrified
-| ![]() | **Bane of Terrarians** | Combination of [Cursed Inferno](https://terraria.gamepedia.com/Cursed_Inferno) and [Cursed](https://terraria.gamepedia.com/Cursed) | _You're coming apart_ | (Fusion Pillar enemy, TBA) | Cursed Inferno
 </details>
 
 ### Others
