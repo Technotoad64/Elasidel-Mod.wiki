@@ -6,9 +6,20 @@ Below is a list of class-specific content added in the Elasidel mod that is not 
 ### Melee
 <details>
 
-| Image  | Name | Obtaining | Projectile (if any) | Notes |
-| :----: | :--: | --------- | :-----------------: | ----- |
+#### Beam Swords
+<details>
+
+| Image  | Name | Obtaining | Projectile | Notes |
+| :----: | :--: | --------- | :--------: | ----- |
 | ![]() | **Wrap Assassin** | 20 [Paper](https://github.com/Technotoad64/Elasidel-Mod/wiki/Crafting-Materials#pre-hardmode) and 6 [Glass](https://terraria.gamepedia.com/Glass) at a Work Bench | ![]() | Projectile inflicts [Bleeding](https://terraria.gamepedia.com/Bleeding) |
+| ![](https://i.imgur.com/vvaLuXD.png) | Uncanny Sword | 5 Black Blood and a [Muramasa](https://terraria.gamepedia.com/Muramasa) at a [Hardmode Anvil](https://terraria.gamepedia.com/Hardmode_Anvils) | ![](https://i.imgur.com/PYFiAwo.gif) 
+| ![]() | **Earthen Claymore** | Found in Caverns biome chest in the Dungeon |
+</details>
+
+#### Non-Beam Swords
+<details>
+| Image  | Name | Obtaining | Notes |
+| :----: | :--: | --------- | ----- |
 | ![](https://i.imgur.com/glA9VW9.png) | **Orange Phaseblade** | 15 [Meteorite Bars](https://terraria.gamepedia.com/Meteorite_Bar) and 10 [Amber](https://terraria.gamepedia.com/Amber) at a [Pre-Hardmode Anvil](https://terraria.gamepedia.com/Pre-Hardmode_Anvils) |
 | ![](https://i.imgur.com/3KPIigm.png) | **Ochre Phaseblade** | 15 [Meteorite Bars](https://terraria.gamepedia.com/Meteorite_Bar) and 10 [Citrine]() at a [Pre-Hardmode Anvil](https://terraria.gamepedia.com/Pre-Hardmode_Anvils) |
 | ![](https://i.imgur.com/i6RFqDW.png) | **Lime Phaseblade** | 15 [Meteorite Bars](https://terraria.gamepedia.com/Meteorite_Bar) and 10 [Limestone]() at a [Pre-Hardmode Anvil](https://terraria.gamepedia.com/Pre-Hardmode_Anvils) |
@@ -20,7 +31,6 @@ Below is a list of class-specific content added in the Elasidel mod that is not 
 | ![](https://i.imgur.com/z7UYoQu.png) | **Pink Phaseblade**¹ | 15 [Meteorite Bars](https://terraria.gamepedia.com/Meteorite_Bar) and 10 [Opal](https://thoriummod.gamepedia.com/Opal) at a [Pre-Hardmode Anvil](https://terraria.gamepedia.com/Pre-Hardmode_Anvils) |
 | ![](https://i.imgur.com/tPKXIFm.png) | **Silver Phaseblade**¹ | 15 [Meteorite Bars](https://terraria.gamepedia.com/Meteorite_Bar) and 10 [Pearls](https://thoriummod.gamepedia.com/Pearl) at a [Pre-Hardmode Anvil](https://terraria.gamepedia.com/Pre-Hardmode_Anvils) |
 | ![](https://i.imgur.com/9HvtL3e.png) | **Neopolitan Phaseblade**¹ | A Grey Phaseblade, a Brown Phaseblade, a Black Phaseblade, a Pink Phaseblade, a Silver Phaseblade, and a [White Phaseblade](https://terraria.gamepedia.com/Phaseblade) at a [Pre-Hardmode Anvil](https://terraria.gamepedia.com/Pre-Hardmode_Anvils) |
-| ![]() | **Red-Noise Razor** | Noise Box (Red) at a [Pre-Hardmode Anvil](https://terraria.gamepedia.com/Pre-Hardmode_Anvils) |
 | ![]() | **L1 XM Cutter** | Sold by Agent NPC |
 | ![](https://i.imgur.com/7BisCPq.png) | **Orange Phasesaber** | 50 [Crystal Shard](https://terraria.gamepedia.com/Crystal_Shard) and an Orange Phaseblade at a [Hardmode Anvil](https://terraria.gamepedia.com/Hardmode_Anvils) |
 | ![](https://i.imgur.com/Z3Txc26.png) | **Ochre Phasesaber** | 50 [Crystal Shard](https://terraria.gamepedia.com/Crystal_Shard) and an Ochre Phaseblade at a [Hardmode Anvil](https://terraria.gamepedia.com/Hardmode_Anvils) |
@@ -33,15 +43,22 @@ Below is a list of class-specific content added in the Elasidel mod that is not 
 | ![](https://i.imgur.com/mZyfgfm.png) | **Pink Phasesaber**¹ | 50 [Crystal Shard](https://terraria.gamepedia.com/Crystal_Shard) and a Pink Phaseblade at a [Hardmode Anvil](https://terraria.gamepedia.com/Hardmode_Anvils) |
 | ![](https://i.imgur.com/mGLeJYG.png) | **Silver Phasesaber**¹ | 50 [Crystal Shard](https://terraria.gamepedia.com/Crystal_Shard) and a Silver Phaseblade at a [Hardmode Anvil](https://terraria.gamepedia.com/Hardmode_Anvils) |
 | ![](https://i.imgur.com/fQaE8cC.gif) | **Neopolitan Phasesaber**¹ | 50 [Crystal Shard](https://terraria.gamepedia.com/Crystal_Shard) and a Neopolitan Phaseblade at a [Hardmode Anvil](https://terraria.gamepedia.com/Hardmode_Anvils) |
-| ![]() | **Osteoacutid** | Dropped by [Osteoarachnids](https://github.com/Technotoad64/Elasidel-Mod/wiki/Cavern-Expansion#boneyard) | 
-| ![]() | **Grayscale Tonfa** | TBA | 
-| ![](https://i.imgur.com/w7WcwV2.png) | **Hywelbane** | 12 [Lavendrite Bars](https://github.com/Technotoad64/Elasidel-Mod/wiki/Crafting-Materials#pre-plantera) at a [Hardmode Anvil](https://terraria.gamepedia.com/Hardmode_Anvils) |
-| ![](https://i.imgur.com/VqKK7Mp.png) | **Phosphorous** | 5 [Light Bulbs](https://github.com/Technotoad64/Elasidel-Mod/wiki/Crafting-Materials#pre-hardmode) and 10 [Macabre Memorium Bars](https://github.com/Technotoad64/Elasidel-Mod/wiki/Crafting-Materials#pre-plantera) at a Hardmode Anvil | ![](https://i.imgur.com/wZakus0.png) |
-| ![]() | **Shackle Spear** | Dropped by [Ares](https://github.com/Technotoad64/Elasidel-Mod/wiki/Olympian-Invasion) |
-| ![](https://i.imgur.com/vvaLuXD.png) | Uncanny Sword | 5 Black Blood and a [Muramasa](https://terraria.gamepedia.com/Muramasa) at a [Hardmode Anvil](https://terraria.gamepedia.com/Hardmode_Anvils) | ![](https://i.imgur.com/PYFiAwo.gif) 
-| ![]() | **Earthen Claymore** | Found in Caverns biome chest in the Dungeon |
+| ![](https://i.imgur.com/w7WcwV2.png) | **Hywelbane** | 12 [Lavendrite Bars](https://github.com/Technotoad64/Elasidel-Mod/wiki/Crafting-Materials#pre-plantera) at a [Hardmode Anvil](https://terraria.gamepedia.com/Hardmode_Anvils) | Hitting an enemy releases a homing projectile |
 
 ¹This item is dependant on [Thorium Mod](https://thoriummod.gamepedia.com)
+</details>
+
+#### Others
+<details>
+
+| Image  | Name | Obtaining | Projectile (if any) | Notes |
+| :----: | :--: | --------- | :-----------------: | ----- |
+| ![]() | **Red-Noise Razor** | Noise Box (Red) at a [Pre-Hardmode Anvil](https://terraria.gamepedia.com/Pre-Hardmode_Anvils) |
+| ![]() | **Osteoacutid** | Dropped by [Osteoarachnids](https://github.com/Technotoad64/Elasidel-Mod/wiki/Cavern-Expansion#boneyard) | Spear, inflicts [Ossifying](https://github.com/Technotoad64/Elasidel-Mod/wiki/Buffs-and-Debuffs#damaging) |
+| ![]() | **Grayscale Tonfa** | TBA | Right-clicking just before being hit by a projectile will deflect it towards the cursor |
+| ![](https://i.imgur.com/VqKK7Mp.png) | **Phosphorous** | 5 [Light Bulbs](https://github.com/Technotoad64/Elasidel-Mod/wiki/Crafting-Materials#pre-hardmode) and 10 [Macabre Memorium Bars](https://github.com/Technotoad64/Elasidel-Mod/wiki/Crafting-Materials#pre-plantera) at a Hardmode Anvil | ![](https://i.imgur.com/wZakus0.png) |
+| ![]() | **Chain Spear** | Dropped by [Ares](https://github.com/Technotoad64/Elasidel-Mod/wiki/Olympian-Invasion) |
+</details>
 </details>
 
 ### Ranged
