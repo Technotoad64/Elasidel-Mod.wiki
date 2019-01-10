@@ -139,7 +139,8 @@ Slings act as loopers on left-click and off-strings on right-click. For slings w
 | ![]() | **Whirligig Buzzer** | 20 [Paper](https://github.com/Technotoad64/Elasidel-Mod/wiki/Crafting-Materials#pre-hardmode) at a Work Bench | Inflicts [Bleeding](https://terraria.gamepedia.com/Bleeding) | ![]() |
 | ![]() | **Blue-Noise Bola**  | Crafted from a [Noise Box (Blue)]() at a [Pre-Hardmode anvil]() |  | ![]() |
 | ![]() | **Olympic Meteor-Hammer**  | Dropped by [Hermes](https://github.com/Technotoad64/Elasidel-Mod/wiki/Olympian-Invasion) |  |
-| ![]() | **Spider Bola**  | Dropped by [Black Recluse](https://terraria.gamepedia.com/Black_Recluse) (2.5% chance) | Inflicts [Webbed](https://terraria.gamepedia.com/Webbed) for 1 second | ![]() |
+| ![]() | **Spider Bola**  | Dropped by [Black Recluse](https://terraria.gamepedia.com/Black_Recluse) (2.5% chance) | Thrown projectile inflicts [Webbed](https://terraria.gamepedia.com/Webbed) for 1 second | ![]() |
+| ![]() | **Kusari-Fundo**  | Sold by Traveling Merchant in Hardmode (1.5% chance) |  | ![]() |
 | ![]() | **Quicksilver Sling**  | Crafted from 18 [Mercurial Fragments](https://github.com/Technotoad64/Elasidel-Mod/wiki/Crafting-Materials#post-lunatic-cultist) at an [ Manipulator](https://terraria.gamepedia.com/Ancient_Manipulator) | Inflicts [Mercury Sickness](https://github.com/Technotoad64/Elasidel-Mod/wiki/Buffs-and-Debuffs) every 5 hits | ![]() |
 </details>
 </details>
