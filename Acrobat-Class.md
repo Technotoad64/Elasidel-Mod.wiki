@@ -82,9 +82,9 @@ Spinners are deployed on click, traveling along the floor, whether solid tile or
 
 | Image | Name | Obtaining | Other | Projectile |
 | :---: | :--: | --------- | ----- | :--------: |
-| ![]() | **Ceramic Spinning-Plate** | A [Bowl](https://terraria.gamepedia.com/Bowl) and 2 [Wood](https://terraria.gamepedia.com/Wood) at an [Axle Inserter](https://github.com/Technotoad64/Elasidel-Mod/wiki/Placeables#axle-inserter) | Two tiles tall | ![](https://i.imgur.com/SM39A0s.gif) |
-| ![]() | **Glass Spinning-Plate** | A [Glass Bowl](https://terraria.gamepedia.com/Bowl) and 2 [Wood](https://terraria.gamepedia.com/Wood) at an [Axle Inserter](https://github.com/Technotoad64/Elasidel-Mod/wiki/Placeables#axle-inserter) | Two tiles tall | ![](https://i.imgur.com/GbHuwAA.gif) |
-| ![]() | **Dynasty Spinning-Plate** | A [Dynasty Bowl](https://terraria.gamepedia.com/Bowl) and 2 [Wood](https://terraria.gamepedia.com/Wood) at an [Axle Inserter](https://github.com/Technotoad64/Elasidel-Mod/wiki/Placeables#axle-inserter) | Two tiles tall | ![](https://i.imgur.com/4pFGigQ.gif) |
+| ![]() | **Ceramic Spinning-Plate** | 10 [Clay](https://terraria.gamepedia.com/Clay_Block) and 6 [Wood](https://terraria.gamepedia.com/Wood) at an [Axle Inserter](https://github.com/Technotoad64/Elasidel-Mod/wiki/Placeables#axle-inserter) | Three tiles tall | ![](https://i.imgur.com/SM39A0s.gif) |
+| ![]() | **Glass Spinning-Plate** | 10 [Glass](https://terraria.gamepedia.com/Glass) and 6 [Wood](https://terraria.gamepedia.com/Wood) at an [Axle Inserter](https://github.com/Technotoad64/Elasidel-Mod/wiki/Placeables#axle-inserter) | Three tiles tall | ![](https://i.imgur.com/GbHuwAA.gif) |
+| ![]() | **Dynasty Spinning-Plate** | 16 [Dynasty Wood] at an [Axle Inserter](https://github.com/Technotoad64/Elasidel-Mod/wiki/Placeables#axle-inserter) | Three tiles tall | ![](https://i.imgur.com/4pFGigQ.gif) |
 | ![]() | **L1 XM Spinner** | Sold by Agent NPC |
 | ![]() | **Cobalt Spinner** | Crafted from 10 [Cobalt Bars](https://terraria.gamepedia.com/Cobalt_Bar) at a Pre-Hardmode Anvil |
 | ![]() | **Palladium Spinner** | Crafted from 12 [Palladium Bars](https://terraria.gamepedia.com/Palladium_Bar) at a Pre-Hardmode Anvil |
