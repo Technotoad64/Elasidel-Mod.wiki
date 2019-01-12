@@ -135,6 +135,15 @@ Crafted from 15 [**Wood**](Terraria.gamepedia.com/Wood) (any), 15 [**Wire**](htt
 | ![](https://i.imgur.com/mK1MxyZ.png) | ![](https://i.imgur.com/7Gg5Pa6.png) | Penumbrawood | Harvested from [Carnagetrees](https://github.com/Technotoad64/Elasidel-Mod/wiki/Carnage#vegetation) | Used for [crafting](https://github.com/Technotoad64/Elasidel-Mod/wiki/Crafting-Materials#pre-boss)
 </details>
 
+## Banners
+<details>
+
+| Icon | Placed | Name | Obtaining | Other |
+| :--: | :----: | :--: | --------- | ----- |
+| ![](https://i.imgur.com/BY8yGZ3.png) | ![](https://i.imgur.com/eWLfdLH.png) | Pink Banner | 1 wide × 3 high | 3 [Silk](https://terraria.gamepedia.com/Silk) at a [Loom](https://terraria.gamepedia.com/Loom)
+| ![](https://i.imgur.com/cKVoHNV.png) | ![](https://i.imgur.com/ytA6OCA.png) | White Banner | 1 wide × 3 high | 3 [Silk](https://terraria.gamepedia.com/Silk) at a [Loom](https://terraria.gamepedia.com/Loom)
+</details>
+
 ## Miscellaneous 
 <details>
 
@@ -144,6 +153,5 @@ Crafted from 15 [**Wood**](Terraria.gamepedia.com/Wood) (any), 15 [**Wire**](htt
 | ![]() | ![](https://i.imgur.com/f856m9i.png) | Cursed Painting (Blue) | 2 wide × 2 high | 25 [Spectre bars](https://Terraria.gamepedia.com/Spectre_Bar), 50 [Blue Dungeon Brick](https://Terraria.gamepedia.com/Dungeon_Brick), and 20 [Canvas](https://github.com/Technotoad64/Elasidel-Mod/wiki/Crafting-Materials#pre-hardmode) | When interacted with with [Cursed Cloth](https://github.com/Technotoad64/Elasidel-Mod/wiki/Crafting-Materials#post-plantera) in the [Dungeon](https://Terraria.gamepedia.com/Dungeon), summons [Van Ghost](https://github.com/Technotoad64/Elasidel-Mod/wiki/Bosses#van-ghost) (if destroyed, the boss despawns) _Why would somebody frame a blank canvas?_
 | ![]() | ![](https://i.imgur.com/sVnKBHu.png) | Cursed Painting (Green) | 2 wide × 2 high | 25 [Spectre bars](https://Terraria.gamepedia.com/Spectre_Bar), 50 [Green Dungeon Brick](https://Terraria.gamepedia.com/Dungeon_Brick), and 20 [Canvas](https://github.com/Technotoad64/Elasidel-Mod/wiki/Crafting-Materials#pre-hardmode) | When interacted with with [Cursed Cloth](https://github.com/Technotoad64/Elasidel-Mod/wiki/Crafting-Materials#post-plantera) in the [Dungeon](https://Terraria.gamepedia.com/Dungeon), summons [Van Ghost](https://github.com/Technotoad64/Elasidel-Mod/wiki/Bosses#van-ghost) (if destroyed, the boss despawns) _Why would somebody frame a blank canvas?_
 | ![]() | ![](https://i.imgur.com/Tz0U4e8.png) | Cursed Painting (Pink) | 2 wide × 2 high | 25 [Spectre bars](https://Terraria.gamepedia.com/Spectre_Bar), 50 [Pink Dungeon Brick](https://Terraria.gamepedia.com/Dungeon_Brick), and 20 [Canvas](https://github.com/Technotoad64/Elasidel-Mod/wiki/Crafting-Materials#pre-hardmode) | When interacted with with [Cursed Cloth](https://github.com/Technotoad64/Elasidel-Mod/wiki/Crafting-Materials#post-plantera) in the [Dungeon](https://Terraria.gamepedia.com/Dungeon), summons [Van Ghost](https://github.com/Technotoad64/Elasidel-Mod/wiki/Bosses#van-ghost) (if destroyed, the boss despawns) _Why would somebody frame a blank canvas?_
-| ![](https://i.imgur.com/BY8yGZ3.png) | ![](https://i.imgur.com/eWLfdLH.png) | Pink Banner | 1 wide × 3 high | 3 [Silk](https://terraria.gamepedia.com/Silk) at a [Loom](https://terraria.gamepedia.com/Loom)
 | ![](https://i.imgur.com/1knMdSZ.png) | ![]() | Hellenic Torch | 1 wide × 1 high |
 </details>
