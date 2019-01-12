@@ -89,8 +89,8 @@ Spinners are deployed on click, traveling along the floor, whether solid tile or
 | ![]() | **Tin Spinner** | Crafted from 10 [Tin Bars](https://terraria.gamepedia.com/Tin_Bar) at a Pre-Hardmode Anvil |
 | ![]() | **Iron Spinner** | Crafted from 10 [Iron Bars](https://terraria.gamepedia.com/Iron_Bar) at a Pre-Hardmode Anvil |
 | ![]() | **Lead Spinner** | Crafted from 10 [Lead Bars](https://terraria.gamepedia.com/Lead_Bar) at a Pre-Hardmode Anvil |
-| ![]() | **Silver Spinning-Plate** | 10 [Silver Bars](https://terraria.gamepedia.com/Silver_Bar) and 6 [Wood](https://terraria.gamepedia.com/Wood) at a [Pre-Hardmode Anvil](https://terraria.gamepedia.com/Pre-Hardmode_Anvils) | Three tiles tall | ![]() |
-| ![]() | **Tungsten Spinning-Plate** | 10 [Tungsten Bars](https://terraria.gamepedia.com/Tungsten ) and 6 [Wood](https://terraria.gamepedia.com/Wood) at a [Pre-Hardmode Anvil](https://terraria.gamepedia.com/Pre-Hardmode_Anvils) | Three tiles tall | ![]() |
+| ![]() | **Silver Platter** | 10 [Silver Bars](https://terraria.gamepedia.com/Silver_Bar) and 6 [Wood](https://terraria.gamepedia.com/Wood) at a [Pre-Hardmode Anvil](https://terraria.gamepedia.com/Pre-Hardmode_Anvils) | Three tiles tall | ![]() |
+| ![]() | **Tungsten Platter** | 10 [Tungsten Bars](https://terraria.gamepedia.com/Tungsten ) and 6 [Wood](https://terraria.gamepedia.com/Wood) at a [Pre-Hardmode Anvil](https://terraria.gamepedia.com/Pre-Hardmode_Anvils) | Three tiles tall | ![]() |
 | ![]() | **Gold Spinner** | Crafted from 10 [Gold Bars](https://terraria.gamepedia.com/Gold_Bar) at a Pre-Hardmode Anvil |
 | ![]() | **Platinum Spinner** | Crafted from 10 [Platinum Bars](https://terraria.gamepedia.com/Platinum_Bar) at a Pre-Hardmode Anvil |
 | ![]() | **Chiseled Marble Spinning-Plate** | 10 [Chiseled Marble Chunks](https://github.com/Technotoad64/Elasidel-Mod/wiki/Crafting-Materials#pre-boss) and 6 [Wood](https://terraria.gamepedia.com/Wood) at a [Pre-Hardmode Anvil](https://terraria.gamepedia.com/Pre-Hardmode_Anvils) | Three tiles tall, breaks on hitting a wall, dealing damage in an area | ![]() |
