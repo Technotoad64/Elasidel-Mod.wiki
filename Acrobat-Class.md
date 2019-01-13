@@ -108,7 +108,7 @@ Spinners are deployed on click, traveling along the floor, whether solid tile or
 | ![]() | **Titanium Top** | Crafted from 13 [Titanium Bars](https://terraria.gamepedia.com/Titanium_Bar) at a Hardmode Anvil |
 | ![]() | **Brass Platter** | 26 [Cogs](https://terraria.gamepedia.com/Cog) at a [Hardmode Anvil](https://terraria.gamepedia.com/Hardmode_Anvils) | Three tiles tall | ![]() |
 | ![]() | **Plutonic Platter** | 20 Charoite Shards at a [Hardmode Anvil](https://terraria.gamepedia.com/Hardmode_Anvils) | Three tiles tall, shatters on hitting a wall, dealing damage in an area | ![]() |
-| ![]() | **Lihzahrd Platter** | 30 [Lihzahrd Brick](https://terraria.gamepedia.com/Lihzahrd_Brick) at a [Hardmode Anvil](https://terraria.gamepedia.com/Hardmode_Anvils) | Three tiles tall, shatters on hitting a wall, dealing damage in an area | ![]() |
+| ![]() | **Lihzahrd Earthenware** | 30 [Lihzahrd Brick](https://terraria.gamepedia.com/Lihzahrd_Brick) at a [Hardmode Anvil](https://terraria.gamepedia.com/Hardmode_Anvils) | Three tiles tall, shatters on hitting a wall, dealing damage in an area | ![]() |
 | ![]() | **Choleric** | TBA at an [Ancient Manipulator](https://terraria.gamepedia.com/Ancient_Manipulator) | TBA | ![]() |
 </details>
 
