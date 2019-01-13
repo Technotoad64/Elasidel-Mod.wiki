@@ -82,6 +82,7 @@ Spinners are deployed on click, traveling along the floor, whether solid tile or
 
 | Image | Name | Obtaining | Other | Projectile |
 | :---: | :--: | --------- | ----- | :--------: |
+| ![]() | **Dreidel** | Opening a [Present](https://terraria.gamepedia.com/Presents) (0.65% chance) | _"Nes gadol haya sham!"_ | ![]() |
 | ![]() | **Icy Saucer** | 30 [Ice](https://terraria.gamepedia.com/Ice_Blocks) at a [Work Bench](https://terraria.gamepedia.com/Work_Benches) | Three tiles tall, shatters on hitting a wall, dealing damage in an area | ![]() |
 | ![]() | **Ceramic Saucer** | 25 [Clay](https://terraria.gamepedia.com/Clay_Block) at a [Furnace](https://terraria.gamepedia.com/Furnace) | Three tiles tall, shatters on hitting a wall, dealing damage in an area | ![]() |
 | ![]() | **Glass Saucer** | 16 [Glass](https://terraria.gamepedia.com/Glass) at a [Furnace](https://terraria.gamepedia.com/Furnace) | Three tiles tall, shatters on hitting a wall, dealing damage in an area | ![]() |
@@ -97,6 +98,7 @@ Spinners are deployed on click, traveling along the floor, whether solid tile or
 | ![]() | **Platinum Top** | Crafted from 10 [Platinum Bars](https://terraria.gamepedia.com/Platinum_Bar) at a Pre-Hardmode Anvil |
 | ![]() | **Chiseled Marble Plate** | 10 [Chiseled Marble Chunks](https://github.com/Technotoad64/Elasidel-Mod/wiki/Crafting-Materials#pre-boss) at a [Pre-Hardmode Anvil](https://terraria.gamepedia.com/Pre-Hardmode_Anvils) | Three tiles tall, shatters on hitting a wall, dealing damage in an area | ![]() |
 | ![]() | **Chiseled Granite Plate** | 10 [Chiseled Granite Chunks](https://github.com/Technotoad64/Elasidel-Mod/wiki/Crafting-Materials#pre-boss) at a [Pre-Hardmode Anvil](https://terraria.gamepedia.com/Pre-Hardmode_Anvils) | Three tiles tall, shatters on hitting a wall, dealing damage in an area | ![]() |
+| ![]() | **Diamond Rattleback** | 8 [Diamonds](https://terraria.gamepedia.com/Diamond) at a Pre-Hardmode Anvil | Reverses direction every 2 seconds, as if hitting a wall | ![]() |
 | ![]() | **L1 XM Spinner** | Sold by Agent NPC | Hovers one tile above the ground | ![]() |
 | ![]() | **Plastic Plate** | 12 [Plastic](https://github.com/Technotoad64/Elasidel-Mod/wiki/Crafting-Materials#post-boss) at a [Pre-Hardmode Anvil](https://terraria.gamepedia.com/Pre-Hardmode_Anvils) | Three tiles tall | ![]() |
 | ![]() | **Ivory Plate** | 20 [Eldritch Ivory](https://github.com/Technotoad64/Elasidel-Mod/wiki/Crafting-Materials#pre-plantera) at a [Pre-Hardmode Anvil](https://terraria.gamepedia.com/Pre-Hardmode_Anvils) | Three tiles tall, shatters on hitting a wall, dealing damage in an area | ![]() |
@@ -108,6 +110,7 @@ Spinners are deployed on click, traveling along the floor, whether solid tile or
 | ![]() | **Titanium Top** | Crafted from 13 [Titanium Bars](https://terraria.gamepedia.com/Titanium_Bar) at a Hardmode Anvil |
 | ![]() | **Brass Platter** | 26 [Cogs](https://terraria.gamepedia.com/Cog) at a [Hardmode Anvil](https://terraria.gamepedia.com/Hardmode_Anvils) | Three tiles tall | ![]() |
 | ![]() | **Plutonic Platter** | 20 Charoite Shards at a [Hardmode Anvil](https://terraria.gamepedia.com/Hardmode_Anvils) | Three tiles tall, shatters on hitting a wall, dealing damage in an area | ![]() |
+| ![]() | **Pião Ardente** | Crafted from 10 [Scorching Memorium Bars](https://github.com/Technotoad64/Elasidel-Mod/wiki/Crafting-Materials#pre-plantera) at a Hardmode Anvil |
 | ![]() | **Lihzahrd Earthenware** | 30 [Lihzahrd Brick](https://terraria.gamepedia.com/Lihzahrd_Brick) at a [Hardmode Anvil](https://terraria.gamepedia.com/Hardmode_Anvils) | Three tiles tall, shatters on hitting a wall, dealing damage in an area | ![]() |
 | ![]() | **Choleric** | TBA at an [Ancient Manipulator](https://terraria.gamepedia.com/Ancient_Manipulator) | TBA | ![]() |
 </details>
