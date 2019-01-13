@@ -82,29 +82,29 @@ Spinners are deployed on click, traveling along the floor, whether solid tile or
 
 | Image | Name | Obtaining | Other | Projectile |
 | :---: | :--: | --------- | ----- | :--------: |
-| ![]() | **Ceramic Spinning-Plate** | 10 [Clay](https://terraria.gamepedia.com/Clay_Block) and 6 [Wood](https://terraria.gamepedia.com/Wood) at a [Work Bench](https://terraria.gamepedia.com/Work_Benches) | Three tiles tall, breaks on hitting a wall, dealing damage in an area | ![]() |
-| ![]() | **Glass Spinning-Plate** | 10 [Glass](https://terraria.gamepedia.com/Glass) and 6 [Wood](https://terraria.gamepedia.com/Wood) at a [Work Bench](https://terraria.gamepedia.com/Work_Benches) | Three tiles tall, breaks on hitting a wall, dealing damage in an area | ![]() |
-| ![]() | **Dynasty Spinning-Plate** | 16 [Dynasty Wood](https://terraria.gamepedia.com/Dynasty_Wood) at a [Work Bench](https://terraria.gamepedia.com/Work_Benches) | Three tiles tall, breaks on hitting a wall, dealing damage in an area | ![]() |
-| ![]() | **Copper Spinner** | Crafted from 10 [Copper Bars](https://terraria.gamepedia.com/Copper_Bar) at a Pre-Hardmode Anvil |
-| ![]() | **Tin Spinner** | Crafted from 10 [Tin Bars](https://terraria.gamepedia.com/Tin_Bar) at a Pre-Hardmode Anvil |
-| ![]() | **Iron Spinner** | Crafted from 10 [Iron Bars](https://terraria.gamepedia.com/Iron_Bar) at a Pre-Hardmode Anvil |
-| ![]() | **Lead Spinner** | Crafted from 10 [Lead Bars](https://terraria.gamepedia.com/Lead_Bar) at a Pre-Hardmode Anvil |
+| ![]() | **Ceramic Plate** | 10 [Clay](https://terraria.gamepedia.com/Clay_Block) and 6 [Wood](https://terraria.gamepedia.com/Wood) at a [Work Bench](https://terraria.gamepedia.com/Work_Benches) | Three tiles tall, breaks on hitting a wall, dealing damage in an area | ![]() |
+| ![]() | **Glass Plate** | 10 [Glass](https://terraria.gamepedia.com/Glass) and 6 [Wood](https://terraria.gamepedia.com/Wood) at a [Work Bench](https://terraria.gamepedia.com/Work_Benches) | Three tiles tall, breaks on hitting a wall, dealing damage in an area | ![]() |
+| ![]() | **Dynasty Plate** | 16 [Dynasty Wood](https://terraria.gamepedia.com/Dynasty_Wood) at a [Work Bench](https://terraria.gamepedia.com/Work_Benches) | Three tiles tall, breaks on hitting a wall, dealing damage in an area | ![]() |
+| ![]() | **Copper Top** | Crafted from 10 [Copper Bars](https://terraria.gamepedia.com/Copper_Bar) at a Pre-Hardmode Anvil |
+| ![]() | **Tin Top** | Crafted from 10 [Tin Bars](https://terraria.gamepedia.com/Tin_Bar) at a Pre-Hardmode Anvil |
+| ![]() | **Iron Top** | Crafted from 10 [Iron Bars](https://terraria.gamepedia.com/Iron_Bar) at a Pre-Hardmode Anvil |
+| ![]() | **Lead Top** | Crafted from 10 [Lead Bars](https://terraria.gamepedia.com/Lead_Bar) at a Pre-Hardmode Anvil |
 | ![]() | **Silver Platter** | 10 [Silver Bars](https://terraria.gamepedia.com/Silver_Bar) and 6 [Wood](https://terraria.gamepedia.com/Wood) at a [Pre-Hardmode Anvil](https://terraria.gamepedia.com/Pre-Hardmode_Anvils) | Three tiles tall | ![]() |
 | ![]() | **Tungsten Platter** | 10 [Tungsten Bars](https://terraria.gamepedia.com/Tungsten ) and 6 [Wood](https://terraria.gamepedia.com/Wood) at a [Pre-Hardmode Anvil](https://terraria.gamepedia.com/Pre-Hardmode_Anvils) | Three tiles tall | ![]() |
-| ![]() | **Gold Spinner** | Crafted from 10 [Gold Bars](https://terraria.gamepedia.com/Gold_Bar) at a Pre-Hardmode Anvil |
-| ![]() | **Platinum Spinner** | Crafted from 10 [Platinum Bars](https://terraria.gamepedia.com/Platinum_Bar) at a Pre-Hardmode Anvil |
-| ![]() | **Chiseled Marble Spinning-Plate** | 10 [Chiseled Marble Chunks](https://github.com/Technotoad64/Elasidel-Mod/wiki/Crafting-Materials#pre-boss) and 6 [Wood](https://terraria.gamepedia.com/Wood) at a [Pre-Hardmode Anvil](https://terraria.gamepedia.com/Pre-Hardmode_Anvils) | Three tiles tall, breaks on hitting a wall, dealing damage in an area | ![]() |
-| ![]() | **Chiseled Granite Spinning-Plate** | 10 [Chiseled Granite Chunks](https://github.com/Technotoad64/Elasidel-Mod/wiki/Crafting-Materials#pre-boss) and 6 [Wood](https://terraria.gamepedia.com/Wood) at a [Pre-Hardmode Anvil](https://terraria.gamepedia.com/Pre-Hardmode_Anvils) | Three tiles tall, breaks on hitting a wall, dealing damage in an area | ![]() |
+| ![]() | **Gold Top** | Crafted from 10 [Gold Bars](https://terraria.gamepedia.com/Gold_Bar) at a Pre-Hardmode Anvil |
+| ![]() | **Platinum Top** | Crafted from 10 [Platinum Bars](https://terraria.gamepedia.com/Platinum_Bar) at a Pre-Hardmode Anvil |
+| ![]() | **Chiseled Marble Plate** | 10 [Chiseled Marble Chunks](https://github.com/Technotoad64/Elasidel-Mod/wiki/Crafting-Materials#pre-boss) and 6 [Wood](https://terraria.gamepedia.com/Wood) at a [Pre-Hardmode Anvil](https://terraria.gamepedia.com/Pre-Hardmode_Anvils) | Three tiles tall, breaks on hitting a wall, dealing damage in an area | ![]() |
+| ![]() | **Chiseled Granite Plate** | 10 [Chiseled Granite Chunks](https://github.com/Technotoad64/Elasidel-Mod/wiki/Crafting-Materials#pre-boss) and 6 [Wood](https://terraria.gamepedia.com/Wood) at a [Pre-Hardmode Anvil](https://terraria.gamepedia.com/Pre-Hardmode_Anvils) | Three tiles tall, breaks on hitting a wall, dealing damage in an area | ![]() |
 | ![]() | **L1 XM Spinner** | Sold by Agent NPC | Hovers one tile above the ground | ![]() |
-| ![]() | **Plastic Spinning-Plate** | 10 [Plastic](https://github.com/Technotoad64/Elasidel-Mod/wiki/Crafting-Materials#post-boss) and 6 [Wood](https://terraria.gamepedia.com/Wood) at a [Pre-Hardmode Anvil](https://terraria.gamepedia.com/Pre-Hardmode_Anvils) | Three tiles tall | ![]() |
-| ![]() | **Ivory Spinning-Plate** | 10 [Eldritch Ivory](https://github.com/Technotoad64/Elasidel-Mod/wiki/Crafting-Materials#pre-plantera) and 6 [Wood](https://terraria.gamepedia.com/Wood) at a [Pre-Hardmode Anvil](https://terraria.gamepedia.com/Pre-Hardmode_Anvils) | Three tiles tall, breaks on hitting a wall, dealing damage in an area | ![]() |
-| ![]() | **Cobalt Spinner** | Crafted from 10 [Cobalt Bars](https://terraria.gamepedia.com/Cobalt_Bar) at a Pre-Hardmode Anvil |
-| ![]() | **Palladium Spinner** | Crafted from 12 [Palladium Bars](https://terraria.gamepedia.com/Palladium_Bar) at a Pre-Hardmode Anvil |
-| ![]() | **Mythril Spinner** | Crafted from 10 [Mythril Bars](https://terraria.gamepedia.com/Mythril_Bar) at a Hardmode Anvil |
-| ![]() | **Orichalcum Spinner** | Crafted from 12 [Orichalcum Bars](https://terraria.gamepedia.com/Orichalcum_Bar) at a Hardmode Anvil |
-| ![]() | **Adamantite Spinner** | Crafted from 12 [Adamantite Bars](https://terraria.gamepedia.com/Adamantite_Bar) at a Hardmode Anvil |
-| ![]() | **Titanium Spinner** | Crafted from 13 [Titanium Bars](https://terraria.gamepedia.com/Titanium_Bar) at a Hardmode Anvil |
-| ![]() | **Lavendrite Spinning-Plate** | 10 [Lavendrite Bars](https://github.com/Technotoad64/Elasidel-Mod/wiki/Crafting-Materials#pre-plantera) and 6 [Wood](https://terraria.gamepedia.com/Wood) at a [Hardmode Anvil](https://terraria.gamepedia.com/Hardmode_Anvils) | Three tiles tall | ![]() |
+| ![]() | **Plastic Top** | 10 [Plastic](https://github.com/Technotoad64/Elasidel-Mod/wiki/Crafting-Materials#post-boss) and 6 [Wood](https://terraria.gamepedia.com/Wood) at a [Pre-Hardmode Anvil](https://terraria.gamepedia.com/Pre-Hardmode_Anvils) | Three tiles tall | ![]() |
+| ![]() | **Ivory Plate** | 10 [Eldritch Ivory](https://github.com/Technotoad64/Elasidel-Mod/wiki/Crafting-Materials#pre-plantera) and 6 [Wood](https://terraria.gamepedia.com/Wood) at a [Pre-Hardmode Anvil](https://terraria.gamepedia.com/Pre-Hardmode_Anvils) | Three tiles tall, breaks on hitting a wall, dealing damage in an area | ![]() |
+| ![]() | **Cobalt Top** | Crafted from 10 [Cobalt Bars](https://terraria.gamepedia.com/Cobalt_Bar) at a Pre-Hardmode Anvil |
+| ![]() | **Palladium Top** | Crafted from 12 [Palladium Bars](https://terraria.gamepedia.com/Palladium_Bar) at a Pre-Hardmode Anvil |
+| ![]() | **Mythril Top** | Crafted from 10 [Mythril Bars](https://terraria.gamepedia.com/Mythril_Bar) at a Hardmode Anvil |
+| ![]() | **Orichalcum Top** | Crafted from 12 [Orichalcum Bars](https://terraria.gamepedia.com/Orichalcum_Bar) at a Hardmode Anvil |
+| ![]() | **Adamantite Top** | Crafted from 12 [Adamantite Bars](https://terraria.gamepedia.com/Adamantite_Bar) at a Hardmode Anvil |
+| ![]() | **Titanium Top** | Crafted from 13 [Titanium Bars](https://terraria.gamepedia.com/Titanium_Bar) at a Hardmode Anvil |
+| ![]() | **Haunted Plate** | 10 [Lavendrite Bars](https://github.com/Technotoad64/Elasidel-Mod/wiki/Crafting-Materials#pre-plantera) and 6 [Wood](https://terraria.gamepedia.com/Wood) at a [Hardmode Anvil](https://terraria.gamepedia.com/Hardmode_Anvils) | Three tiles tall | ![]() |
 | ![]() | **Choleric** | TBA at an [Ancient Manipulator](https://terraria.gamepedia.com/Ancient_Manipulator) | TBA | ![]() |
 </details>
 
