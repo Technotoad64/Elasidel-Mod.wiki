@@ -23,7 +23,7 @@ Sleepers function identically to vanilla yoyos.
 | Image | Name | Obtaining | Other | Projectile |
 | :---: | :--: | --------- | ----- | :--------: |
 | ![](https://i.imgur.com/2T2JrnQ.png) | **Yomega Brain of Cthulhu** | Dropped by [Crimson Hearts](https://terraria.gamepedia.com/Crimson_Heart) | Inflicts [Sickly](https://github.com/Technotoad64/Elasidel-Mod/wiki/Buffs-and-Debuffs#debuffs) | ![](https://i.imgur.com/zCYKknS.png)
-| ![]() | **Colour Out of Space** | 10 [Demonite Bars](https://terraria.gamepedia.com/Demonite_Bar) and 5 [Shadow Scales](https://terraria.gamepedia.com/Shadow_Scale) | Inflicts [Sickly](https://github.com/Technotoad64/Elasidel-Mod/wiki/Buffs-and-Debuffs#debuffs) | ![]()
+| ![]() | **Colour Out of ** | 10 [Demonite Bars](https://terraria.gamepedia.com/Demonite_Bar) and 5 [Shadow Scales](https://terraria.gamepedia.com/Shadow_Scale) | Inflicts [Sickly](https://github.com/Technotoad64/Elasidel-Mod/wiki/Buffs-and-Debuffs#debuffs) | ![]()
 | ![](https://i.imgur.com/dc9SWf8.png) | **Natalicium**  | Crafted from a [Wooden Yoyo](https://terraria.gamepedia.com/Wooden_Yoyo) and [Confetti](https://terraria.gamepedia.com/Confetti) at a [Work Bench](https://terraria.gamepedia.com/Work_Bench) | Releases confetti projectiles while used | ![](https://i.imgur.com/si9kIcD.png)
 | ![](https://i.imgur.com/209mHsL.png) | **Mayday**  | Crafted from a [Wooden Yoyo](https://terraria.gamepedia.com/Wooden_Yoyo) and [Meteorite Bars](https://terraria.gamepedia.com/Meteorite_Bar) at a [Work Bench](https://terraria.gamepedia.com/Work_Bench) | Inflicts [On Fire](https://terraria.gamepedia.com/On_Fire!) |![](https://i.imgur.com/4ask7iT.png)
 | ![](https://i.imgur.com/p3GXbrs.png) | **Chasm** | Crafted from a [Malaise](https://terraria.gamepedia.com/Malaise)/[Artery](https://terraria.gamepedia.com/Artery), [Amazon](https://terraria.gamepedia.com/Amazon), [Valor](https://terraria.gamepedia.com/Valor), and [Cascade](https://terraria.gamepedia.com/Cascade) at a [Demon](https://terraria.gamepedia.com/Altar)/[Crimson](https://terraria.gamepedia.com/Altar) Altar |  | ![](https://i.imgur.com/y3SL9x3.png)
@@ -33,7 +33,7 @@ Sleepers function identically to vanilla yoyos.
 | ![](https://i.imgur.com/yiZnJeV.png) | **Apostolic** | Crafted from 12 [Hallowed Bars](https://terraria.gamepedia.com/Hallowed_Bar) at a [Mythril](https://terraria.gamepedia.com/Hardmode_Anvils)/[Orichalcum](https://terraria.gamepedia.com/Hardmode_Anvils) Anvil |  | ![](https://i.imgur.com/t2t8UUV.png)
 | ![](https://i.imgur.com/X6ZprNe.png) | **Victorian**  | Crafted from a [Wooden Yoyo](https://terraria.gamepedia.com/Wooden_Yoyo) and [Cogs](https://terraria.gamepedia.com/Cog) at a [Work Bench](https://terraria.gamepedia.com/Work_Bench) | Spreads damaging cogs on the ground on hit | ![](https://i.imgur.com/6NYZyv1.png)
 | ![](https://i.imgur.com/cGmGrM8.png) | **Cyber**  | Crafted from a [Wooden Yoyo](https://terraria.gamepedia.com/Wooden_Yoyo) and [Nanites](https://terraria.gamepedia.com/Nanites) at a [Work Bench](https://terraria.gamepedia.com/Work_Bench) | Inflicts [Confused](https://terraria.gamepedia.com/Confused) | ![](https://i.imgur.com/rg7HE1E.png)
-| ![]() | **Phlegmatic** | TBA at an [Ancient Manipulator](https://terraria.gamepedia.com/Ancient_Manipulator) | TBA | ![]() |
+| ![]() | **Phlegmatic** | TBA at an [ Manipulator](https://terraria.gamepedia.com/Ancient_Manipulator) | TBA | ![]() |
 </details>
 
 #### Baneful Progression
@@ -69,7 +69,7 @@ Freehands function like sleepers, except the cursor-controlled projectile has th
 | ![](https://i.imgur.com/SnPeLpO.png) | **True Apostolic**  | Crafted from a [Broken Hero Sword](https://terraria.gamepedia.com/Broken_Hero_Sword) and an Apostolic at a [Mythril](https://terraria.gamepedia.com/Hardmode_Anvils)/[Orichalcum](https://terraria.gamepedia.com/Hardmode_Anvils) Anvil | Creates a [True Excalibur](https://terraria.gamepedia.com/True_Excalibur) sword beam every 4 seconds towards the cursor | ![](https://i.imgur.com/qFF6wYR.png) ![](https://i.imgur.com/E2sQ8nb.png)
 | ![](https://i.imgur.com/ISUDEaC.png) | **Cirque du Monde**  | Crafted from a True Chasm and a True Apostolic at a [Mythril](https://terraria.gamepedia.com/Hardmode_Anvils)/[Orichalcum](https://terraria.gamepedia.com/Hardmode_Anvils) Anvil | Creates a [Terra Blade](https://terraria.gamepedia.com/Terra_Blade) sword beam every 2 seconds towards the cursor | ![](https://i.imgur.com/QkZbLxX.png) ![](https://i.imgur.com/ZqNegZw.png)
 | ![]() | **Sage Sage**  | Found in Forest biome chest in the Dungeon | TBA |
-| ![](https://i.imgur.com/yTYYwnI.png) | **Hydrargyrum**  | Crafted from 18 [Mercurial Fragments](https://github.com/Technotoad64/Elasidel-Mod/wiki/Crafting-Materials#post-lunatic-cultist) at an [Ancient Manipulator](https://terraria.gamepedia.com/Ancient_Manipulator) | Inflicts [Mercury Sickness](https://github.com/Technotoad64/Elasidel-Mod/wiki/Buffs-and-Debuffs) every 5 hits | ![](https://i.imgur.com/qRF4onW.png) ![](https://i.imgur.com/dTyiSGQ.png) |
+| ![](https://i.imgur.com/yTYYwnI.png) | **Hydrargyrum**  | Crafted from 18 [Mercurial Fragments](https://github.com/Technotoad64/Elasidel-Mod/wiki/Crafting-Materials#post-lunatic-cultist) at an [ Manipulator](https://terraria.gamepedia.com/Ancient_Manipulator) | Inflicts [Mercury Sickness](https://github.com/Technotoad64/Elasidel-Mod/wiki/Buffs-and-Debuffs) every 5 hits | ![](https://i.imgur.com/qRF4onW.png) ![](https://i.imgur.com/dTyiSGQ.png) |
 | ![]() | **Humorous** | TBA | TBA | ![]() |
 | ![]() | **Temperamental** | TBA | TBA | ![]() |
 </details>
@@ -112,7 +112,7 @@ Spinners are deployed on click, traveling along the floor, whether solid tile or
 | ![]() | **Plutonic Platter** | 20 Charoite Shards at a [Hardmode Anvil](https://terraria.gamepedia.com/Hardmode_Anvils) | Three tiles tall, shatters on hitting a wall, dealing damage in an area | ![]() |
 | ![]() | **Pião Ardente** | Crafted from 10 [Scorching Memorium Bars](https://github.com/Technotoad64/Elasidel-Mod/wiki/Crafting-Materials#pre-plantera) at a Hardmode Anvil |
 | ![]() | **Lihzahrd Earthenware** | 30 [Lihzahrd Brick](https://terraria.gamepedia.com/Lihzahrd_Brick) at a [Hardmode Anvil](https://terraria.gamepedia.com/Hardmode_Anvils) | Three tiles tall, shatters on hitting a wall, dealing damage in an area | ![]() |
-| ![]() | **Choleric** | TBA at an [Ancient Manipulator](https://terraria.gamepedia.com/Ancient_Manipulator) | TBA | ![]() |
+| ![]() | **Choleric** | TBA at an [ Manipulator](https://terraria.gamepedia.com/Ancient_Manipulator) | TBA | ![]() |
 </details>
 
 ### Loopers
@@ -132,7 +132,7 @@ Loopers constantly orbit the player while in use, with the radius of the orbit d
 | ![](https://i.imgur.com/63CPnO1.png) | **Luminous**  | Crafted from a [Phosphorous](https://github.com/Technotoad64/Elasidel-Mod/wiki/Other-Classes) at a [Hardmode Anvil](https://terraria.gamepedia.com/Hardmode_Anvils) | Emits very bright light | 3 ![]() |
 | ![](https://i.imgur.com/5Lx66ZG.png) | **Floral**  | Crafted from a [Flower Pow](https://terraria.gamepedia.com/Flower_Pow) at a [Hardmode Anvil](https://terraria.gamepedia.com/Hardmode_Anvils) | Can shoot damaging petals at the enemy every 4 seconds (Creates a spread of 3 petals after [Golem](https://terraria.gamepedia.com/Golem) has been defeated) | 3 ![](https://i.imgur.com/8Vz9Sxx.png) |
 | ![](https://i.imgur.com/06rJeK1.png) | **The Outsider**  | Dropped by [Martian Saucer](https://terraria.gamepedia.com/Martian_Saucer) | Creates an [Electrosphere](https://terraria.gamepedia.com/Electrosphere_Launcher) around the player as a shield when used. | 1 ![](https://i.imgur.com/2XpxycM.png) |
-| ![](https://i.imgur.com/lqIIfKw.png) | **Sanguine** | TBA at an [Ancient Manipulator](https://terraria.gamepedia.com/Ancient_Manipulator) | TBA | 4 ![]() |
+| ![](https://i.imgur.com/lqIIfKw.png) | **Sanguine** | TBA at an [ Manipulator](https://terraria.gamepedia.com/Ancient_Manipulator) | TBA | 4 ![]() |
 </details>
 
 ### Off-strings
@@ -151,7 +151,7 @@ Off-strings are thrown and cannot be used again until they return, like boomeran
 | ![]() | **Annular**  | Dropped by [Frankenstein](https://terraria.gamepedia.com/Frankenstein) (2.5% chance) | Larger and lighter than other off-strings | 2 ![](https://i.imgur.com/mCwoAnA.png)
 | ![](https://i.imgur.com/fYNMO73.png) | **E Lucis Circulo**  | Crafted from a [Light Disc](https://terraria.gamepedia.com/Light_Disc) at a [Hardmode Anvil](https://terraria.gamepedia.com/Hardmode_Anvils) |  | 3 ![](https://i.imgur.com/1S725yR.png)
 | ![](https://i.imgur.com/BYPAFTe.png) | **Vivi Ex Luto**  | Crafted from a [Possessed Hatchet](https://terraria.gamepedia.com/Possessed_Hatchet) at a [Hardmode Anvil](https://terraria.gamepedia.com/Hardmode_Anvils) | Homes in on enemies | 3 ![](https://i.imgur.com/u96OsuF.png) |
-| ![]() | **Melancholic** | TBA at an [Ancient Manipulator](https://terraria.gamepedia.com/Ancient_Manipulator) | Larger and lighter than other off-strings | 2 ![]() |
+| ![]() | **Melancholic** | TBA at an [ Manipulator](https://terraria.gamepedia.com/Ancient_Manipulator) | Larger and lighter than other off-strings | 2 ![]() |
 </details>
 
 ### Slings
@@ -167,7 +167,7 @@ Slings act as loopers on left-click and off-strings on right-click. For slings w
 | ![]() | **Olympic Meteor-Hammer**  | Dropped by [Hermes](https://github.com/Technotoad64/Elasidel-Mod/wiki/Olympian-Invasion) |  |
 | ![]() | **Spider Bola**  | Dropped by [Black Recluse](https://terraria.gamepedia.com/Black_Recluse) (2.5% chance) | Thrown projectile inflicts [Webbed](https://terraria.gamepedia.com/Webbed) for 1 second | ![]() |
 | ![]() | **Kusari-Fundo**  | Sold by Traveling Merchant in Hardmode (1.5% chance) |  | ![]() |
-| ![]() | **Quicksilver Sling**  | Crafted from 18 [Mercurial Fragments](https://github.com/Technotoad64/Elasidel-Mod/wiki/Crafting-Materials#post-lunatic-cultist) at an [Ancient Manipulator](https://terraria.gamepedia.com/Ancient_Manipulator) | Inflicts [Mercury Sickness](https://github.com/Technotoad64/Elasidel-Mod/wiki/Buffs-and-Debuffs) every 5 hits | ![]() |
+| ![]() | **Quicksilver Sling**  | Crafted from 18 [Mercurial Fragments](https://github.com/Technotoad64/Elasidel-Mod/wiki/Crafting-Materials#post-lunatic-cultist) at an [ Manipulator](https://terraria.gamepedia.com/Ancient_Manipulator) | Inflicts [Mercury Sickness](https://github.com/Technotoad64/Elasidel-Mod/wiki/Buffs-and-Debuffs) every 5 hits | ![]() |
 </details>
 </details>
 
@@ -189,7 +189,7 @@ Slings act as loopers on left-click and off-strings on right-click. For slings w
 | ![]() | ![]() | **Yellow Counterweight Balloon** | Allows the holder to double jump, increases jump height; during second jump, a counterweight orbits the holder | A Yellow [Counterweight](https://terraria.gamepedia.com/Counterweight) and a [Sandstorm in a Balloon](https://terraria.gamepedia.com/Sandstorm_in_a_Balloon) at a [Tinkerer's Workshop](https://terraria.gamepedia.com/Tinkerer%27s_Workshop) | |
 | ![]() | ![]() | **Green Counterweight Balloon** | Allows the holder to double jump, increases jump height; during second jump, a counterweight orbits the holder | A Green [Counterweight](https://terraria.gamepedia.com/Counterweight) and a [Fart in a Balloon](https://terraria.gamepedia.com/Fart_in_a_Balloon) at a [Tinkerer's Workshop](https://terraria.gamepedia.com/Tinkerer%27s_Workshop) | |
 | ![]() | ![]() | **Purple Counterweight Balloon** | Allows the holder to double jump, increases jump height; during second jump, a counterweight orbits the holder | A Purple [Counterweight](https://terraria.gamepedia.com/Counterweight) and a [Sharkron Balloon](https://terraria.gamepedia.com/Sharkron_Balloon) at a [Tinkerer's Workshop](https://terraria.gamepedia.com/Tinkerer%27s_Workshop) | |
-| ![]() | ![]() | **Counterweight Balloon Bundle** | Allows the holder to quadruple jump, increases jump height; during second through fourth jumps, a counterweight orbits the holder | A Blue Counterweight Balloon, a Red Counterweight Balloon, and a Yellow Counterweight Balloon at a [Tinkerer's Workshop](https://terraria.gamepedia.com/Tinkerer%27s_Workshop) | | Counts as wings for [Wing Slot](https://forums.terraria.org/index.php?threads/abluescarabs-mods.47835/#WingSlot)
+| ![]() | ![]() | **Counterweight Balloon Bundle** | Allows the holder to quadruple jump, increases jump height; during second through fourth jumps, a counterweight orbits the holder | A Blue Counterweight Balloon, a Red Counterweight Balloon, and a Yellow Counterweight Balloon at a [Tinkerer's Workshop](https://terraria.gamepedia.com/Tinkerer%27s_Workshop) | Counts as wings for [Wing Slot](https://forums.terraria.org/index.php?threads/abluescarabs-mods.47835/#WingSlot) |
 | ![]() | ![]() | **Counterweight Balloon Cluster** | Allows the holder to sextuple jump, increases jump height; during second through sixth jumps, a counterweight orbits the holder | A Bundle of Counterweight Balloons, a Green Counterweight Balloon, and a Purple Counterweight Balloon at a [Tinkerer's Workshop](https://terraria.gamepedia.com/Tinkerer%27s_Workshop) | Counts as wings for [Wing Slot](https://forums.terraria.org/index.php?threads/abluescarabs-mods.47835/#WingSlot); _"So long, boys!"_ |
 </details>
 
