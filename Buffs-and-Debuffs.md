@@ -80,6 +80,8 @@ Below is the list of all buffs and debuffs added in the Elasidel mod.
 | :--: | :--: | ----------- | :-----: | :--------: |
 | ![](https://i.imgur.com/380bJhs.png) | **Linear Perspective** | Boss presence increases Imagination regeneration as the Boss(es)' health gets lower (caps at +5%) per boss (caps at 4 bosses), and normal enemy presence increases it by +0.5% per enemy on screen (caps at +10%) | _Extra Imagination against bosses and crowds_ | [Canvas Armor](https://github.com/Technotoad64/Elasidel-Mod/wiki/Artist-Class#armor) set bonus |
 | ![](https://i.imgur.com/HP220CL.png) | **Atmospheric Perspective** | Time of day increases Imagination regeneration (highest at sunrise/sunset, lowest at noon/midnight), [Rain](https://terraria.gamepedia.com/Rain) increases it more than normal, and [Sandstorms](https://terraria.gamepedia.com/Sandstorm) increase it instead of decreasing it | _Extra Imagination during dawn, dusk, and weather_ | [Canvas Armor](https://github.com/Technotoad64/Elasidel-Mod/wiki/Artist-Class#armor) set bonus |
+| ![]() | **Geometric Shapes** | Standing still puts player in stealth, increasing damage of painters and sprayers | _Stand still and paint_ | [Cryo Armor](https://github.com/Technotoad64/Elasidel-Mod/wiki/Artist-Class#armor) set bonus |
+| ![]() | **Organic Shapes** | 5% increased movement speed; current horizontal movement speed increases critical strike chance of scribblers and rollers | _Run wild and sketch_ | [Cryo Armor](https://github.com/Technotoad64/Elasidel-Mod/wiki/Artist-Class#armor) set bonus |
 | ![Impressionism buff icon](https://i.imgur.com/jvRNmVm.png) | **Impressionism** | Imagination regen is more heavily influenced by biomes and events | _Extra Imagination regen in pleasant circumstances_ | [Stijlmeester Armor](https://github.com/Technotoad64/Elasidel-Mod/wiki/Artist-Class#armor) set bonus |
 | ![Surrealism buff icon](https://i.imgur.com/l5u6okS.png) | **Surrealism** | Imagination regen is increased by biomes and events that normally decrease it, but decreased by biomes and events that normally increase it | _Extra Imagination regen in eerie circumstances_ | [Stijlmeester Armor](https://github.com/Technotoad64/Elasidel-Mod/wiki/Artist-Class#armor) set bonus |
 | ![]() | **Ice Tail** | Imagination regen is increased by horizontal speed, but decreased by moving vertical speed | _Extra Imagination regen moving horizontally_ | [Comet Tail Armor](https://github.com/Technotoad64/Elasidel-Mod/wiki/Artist-Class#armor) set bonus |
@@ -160,7 +162,7 @@ Below is the list of all buffs and debuffs added in the Elasidel mod.
 | Bane of the Fair Folk | [Hallow](https://terraria.gamepedia.com/The_Hallow) enemies |
 | Bane of Machines | Mechanical enemies |
 | Bane of Life | [Jungle](https://terraria.gamepedia.com/Jungle) Enemies |
-| Bane of s | [Lihzahrd Temple](https://terraria.gamepedia.com/Jungle_Temple) enemies |
+| Bane of Ancients | [Lihzahrd Temple](https://terraria.gamepedia.com/Jungle_Temple) enemies |
 | Bane of the Otherworldly | Otherworldly⁴ enemies |
 | Bane of the Eldritch | Post-[Moon Lord](https://terraria.gamepedia.com/Moon_Lord) enemies |
 
