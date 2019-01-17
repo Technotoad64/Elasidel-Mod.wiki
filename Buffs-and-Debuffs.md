@@ -30,7 +30,7 @@ Below is the list of all buffs and debuffs added in the Elasidel mod.
 | ![](https://i.imgur.com/CzuIcFM.png)  | **Weapon Imbue Ferrous Sulfate** | Bane of Blood | _Melee attacks apply Bane of Blood_ | Flask of Ferrous Sulfate |
 | ![](https://i.imgur.com/Srca70A.png)  | **Weapon Imbue Diatoms** | Bane of Arthropods | _Melee attacks apply Bane of Arthropods_ | Flask of Diatoms |
 | ![](https://i.imgur.com/2QVb4LM.png)  | **Weapon Imbue Liquid Air** | Bane of Heat | _Melee attacks apply Bane of Heat_ | Flask of Liquid Air |
-| ![](https://i.imgur.com/1wltdYf.png)  | **Weapon Imbue Hydrochloric Acid** | Bane of Ancients | _Melee attacks apply Bane of Ancients_ | Flask of Hydrochloric Acid |
+| ![](https://i.imgur.com/1wltdYf.png)  | **Weapon Imbue Hydrochloric Acid** | Bane of s | _Melee attacks apply Bane of Ancients_ | Flask of Hydrochloric Acid |
 | ![](https://i.imgur.com/9JTIYx3.png)  | **Weapon Imbue Himalayan Salt** | Bane of the Otherworldly | _Melee attacks apply Bane of the Otherworldly_| Flask of Himalayan Salt |
 </details>
 
@@ -62,7 +62,7 @@ Below is the list of all buffs and debuffs added in the Elasidel mod.
 | ![]() | **Demonite Goat** |  _The Demonite Goat will fight for you_ | Unholy Goat Staff
 | ![](https://i.imgur.com/osHzcKr.png) | **Crimtane Goat** |  _The Crimtane Goat will fight for you_ | Bloody Goat Staff
 | ![](https://i.imgur.com/oGjkcC8.png) | **Mahogany Snake** |  _The Mahogany Snake will fight for you_ | Serpent Staff
-| ![]() | **Ancient Lion** |  _The Ancient Lion will fight for you_ | Lion Staff
+| ![]() | ** Lion** |  _The  Lion will fight for you_ | Lion Staff
 | ![]() | **Chimera** |  _The Chimera will fight for you_ | Night's Beast
 | ![]() | **Mini-Sentry (RED)** |  _"Ain't that a cute little gun?"_ | Red Mini-Sentry Staff
 | ![]() | **Mini-Sentry (BLU)** |  _"Ain't that a cute little gun?"_ | Blue Mini-Sentry Staff
@@ -73,17 +73,19 @@ Below is the list of all buffs and debuffs added in the Elasidel mod.
 | ![]() | **Church Grim** |  _The Church Grim will protect your immortal soul_ | Kyrkogrim Staff
 </details>
 
-### From Artist [Armor](https://github.com/Technotoad64/Elasidel-Mod/wiki/Artist-Class#armor)
+### From Armor
 <details>
 
 | Icon | Name | Description | Tooltip | Armor Name |
 | :--: | :--: | ----------- | :-----: | :--------: |
-| ![](https://i.imgur.com/380bJhs.png) | **Linear Perspective** | Boss presence increases Imagination regeneration as the Boss(es)' health gets lower (caps at +5%) per boss (caps at 4 bosses), and normal enemy presence increases it by +0.5% per enemy on screen (caps at +10%) | _Extra Imagination against bosses and crowds_ | [Landscape Armor](https://github.com/Technotoad64/Elasidel-Mod/wiki/Artist-Class#armor) set bonus |
-| ![](https://i.imgur.com/HP220CL.png) | **Atmospheric Perspective** | Time of day increases Imagination regeneration (highest at sunrise/sunset, lowest at noon/midnight), [Rain](https://terraria.gamepedia.com/Rain) increases it more than normal, and [Sandstorms](https://terraria.gamepedia.com/Sandstorm) increase it instead of decreasing it | _Extra Imagination during dawn, dusk, and weather_ | [Landscape Armor](https://github.com/Technotoad64/Elasidel-Mod/wiki/Artist-Class#armor) set bonus |
+| ![](https://i.imgur.com/380bJhs.png) | **Linear Perspective** | Boss presence increases Imagination regeneration as the Boss(es)' health gets lower (caps at +5%) per boss (caps at 4 bosses), and normal enemy presence increases it by +0.5% per enemy on screen (caps at +10%) | _Extra Imagination against bosses and crowds_ | [Canvas Armor](https://github.com/Technotoad64/Elasidel-Mod/wiki/Artist-Class#armor) set bonus |
+| ![](https://i.imgur.com/HP220CL.png) | **Atmospheric Perspective** | Time of day increases Imagination regeneration (highest at sunrise/sunset, lowest at noon/midnight), [Rain](https://terraria.gamepedia.com/Rain) increases it more than normal, and [Sandstorms](https://terraria.gamepedia.com/Sandstorm) increase it instead of decreasing it | _Extra Imagination during dawn, dusk, and weather_ | [Canvas Armor](https://github.com/Technotoad64/Elasidel-Mod/wiki/Artist-Class#armor) set bonus |
 | ![Impressionism buff icon](https://i.imgur.com/jvRNmVm.png) | **Impressionism** | Imagination regen is more heavily influenced by biomes and events | _Extra Imagination regen in pleasant circumstances_ | [Stijlmeester Armor](https://github.com/Technotoad64/Elasidel-Mod/wiki/Artist-Class#armor) set bonus |
 | ![Surrealism buff icon](https://i.imgur.com/l5u6okS.png) | **Surrealism** | Imagination regen is increased by biomes and events that normally decrease it, but decreased by biomes and events that normally increase it | _Extra Imagination regen in eerie circumstances_ | [Stijlmeester Armor](https://github.com/Technotoad64/Elasidel-Mod/wiki/Artist-Class#armor) set bonus |
 | ![]() | **Ice Tail** | Imagination regen is increased by horizontal speed, but decreased by moving vertical speed | _Extra Imagination regen moving horizontally_ | [Comet Tail Armor](https://github.com/Technotoad64/Elasidel-Mod/wiki/Artist-Class#armor) set bonus |
 | ![]() | **Gas Tail** | Imagination regen is increased by vertical speed, but decreased by moving horizontal speed | _Extra Imagination regen moving vertically_ | [Comet Tail Armor](https://github.com/Technotoad64/Elasidel-Mod/wiki/Artist-Class#armor) set bonus |
+| ![](https://i.imgur.com/9UJtnXq.png) | **Madeline** | TBA | _Madeline is leading_ | [Mountain Climber Armor](https://github.com/Technotoad64/Elasidel-Mod/wiki/Other-Classes#armor)
+| ![](https://i.imgur.com/0yr2RQf.png) | **Badeline** | TBA | _Badeline is leading_ | [Mountain Climber Armor](https://github.com/Technotoad64/Elasidel-Mod/wiki/Other-Classes#armor)
 </details>
 
 ### From other sources
@@ -94,8 +96,6 @@ Below is the list of all buffs and debuffs added in the Elasidel mod.
 | ![]() | **Prepare The Woosh!** | Right-clicking grants the player The Woosh!; [Wind](https://terraria.gamepedia.com/Wind) speed increases rapidly and stays at the player's back | _Right-click to release The Woosh!_ | TBA |
 | ![]() | **The Woosh!** | Null-damage sand projectiles stream from the player in the direction the [Wind](https://terraria.gamepedia.com/Wind) blows; [Wind](https://terraria.gamepedia.com/Wind) speed increases rapidly and stays at the player's back | _Woosh!_ | Right-clicking with Prepare The Woosh! active |
 | ![](https://i.imgur.com/ydlLdYl.png) | **Cozy Hearth** | Increases health regeneration | _Life regen is significantly increased_ | Olympian Hearth, Hearthfire Wand |
-| ![](https://i.imgur.com/9UJtnXq.png) | **Madeline** | TBA | _Madeline is leading_ | [Mountain Climber Armor](https://github.com/Technotoad64/Elasidel-Mod/wiki/Other-Classes#armor)
-| ![](https://i.imgur.com/0yr2RQf.png) | **Badeline** | TBA | _Badeline is leading_ | [Mountain Climber Armor](https://github.com/Technotoad64/Elasidel-Mod/wiki/Other-Classes#armor)
 </details>
 </details>
 
@@ -109,7 +109,7 @@ Below is the list of all buffs and debuffs added in the Elasidel mod.
 | :--: | :--: | ----------- | :-----: | ------- | :------------: |
 | ![](https://i.imgur.com/DEiXYpW.png) | **Sickly** | Lose 1HP per second, cannot regen HP | _Slowly losing life_ | Dark Daeva Rod, Red Daeva Rod | Yes
 | ![]() | **Caustic Burn** | -2 hp per second, cannot regen hp; -8 additional hp per second if also afflicted with [Bleeding](https://terraria.gamepedia.com/Bleeding) | _Slowly losing life_ | [Snottite](https://github.com/Technotoad64/Elasidel-Mod/wiki/Cavern-Expansion#drapery) | Yes
-| ![]()  | **Cosmic Rays**  | -20 hp per second, defense reduced by 30 | _Consumed by solar rays_ | Nuclear Rod, going into Space during a Solar Flare | Yes
+| ![]()  | **Cosmic Rays**  | -20 hp per second, defense reduced by 30 | _Consumed by solar rays_ | Nuclear Rod, going into  during a Solar Flare | Yes
 | ![]()  | **Ossifying** | Combination of [Venom](https://terraria.gamepedia.com/Venom) and [Weak](https://terraria.gamepedia.com/Weak) | _Flesh is turning to bone_ | Osteoarachnid (stab attack) | Yes
 | ![](https://i.imgur.com/fvnkBGA.png)  | **Hellenic Flames**  | Defense reduced by 15 and -5 hp per second | _Reduced defence and losing life_ | Hades Pen (and upgrades) | Yes
 | ![](https://i.imgur.com/dEhSNVH.png) | **Mercury Sickness** | Inflicts 4 damage per second and can stack up to 5 times per enemy (only stacks on player in expert mode) | _Mercury spreads through your veins_ | (Mecurial Pillar enemy, TBA) | Yes
@@ -160,7 +160,7 @@ Below is the list of all buffs and debuffs added in the Elasidel mod.
 | Bane of the Fair Folk | [Hallow](https://terraria.gamepedia.com/The_Hallow) enemies |
 | Bane of Machines | Mechanical enemies |
 | Bane of Life | [Jungle](https://terraria.gamepedia.com/Jungle) Enemies |
-| Bane of Ancients | [Lihzahrd Temple](https://terraria.gamepedia.com/Jungle_Temple) enemies |
+| Bane of s | [Lihzahrd Temple](https://terraria.gamepedia.com/Jungle_Temple) enemies |
 | Bane of the Otherworldly | Otherworldly⁴ enemies |
 | Bane of the Eldritch | Post-[Moon Lord](https://terraria.gamepedia.com/Moon_Lord) enemies |
 
