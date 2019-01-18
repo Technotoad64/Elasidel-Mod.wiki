@@ -21,6 +21,7 @@ Below is a list of class-specific content added in the Elasidel mod that is not 
 
 | Image  | Name | Obtaining | Notes |
 | :----: | :--: | --------- | ----- |
+| ![]() | **Ligninium Sword** | 8 [Ligninium Bars](https://github.com/Technotoad64/Elasidel-Mod/wiki/Crafting-Materials#pre-boss) at a Pre-Hardmode Anvil |
 | ![](https://i.imgur.com/glA9VW9.png) | **Orange Phaseblade** | 15 [Meteorite Bars](https://terraria.gamepedia.com/Meteorite_Bar) and 10 [Amber](https://terraria.gamepedia.com/Amber) at a [Pre-Hardmode Anvil](https://terraria.gamepedia.com/Pre-Hardmode_Anvils) |
 | ![](https://i.imgur.com/3KPIigm.png) | **Ochre Phaseblade** | 15 [Meteorite Bars](https://terraria.gamepedia.com/Meteorite_Bar) and 10 [Citrine]() at a [Pre-Hardmode Anvil](https://terraria.gamepedia.com/Pre-Hardmode_Anvils) |
 | ![](https://i.imgur.com/i6RFqDW.png) | **Lime Phaseblade** | 15 [Meteorite Bars](https://terraria.gamepedia.com/Meteorite_Bar) and 10 [Limestone]() at a [Pre-Hardmode Anvil](https://terraria.gamepedia.com/Pre-Hardmode_Anvils) |
@@ -55,6 +56,7 @@ Below is a list of class-specific content added in the Elasidel mod that is not 
 | Image  | Name | Obtaining | Projectile (if any) | Type | Notes |
 | :----: | :--: | --------- | :-----------------: | :--: | ----- |
 | ![]() | **Ninjato** | Dropped by [King Slime](https://terraria.gamepedia.com/King_Slime) (33% chance) | | Shortsword |
+| ![]() | **Ligninium Dagger** | 7 [Ligninium Bars](https://github.com/Technotoad64/Elasidel-Mod/wiki/Crafting-Materials#pre-boss) at a Pre-Hardmode Anvil | | Shortsword |
 | ![]() | **Red-Noise Razor** | Sold by Traveling Artist | ![]() | [Arkhalis](https://terraria.gamepedia.com/Arkhalis) |
 | ![]() | **Osteoacutid** | Dropped by [Osteoarachnids](https://github.com/Technotoad64/Elasidel-Mod/wiki/Cavern-Expansion#boneyard) |  | Spear | Inflicts [Ossifying](https://github.com/Technotoad64/Elasidel-Mod/wiki/Buffs-and-Debuffs#damaging) |
 | ![]() | **Grayscale Tonfa** | TBA |  | Shortsword | Right-clicking just before being hit by a projectile will deflect it towards the cursor |
