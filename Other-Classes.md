@@ -52,14 +52,14 @@ Below is a list of class-specific content added in the Elasidel mod that is not 
 #### Others
 <details>
 
-| Image  | Name | Obtaining | Projectile (if any) | Notes |
-| :----: | :--: | --------- | :-----------------: | ----- |
+| Image  | Name | Obtaining | Projectile (if any) | Type | Notes |
+| :----: | :--: | --------- | :-----------------: | :--: | ----- |
 | ![]() | **Ninjato** | Dropped by [King Slime](https://terraria.gamepedia.com/King_Slime) (33% chance) | | Shortsword |
-| ![]() | **Red-Noise Razor** | Sold by Traveling Artist | ![]() | Arkhalis |
-| ![]() | **Osteoacutid** | Dropped by [Osteoarachnids](https://github.com/Technotoad64/Elasidel-Mod/wiki/Cavern-Expansion#boneyard) |  | Spear; inflicts [Ossifying](https://github.com/Technotoad64/Elasidel-Mod/wiki/Buffs-and-Debuffs#damaging) |
-| ![]() | **Grayscale Tonfa** | TBA |  | Right-clicking just before being hit by a projectile will deflect it towards the cursor |
-| ![]() | **Chain Spear** | Dropped by [Ares](https://github.com/Technotoad64/Elasidel-Mod/wiki/Olympian-Invasion) |
-| ![](https://i.imgur.com/VqKK7Mp.png) | **Phosphor** | 5 [Light Bulbs](https://github.com/Technotoad64/Elasidel-Mod/wiki/Crafting-Materials#pre-hardmode) and 10 [Macabre Memorium Bars](https://github.com/Technotoad64/Elasidel-Mod/wiki/Crafting-Materials) at a Hardmode Anvil | ![](https://i.imgur.com/wZakus0.png) |
+| ![]() | **Red-Noise Razor** | Sold by Traveling Artist | ![]() | [Arkhalis](https://terraria.gamepedia.com/Arkhalis) |
+| ![]() | **Osteoacutid** | Dropped by [Osteoarachnids](https://github.com/Technotoad64/Elasidel-Mod/wiki/Cavern-Expansion#boneyard) |  | Spear | Inflicts [Ossifying](https://github.com/Technotoad64/Elasidel-Mod/wiki/Buffs-and-Debuffs#damaging) |
+| ![]() | **Grayscale Tonfa** | TBA |  | Shortsword | Right-clicking just before being hit by a projectile will deflect it towards the cursor |
+| ![]() | **Chain Spear** | Dropped by [Ares](https://github.com/Technotoad64/Elasidel-Mod/wiki/Olympian-Invasion) | | [Anchor](https://terraria.gamepedia.com/Anchor) |
+| ![](https://i.imgur.com/VqKK7Mp.png) | **Phosphor** | 5 [Light Bulbs](https://github.com/Technotoad64/Elasidel-Mod/wiki/Crafting-Materials#pre-hardmode) and 10 [Macabre Memorium Bars](https://github.com/Technotoad64/Elasidel-Mod/wiki/Crafting-Materials) at a Hardmode Anvil | ![](https://i.imgur.com/wZakus0.png) | Thrown Flail |
 </details>
 </details>
 
@@ -68,7 +68,7 @@ Below is a list of class-specific content added in the Elasidel mod that is not 
 
 | Image  | Name | Obtaining | Ammo | Notes |
 | :----: | :--: | --------- | ---- | ----- |
-| ![](https://i.imgur.com/lSTZWzl.png) | **Weed Burner** | [Illegal Gun Parts](https://terraria.gamepedia.com/Illegal_Gun_Parts), 25 [Pink Gel](https://terraria.gamepedia.com/Pink_Gel), and 15 [Iron](https://terraria.gamepedia.com/Iron_Bar) or [Lead](https://terraria.gamepedia.com/Lead_Bar) Bars at a [Pre-Hardmode Anvil](https://terraria.gamepedia.com/Pre-Hardmode_Anvils) | [Gel](https://terraria.gamepedia.com/Gel)
+| ![](https://i.imgur.com/lSTZWzl.png) | **Weed Burner** | Dropped by [King Slime](https://terraria.gamepedia.com/King_Slime) (33% chance) | [Gel](https://terraria.gamepedia.com/Gel)
 | ![]() | **Green-Noise Gatling** | Noise Box (Green) at a [Pre-Hardmode Anvil](https://terraria.gamepedia.com/Pre-Hardmode_Anvils) |
 | ![]() | **L1 XM Striker** | Sold by Agent NPC | XM Round | Fires a laser, similarly to the [Space Gun](https://terraria.gamepedia.com/Space_Gun), but deals ranged damage |
 | ![]() | **Duck Launcher** | [Illegal Gun Parts](https://terraria.gamepedia.com/Illegal_Gun_Parts), 25 [Feather](https://terraria.gamepedia.com/Feather)s, and 5 [Souls of Flight](https://terraria.gamepedia.com/Soul_of_Flight) at a [Hardmode Anvil](https://terraria.gamepedia.com/Hardmode_Anvils) | [Duck](https://terraria.gamepedia.com/Duck)s or [Mallard Duck](https://terraria.gamepedia.com/Mallard_Duck)s
