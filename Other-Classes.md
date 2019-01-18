@@ -18,6 +18,7 @@ Below is a list of class-specific content added in the Elasidel mod that is not 
 
 #### Non-Beam Swords
 <details>
+
 | Image  | Name | Obtaining | Notes |
 | :----: | :--: | --------- | ----- |
 | ![](https://i.imgur.com/glA9VW9.png) | **Orange Phaseblade** | 15 [Meteorite Bars](https://terraria.gamepedia.com/Meteorite_Bar) and 10 [Amber](https://terraria.gamepedia.com/Amber) at a [Pre-Hardmode Anvil](https://terraria.gamepedia.com/Pre-Hardmode_Anvils) |
