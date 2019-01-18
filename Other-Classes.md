@@ -54,11 +54,12 @@ Below is a list of class-specific content added in the Elasidel mod that is not 
 
 | Image  | Name | Obtaining | Projectile (if any) | Notes |
 | :----: | :--: | --------- | :-----------------: | ----- |
-| ![]() | **Red-Noise Razor** | Noise Box (Red) at a [Pre-Hardmode Anvil](https://terraria.gamepedia.com/Pre-Hardmode_Anvils) |
-| ![]() | **Osteoacutid** | Dropped by [Osteoarachnids](https://github.com/Technotoad64/Elasidel-Mod/wiki/Cavern-Expansion#boneyard) | Spear, inflicts [Ossifying](https://github.com/Technotoad64/Elasidel-Mod/wiki/Buffs-and-Debuffs#damaging) |
-| ![]() | **Grayscale Tonfa** | TBA | Right-clicking just before being hit by a projectile will deflect it towards the cursor |
-| ![](https://i.imgur.com/VqKK7Mp.png) | **Phosphorous** | 5 [Light Bulbs](https://github.com/Technotoad64/Elasidel-Mod/wiki/Crafting-Materials#pre-hardmode) and 10 [Macabre Memorium Bars](https://github.com/Technotoad64/Elasidel-Mod/wiki/Crafting-Materials#pre-plantera) at a Hardmode Anvil | ![](https://i.imgur.com/wZakus0.png) |
+| ![]() | **Ninjato** | Dropped by [King Slime](https://terraria.gamepedia.com/King_Slime) (33% chance) | | Shortsword |
+| ![]() | **Red-Noise Razor** | Sold by Traveling Artist | ![]() | Arkhalis |
+| ![]() | **Osteoacutid** | Dropped by [Osteoarachnids](https://github.com/Technotoad64/Elasidel-Mod/wiki/Cavern-Expansion#boneyard) |  | Spear; inflicts [Ossifying](https://github.com/Technotoad64/Elasidel-Mod/wiki/Buffs-and-Debuffs#damaging) |
+| ![]() | **Grayscale Tonfa** | TBA |  | Right-clicking just before being hit by a projectile will deflect it towards the cursor |
 | ![]() | **Chain Spear** | Dropped by [Ares](https://github.com/Technotoad64/Elasidel-Mod/wiki/Olympian-Invasion) |
+| ![](https://i.imgur.com/VqKK7Mp.png) | **Phosphor** | 5 [Light Bulbs](https://github.com/Technotoad64/Elasidel-Mod/wiki/Crafting-Materials#pre-hardmode) and 10 [Macabre Memorium Bars](https://github.com/Technotoad64/Elasidel-Mod/wiki/Crafting-Materials) at a Hardmode Anvil | ![](https://i.imgur.com/wZakus0.png) |
 </details>
 </details>
 
