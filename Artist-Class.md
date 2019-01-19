@@ -103,7 +103,7 @@ The Artist class has two main types of weapons: Scribblers and Painters. All wea
 
 | Image  | Name | Obtaining | Other | Tooltip | Projectile | Fluidity | Permanence | Setting Time |
 | :----: | :--: | --------- | :---: | ------- | :--------: | -------- | ---------- | ------------ |
-| ![]() | **Carnauba Crayon**  | [Carnauba Wax](https://github.com/Technotoad64/Elasidel-Mod/wiki/Crafting-Materials#pre-boss) | | | | Low | Medium | Medium |
+| ![]() | **Carnauba Crayon**  | 12 [Carnauba Wax](https://github.com/Technotoad64/Elasidel-Mod/wiki/Crafting-Materials#pre-boss) | | | | Low | Medium | Medium |
 | ![]() | **Red Shellac Crayon**  | [Red Husk](https://terraria.gamepedia.com/Red_Husk) | | | | Low | Medium | Medium |
 | ![]() | **Cyan Shellac Crayon**  | [Cyan Husk](https://terraria.gamepedia.com/Cyan_Husk) | | | | Low | Medium | Medium |
 | ![]() | **Violet Shellac Crayon**  | [Violet Husk](https://terraria.gamepedia.com/Violet_Husk) | | | | Low | Medium | Medium |
