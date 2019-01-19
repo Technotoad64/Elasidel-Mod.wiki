@@ -43,8 +43,9 @@ Below is a list of all bosses added in the Elasidel mod.
 </details>
 
 ## Van Ghost
-![](https://i.imgur.com/Whww5vP.gif)
 <details>
+
+![](https://i.imgur.com/Whww5vP.gif)
 
 > _Post-[Plantera](https://terraria.gamepedia.com/Plantera) [Dungeon](https://terraria.gamepedia.com/Dungeon) Boss_
 
@@ -77,6 +78,8 @@ Below is a list of all bosses added in the Elasidel mod.
 | Image | Name | Quantity | Rate |
 | :---: | :--: | :------: | :--: |
 | ![](https://i.imgur.com/HdZ8pPd.png) | **Spectoplasm** | 15-25 | 100% |
+| ![](https://i.imgur.com/azx6rOs.png) | **Van Ghost Mask** | 1 | 15% |
+| ![](https://i.imgur.com/w1noSRt.png) | **Van Ghost Trophy** | 1 | 10% |
 
 </details>
 </details>
