@@ -43,7 +43,7 @@ Below is a list of all bosses added in the Elasidel mod.
 </details>
 
 ## Van Ghost
-![](https://i.imgur.com/Whww5vP.gifv)
+![](https://i.imgur.com/Whww5vP.gif)
 <details>
 
 > _Post-[Plantera](https://terraria.gamepedia.com/Plantera) [Dungeon](https://terraria.gamepedia.com/Dungeon) Boss_
