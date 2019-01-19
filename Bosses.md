@@ -1,12 +1,50 @@
 Below is a list of all bosses added in the Elasidel mod.
 
+## ![]() Ice Cubist
+<details>
+
+![]()
+
+> _Post-[Skeletron](https://terraria.gamepedia.com/Skeletron) [Snow](https://terraria.gamepedia.com/Snow_biome) Boss_
+
+> **Damage**: TBA/<u>_TBA_</u>
+
+> **Max Life**: TBA/<u>_TBA_</u>
+
+> **Defense**: TBA/<u>_TBA_</u>
+
+> **KB Resist**: 100%
+
+> **Immune to**: [![Broken Armor](https://d1u5p3l4wpay3k.cloudfront.net/terraria_gamepedia/d/d5/Broken_Armor.png?version=34cdbfe403173830e4e57330f26b5970)](https://terraria.gamepedia.com/Broken_Armor) [![Weak](https://d1u5p3l4wpay3k.cloudfront.net/terraria_gamepedia/e/e9/Weak.png?version=f0cbec9decc1df2fa4123d13f2662932)](https://terraria.gamepedia.com/Weak)
+
+**Spawn**: 
+
+**Description**: 
+
+**Attacks**: 
+* 
+* <u>__</u>
+
+**Lore**: 
+
+### Drops
+
+<details>
+
+| Image | Name | Quantity | Rate |
+| :---: | :--: | :------: | :--: |
+| ![]() | **[Ancient Titanium Scrap](https://github.com/Technotoad64/Elasidel-Mod/wiki/Crafting-Materials#post-boss)** | 45-75 | 100% |
+| ![]() | **<u>_[]()_</u>** | 1 | <u>_100%_</u> |
+</details>
+</details>
+
 ## ![]() Lord Chitin
 
 <details>
 
 ![]()
 
-> _Post-[Queen Bee](https://terraria.gamepedia.com/Queen_Bee) Mushroom biome boss_
+> _Post-[Skeletron](https://terraria.gamepedia.com/Skeletron) Mushroom biome boss_
 
 > **Damage**: TBA/<u>_TBA_</u>
 
@@ -18,7 +56,7 @@ Below is a list of all bosses added in the Elasidel mod.
 
 > **Immune to**: [![Poisoned](https://d1u5p3l4wpay3k.cloudfront.net/terraria_gamepedia/1/11/Poisoned.png?version=05d20a8cccf1161cf713c24edbf37e76)](https://terraria.gamepedia.com/Poisoned)
 
-**Spawn**: Summoned by using a ![]() Mushstrosity (3 Glowing Mushrooms and 5 Silk at an [Altar](https://terraria.gamepedia.com/Altar)) in any [Mushroom biome](https://terraria.gamepedia.com/Mushroom_Biome)
+**Spawn**: Summoned by using a ![]() Mushstrosity (8 [Glowing Mushrooms](https://terraria.gamepedia.com/Glowing_Mushroom) and 5 [Bones](https://terraria.gamepedia.com/Bone) at an [Altar](https://terraria.gamepedia.com/Altar)) in any [Mushroom biome](https://terraria.gamepedia.com/Mushroom_Biome)
 
 **Description**: [This](https://cdn.discordapp.com/attachments/414030761021145091/471745548257591296/20180725_132607.jpg)
 
@@ -35,7 +73,7 @@ Below is a list of all bosses added in the Elasidel mod.
 
 | Image | Name | Quantity | Rate |
 | :---: | :--: | :------: | :--: |
-| ![]() | **Fungal Chitin** | 15-25 | 100% |
+| ![]() | **[Fungal Chitin](https://github.com/Technotoad64/Elasidel-Mod/wiki/Crafting-Materials#post-boss)** | 15-25 | 100% |
 | ![]() | **Pileus** | 1 | 33% |
 | ![]() | **Fungal Wand** | 1 | 33% |
 | ![]() | **Mycelium-Fiber Roundrush** | 1 | 33% |
@@ -86,14 +124,13 @@ Below is a list of all bosses added in the Elasidel mod.
 | ![](https://i.imgur.com/w1noSRt.png) | **Van Ghost Trophy** | 1 | 10% |
 | ![](https://i.imgur.com/g44mzHU.png) | **Ghostly Ear** | 1 | 5% |
 | ![]() | **<u>_[Octarin](https://github.com/Technotoad64/Elasidel-Mod/wiki/Artist-Class#accessories)_</u>** | 1 | <u>_100%_</u> |
+</details>
+</details>
 
-</details>
-</details>
- 
- 
-## The Constrictor
-![](https://cdn.discordapp.com/attachments/414030761021145091/460274685675044865/Gravedigger_head.png)
+## ![]() Monochromstrictor
 <details>
+
+![](https://cdn.discordapp.com/attachments/414030761021145091/460274685675044865/Gravedigger_head.png)
 
 > _Post-[Mechanical Trio](https://terraria.gamepedia.com/Mechanical_Bosses) Boss_
 
@@ -116,14 +153,10 @@ Below is a list of all bosses added in the Elasidel mod.
 **Lore**: TBA...
 
 ### Drops
-
 <details>
 
 | Image | Name | Quantity | Rate |
 | :---: | :--: | :------: | :--: |
 | ![]() | **Gray Scale** | 15-25 | 100% |
-
 </details>
-
 </details>
-
