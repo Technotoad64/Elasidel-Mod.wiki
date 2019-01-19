@@ -42,7 +42,7 @@ Below is a list of all bosses added in the Elasidel mod.
 
 </details>
 
-## Van Ghost
+## ![](https://i.imgur.com/OAxb27L.png)  Van Ghost
 <details>
 
 ![](https://i.imgur.com/Whww5vP.gif)
@@ -80,6 +80,7 @@ Below is a list of all bosses added in the Elasidel mod.
 | ![](https://i.imgur.com/HdZ8pPd.png) | **Spectoplasm** | 15-25 | 100% |
 | ![](https://i.imgur.com/azx6rOs.png) | **Van Ghost Mask** | 1 | 15% |
 | ![](https://i.imgur.com/w1noSRt.png) | **Van Ghost Trophy** | 1 | 10% |
+| ![](https://i.imgur.com/g44mzHU.png) | **Ghostly Ear** | 1 | 5% |
 
 </details>
 </details>
