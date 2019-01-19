@@ -78,9 +78,12 @@ Below is a list of all bosses added in the Elasidel mod.
 | Image | Name | Quantity | Rate |
 | :---: | :--: | :------: | :--: |
 | ![](https://i.imgur.com/HdZ8pPd.png) | **Spectoplasm** | 15-25 | 100% |
+| ![](https://i.imgur.com/ADkaHL6.png) | **[Van Ghost's Roundbrush](https://github.com/Technotoad64/Elasidel-Mod/wiki/Artist-Class#paint-based)** | 33% |
+| ![]() | **[Faber-Castell Pencil](https://github.com/Technotoad64/Elasidel-Mod/wiki/Artist-Class#other-pencils)**  | 33% |
 | ![](https://i.imgur.com/azx6rOs.png) | **Van Ghost Mask** | 1 | 15% |
 | ![](https://i.imgur.com/w1noSRt.png) | **Van Ghost Trophy** | 1 | 10% |
 | ![](https://i.imgur.com/g44mzHU.png) | **Ghostly Ear** | 1 | 5% |
+| ![]() | **<u>_[Octarin](https://github.com/Technotoad64/Elasidel-Mod/wiki/Artist-Class#accessories)_</u>** | 1 | <u>_100%_</u> |
 
 </details>
 </details>
