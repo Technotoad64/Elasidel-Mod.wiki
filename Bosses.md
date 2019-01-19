@@ -25,7 +25,7 @@ Below is a list of all bosses added in the Elasidel mod.
 * Raises shell, releasing seeking Shroomlets (similar to [Fungi Spore](https://terraria.gamepedia.com/Fungi_Spore)), which have 10hp and 5 defense; aura is inactive during this attack. 
 * Charges forward, leaving damaging mushroom trail (similar to [Hammush](https://terraria.gamepedia.com/Hammush) or [Mushroom Spear](https://terraria.gamepedia.com/Mushroom_Spear)); stops if hits a wall of solid blocks or tactile barriers. <u>_Charges the other direction instead of stopping._</u>
 
-**Lore**: Queen Bee, ruler of the insect kingdom, presides over all the six-legged arthropods of Terraria. The Jungle, the seat of her power, flourishes in the light of day, extending far and wide. But scattered throughout the underground, hidden in the darkness, there are those not satisfied with her rule. They are the beetles, heavier in armor, greater in guile, banished from the jungle for their strange and forbidden experimentations with mana and lifeforce energy. Their new homes are their artificially-created fungal "jungles", with vegetation feeding from arcane power, rather than light. And their leader is Lord Chitin, the lord of beetles and master of illusion, plotting for the day that his forces will become strong enough to retake their native lands—the day he will become king...
+**Lore**: Queen Bee, ruler of the insect kingdom, presides over all the six-legged arthropods of Terraria. The Jungle, the seat of her power, flourishes in the light of day, extending far and wide. But scattered throughout the underground, hidden in the darkness, there are those who oppose her rule. They are the beetles, heavier in armor, greater in guile, banished from the jungle for their strange and forbidden experiments with mana and lifeforce. Their new homes are their artificially-created fungal "jungles", with vegetation feeding from arcane power, rather than light. Lord Chitin, the lord of beetles and master of illusion, plots for the day that his forces will become strong enough to retake their native lands—the day he will become king...
 
 ### Drops
 
@@ -82,7 +82,7 @@ Below is a list of all bosses added in the Elasidel mod.
 </details>
  
  
-## Memorium Constrictor
+## The Constrictor
 ![](https://cdn.discordapp.com/attachments/414030761021145091/460274685675044865/Gravedigger_head.png)
 <details>
 
