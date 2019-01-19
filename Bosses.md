@@ -1,8 +1,10 @@
 Below is a list of all bosses added in the Elasidel mod.
 
-## Lord Chitin
-![]()
+## ![]() Lord Chitin
+
 <details>
+
+![]()
 
 > _Post-[Queen Bee](https://terraria.gamepedia.com/Queen_Bee) Mushroom biome boss_
 
