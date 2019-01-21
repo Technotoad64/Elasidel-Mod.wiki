@@ -142,8 +142,8 @@ Crafted from 15 [**Wood**](Terraria.gamepedia.com/Wood) (any), 15 [**Wire**](htt
 | :--: | :----: | :--: | --------- | ----- |
 | ![](https://i.imgur.com/BY8yGZ3.png) | ![](https://i.imgur.com/eWLfdLH.png) | Pink Banner | 1 wide × 3 high | 3 [Silk](https://terraria.gamepedia.com/Silk) at a [Loom](https://terraria.gamepedia.com/Loom)
 | ![](https://i.imgur.com/cKVoHNV.png) | ![](https://i.imgur.com/ytA6OCA.png) | White Banner | 1 wide × 3 high | 3 [Silk](https://terraria.gamepedia.com/Silk) at a [Loom](https://terraria.gamepedia.com/Loom)
-| ![]() | ![]() | Enlightened Banner | 1 wide × 3 high | A Green Banner at a [Loom](https://terraria.gamepedia.com/Loom)
-| ![]() | ![]() | Resistance Banner | 1 wide × 3 high | A Blue Banner at a [Loom](https://terraria.gamepedia.com/Loom)
+| ![](https://i.imgur.com/H3XzTJ8.png) | ![](https://i.imgur.com/3IZxJmd.png) | Enlightened Banner | 1 wide × 3 high | A Green Banner at a [Loom](https://terraria.gamepedia.com/Loom)
+| ![](https://i.imgur.com/PFgGS1B.png) | ![](https://i.imgur.com/mrHBhA7.png) | Resistance Banner | 1 wide × 3 high | A Blue Banner at a [Loom](https://terraria.gamepedia.com/Loom)
 </details>
 
 ## Miscellaneous 
