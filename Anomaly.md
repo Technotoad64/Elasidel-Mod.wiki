@@ -2,7 +2,7 @@ An Anomaly is an event that occurs rarely if at least one player in the world ha
 
 During an Anomaly, unique enemies spawn at very high rates, even near NPCs. The event lasts for one entire night, from sunset to sunrise, if not completed. The moon is not visible, causing the ambient light level to drop to nearly zero.
 
-An Anomaly is announced at sundown with the status message, "Exotic Mana Portals are running hot!" The event only affects the surface layer, and can be avoided by traveling underground.
+An Anomaly is announced at sundown with the status message, "An Anomaly has begun!" The event only affects the surface layer, and can be avoided by traveling underground.
 
 ## Rewards
 
