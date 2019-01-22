@@ -24,16 +24,17 @@ Sleepers function identically to vanilla yoyos.
 | :---: | :--: | --------- | ----- | :--------: |
 | ![](https://i.imgur.com/2T2JrnQ.png) | **Yomega Brain of Cthulhu** | Dropped by [Crimson Hearts](https://terraria.gamepedia.com/Crimson_Heart) | Inflicts [Sickly](https://github.com/Technotoad64/Elasidel-Mod/wiki/Buffs-and-Debuffs#debuffs) | ![](https://i.imgur.com/zCYKknS.png)
 | ![](https://i.imgur.com/4edYVIu.png) | **Colour Out of Space** | 10 [Demonite Bars](https://terraria.gamepedia.com/Demonite_Bar) and 5 [Shadow Scales](https://terraria.gamepedia.com/Shadow_Scale) | Inflicts [Poisoned](https://terraria.gamepedia.com/Poisoned) | ![](https://i.imgur.com/iXrbmCO.png)
-| ![](https://i.imgur.com/dc9SWf8.png) | **Natalicium**  | Crafted from a [Wooden Yoyo](https://terraria.gamepedia.com/Wooden_Yoyo) and [Confetti](https://terraria.gamepedia.com/Confetti) at a [Work Bench](https://terraria.gamepedia.com/Work_Bench) | Releases confetti projectiles while used | ![](https://i.imgur.com/si9kIcD.png)
-| ![](https://i.imgur.com/209mHsL.png) | **Mayday**  | Crafted from a [Wooden Yoyo](https://terraria.gamepedia.com/Wooden_Yoyo) and [Meteorite Bars](https://terraria.gamepedia.com/Meteorite_Bar) at a [Work Bench](https://terraria.gamepedia.com/Work_Bench) | Inflicts [On Fire](https://terraria.gamepedia.com/On_Fire!) |![](https://i.imgur.com/4ask7iT.png)
+| ![](https://i.imgur.com/dc9SWf8.png) | **Natalicium**  | Sold by [Party Girl](https://terraria.gamepedia.com/Party_Girl) | Releases confetti projectiles while used | ![](https://i.imgur.com/si9kIcD.png)
+| ![](https://i.imgur.com/209mHsL.png) | **Mayday**  | Crafted from [Meteorite Bars](https://terraria.gamepedia.com/Meteorite_Bar) at a Pre-Hardmode Anvil | Inflicts [On Fire](https://terraria.gamepedia.com/On_Fire!) |![](https://i.imgur.com/4ask7iT.png)
 | ![](https://i.imgur.com/p3GXbrs.png) | **Chasm** | Crafted from a [Malaise](https://terraria.gamepedia.com/Malaise)/[Artery](https://terraria.gamepedia.com/Artery), [Amazon](https://terraria.gamepedia.com/Amazon), [Valor](https://terraria.gamepedia.com/Valor), and [Cascade](https://terraria.gamepedia.com/Cascade) at a [Demon](https://terraria.gamepedia.com/Altar)/[Crimson](https://terraria.gamepedia.com/Altar) Altar |  | ![](https://i.imgur.com/y3SL9x3.png)
-| ![](https://i.imgur.com/UTcj3tQ.png) | **Detonation**  | Crafted from a [Wooden Yoyo](https://terraria.gamepedia.com/Wooden_Yoyo) and [Explosive Powder](https://terraria.gamepedia.com/Explosive_Powder?version=0cbec5ebd37e11b108e09bb8f37bdc30) at a [Work Bench](https://terraria.gamepedia.com/Work_Bench) | Explodes on every fifth hit | ![](https://i.imgur.com/UV8uVWK.png)
+| ![](https://i.imgur.com/UTcj3tQ.png) | **Detonation**  | Crafted from [Explosive Powder](https://terraria.gamepedia.com/Explosive_Powder) at a Pre-Hardmode Anvil | Explodes on every fifth hit | ![](https://i.imgur.com/UV8uVWK.png)
 | ![](https://i.imgur.com/sSbUB2Y.png) | **Pearlwood Yoyo** | Crafted from 10 [Pearlwood](https://terraria.gamepedia.com/Pearlwood) and 20 [Cobwebs](https://terraria.gamepedia.com/Cobweb) at a [Work Bench](https://terraria.gamepedia.com/Work_Bench) |  | ![](https://i.imgur.com/2um4BY5.png) |
-| ![](https://i.imgur.com/tOzsfNp.png) | **Aurum**  | Crafted from a [Wooden Yoyo](https://terraria.gamepedia.com/Wooden_Yoyo) and [Gold Dust](https://terraria.gamepedia.com/Gold_Dust) at a [Work Bench](https://terraria.gamepedia.com/Work_Bench) | Inflicts [Midas](https://terraria.gamepedia.com/Midas) | ![](https://i.imgur.com/UZA2Kus.png)
+| ![](https://i.imgur.com/tOzsfNp.png) | **Aurum**  | Crafted from [Gold Dust](https://terraria.gamepedia.com/Gold_Dust) at a Pre-Hardmode Anvil | Inflicts [Midas](https://terraria.gamepedia.com/Midas) | ![](https://i.imgur.com/UZA2Kus.png)
 | ![](https://i.imgur.com/yiZnJeV.png) | **Apostolic** | Crafted from 12 [Hallowed Bars](https://terraria.gamepedia.com/Hallowed_Bar) at a [Mythril](https://terraria.gamepedia.com/Hardmode_Anvils)/[Orichalcum](https://terraria.gamepedia.com/Hardmode_Anvils) Anvil |  | ![](https://i.imgur.com/t2t8UUV.png)
-| ![](https://i.imgur.com/X6ZprNe.png) | **Victorian**  | Crafted from a [Wooden Yoyo](https://terraria.gamepedia.com/Wooden_Yoyo) and [Cogs](https://terraria.gamepedia.com/Cog) at a [Work Bench](https://terraria.gamepedia.com/Work_Bench) | Spreads damaging cogs on the ground on hit | ![](https://i.imgur.com/6NYZyv1.png)
-| ![](https://i.imgur.com/cGmGrM8.png) | **Cyber**  | Crafted from a [Wooden Yoyo](https://terraria.gamepedia.com/Wooden_Yoyo) and [Nanites](https://terraria.gamepedia.com/Nanites) at a [Work Bench](https://terraria.gamepedia.com/Work_Bench) | Inflicts [Confused](https://terraria.gamepedia.com/Confused) | ![](https://i.imgur.com/rg7HE1E.png)
-| ![]() | **Phlegmatic** | TBA at an [ Manipulator](https://terraria.gamepedia.com/Ancient_Manipulator) | TBA | ![]() |
+| ![](https://i.imgur.com/X6ZprNe.png) | **Victorian**  | Crafted from [Cogs](https://terraria.gamepedia.com/Cog) at a [Mythril](https://terraria.gamepedia.com/Hardmode_Anvils)/[Orichalcum](https://terraria.gamepedia.com/Hardmode_Anvils) Anvil | Spreads damaging cogs on the ground on hit | ![](https://i.imgur.com/6NYZyv1.png)
+| ![](https://i.imgur.com/cGmGrM8.png) | **Cyber**  | Crafted from [Nanites](https://terraria.gamepedia.com/Nanites) at a [Mythril](https://terraria.gamepedia.com/Hardmode_Anvils)/[Orichalcum](https://terraria.gamepedia.com/Hardmode_Anvils) Anvil | Inflicts [Confused](https://terraria.gamepedia.com/Confused) on direct hit; shoots a laser at the cursor every three seconds | ![](https://i.imgur.com/rg7HE1E.png)
+| ![]() | **Miraculous** | Dropped by [Golem](https://terraria.gamepedia.com/Golem) | Right click to release [Stars](https://terraria.gamepedia.com/Star) and [Hearts](https://terraria.gamepedia.com/Heart) at the cursor's location; this inflicts [Mana](https://terraria.gamepedia.com/Mana_Sickness) and [Potion](https://terraria.gamepedia.com/Potion_Sickness) Sickness and can't be done while either debuff is active | ![]() |
+| ![]() | **Phlegmatic** | TBA at an [Ancient Manipulator](https://terraria.gamepedia.com/Ancient_Manipulator) | TBA | ![]() |
 </details>
 
 #### Baneful Progression
@@ -69,7 +70,7 @@ Freehands function like sleepers, except the cursor-controlled projectile has th
 | ![](https://i.imgur.com/SnPeLpO.png) | **True Apostolic**  | Crafted from a [Broken Hero Sword](https://terraria.gamepedia.com/Broken_Hero_Sword) and an Apostolic at a [Mythril](https://terraria.gamepedia.com/Hardmode_Anvils)/[Orichalcum](https://terraria.gamepedia.com/Hardmode_Anvils) Anvil | Creates a [True Excalibur](https://terraria.gamepedia.com/True_Excalibur) sword beam every 4 seconds towards the cursor | ![](https://i.imgur.com/qFF6wYR.png) ![](https://i.imgur.com/E2sQ8nb.png)
 | ![](https://i.imgur.com/ISUDEaC.png) | **Cirque du Monde**  | Crafted from a True Chasm and a True Apostolic at a [Mythril](https://terraria.gamepedia.com/Hardmode_Anvils)/[Orichalcum](https://terraria.gamepedia.com/Hardmode_Anvils) Anvil | Creates a [Terra Blade](https://terraria.gamepedia.com/Terra_Blade) sword beam every 2 seconds towards the cursor | ![](https://i.imgur.com/QkZbLxX.png) ![](https://i.imgur.com/ZqNegZw.png)
 | ![]() | **Sage Sage**  | Found in Forest biome chest in the Dungeon | TBA |
-| ![](https://i.imgur.com/yTYYwnI.png) | **Hydrargyrum**  | Crafted from 18 [Mercurial Fragments](https://github.com/Technotoad64/Elasidel-Mod/wiki/Crafting-Materials#post-lunatic-cultist) at an [ Manipulator](https://terraria.gamepedia.com/Ancient_Manipulator) | Inflicts [Mercury Sickness](https://github.com/Technotoad64/Elasidel-Mod/wiki/Buffs-and-Debuffs) every 5 hits | ![](https://i.imgur.com/qRF4onW.png) ![](https://i.imgur.com/dTyiSGQ.png) |
+| ![](https://i.imgur.com/yTYYwnI.png) | **Hydrargyrum**  | Crafted from 18 [Mercurial Fragments](https://github.com/Technotoad64/Elasidel-Mod/wiki/Crafting-Materials#post-lunatic-cultist) at an [Ancient Manipulator](https://terraria.gamepedia.com/Ancient_Manipulator) | Inflicts [Mercury Sickness](https://github.com/Technotoad64/Elasidel-Mod/wiki/Buffs-and-Debuffs) every 5 hits | ![](https://i.imgur.com/qRF4onW.png) ![](https://i.imgur.com/dTyiSGQ.png) |
 | ![]() | **Humorous** | TBA | TBA | ![]() |
 | ![]() | **Temperamental** | TBA | TBA | ![]() |
 </details>
@@ -111,8 +112,8 @@ Spinners are deployed on click, traveling along the floor, whether solid tile or
 | ![](https://i.imgur.com/xOzY0lZ.png) | **Brass Platter** | 26 [Cogs](https://terraria.gamepedia.com/Cog) at a [Hardmode Anvil](https://terraria.gamepedia.com/Hardmode_Anvils) | Three tiles tall | ![]() |
 | ![]() | **Plutonic Platter** | 20 Charoite Shards at a [Hardmode Anvil](https://terraria.gamepedia.com/Hardmode_Anvils) | Three tiles tall, shatters on hitting a wall, dealing damage in an area | ![]() |
 | ![]() | **Pião Ardente** | Crafted from 10 [Scorching Memorium Bars](https://github.com/Technotoad64/Elasidel-Mod/wiki/Crafting-Materials#pre-plantera) at a Hardmode Anvil |
-| ![]() | **Lihzahrd Earthenware** | 30 [Lihzahrd Brick](https://terraria.gamepedia.com/Lihzahrd_Brick) at a [Hardmode Anvil](https://terraria.gamepedia.com/Hardmode_Anvils) | Three tiles tall, shatters on hitting a wall, dealing damage in an area | ![]() |
-| ![]() | **Choleric** | TBA at an [ Manipulator](https://terraria.gamepedia.com/Ancient_Manipulator) | TBA | ![]() |
+| ![]() | **Lihzahrd Earthenware** | Dropped by [Golem](https://terraria.gamepedia.com/Golem) | Three tiles tall, shatters on hitting a wall, dealing damage in an area | ![]() |
+| ![]() | **Choleric** | TBA at an [Ancient Manipulator](https://terraria.gamepedia.com/Ancient_Manipulator) | TBA | ![]() |
 </details>
 
 ### Loopers
@@ -123,17 +124,17 @@ Loopers constantly orbit the player while in use, with the radius of the orbit d
 
 | Image | Name | Obtaining | Other | Projectiles |
 | :---: | :--: | --------- | ----- | :---------: |
-| ![](https://i.imgur.com/aSQmxnL.png) | **Shadow Orbit**  | Crafted from a [Ball O' Hurt](https://terraria.gamepedia.com/Ball_O%27_Hurt) at a [Work Bench](https://terraria.gamepedia.com/Work_Benches) |  | 1 ![](https://i.imgur.com/An0rVUZ.png) |
-| ![](https://i.imgur.com/FxAoQyk.png) | **Die Schnitzel**  | Crafted from a [The Meatball](https://terraria.gamepedia.com/The_Meatball) at a [Work Bench](https://terraria.gamepedia.com/Work_Benches) |  | 1 ![](https://i.imgur.com/mpGC76x.png)
+| ![](https://i.imgur.com/aSQmxnL.png) | **Shadow Orbit**  | Dropped by [Shadow Orbs](https://terraria.gamepedia.com/Shadow_Orb) |  | 1 ![](https://i.imgur.com/An0rVUZ.png) |
+| ![](https://i.imgur.com/FxAoQyk.png) | **Die Schnitzel**  | Crafted from a 10 [Crimtane Bars](https://terraria.gamepedia.com/Crimtane_Bar) and 5 [Tissue Samples](https://terraria.gamepedia.com/Tissue_Sample) |  | 1 ![](https://i.imgur.com/mpGC76x.png)
 | ![](https://i.imgur.com/SGlOnzd.png) | **Altitude** | Crafted from 10 [Feathers](https://terraria.gamepedia.com/Feather) and 5 [Fallen Stars](https://terraria.gamepedia.com/Fallen_Star) at an [Iron](https://terraria.gamepedia.com/Pre-Hardmode_Anvils)/[Lead](https://terraria.gamepedia.com/Pre-Hardmode_Anvils) [Anvil](https://terraria.gamepedia.com/Pre-Hardmode_Anvils) |  | 1 ![](https://i.imgur.com/eXsHxWy.png)
-| ![](https://i.imgur.com/6gkGXh5.png) | **Duolunic**  | Crafted from a [Blue Moon](https://terraria.gamepedia.com/Blue_Moon) at a [Work Bench](https://terraria.gamepedia.com/Work_Benches) | Emits Light | 2 ![](https://i.imgur.com/MtO4nYX.png) |
-| ![](https://i.imgur.com/Kx565i0.png) | **Heliorage**  | Crafted from a [Sunfury](https://terraria.gamepedia.com/Sunfury) at a [Work Bench](https://terraria.gamepedia.com/Work_Benches) | Emits light and has a 10% chance to inflict [On Fire!](https://terraria.gamepedia.com/On_Fire!) | 3 ![](https://i.imgur.com/Xro5ytL.png)
-| ![](https://cdn.discordapp.com/attachments/415678470417416202/423593145499123713/De_Wae.png) | **Sebonzakura**  | Crafted from a [Dao of Pow](https://terraria.gamepedia.com/Dao_of_Pow) at a [Hardmode Anvil](https://terraria.gamepedia.com/Hardmode_Anvils) | 15% chance to inflict [Confused](https://terraria.gamepedia.com/Confused) on hit | 2 ![](https://i.imgur.com/IHXlZUP.png) |
+| ![](https://i.imgur.com/6gkGXh5.png) | **Duolunic**  | Found in [Dungeon Chests](https://terraria.gamepedia.com/Gold_Chest#Dungeon) or crafted from an [Ancient Cobalt Bar](https://github.com/Technotoad64/Elasidel-Mod/wiki/Crafting-Materials#post-boss) | Emits Light | 2 ![](https://i.imgur.com/MtO4nYX.png) |
+| ![](https://i.imgur.com/Kx565i0.png) | **Heliorage**  | Found in [Shadow Chests](https://terraria.gamepedia.com/Shadow_Chest) | Emits light and inflicts [On Fire!](https://terraria.gamepedia.com/On_Fire!) | 3 ![](https://i.imgur.com/Xro5ytL.png)
+| ![](https://cdn.discordapp.com/attachments/415678470417416202/423593145499123713/De_Wae.png) | **Sebonzakura**  | Crafted from a [Dark Shard](https://terraria.gamepedia.com/Dark_Shard), a [Light Shard](https://terraria.gamepedia.com/Light_Shard), 7 [Souls of Night](https://terraria.gamepedia.com/Soul_of_Night), and 7 [Souls of Light](https://terraria.gamepedia.com/Soul_of_Light) at a [Hardmode Anvil](https://terraria.gamepedia.com/Hardmode_Anvils) | 20% chance to inflict [Confused](https://terraria.gamepedia.com/Confused) on hit | 2 ![](https://i.imgur.com/IHXlZUP.png) |
 | ![]() | **Alaskan** | Crafted from 10 [Frigid Memorium Bars](https://github.com/Technotoad64/Elasidel-Mod/wiki/Crafting-Materials#pre-plantera) at a Hardmode Anvil | Projectiles orbit in opposite directions | 2 ![]() |
-| ![](https://i.imgur.com/63CPnO1.png) | **Luminous**  | Crafted from a [Phosphorous](https://github.com/Technotoad64/Elasidel-Mod/wiki/Other-Classes) at a [Hardmode Anvil](https://terraria.gamepedia.com/Hardmode_Anvils) | Emits very bright light | 3 ![]() |
-| ![](https://i.imgur.com/5Lx66ZG.png) | **Floral**  | Crafted from a [Flower Pow](https://terraria.gamepedia.com/Flower_Pow) at a [Hardmode Anvil](https://terraria.gamepedia.com/Hardmode_Anvils) | Can shoot damaging petals at the enemy every 4 seconds (Creates a spread of 3 petals after [Golem](https://terraria.gamepedia.com/Golem) has been defeated) | 3 ![](https://i.imgur.com/8Vz9Sxx.png) |
+| ![](https://i.imgur.com/5Lx66ZG.png) | **Floral**  | Dropped by [Plantera](https://terraria.gamepedia.com/Plantera) (15% chance) | Can shoot damaging petals at the enemy every 4 seconds (Creates a spread of 3 petals after [Golem](https://terraria.gamepedia.com/Golem) has been defeated) | 3 ![](https://i.imgur.com/8Vz9Sxx.png) |
 | ![](https://i.imgur.com/06rJeK1.png) | **The Outsider**  | Dropped by [Martian Saucer](https://terraria.gamepedia.com/Martian_Saucer) | Creates an [Electrosphere](https://terraria.gamepedia.com/Electrosphere_Launcher) around the player as a shield when used. | 1 ![](https://i.imgur.com/2XpxycM.png) |
-| ![](https://i.imgur.com/lqIIfKw.png) | **Sanguine** | TBA at an [ Manipulator](https://terraria.gamepedia.com/Ancient_Manipulator) | TBA | 4 ![]() |
+| ![](https://i.imgur.com/63CPnO1.png) | **Luminous**  | Crafted from Macabre Memorium at a [Hardmode Anvil](https://terraria.gamepedia.com/Hardmode_Anvils) | Emits very bright light | 4 ![]() |
+| ![](https://i.imgur.com/lqIIfKw.png) | **Sanguine** | TBA at an [Ancient Manipulator](https://terraria.gamepedia.com/Ancient_Manipulator) | TBA | 4 ![]() |
 </details>
 
 ### Off-strings
@@ -144,15 +145,15 @@ Off-strings are thrown and cannot be used again until they return, like boomeran
 
 | Image | Name | Obtaining | Other | Projectile |
 | :---: | :--: | --------- | ----- | :--------: |
-| ![](https://i.imgur.com/NQJ2Px3.png) | **Nativitatis**  | Crafted from a [Fruitcake Chakram](https://terraria.gamepedia.com/Fruitcake_Chakram) at a [Work Bench](https://terraria.gamepedia.com/Work_Benches) |  | 1 ![](https://i.imgur.com/ebF6KAO.png) |
-| ![](https://i.imgur.com/Rsfe0Kz.png) | **Timor Tredecim**  | Crafted from a [Bloody Machete](https://terraria.gamepedia.com/Bloody_Machete) at a [Work Bench](https://terraria.gamepedia.com/Work_Benches) |  | 1 ![](https://i.imgur.com/1JIPv0g.png) |
-| ![](https://i.imgur.com/OAsjRjd.png) | **Cantata**  | Crafted from an [Enchanted Boomerang](https://terraria.gamepedia.com/Enchanted_Boomerang) at a [Work Bench](https://terraria.gamepedia.com/Work_Benches) |  | 1 ![](https://i.imgur.com/fFGdZbB.png) |
-| ![](https://i.imgur.com/n2URtDP.png) | **Opes Ex Glacies**  | Crafted from an [Ice Boomerang](https://terraria.gamepedia.com/Ice_Boomerang) at a [Work Bench](https://terraria.gamepedia.com/Work_Benches) |  | 1 ![](https://i.imgur.com/aowYCKq.png) |
+| ![](https://i.imgur.com/NQJ2Px3.png) | **Nativitatis**  | Found in [Presents](https://terraria.gamepedia.com/Presents) (0.65% chance) |  | 1 ![](https://i.imgur.com/ebF6KAO.png) |
+| ![](https://i.imgur.com/Rsfe0Kz.png) | **Timor Tredecim**  | Found in [Goodie Bags](https://terraria.gamepedia.com/Goodie_Bag) (0.65% chance) |  | 1 ![](https://i.imgur.com/1JIPv0g.png) |
+| ![](https://i.imgur.com/OAsjRjd.png) | **Cantata**  | Found in [Underground](https://terraria.gamepedia.com/Gold_Chest#Underground)/[Cavern](https://terraria.gamepedia.com/Gold_Chest#Cavern) Chests |  | 1 ![](https://i.imgur.com/fFGdZbB.png) |
+| ![](https://i.imgur.com/n2URtDP.png) | **Opes Ex Glacies**  | Found in [Ice Chests](https://terraria.gamepedia.com/Ice_Chest) |  | 1 ![](https://i.imgur.com/aowYCKq.png) |
 | ![]() | **Pileus**  | Dropped by [Lord Chitin](https://github.com/Technotoad64/Elasidel-Mod/wiki/Bosses#lord-chitin) |  | 1 ![]() |
-| ![](https://i.imgur.com/IxKXO9A.png) | **Annular**  | Dropped by [Frankenstein](https://terraria.gamepedia.com/Frankenstein) (2.5% chance) | _Wait, Onion rings?_ | 2 ![](https://i.imgur.com/vdlZ3Fa.png)
-| ![](https://i.imgur.com/fYNMO73.png) | **E Lucis Circulo**  | Crafted from a [Light Disc](https://terraria.gamepedia.com/Light_Disc) at a [Hardmode Anvil](https://terraria.gamepedia.com/Hardmode_Anvils) |  | 3 ![](https://i.imgur.com/1S725yR.png)
-| ![](https://i.imgur.com/BYPAFTe.png) | **Vivi Ex Luto**  | Crafted from a [Possessed Hatchet](https://terraria.gamepedia.com/Possessed_Hatchet) at a [Hardmode Anvil](https://terraria.gamepedia.com/Hardmode_Anvils) | Homes in on enemies | 3 ![](https://i.imgur.com/u96OsuF.png) |
-| ![]() | **Melancholic** | TBA at an [ Manipulator](https://terraria.gamepedia.com/Ancient_Manipulator) |  | 2 ![]() |
+| ![](https://i.imgur.com/IxKXO9A.png) | **Annular**  | Dropped by [Frankenstein](https://terraria.gamepedia.com/Frankenstein) (2.5% chance) | _Where's the fried shrimp?_ | 2 ![](https://i.imgur.com/vdlZ3Fa.png)
+| ![](https://i.imgur.com/fYNMO73.png) | **E Lucis Circulo**  | Crafted from 20 [Hallowed Bars](https://terraria.gamepedia.com/Hallowed_Bar), 15 [Souls of Light](https://terraria.gamepedia.com/Soul_of_Light), and 25 [Souls of Might](https://terraria.gamepedia.com/Soul_of_Might) at a [Hardmode Anvil](https://terraria.gamepedia.com/Hardmode_Anvils) |  | 3 ![](https://i.imgur.com/1S725yR.png)
+| ![](https://i.imgur.com/BYPAFTe.png) | **Vivi Ex Luto**  | Dropped by [Golem](https://terraria.gamepedia.com/Golem) | Homes in on enemies | 3 ![](https://i.imgur.com/u96OsuF.png) |
+| ![]() | **Melancholic** | TBA at an [Ancient Manipulator](https://terraria.gamepedia.com/Ancient_Manipulator) |  | 4 ![]() |
 </details>
 
 ### Slings
@@ -168,7 +169,7 @@ Slings act as loopers on left-click and off-strings on right-click. For slings w
 | ![]() | **Olympic Meteor-Hammer**  | Dropped by [Hermes](https://github.com/Technotoad64/Elasidel-Mod/wiki/Olympian-Invasion) |  |
 | ![]() | **Spider Bola**  | Dropped by [Black Recluse](https://terraria.gamepedia.com/Black_Recluse) (2.5% chance) | Thrown projectile inflicts [Webbed](https://terraria.gamepedia.com/Webbed) for 1 second | ![]() |
 | ![]() | **Kusari-Fundo**  | Sold by Traveling Merchant in Hardmode (1.5% chance) |  | ![]() |
-| ![]() | **Quicksilver Sling**  | Crafted from 18 [Mercurial Fragments](https://github.com/Technotoad64/Elasidel-Mod/wiki/Crafting-Materials#post-lunatic-cultist) at an [ Manipulator](https://terraria.gamepedia.com/Ancient_Manipulator) | Inflicts [Mercury Sickness](https://github.com/Technotoad64/Elasidel-Mod/wiki/Buffs-and-Debuffs) every 5 hits | ![]() |
+| ![]() | **Quicksilver Sling**  | Crafted from 18 [Mercurial Fragments](https://github.com/Technotoad64/Elasidel-Mod/wiki/Crafting-Materials#post-lunatic-cultist) at an [Ancient Manipulator](https://terraria.gamepedia.com/Ancient_Manipulator) | Inflicts [Mercury Sickness](https://github.com/Technotoad64/Elasidel-Mod/wiki/Buffs-and-Debuffs) every 5 hits | ![]() |
 </details>
 </details>
 
