@@ -95,10 +95,12 @@ Spinners are deployed on click, traveling along the floor, whether solid tile or
 | ![]() | **Platinum Top** | Crafted from 10 [Platinum Bars](https://terraria.gamepedia.com/Platinum_Bar) at a Pre-Hardmode Anvil |
 | ![]() | **Chiseled Marble Plate** | 10 [Chiseled Marble Chunks](https://github.com/Technotoad64/Elasidel-Mod/wiki/Crafting-Materials#pre-boss) at a [Pre-Hardmode Anvil](https://terraria.gamepedia.com/Pre-Hardmode_Anvils) | Three tiles tall, shatters on hitting a wall, dealing damage in an area | ![]() |
 | ![]() | **Chiseled Granite Plate** | 10 [Chiseled Granite Chunks](https://github.com/Technotoad64/Elasidel-Mod/wiki/Crafting-Materials#pre-boss) at a [Pre-Hardmode Anvil](https://terraria.gamepedia.com/Pre-Hardmode_Anvils) | Three tiles tall, shatters on hitting a wall, dealing damage in an area | ![]() |
-| ![]() | **Diamond Rattleback** | 8 [Diamonds](https://terraria.gamepedia.com/Diamond) at a Pre-Hardmode Anvil | Reverses direction every 2 seconds, as if hitting a wall | ![]() |
 | ![]() | **L1 XM Spinner** | Sold by Agent NPC | Hovers one tile above the ground | ![]() |
+| ![]() | **Rattleback** | 18 [Sturdy Fossil](https://terraria.gamepedia.com/Sturdy_Fossil) at a Pre-Hardmode Anvil | Reverses direction every second, as if hitting a wall | ![]() |
+| ![]() | **L'abeille** | Dropped by [Queen Bee](https://terraria.gamepedia.com/Queen_Bee) (33% chance) | Inflicts [Poisoned](https://terraria.gamepedia.com/Poisoned) | ![]() |
 | ![](https://i.imgur.com/KUCCGt3.png) | **Plastic Plate** | 12 [Plastic](https://github.com/Technotoad64/Elasidel-Mod/wiki/Crafting-Materials#post-boss) at a [Pre-Hardmode Anvil](https://terraria.gamepedia.com/Pre-Hardmode_Anvils) | Three tiles tall | ![]() |
 | ![](https://i.imgur.com/lylhyop.png) | **Icy Saucer** | 10 [Ancient Titanium Bars](https://github.com/Technotoad64/Elasidel-Mod/wiki/Crafting-Materials#post-boss) at a [Pre-Hardmode Anvil](https://terraria.gamepedia.com/Pre-Hardmode_Anvils) | Three tiles tall, shatters on hitting a wall, dealing damage in an area | ![]() |
+| ![]() | **L'abeille Reine** | L'abeille and 15 [Spider Fangs](https://terraria.gamepedia.com/Spider_Fang) at a [Pre-Hardmode Anvil](https://terraria.gamepedia.com/Pre-Hardmode_Anvils) | Inflicts [Venom](https://terraria.gamepedia.com/Venom) | ![]() |
 | ![]() | **Ivory Plate** | 20 [Eldritch Ivory](https://github.com/Technotoad64/Elasidel-Mod/wiki/Crafting-Materials#pre-plantera) at a [Pre-Hardmode Anvil](https://terraria.gamepedia.com/Pre-Hardmode_Anvils) | Three tiles tall, shatters on hitting a wall, dealing damage in an area | ![]() |
 | ![]() | **Cobalt Top** | Crafted from 10 [Cobalt Bars](https://terraria.gamepedia.com/Cobalt_Bar) at a Pre-Hardmode Anvil |
 | ![]() | **Palladium Top** | Crafted from 12 [Palladium Bars](https://terraria.gamepedia.com/Palladium_Bar) at a Pre-Hardmode Anvil |
@@ -147,10 +149,10 @@ Off-strings are thrown and cannot be used again until they return, like boomeran
 | ![](https://i.imgur.com/OAsjRjd.png) | **Cantata**  | Crafted from an [Enchanted Boomerang](https://terraria.gamepedia.com/Enchanted_Boomerang) at a [Work Bench](https://terraria.gamepedia.com/Work_Benches) |  | 1 ![](https://i.imgur.com/fFGdZbB.png) |
 | ![](https://i.imgur.com/n2URtDP.png) | **Opes Ex Glacies**  | Crafted from an [Ice Boomerang](https://terraria.gamepedia.com/Ice_Boomerang) at a [Work Bench](https://terraria.gamepedia.com/Work_Benches) |  | 1 ![](https://i.imgur.com/aowYCKq.png) |
 | ![]() | **Pileus**  | Dropped by [Lord Chitin](https://github.com/Technotoad64/Elasidel-Mod/wiki/Bosses#lord-chitin) |  | 1 ![]() |
-| ![](https://i.imgur.com/IxKXO9A.png) | **Annular**  | Dropped by [Frankenstein](https://terraria.gamepedia.com/Frankenstein) (2.5% chance) | Larger and lighter than other off-strings | 2 ![](https://i.imgur.com/vdlZ3Fa.png)
+| ![](https://i.imgur.com/IxKXO9A.png) | **Annular**  | Dropped by [Frankenstein](https://terraria.gamepedia.com/Frankenstein) (2.5% chance) | _Wait, Onion rings?_ | 2 ![](https://i.imgur.com/vdlZ3Fa.png)
 | ![](https://i.imgur.com/fYNMO73.png) | **E Lucis Circulo**  | Crafted from a [Light Disc](https://terraria.gamepedia.com/Light_Disc) at a [Hardmode Anvil](https://terraria.gamepedia.com/Hardmode_Anvils) |  | 3 ![](https://i.imgur.com/1S725yR.png)
 | ![](https://i.imgur.com/BYPAFTe.png) | **Vivi Ex Luto**  | Crafted from a [Possessed Hatchet](https://terraria.gamepedia.com/Possessed_Hatchet) at a [Hardmode Anvil](https://terraria.gamepedia.com/Hardmode_Anvils) | Homes in on enemies | 3 ![](https://i.imgur.com/u96OsuF.png) |
-| ![]() | **Melancholic** | TBA at an [ Manipulator](https://terraria.gamepedia.com/Ancient_Manipulator) | Larger and lighter than other off-strings | 2 ![]() |
+| ![]() | **Melancholic** | TBA at an [ Manipulator](https://terraria.gamepedia.com/Ancient_Manipulator) |  | 2 ![]() |
 </details>
 
 ### Slings
