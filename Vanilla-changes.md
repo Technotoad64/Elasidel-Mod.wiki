@@ -1,7 +1,7 @@
 This is a list of changes the Elasidel mod makes to vanilla content.
 
 
-## Non-Elasidel item recipes
+## Crafting Recipes
 <details>
 
 | Image | Name | Obtaining | Other |
