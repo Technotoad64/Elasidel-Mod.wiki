@@ -1,0 +1,1 @@
+This is a list of changes the Elasidel mod makes to vanilla content
