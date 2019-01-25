@@ -37,4 +37,6 @@
 
 [**Placeables**](https://github.com/Technotoad64/Elasidel-Mod/wiki/Placeables)
 
+[**Vanilla Changes**](https://github.com/Technotoad64/Elasidel-Mod/wiki/Vanilla-changes)
+
 [**NPCs**](https://github.com/Technotoad64/Elasidel-Mod/wiki/NPCs)
