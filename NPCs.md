@@ -526,35 +526,3 @@ The **Maniac** is an NPC that moves into a vacant house built in the Carnage bio
 | ![](https://i.imgur.com/LovJt4u.png) | **Black Blood** | 2 ![](https://d1u5p3l4wpay3k.cloudfront.net/terraria_gamepedia/1/1f/Gold_Coin.png) | During Hardmode, when Kishin is present and Plantera has been defeated |
 </details>
 </details>
-
-## Added Quotes
-<details>
-
-| NPC | Quote | Condition |
-| --- | ----- | --------- |
-| **Wizard** | Did you know that sixty  ago, I invented the Magic Power Potion? I should've patented it like the Greater Mana Potion. | The player is carrying a Magic Power Potion, during day |
-| **Guide** | Giant bulbous eye... it still can't find me somehow... what a loser, right? | Before defeating Eye of Cthulhu |
-| **Guide** | You can tell a Solar Flare has hit when the sun gets really bright. There is something about it that puts me in a *great* mood! | During a Solar Flare |
-| **Guide** | If you were to look up, you'd probably go blind right now, but who needs vision, right? | During a Solar Flare |
-| **Guide** | Hey, best friend! Know where any Fireblossom is? I'm totally not asking so I can go take it all for myself - promise! | During a Solar Flare |
-| **Merchant** | Hurry, hurry! Big blowout sale! Limited edition items! Today only! Woooooooooo! | During a Solar Flare |
-| **Nurse** | You had better not go out and nearly get yourself killed like all these other guys are, you hear me? | During a Solar Flare, if the player is male |
-| **Nurse** | And men wonder why they get charged more for insurance... | During a Solar Flare |
-| **Demolitionist** | You and I are going to play Fuse Chicken, and I'm not taking "no" for an answer! | During a Solar Flare |
-| **Dye Trader** | My Scimitar hungers for action! Care for a duel? | During a Solar Flare |
-| **Arms Dealer** | Watch me reload this thing like they do in movies! \*click, whirl, CRACK\* Nevermind, I broke it. | During a Solar Flare |
-| **Painter** | Try stripy neon green with hot pink, it works, I swear! | During a Solar Flare |
-| **Goblin Tinkerer** | I bet I can overclock that for you! Come on, let me try it! | During a Solar Flare |
-| **Clothier** | Ain't no sun making me loopy! I'm protected, sees? I gotta HAT! | During a Solar Flare |
-| **Wizard** | I'm fit as a fiddle, see? Watch what my hip can do! \*click, whirl, CRACK\* Nevermind, I broke it. | During a Solar Flare |
-| **Pirate** | I'm gonna plunder all the booty in the world, ya hearr me? Allllllll the booty! All of it! | During a Solar Flare |
-| **Cyborg** | ERROR:  positioning system offline... locomotion compromised... main() {cout << "Help!";} | During a Solar Flare |
-| **Tavernkeep** | That shiny thing there would be great goblin bait, and I mean both kinds of goblin! | The player is carrying Electrum or an Electrum Payload |
-| **Pirate** | That's a fine bit o' booty! Be it for sale? | The player is carrying Electrum or an Electrum Payload |
-| **Skeleton Merchant** | My joints are achin'! Either this sack's getting heavy, or somebody's plotting something... | The player is carrying Cadmium or a Cadmium Payload |
-| **Party Girl** | Is it just me, or did it get kinda chilly in here? | The player is carrying Cold-Wrought Iron or a Cold-Wrought Payload |
-| **Cyborg** | CRITICAL ERROR: 0100100001100101011011000111000000100000011011010110010100100001 | The player is carrying Infrared Radiation or an Infrared Payload |
-| **Mechanic** | Weird, something's setting off the Geiger counter. | The player is carrying Enriched Uranium or a Uranium Payload |
-| **Witch Doctor** | *Your* commodities are volatile as well, I see. | The player is carrying Hydrochloric Acid or a Hydrochloric Payload |
-| **Wizard** | Oh, hello, \<name of another NPC same gender as the player\>. My spells don't seem to be working properly. Do you happen to know anything about that? | The player is carrying Himalayan Salt or a Himalayan Payload |
-</details>
