@@ -19,3 +19,35 @@ This is a list of changes the Elasidel mod makes to vanilla content.
 | [![](https://d1u5p3l4wpay3k.cloudfront.net/terraria_gamepedia/d/d7/Warrior_Emblem.png?version=3506a25ee62194fe4e92421a0001bfd8)](https://terraria.gamepedia.com/Warrior_Emblem) [![](https://d1u5p3l4wpay3k.cloudfront.net/terraria_gamepedia/3/31/Ranger_Emblem.png?version=7b14b93dffe3f7b36b79a016b059dd6e)](https://terraria.gamepedia.com/Ranger_Emblem) [![](https://d1u5p3l4wpay3k.cloudfront.net/terraria_gamepedia/b/b6/Sorcerer_Emblem.png?version=7f1440e087d78f5f44b15522701892b2)](https://terraria.gamepedia.com/Sorcerer_Emblem) [![](https://d1u5p3l4wpay3k.cloudfront.net/terraria_gamepedia/7/70/Summoner_Emblem.png?version=923f8f7848104b7f5d142eb12b94be22)](https://terraria.gamepedia.com/Summoner_Emblem) | **Emblems** | One Blank Emblem each at a [Tinkerer's Workshop](https://terraria.gamepedia.com/Tinkerer%27s_Workshop)
 | [![](https://d1u5p3l4wpay3k.cloudfront.net/terraria_gamepedia/2/26/Solar_Fragment.png?version=0903e62095ce6708ac9757084b3e59f1)](https://terraria.gamepedia.com/Solar_Fragment) [![](https://d1u5p3l4wpay3k.cloudfront.net/terraria_gamepedia/e/e0/Vortex_Fragment.png?version=10071d4aea4c9891ce8c715ac69e45f5)](https://terraria.gamepedia.com/Vortex_Fragment) [![](https://d1u5p3l4wpay3k.cloudfront.net/terraria_gamepedia/b/b0/Nebula_Fragment.png?version=8c7b61c7a399952d06c4c9f6af15880c)](https://terraria.gamepedia.com/Nebula_Fragment) [![](https://d1u5p3l4wpay3k.cloudfront.net/terraria_gamepedia/e/ec/Stardust_Fragment.png?version=7d97b4c94203a1ea589ff493fd891c00)](https://terraria.gamepedia.com/Stardust_Fragment) | **Pillar Fragments** | Three of any Lunar Fragment at an [Ancient Manipulator](https://terraria.gamepedia.com/Ancient_Manipulator)
 </details>
+
+## NPC Quotes
+<details>
+
+| NPC | Quote | Condition |
+| --- | ----- | --------- |
+| **Wizard** | Did you know that sixty  ago, I invented the Magic Power Potion? I should've patented it like the Greater Mana Potion. | The player is carrying a Magic Power Potion, during day |
+| **Guide** | Giant bulbous eye... it still can't find me somehow... what a loser, right? | Before defeating Eye of Cthulhu |
+| **Guide** | You can tell a Solar Flare has hit when the sun gets really bright. There is something about it that puts me in a *great* mood! | During a Solar Flare |
+| **Guide** | If you were to look up, you'd probably go blind right now, but who needs vision, right? | During a Solar Flare |
+| **Guide** | Hey, best friend! Know where any Fireblossom is? I'm totally not asking so I can go take it all for myself - promise! | During a Solar Flare |
+| **Merchant** | Hurry, hurry! Big blowout sale! Limited edition items! Today only! Woooooooooo! | During a Solar Flare |
+| **Nurse** | You had better not go out and nearly get yourself killed like all these other guys are, you hear me? | During a Solar Flare, if the player is male |
+| **Nurse** | And men wonder why they get charged more for insurance... | During a Solar Flare |
+| **Demolitionist** | You and I are going to play Fuse Chicken, and I'm not taking "no" for an answer! | During a Solar Flare |
+| **Dye Trader** | My Scimitar hungers for action! Care for a duel? | During a Solar Flare |
+| **Arms Dealer** | Watch me reload this thing like they do in movies! \*click, whirl, CRACK\* Nevermind, I broke it. | During a Solar Flare |
+| **Painter** | Try stripy neon green with hot pink, it works, I swear! | During a Solar Flare |
+| **Goblin Tinkerer** | I bet I can overclock that for you! Come on, let me try it! | During a Solar Flare |
+| **Clothier** | Ain't no sun making me loopy! I'm protected, sees? I gotta HAT! | During a Solar Flare |
+| **Wizard** | I'm fit as a fiddle, see? Watch what my hip can do! \*click, whirl, CRACK\* Nevermind, I broke it. | During a Solar Flare |
+| **Pirate** | I'm gonna plunder all the booty in the world, ya hearr me? Allllllll the booty! All of it! | During a Solar Flare |
+| **Cyborg** | ERROR:  positioning system offline... locomotion compromised... main() {cout << "Help!";} | During a Solar Flare |
+| **Tavernkeep** | That shiny thing there would be great goblin bait, and I mean both kinds of goblin! | The player is carrying Electrum or an Electrum Payload |
+| **Pirate** | That's a fine bit o' booty! Be it for sale? | The player is carrying Electrum or an Electrum Payload |
+| **Skeleton Merchant** | My joints are achin'! Either this sack's getting heavy, or somebody's plotting something... | The player is carrying Cadmium or a Cadmium Payload |
+| **Party Girl** | Is it just me, or did it get kinda chilly in here? | The player is carrying Cold-Wrought Iron or a Cold-Wrought Payload |
+| **Cyborg** | CRITICAL ERROR: 0100100001100101011011000111000000100000011011010110010100100001 | The player is carrying Infrared Radiation or an Infrared Payload |
+| **Mechanic** | Weird, something's setting off the Geiger counter. | The player is carrying Enriched Uranium or a Uranium Payload |
+| **Witch Doctor** | *Your* commodities are volatile as well, I see. | The player is carrying Hydrochloric Acid or a Hydrochloric Payload |
+| **Wizard** | Oh, hello, \<name of another NPC same gender as the player\>. My spells don't seem to be working properly. Do you happen to know anything about that? | The player is carrying Himalayan Salt or a Himalayan Payload |
+</details>
