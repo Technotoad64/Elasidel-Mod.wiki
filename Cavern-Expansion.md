@@ -35,7 +35,7 @@ A Boneyard is a cave similar in size and shape to a Spider Cave rotated 90 degre
 ## Drapery
 <details>
 
-A Drapery is a very small cave, comparable to a Gem Cave, with a special background wall. [Mice](https://terraria.gamepedia.com/Mouse) are more common in draperies.
+A Drapery is a rather small cave, around twice the size of a Gem Cave, with a special background wall. [Mice](https://terraria.gamepedia.com/Mouse) are more common in draperies.
 
 ### Enemies
 <details>
