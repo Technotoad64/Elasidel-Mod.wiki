@@ -72,30 +72,30 @@ The Artist class has two main types of weapons: Scribblers and Painters. All wea
 
 | Image  | Name | Obtaining | Other | Tooltip | Projectile | Fluidity | Permanence | Setting Time |
 | :----: | :--: | --------- | :---: | ------- | :--------: | -------- | ---------- | ------------ |
-| ![]() | **Ochre Emulsion Flatbrush**  | Crafted with [Topaz](https://terraria.gamepedia.com/Topaz), [Amber](https://terraria.gamepedia.com/Amber), Citrine, and [Copper Bars](https://terraria.gamepedia.com/Copper_Bar) | | | ![](https://i.imgur.com/UIKDfCR.png) | Medium | Medium | Medium
-| ![]() | **Ochre Emulsion Anglebrush**  | Crafted with [Topaz](https://terraria.gamepedia.com/Topaz), [Amber](https://terraria.gamepedia.com/Amber), Citrine, and [Tin Bars](https://terraria.gamepedia.com/Tin_Bar) | | | ![](https://i.imgur.com/UIKDfCR.png) | Medium | Medium | Medium
-| ![]() | **Navy Emulsion Flatbrush**  | Crafted with [Sapphire](https://terraria.gamepedia.com/Sapphire), [Amethyst](https://terraria.gamepedia.com/Amethyst), and [Iron Bars](https://terraria.gamepedia.com/Iron_Bar) | | | ![](https://i.imgur.com/6BJ6cOl.png) | Medium | Medium | Medium
-| ![]() | **Navy Emulsion Anglebrush**  | Crafted with [Sapphire](https://terraria.gamepedia.com/Sapphire), [Amethyst](https://terraria.gamepedia.com/Amethyst), and [Lead Bars](https://terraria.gamepedia.com/Lead_Bar) | | | ![](https://i.imgur.com/6BJ6cOl.png) | Medium | Medium | Medium
-| ![]() | **Viridian Emulsion Flatbrush**  | Crafted with Aquamarine, [Emerald](https://terraria.gamepedia.com/Emerald), Limestone, and [Silver Bars](https://terraria.gamepedia.com/Silver_Bar) | | | | Medium | Medium | Medium
-| ![]() | **Viridian Emulsion Anglebrush**  | Crafted with Aquamarine, [Emerald](https://terraria.gamepedia.com/Emerald), Limestone, and [Tungsten Bars](https://terraria.gamepedia.com/Tungsten_Bar) | | | | Medium | Medium | Medium
-| ![]() | **Mottled Emulsion Flatbrush**  | Crafted with [Diamond](https://terraria.gamepedia.com/Diamond), Graphite, Pyrope, and [Gold Bars](https://terraria.gamepedia.com/Gold_Bar) | | | | Medium | Medium | Medium
-| ![]() | **Mottled Emulsion Anglebrush**  | Crafted with [Diamond](https://terraria.gamepedia.com/Diamond), Graphite, Pyrope, and [Platinum Bars](https://terraria.gamepedia.com/Platinum_Bar) | | | | Medium | Medium | Medium
-| ![](https://i.imgur.com/VmKbMxD.png) | **Demonite Flatbrush**  | Crafted with [Demonite Bars](https://terraria.gamepedia.com/Demonite_Bar) | | |
-| ![](https://i.imgur.com/w5NtfkD.png) | **Crimtane Anglebrush**  | Crafted with [Crimtane Bars](https://terraria.gamepedia.com/Crimtane_Bar) | | |
-| ![](https://i.imgur.com/b2vFao3.png) | **Feathered Fanbrush**  | Crafted with 15 [Sunplate Blocks](https://terraria.gamepedia.com/Sunplate_Block) and 10 [Feathers](https://terraria.gamepedia.com/Feather) | | | | High | Medium | Low
-| ![](https://i.imgur.com/5JCFPi3.png) | **Forgotten Fanbrush** | TBA | TBA | _"For the colorblind"_ | | High | Medium | Low
+| ![]() | **Ochre Emulsion Flat**  | Crafted with [Topaz](https://terraria.gamepedia.com/Topaz), [Amber](https://terraria.gamepedia.com/Amber), Citrine, and [Copper Bars](https://terraria.gamepedia.com/Copper_Bar) | | | ![](https://i.imgur.com/UIKDfCR.png) | Medium | Medium | Medium
+| ![]() | **Ochre Emulsion Angle**  | Crafted with [Topaz](https://terraria.gamepedia.com/Topaz), [Amber](https://terraria.gamepedia.com/Amber), Citrine, and [Tin Bars](https://terraria.gamepedia.com/Tin_Bar) | | | ![](https://i.imgur.com/UIKDfCR.png) | Medium | Medium | Medium
+| ![]() | **Navy Emulsion Flat**  | Crafted with [Sapphire](https://terraria.gamepedia.com/Sapphire), [Amethyst](https://terraria.gamepedia.com/Amethyst), and [Iron Bars](https://terraria.gamepedia.com/Iron_Bar) | | | ![](https://i.imgur.com/6BJ6cOl.png) | Medium | Medium | Medium
+| ![]() | **Navy Emulsion Angle**  | Crafted with [Sapphire](https://terraria.gamepedia.com/Sapphire), [Amethyst](https://terraria.gamepedia.com/Amethyst), and [Lead Bars](https://terraria.gamepedia.com/Lead_Bar) | | | ![](https://i.imgur.com/6BJ6cOl.png) | Medium | Medium | Medium
+| ![]() | **Viridian Emulsion Flat**  | Crafted with Aquamarine, [Emerald](https://terraria.gamepedia.com/Emerald), Limestone, and [Silver Bars](https://terraria.gamepedia.com/Silver_Bar) | | | | Medium | Medium | Medium
+| ![]() | **Viridian Emulsion Angle**  | Crafted with Aquamarine, [Emerald](https://terraria.gamepedia.com/Emerald), Limestone, and [Tungsten Bars](https://terraria.gamepedia.com/Tungsten_Bar) | | | | Medium | Medium | Medium
+| ![]() | **Mottled Emulsion Flat**  | Crafted with [Diamond](https://terraria.gamepedia.com/Diamond), Graphite, Pyrope, and [Gold Bars](https://terraria.gamepedia.com/Gold_Bar) | | | | Medium | Medium | Medium
+| ![]() | **Mottled Emulsion Angle**  | Crafted with [Diamond](https://terraria.gamepedia.com/Diamond), Graphite, Pyrope, and [Platinum Bars](https://terraria.gamepedia.com/Platinum_Bar) | | | | Medium | Medium | Medium
+| ![](https://i.imgur.com/VmKbMxD.png) | **Demonite Flat**  | Crafted with [Demonite Bars](https://terraria.gamepedia.com/Demonite_Bar) | | |
+| ![](https://i.imgur.com/w5NtfkD.png) | **Crimtane Angle**  | Crafted with [Crimtane Bars](https://terraria.gamepedia.com/Crimtane_Bar) | | |
+| ![](https://i.imgur.com/b2vFao3.png) | **Feathered Fan**  | Crafted with 15 [Sunplate Blocks](https://terraria.gamepedia.com/Sunplate_Block) and 10 [Feathers](https://terraria.gamepedia.com/Feather) | | | | High | Medium | Low
+| ![](https://i.imgur.com/5JCFPi3.png) | **Forgotten Fan** | TBA | TBA | _"For the colorblind"_ | | High | Medium | Low
 | ![](https://i.imgur.com/rSMMn9d.png) | **Watercolor Bolt**  | Crafted with a [Water Bolt](https://terraria.gamepedia.com/Water_Bolt) | Projectile isn't slowed by [Liquids](https://terraria.gamepedia.com/Liquids) | |
-| ![](https://i.imgur.com/wxqZ9Jv.png) | **Plant-Fiber Roundbrush** | Crafted with [Jungle Spores](https://terraria.gamepedia.com/Jungle_Spores) and [Vines](https://terraria.gamepedia.com/Vine)| | |
-| ![]() | **Mycelium-Fiber Roundbrush** | Dropped by [Lord Chitin](https://github.com/Technotoad64/Elasidel-Mod/wiki/Bosses#lord-chitin) | | |
-| ![](https://i.imgur.com/CJFCJdC.png) | **Paradise Brush**  | Found in [dungeon](https://terraria.gamepedia.com/Dungeon) chests | | | | Medium | Medium | High
-| ![](https://i.imgur.com/Jl1o2Dk.png) | **Honey Glaze Roundbrush**  | Dropped by [Queen Bee](https://terraria.gamepedia.com/Queen_Bee) | Paint trail inflicts Slow for 0.1 seconds | |
+| ![](https://i.imgur.com/wxqZ9Jv.png) | **Plant-Fiber Round** | Crafted with [Jungle Spores](https://terraria.gamepedia.com/Jungle_Spores) and [Vines](https://terraria.gamepedia.com/Vine)| | |
+| ![]() | **Mycelium-Fiber Round** | Dropped by [Lord Chitin](https://github.com/Technotoad64/Elasidel-Mod/wiki/Bosses#lord-chitin) | | |
+| ![](https://i.imgur.com/CJFCJdC.png) | **Delfino**  | Found in [dungeon](https://terraria.gamepedia.com/Dungeon) chests | | | | Medium | Medium | High
+| ![](https://i.imgur.com/Jl1o2Dk.png) | **Honey Glaze Round**  | Dropped by [Queen Bee](https://terraria.gamepedia.com/Queen_Bee) | Paint trail inflicts Slow for 0.1 seconds | |
 | ![](https://i.imgur.com/grh5TFM.png) | **Great Flamebrush** | Crafted from [Hellstone Bars](https://terraria.gamepedia.com/Hellstone_Bar) | Paint trail inflicts [On Fire!](https://terraria.gamepedia.com/On_Fire!) for 1 second | |
 | ![](https://i.imgur.com/HvTbujk.png) | **Night's Shade** | Crafted from Demonite/Crimtane brush, Jungle Brush, Paradise Brush, and Great Flamebrush | | | ![]() | Medium | High | Low
 | ![](https://i.imgur.com/sMpVXFr.png) | **True Night's Shade** | Crafted from a Night's Shade and a [Broken Hero Sword](https://terraria.gamepedia.com/Broken_Hero_Sword) | | | ![]() | High | High | Low
 | ![](https://i.imgur.com/Qqsadsd.png) | **Excalibrush** | Crafted from [Hallowed Bars](https://terraria.gamepedia.com/Hallowed_Bar) | | | ![]() | Medium | Low | High
 | ![](https://i.imgur.com/hMWAKEO.png) | **True Excalibrush** | Crafted from an Excalibrush and a [Broken Hero Sword](https://terraria.gamepedia.com/Broken_Hero_Sword) | | | ![]() | High | Low | High
 | ![](https://i.imgur.com/oPQfI5q.png) | **Fonte Gaia** | Crafted with a True Excalibrush and a True Night's Shade | | | ![]() | High | High | High
-| ![](https://i.imgur.com/ADkaHL6.png) | **Van Ghost's Roundbrush** | Dropped by [Van Ghost](https://github.com/Technotoad64/Jon-gedel-Nu-telkoltak-Mod/wiki/Bosses#van-ghost) | Projectile passes through solid blocks | | ![]() | High | Low | Medium
+| ![](https://i.imgur.com/ADkaHL6.png) | **Van Ghost's Round** | Dropped by [Van Ghost](https://github.com/Technotoad64/Jon-gedel-Nu-telkoltak-Mod/wiki/Bosses#van-ghost) | Projectile passes through solid blocks | | ![]() | High | Low | Medium
 </details>
 
 #### Pastel-Based
