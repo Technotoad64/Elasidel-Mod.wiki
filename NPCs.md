@@ -7,7 +7,14 @@ The **Agent** is an NPC that moves into any available housing after any boss is 
 
 ### Possible Names
 <details>
-* 
+* Jaden
+* Payne
+* Denton
+* Phelps
+* Ocelot
+* Fisher
+* Snake
+* Orange
 </details>
 
 ### Quotes
@@ -31,15 +38,13 @@ The **Agent** is an NPC that moves into any available housing after any boss is 
 | :----: | :--: | :--: | ------------ |
 | ![]() | **Enlightenment Scanner** | 1 ![Gold Coin](https://d1u5p3l4wpay3k.cloudfront.net/terraria_gamepedia/1/1f/Gold_Coin.png?version=1d8ff35fcbace590318c748278310663) | If the player does not have either scanner |
 | ![]() | **Resistance Scanner** | 1 ![Gold Coin](https://d1u5p3l4wpay3k.cloudfront.net/terraria_gamepedia/1/1f/Gold_Coin.png?version=1d8ff35fcbace590318c748278310663) | If the player does not have either scanner |
-| ![]() | **Unstable XM Cube** | 75 ![Silver Coins](https://d1u5p3l4wpay3k.cloudfront.net/terraria_gamepedia/4/4e/Silver_Coin.png?version=ef6f4e800d43064edf4b37feb40e8fe7) (post-Wall of Flesh) | All times |
-| ![]() | **L1 XM Cutter** | 
-| ![]() | **L1 XM Striker** | 
-| ![]() | **L1 XM Burster** | 
-| ![]() | **L1 XM Defender** | 
-| ![]() | **L1 XM Spinner** | 
-| ![]() | **L1 XM Painter** | 
-| ![]() | **L1 XM Resonator** | 
-| ![]() | **L1 XM Refactor** | 
+| ![]() | **Unstable Cube** | 75 ![Silver Coins](https://d1u5p3l4wpay3k.cloudfront.net/terraria_gamepedia/4/4e/Silver_Coin.png?version=ef6f4e800d43064edf4b37feb40e8fe7) (post-Wall of Flesh) | All times |
+| ![]() | **Enlightened Mask** | 5 ![Gold Coins](https://d1u5p3l4wpay3k.cloudfront.net/terraria_gamepedia/1/1f/Gold_Coin.png?version=1d8ff35fcbace590318c748278310663) | All times, if the player has an Enlightenment Scanner |
+| ![]() | **Resistant Visor** | 5 ![Gold Coins](https://d1u5p3l4wpay3k.cloudfront.net/terraria_gamepedia/1/1f/Gold_Coin.png?version=1d8ff35fcbace590318c748278310663) | All times, if the player has a Resistance Scanner |
+| ![]() | **L5 XM Carapace** | 45 ![L5 XM Cubes](https://i.imgur.com/A5kdSPU.png) | Hardmode |
+| ![]() | **L5 XM Greaves** | 35 ![L5 XM Cubes](https://i.imgur.com/A5kdSPU.png) | Hardmode |
+| ![]() | **L7 XM Carapace** | 45 ![L7 XM Cubes](https://i.imgur.com/wRAtj2E.png) | Post-Plantera |
+| ![]() | **L7 XM Greaves** | 35 ![L7 XM Cubes](https://i.imgur.com/wRAtj2E.png) | Post-Plantera |
 
 </details>
 </details>
@@ -47,7 +52,7 @@ The **Agent** is an NPC that moves into any available housing after any boss is 
 ## ![]() Coffee Machine
 <details>
 
-The Coffee Machine is functionally an NPC (in that it sells items), though it mostly behaves like furniture. The Coffee Machine consists of two parts: the placed item and the NPC. The placed item is a 2-wide, 3-high background object that can be placed on any flat surface and freed with any [pickaxe](https://terraria.gamepedia.com/Pickaxe). The NPC instantly spawns in the placed item's exact location whenever it is placed and does not move or attack. The NPC instantly despawns when the placed item is removed. If the NPC is killed, the player can pick the item up and place it again. If the player does not do so, the NPC will respawn automatically after 90 in-game minutes (1.5 real-world minutes).
+The Coffee Machine is functionally an NPC (in that it sells items), though it mostly behaves like furniture. The Coffee Machine consists of two parts: the placed item and the NPC. The placed item is a 2-wide, 3-high background object that can be placed on any flat surface and freed with any [pickaxe](https://terraria.gamepedia.com/Pickaxe). The NPC instantly spawns in the placed item's exact location whenever it is placed and does not move or attack. The NPC instantly despawns when the placed item is removed. If the NPC is killed, the player can pick the item up and place it again.
 
 ### Possible Names
 <details>
@@ -66,8 +71,7 @@ The Coffee Machine is functionally an NPC (in that it sells items), though it mo
 * (A sign written in pink says, "dont steal my booze or else!!!") (if Calamity Mod is enabled)
 * OUT OF RANGE
 * OUT ON RANGE (when in desert)
-* OUR RANGE (when Cup of Vodka is being sold)
-* OUTRAGE (when below half health)
+* OUTRAGE (when NPC is below full health)
 * OUTAGE (during a Solar Flare)
 * PLEASE INSERT CHANGE
 * PLEASE ENTER NAME OF DESIRED BEVERAGE
@@ -85,7 +89,7 @@ The Coffee Machine is functionally an NPC (in that it sells items), though it mo
 | ![]() | **Cup of Mocha** | [Caffeinated](https://github.com/Technotoad64/Elasidel-Mod/wiki/Buffs-and-Debuffs#buffs-from-potions), [Warmth](https://terraria.gamepedia.com/Warmth_Potion) | _Like hot chocolate, but caffeinated_ |  | Snow Biome
 | ![]() | **Cup of Vodka** | [Tipsy](https://terraria.gamepedia.com/Tipsy) (3 min) | _Чики-брики!_ | 5 ![Silver Coins](https://d1u5p3l4wpay3k.cloudfront.net/terraria_gamepedia/4/4e/Silver_Coin.png?version=ef6f4e800d43064edf4b37feb40e8fe7) | When no other alcohol is being sold
 | ![]() | **Cup of Omiki** | [Tipsy](https://terraria.gamepedia.com/Tipsy) (3 min), [Purity](https://github.com/Technotoad64/Elasidel-Mod/wiki/Hermeticist-Class#potions) | _"Snake? Snake! Saaaaake."_ | At night |
-| ![]() | **Cup of Tequila** | [Tipsy](https://terraria.gamepedia.com/Tipsy) (3 min), [Cool](https://github.com/Technotoad64/Elasidel-Mod/wiki/Buffs-and-Debuffs#buffs-from-potions) | _¡Desde Guadalajara!_ |  | Desert Biome
+| ![]() | **Cup of Tequila** | [Tipsy](https://terraria.gamepedia.com/Tipsy) (3 min), [Cool](https://github.com/Technotoad64/Elasidel-Mod/wiki/Buffs-and-Debuffs#buffs-from-potions) | _¡Viva México!_ |  | Desert Biome
 | ![]() | **Cup of Brandy** | [Tipsy](https://terraria.gamepedia.com/Tipsy) (3 min), [Warmth](https://terraria.gamepedia.com/Warmth_Potion) | _"Woof, woof!"_ |  | Snow Biome
 | ![]() | **Cup of Rum** | [Tipsy](https://terraria.gamepedia.com/Tipsy) (5 min), [Feral Bite](https://terraria.gamepedia.com/Feral_Bite) (5 min) | _"Drink up, me hearties! Yo-ho!"_ | Ocean Biome |
 | ![]() | **Cup of Oolong** | [Calm](https://terraria.gamepedia.com/Calming_Potion) | _You feel at peace_ |  |
@@ -96,23 +100,23 @@ The Coffee Machine is functionally an NPC (in that it sells items), though it mo
 | ![]() | **Cup of Soup** | [Well Fed](https://terraria.gamepedia.com/Well_Fed) | _Tastes like spinach_ | 10 ![Silver Coins](https://d1u5p3l4wpay3k.cloudfront.net/terraria_gamepedia/4/4e/Silver_Coin.png?version=ef6f4e800d43064edf4b37feb40e8fe7) |
 | ![]() | **Cup of Strange Brew** | Restores 400 mana and 80hp | _It looks and smells terrible_ | 5 ![Silver Coins](https://d1u5p3l4wpay3k.cloudfront.net/terraria_gamepedia/4/4e/Silver_Coin.png?version=ef6f4e800d43064edf4b37feb40e8fe7) |
 | ![]() | **Cup of Instant Smile** | [Happy!](https://terraria.gamepedia.com/Sunflower) | _"Number 12 looks just like you"_ |  |
-| ![]() | **Cup of Class-A Amnestic** | [Solomon's Seal](https://github.com/Technotoad64/Elasidel-Mod/wiki/Buffs-and-Debuffs#buffs-from-hermeticist-wands) (0 min 1s) | _Instantly cures the effects of most cognitohazards_ |  |
-| ![]() | **Cup of Life** | [Lifeforce](https://terraria.gamepedia.com/Lifeforce_Potion) | _You feel healthier than ever_ |  |
-| ![]() | **Cup of Wrath** |  | _As opposed to a cup of rage_ |  |
-| ![]() | **Cup of Rage** |  | _As opposed to a cup of wrath_ |  |
-| ![]() | **Cup of Danger** | [Battle](https://terraria.gamepedia.com/Battle_Potion) | _"I am the one who knocks!"_ |  |
+| ![]() | **Cup of Class-A Amnestic** | [Solomon's Seal](https://github.com/Technotoad64/Elasidel-Mod/wiki/Buffs-and-Debuffs#buffs-from-hermeticist-wands) (0 min 1s) | _Instantly cures most cognitohazards_ |  |
+| ![]() | **Cup of Life** | [Lifeforce](https://terraria.gamepedia.com/Lifeforce_Potion) | _You feel healthier than ever_ | When NPC is below full health |
+| ![]() | **Cup of Wrath** |  | _As opposed to a cup of rage_ | When NPC is below full health |
+| ![]() | **Cup of Rage** |  | _As opposed to a cup of wrath_ | When NPC is below full health |
+| ![]() | **Cup of Danger** | [Battle](https://terraria.gamepedia.com/Battle_Potion) | _"I am the one who knocks!"_ | When NPC is below full health |
 | ![]() | **Cup of Endurance** |  |  | |  |
 | ![]() | **Cup of Stealth** |  |  | |  |
 | ![]() | **Cup of Magic** |  | |  |
 | ![]() | **Cup of Mana** |  | |  |
-| ![]() | **Cup of Light** | [Shine](https://terraria.gamepedia.com/Shine_Potion) | _You've got a "healthy" glow_ |  |
+| ![]() | **Cup of Light** | [Shine](https://terraria.gamepedia.com/Shine_Potion) | _You've got a "healthy" glow_ | When NPC is below full health |
 | ![]() | **Cup of Ichor** | [Weapon Imbue: Ichor](https://terraria.gamepedia.com/Flask_of_Ichor) | _You coat your weapon with it, not drink it_ | 25 ![Silver Coins](https://d1u5p3l4wpay3k.cloudfront.net/terraria_gamepedia/4/4e/Silver_Coin.png?version=ef6f4e800d43064edf4b37feb40e8fe7) | Crimson or Carnage Biome, Hardmode 
 | ![]() | **Cup of Cursed Flames** | [Weapon Imbue: Cursed Flames](https://terraria.gamepedia.com/Flask_of_Cursed_Flames) | _You coat your weapon with it, not drink it_ | 25 ![Silver Coins](https://d1u5p3l4wpay3k.cloudfront.net/terraria_gamepedia/4/4e/Silver_Coin.png?version=ef6f4e800d43064edf4b37feb40e8fe7) | Corruption or Wither Biome, Hardmode 
 | ![]() | **Cup of Poison** | [Weapon Imbue: Poison](https://terraria.gamepedia.com/Flask_of_Poison) | _You coat your weapon with it, not drink it_ | 25 ![Silver Coins](https://d1u5p3l4wpay3k.cloudfront.net/terraria_gamepedia/4/4e/Silver_Coin.png?version=ef6f4e800d43064edf4b37feb40e8fe7) | Jungle Biome, pre-Hardmode 
 | ![]() | **Cup of Venom** | [Weapon Imbue: Venom](https://terraria.gamepedia.com/Flask_of_Venom) | _You coat your weapon with it, not drink it_ | 2 ![Gold Coins](https://d1u5p3l4wpay3k.cloudfront.net/terraria_gamepedia/1/1f/Gold_Coin.png?version=1d8ff35fcbace590318c748278310663) 50 ![Silver Coins](https://d1u5p3l4wpay3k.cloudfront.net/terraria_gamepedia/4/4e/Silver_Coin.png?version=ef6f4e800d43064edf4b37feb40e8fe7) | Jungle Biome, during Hardmode 
 | ![]() | **Cup of Cactus Fruit Juice¹** | [Prickly and Tasty](https://thoriummod.gamepedia.com/Cactus_Fruit) | _Thankfully, the cup contains no spikes_ | 8 ![Silver Coins](https://d1u5p3l4wpay3k.cloudfront.net/terraria_gamepedia/4/4e/Silver_Coin.png?version=ef6f4e800d43064edf4b37feb40e8fe7) | Desert Biome, after [The Grand Thunder Bird](https://thoriummod.gamepedia.com/The_Grand_Thunder_Bird) has been defeated
 | ![]() | **Cup of Midnight Oil¹** | Restores 80 hp, [Midnight Oil](https://thoriummod.gamepedia.com/Midnight_Oil) | _Enemies are less interested in you_ | 4 ![Gold Coins](https://d1u5p3l4wpay3k.cloudfront.net/terraria_gamepedia/1/1f/Gold_Coin.png?version=1d8ff35fcbace590318c748278310663) | Night, after Skeletron has been defeated
-| ![]() | **Cup of Life Water¹** | Restores 120 hp, [Life Water's Gift](https://thoriummod.gamepedia.com/Life_Water) | _Fuelled with instense life-giving properties_ | 10 ![Silver Coins](https://d1u5p3l4wpay3k.cloudfront.net/terraria_gamepedia/4/4e/Silver_Coin.png?version=ef6f4e800d43064edf4b37feb40e8fe7) | Hardmode
+| ![]() | **Cup of Life Water¹** | Restores 120 hp, [Life Water's Gift](https://thoriummod.gamepedia.com/Life_Water) | _Fuelled with intense life-giving properties_ | 10 ![Silver Coins](https://d1u5p3l4wpay3k.cloudfront.net/terraria_gamepedia/4/4e/Silver_Coin.png?version=ef6f4e800d43064edf4b37feb40e8fe7) | Hardmode
 | ![]() | **Cup of Christ's Blood¹** | [Holy Power](https://thoriummod.gamepedia.com/Holy_Potion) (2 min 25s) | _"Hic est enim Calix Sánguinis mei"_ | 75 ![Silver Coins](https://d1u5p3l4wpay3k.cloudfront.net/terraria_gamepedia/4/4e/Silver_Coin.png?version=ef6f4e800d43064edf4b37feb40e8fe7) | Hallow Biome
 | ![]() | **Cup of Dungeon Spirit²** | [Drunk](https://spiritmod.gamepedia.com/Dungeon_Spirit_(Potion)) (7 min 50s) | _"It has had millennia to mature"_ | 75 ![Silver Coins](https://d1u5p3l4wpay3k.cloudfront.net/terraria_gamepedia/4/4e/Silver_Coin.png?version=ef6f4e800d43064edf4b37feb40e8fe7) | Night, after Plantera has been defeated |
 | ![]() | **Cup of Aerodynamics³** | [One with the Storm](https://sacredtools.gamepedia.com/Wind_Resistance_Potion) (6 min) | _The wind seems to blow through you_ | 5 ![Gold Coins](https://d1u5p3l4wpay3k.cloudfront.net/terraria_gamepedia/1/1f/Gold_Coin.png?version=1d8ff35fcbace590318c748278310663) | In desert, during a sandstorm |
