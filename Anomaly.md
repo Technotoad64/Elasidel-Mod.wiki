@@ -8,7 +8,7 @@ An Anomaly is announced at sundown with the status message, "An Anomaly has begu
 
 | Image | Name | Effect | Notes |
 | :---: | :--: | :----: | ----- |
-| ![]() | **Exotic Mana Cube** | 
+| ![]() | **Exotic Mana Cube** | Used to buy items from the [Agent](https://github.com/Technotoad64/Elasidel-Mod/wiki/NPCs#-agent) NPC; can be crafted into [XM Rounds](https://github.com/Technotoad64/Elasidel-Mod/wiki/Other-Classes#ammo)
 | ![]() | **Exotic Mana Force Amp** | Increases outgoing damage by 10% and knockback by 50% | Post-Mechanical Trio only
 | ![]() | **Exotic Mana Heat Sink** | Decreases mana, imagination, thrown weapon, and ammo consumption by 25% | Post-Mechanical Trio only
 | ![]() | **Exotic Mana Shield** | 15% of incoming damage is drained from mana instead of health |  | Amount drained is calculated after defense and damage reduction | Post-Golem only
