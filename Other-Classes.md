@@ -122,7 +122,6 @@ Below is a list of class-specific content added in the Elasidel mod that is not 
 | ![]() | **Book of Omichles** | Dropped by [Hecate](https://github.com/Technotoad64/Elasidel-Mod/wiki/Olympian-Invasion) |
 | ![](https://i.imgur.com/KmwnPxR.png) | **Rose Thorn Storm** | 5 Black Blood and a [Nettle Burst](https://terraria.gamepedia.com/Nettle_Burst) at a [Hardmode Anvil](https://terraria.gamepedia.com/Hardmode_Anvils) | 
 | ![](https://i.imgur.com/0Sh4CEv.png) | **Arachne Head** | 5 Black Blood and a [Medusa Head](https://terraria.gamepedia.com/Medusa_Head) at a [Hardmode Anvil](https://terraria.gamepedia.com/Hardmode_Anvils) |
-| ![]() | **Tortured Tome** | Found in Hell biome chest in the Dungeon |
 </details>
 </details>
 
