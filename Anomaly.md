@@ -8,7 +8,6 @@ If the Anomaly is completed before the night ends, all players, regardless of fa
 | Image | Name | Effect | Notes |
 | :---: | :--: | :----: | ----- |
 | ![]() | **Exotic Mana Force Amp** | Increases outgoing damage by 10% and knockback by 30% | L5 or better only |
-| ![]() | **Exotic Mana Heat Sink** | Decreases mana, imagination, thrown weapon, and ammo consumption by 25% | L5 or 
-better only |
+| ![]() | **Exotic Mana Heat Sink** | Decreases mana, imagination, thrown weapon, and ammo consumption by 25% | L5 or better only |
 | ![]() | **Exotic Mana Shield** | 15% of incoming damage is drained from mana instead of health | L7 or better only | Amount drained is calculated after defense and damage reduction | 
 | ![]() | **Exotic Mana Fracker** | Decreases all items' use time by 30% | L7 or better only |
