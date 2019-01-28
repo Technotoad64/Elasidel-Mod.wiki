@@ -11,5 +11,5 @@ During an Anomaly, unique enemies spawn at very high rates, even near NPCs, over
 | ![]() | **Exotic Mana Cube** | Used for [crafting](https://github.com/Technotoad64/Elasidel-Mod/wiki/Crafting-Materials) Exotic Mana Weapons and buying items from the [Agent](https://github.com/Technotoad64/Elasidel-Mod/wiki/NPCs#-agent) NPC |
 | ![]() | **Exotic Mana Force Amp** | Increases outgoing damage by 10% and knockback by 30% | Hardmode only
 | ![]() | **Exotic Mana Heat Sink** | Decreases mana, imagination, thrown weapon, and ammo consumption by 25% | Hardmode only
-| ![]() | **Exotic Mana Shield** | 15% of incoming damage is drained from mana instead of health |  | Amount drained is calculated after defense and damage reduction | Post-Plantera only
+| ![]() | **Exotic Mana Shield** | 15% of incoming damage is drained from mana instead of health | Post-Plantera only | Amount drained is calculated after defense and damage reduction | 
 | ![]() | **Exotic Mana Fracker** | Decreases all items' use time by 30% | Post-Plantera only |
