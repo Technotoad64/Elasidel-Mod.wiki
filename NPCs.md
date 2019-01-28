@@ -41,10 +41,22 @@ The **Agent** is an NPC that moves into any available housing after any boss is 
 | ![]() | **Unstable Cube** | 75 ![Silver Coins](https://d1u5p3l4wpay3k.cloudfront.net/terraria_gamepedia/4/4e/Silver_Coin.png?version=ef6f4e800d43064edf4b37feb40e8fe7) | All times |
 | ![]() | **Enlightened Mask** | 5 ![Gold Coins](https://d1u5p3l4wpay3k.cloudfront.net/terraria_gamepedia/1/1f/Gold_Coin.png?version=1d8ff35fcbace590318c748278310663) | All times, if the player has an Enlightenment Scanner |
 | ![]() | **Resistant Visor** | 5 ![Gold Coins](https://d1u5p3l4wpay3k.cloudfront.net/terraria_gamepedia/1/1f/Gold_Coin.png?version=1d8ff35fcbace590318c748278310663) | All times, if the player has a Resistance Scanner |
+| ![]() | **L1 XM Carapace** | 45 ![L1 XM Cubes](https://i.imgur.com/lsas6lH.png) | Post-King Slime |
+| ![]() | **L1 XM Greaves** | 35 ![L1 XM Cubes](https://i.imgur.com/lsas6lH.png) | Post-King Slime|
+| ![]() | **L2 XM Carapace** | 45 ![L2 XM Cubes](https://i.imgur.com/vfAoVax.png) | Post-Eye of Cthulhu |
+| ![]() | **L2 XM Greaves** | 35 ![L2 XM Cubes](https://i.imgur.com/vfAoVax.png) | Post-Eye of Cthulhu|
+| ![]() | **L3 XM Carapace** | 45 ![L3 XM Cubes](https://i.imgur.com/hGiJ9Zy.png) | Post-Eow/BoC |
+| ![]() | **L3 XM Greaves** | 35 ![L3 XM Cubes](https://i.imgur.com/hGiJ9Zy.png) | Post-Eow/BoC |
+| ![]() | **L4 XM Carapace** | 45 ![L4 XM Cubes](https://i.imgur.com/kJr5z3d.png) | Post-Skeletron |
+| ![]() | **L4 XM Greaves** | 35 ![L4 XM Cubes](https://i.imgur.com/kJr5z3d.png) | Post-Skeletron |
 | ![]() | **L5 XM Carapace** | 45 ![L5 XM Cubes](https://i.imgur.com/A5kdSPU.png) | Hardmode |
 | ![]() | **L5 XM Greaves** | 35 ![L5 XM Cubes](https://i.imgur.com/A5kdSPU.png) | Hardmode |
+| ![]() | **L6 XM Carapace** | 45 ![L6 XM Cubes](https://i.imgur.com/JJeLSvJ.png) | Post-Mech Trio |
+| ![]() | **L6 XM Greaves** | 35 ![L6 XM Cubes](https://i.imgur.com/JJeLSvJ.png) | Post-Mech Trio |
 | ![]() | **L7 XM Carapace** | 45 ![L7 XM Cubes](https://i.imgur.com/wRAtj2E.png) | Post-Plantera |
 | ![]() | **L7 XM Greaves** | 35 ![L7 XM Cubes](https://i.imgur.com/wRAtj2E.png) | Post-Plantera |
+| ![]() | **L8 XM Carapace** | 45 ![L8 XM Cubes](https://i.imgur.com/tRAWo88.png) | Post-Plantera |
+| ![]() | **L8 XM Greaves** | 35 ![L8 XM Cubes](https://i.imgur.com/tRAWo88.png) | Post-Plantera |
 
 </details>
 </details>
