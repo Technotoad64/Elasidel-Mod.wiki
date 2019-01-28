@@ -324,8 +324,16 @@ The following is a list of the music tracks of Elasidel's dependencies and their
 | SacredTools | Fate forged in Flame |  | [Araghur](https://sacredtools.gamepedia.com/Araghur,_the_Flare_Serpent) (first phase) |
 | SacredTools | The Dark Guardian of Flames |  | [Araghur](https://sacredtools.gamepedia.com/Araghur,_the_Flare_Serpent) (second phase) |
 | SacredTools | High on Selenium |  | [The Lunarians](https://sacredtools.gamepedia.com/The_Lunarians) |
-| [Calamity](https://calamitymod.gamepedia.com/Music_Box) | Outcast of the Sulphurous Seas |  | [Aquatic Scourge](https://calamitymod.gamepedia.com/Aquatic_Scourge) | 
-| Calamity | Cosmic Disgust |  | [Astrum Aureus](https://calamitymod.gamepedia.com/Astrum_Aureus)
+| [Spirit](http://spiritmod.gamepedia.com) | Blue Moon |  | [Blue Moon](https://spiritmod.gamepedia.com/Blue_Moon)
+| Spirit | Ethereal Umbra |  | [Ethereal Umbra](https://spiritmod.gamepedia.com/Ethereal_Umbra)
+| Spirit | Illuminant Master |  | [Illuminant Master](https://spiritmod.gamepedia.com/Illuminant_Master)
+| Spirit | Infernon! |  | [Infernon](https://spiritmod.gamepedia.com/Infernon)
+| Spirit | The Reach |  | [Reach](https://spiritmod.gamepedia.com/Reach)
+| Spirit | Spirit Overworld |  | [Spirit](https://spiritmod.gamepedia.com/Spirit_Biome)
+| Spirit | Spirit Underground |  | [Underground Spirit](https://spiritmod.gamepedia.com/Spirit_Biome)
+| Spirit | Starplate Raider |  | [Starplate Raider](https://spiritmod.gamepedia.com/Starplate_Raider)
+| Spirit | The Tide |  | [Tide](https://spiritmod.gamepedia.com/The_Tide)
+| Spirit | Vinewrath Bane |  | [Vinewrath Bane](https://spiritmod.gamepedia.com/Vinewrath_Bane)
 </details>
 </details>
 </details>
