@@ -55,8 +55,8 @@ The **Agent** is an NPC that moves into any available housing after any boss is 
 | ![]() | **L6 XM Greaves** | 35 ![L6 XM Cubes](https://i.imgur.com/JJeLSvJ.png) | Post-Mech Trio |
 | ![]() | **L7 XM Carapace** | 45 ![L7 XM Cubes](https://i.imgur.com/wRAtj2E.png) | Post-Plantera |
 | ![]() | **L7 XM Greaves** | 35 ![L7 XM Cubes](https://i.imgur.com/wRAtj2E.png) | Post-Plantera |
-| ![]() | **L8 XM Carapace** | 45 ![L8 XM Cubes](https://i.imgur.com/tRAWo88.png) | Post-Plantera |
-| ![]() | **L8 XM Greaves** | 35 ![L8 XM Cubes](https://i.imgur.com/tRAWo88.png) | Post-Plantera |
+| ![]() | **L8 XM Carapace** | 45 ![L8 XM Cubes](https://i.imgur.com/tRAWo88.png) | Post-Golem |
+| ![]() | **L8 XM Greaves** | 35 ![L8 XM Cubes](https://i.imgur.com/tRAWo88.png) | Post-Golem |
 
 </details>
 </details>
