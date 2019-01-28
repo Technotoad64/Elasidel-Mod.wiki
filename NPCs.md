@@ -7,6 +7,7 @@ The **Agent** is an NPC that moves into any available housing after any boss is 
 
 ### Possible Names
 <details>
+
 * Jaden
 * Payne
 * Denton
@@ -22,11 +23,13 @@ The **Agent** is an NPC that moves into any available housing after any boss is 
 
 #### Enlightenment
 <details>
+
 * 
 </details>
 
 #### Resistance
 <details>
+
 * 
 </details>
 </details>
@@ -57,7 +60,6 @@ The **Agent** is an NPC that moves into any available housing after any boss is 
 | ![]() | **L7 XM Greaves** | 35 ![L7 XM Cubes](https://i.imgur.com/wRAtj2E.png) | Post-Plantera |
 | ![]() | **L8 XM Carapace** | 45 ![L8 XM Cubes](https://i.imgur.com/tRAWo88.png) | Post-Golem |
 | ![]() | **L8 XM Greaves** | 35 ![L8 XM Cubes](https://i.imgur.com/tRAWo88.png) | Post-Golem |
-
 </details>
 </details>
 
@@ -106,8 +108,8 @@ The Coffee Machine is functionally an NPC (in that it sells items), though it mo
 | ![]() | **Cup of Rum** | [Tipsy](https://terraria.gamepedia.com/Tipsy) (5 min), [Feral Bite](https://terraria.gamepedia.com/Feral_Bite) (5 min) | _"Drink up, me hearties! Yo-ho!"_ | Ocean Biome |
 | ![]() | **Cup of Oolong** | [Calm](https://terraria.gamepedia.com/Calming_Potion) | _You feel at peace_ |  |
 | ![]() | **Cup of Cocoa** | [Warmth](https://terraria.gamepedia.com/Warmth_Potion), [Season's Greeting](https://thoriummod.gamepedia.com/Mistletoe)¹, [Chocolate](https://spiritmod.gamepedia.com/Chocolate)² | _It's rich and warming to the core_ |  |
-| ![]() | **Cup of Wine** | [Heartreach](https://terraria.gamepedia.com/Heartreach_Potion), [Lovestruck](https://terraria.gamepedia.com/Love_Potion)  | _The world seems to shine_ |  |
-| ![]() | **Cup of Mead** | [Tipsy](https://terraria.gamepedia.com/Tipsy), [Honey](https://terraria.gamepedia.com/Honey_(buff)), [Mining]() | _"Born underground, suckled from a teat of stone"_ |  |
+| ![]() | **Cup of Red Wine** | [Heartreach](https://terraria.gamepedia.com/Heartreach_Potion), [Lovestruck](https://terraria.gamepedia.com/Love_Potion)  | _The world seems to shine_ |  |
+| ![]() | **Cup of Mead** | [Tipsy](https://terraria.gamepedia.com/Tipsy), [Mining](https://terraria.gamepedia.com/Mining_Potion) | _"Born underground, suckled from a teat of stone"_ |  |
 | ![]() | **Cup of Carrot Juice** | [Night Owl](https://terraria.gamepedia.com/Night_Owl_Potion) | _High in Vitamin A_ |  |
 | ![]() | **Cup of Soup** | [Well Fed](https://terraria.gamepedia.com/Well_Fed) | _Tastes like spinach_ | 10 ![Silver Coins](https://d1u5p3l4wpay3k.cloudfront.net/terraria_gamepedia/4/4e/Silver_Coin.png?version=ef6f4e800d43064edf4b37feb40e8fe7) |
 | ![]() | **Cup of Strange Brew** | Restores 400 mana and 80hp | _It looks and smells terrible_ | 5 ![Silver Coins](https://d1u5p3l4wpay3k.cloudfront.net/terraria_gamepedia/4/4e/Silver_Coin.png?version=ef6f4e800d43064edf4b37feb40e8fe7) |
