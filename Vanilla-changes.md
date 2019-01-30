@@ -6,6 +6,7 @@ This is a list of changes the Elasidel mod makes to vanilla content.
 Elasidel adds usefulness to shortswords by giving the player the ability to throw them by right-clicking. Thrown shortswords fly in a direct line in the direction they are aimed for the first 16 tiles of distance, then suddenly start being affected by gravity and losing forward momentum.
 
 <details>
+
 | Image | Name | Damage | Pierce |
 | :---: | :--: | :----: | :----: |
 | ![](https://d1u5p3l4wpay3k.cloudfront.net/terraria_gamepedia/8/8b/Copper_Shortsword.png?version=8cedeb2021a67cb7f57536b07b622f47) | **[Copper Shortsword](https://terraria.gamepedia.com/Copper_Shortsword)** | 8 | 0 |
@@ -19,6 +20,7 @@ Elasidel adds usefulness to shortswords by giving the player the ability to thro
 | ![](https://d1u5p3l4wpay3k.cloudfront.net/terraria_gamepedia/5/54/Platinum_Shortsword.png?version=1af58c1c3cee3c4c088f70a4cfa4120b) | **[Platinum Shortsword](https://terraria.gamepedia.com/Platinum_Shortsword)** | 15 | 3 |
 | ![]() | **[Ligninium Dagger](https://github.com/Technotoad64/Elasidel-Mod/wiki/Other-Classes#others)** |  |  |
 | ![](https://i.imgur.com/NQrUGYS.png) | **[Ninjato](https://github.com/Technotoad64/Elasidel-Mod/wiki/Other-Classes#others)** |  |  |
+</details>
 
 ## Crafting Recipes
 <details>
