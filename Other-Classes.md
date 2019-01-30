@@ -73,7 +73,7 @@ Below is a list of class-specific content added in the Elasidel mod that is not 
 | ![]() | **Ligninium Dagger** | 7 [Ligninium Bars](https://github.com/Technotoad64/Elasidel-Mod/wiki/Crafting-Materials#pre-boss) at a Pre-Hardmode Anvil | | Shortsword |
 | ![]() | **Red-Noise Razor** | Sold by Traveling Artist | ![]() | [Arkhalis](https://terraria.gamepedia.com/Arkhalis) |
 | ![]() | **Osteoacutid** | Dropped by [Osteoarachnids](https://github.com/Technotoad64/Elasidel-Mod/wiki/Cavern-Expansion#boneyard) |  | Spear | Inflicts [Ossifying](https://github.com/Technotoad64/Elasidel-Mod/wiki/Buffs-and-Debuffs#damaging) |
-| ![]() | **Grayscale Tonfa** | TBA |  | Shortsword | Right-clicking just before being hit by a projectile will deflect it towards the cursor |
+| ![]() | **Grayscale Tonfa** | TBA |  | Tonfa | Left-click attacks like spear; holding right-click reduces incoming damage by 10%, but prevents movement; tapping right-click just before being hit by a projectile will deflect it towards the cursor, making it damage enemies instead of players |
 | ![]() | **Chain Spear** | Dropped by [Ares](https://github.com/Technotoad64/Elasidel-Mod/wiki/Olympian-Invasion) | | [Anchor](https://terraria.gamepedia.com/Anchor) |
 | ![](https://i.imgur.com/VqKK7Mp.png) | **Phosphor** | 5 [Light Bulbs](https://github.com/Technotoad64/Elasidel-Mod/wiki/Crafting-Materials#pre-hardmode) and 10 [Macabre Memorium Bars](https://github.com/Technotoad64/Elasidel-Mod/wiki/Crafting-Materials) at a Hardmode Anvil | ![](https://i.imgur.com/wZakus0.png) | Thrown Flail |
 </details>
