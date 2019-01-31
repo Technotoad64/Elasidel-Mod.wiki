@@ -315,12 +315,12 @@ The following is a list of the music tracks of Elasidel's dependencies and their
 | Thorium | Borean Strider | 1.66 | [Borean Strider](https://thoriummod.gamepedia.com/Borean_Strider) |
 | Thorium | Fallen Beholder | 2.60 | [Coznix](https://thoriummod.gamepedia.com/Coznix,_The_Fallen_Beholder) |
 | Thorium | Viscount |  2.34| [Viscount](https://thoriummod.gamepedia.com/Viscount) |
-| [SacredTools](https://sacredtools.gamepedia.com/Music_Box) | Burning Horror |  | [Flaming Pumpkin](https://sacredtools.gamepedia.com/The_Flaming_Pumpkin) |
+| [SacredTools](https://sacredtools.gamepedia.com/Music_Box) | Burning Horror | 2.42 | [Flaming Pumpkin](https://sacredtools.gamepedia.com/The_Flaming_Pumpkin) |
 | SacredTools | Winged Wrath |  | [Jensen](https://sacredtools.gamepedia.com/Jensen) |
 | SacredTools | Queen's Dawn |  | [Raynare](https://sacredtools.gamepedia.com/Harpy_Queen,_Raynare) |
 | SacredTools | Insomnia |  | [Abaddon](https://sacredtools.gamepedia.com/Abaddon,_the_Emissary_of_Nightmares) |
-| SacredTools | Phoenixlands |  | [Flame Razed Forest](https://sacredtools.gamepedia.com/Flame_Razed_Forest) |
-| SacredTools | Thermal Beat |  | [Fiery Caves](https://sacredtools.gamepedia.com/Fiery_Caves) |
+| SacredTools | Phoenixlands | 1.95 | [Flame Razed Forest](https://sacredtools.gamepedia.com/Flame_Razed_Forest) |
+| SacredTools | Thermal Beat | 1.95 | [Fiery Caves](https://sacredtools.gamepedia.com/Fiery_Caves) |
 | SacredTools | Fate forged in Flame |  | [Araghur](https://sacredtools.gamepedia.com/Araghur,_the_Flare_Serpent) (first phase) |
 | SacredTools | The Dark Guardian of Flames |  | [Araghur](https://sacredtools.gamepedia.com/Araghur,_the_Flare_Serpent) (second phase) |
 | SacredTools | High on Selenium |  | [The Lunarians](https://sacredtools.gamepedia.com/The_Lunarians) |
