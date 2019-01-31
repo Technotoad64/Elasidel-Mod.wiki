@@ -251,18 +251,21 @@ Below is a list of class-specific content added in the Elasidel mod that is not 
 
 ### Heart of the Crypt
 <details>
-The Heart of the Crypt is an accessory that removes auto-reuse, sets all weapons' base damage to an amount dependent on boss progression, sets all weapons' use time to 10, and reduces all damage by 99%, but increases all damage by 100% if the player clicks and the time since their most recent previous click is within 25% of (1/x), where x is the beats-per-second of the music track currently playing.
+The Heart of the Crypt is an accessory that removes auto-reuse, sets all weapons' base damage to an amount dependent on boss progression, sets all weapons' use time to 10, and reduces all damage by 99%, but increases all damage by 100% if the player clicks and the time since their most recent previous click is within 25% of (1/60x), where x is the beats-per-minute of the music track currently playing.
 
 
 | Image  | Worn | Name | Effect | Obtaining | Notes |
 | :----: | :--: | :--: | ------ | --------- | ----- |
-| ![]() | ![]() | **Heart of the Crypt** | Attacks must follow the music's rhythm | Crafted for free at an [Altar](https://terraria.gamepedia.com/Altar?rdfrom=https%3A%2F%2Fcalamitymod.gamepedia.com%2Findex.php%3Ftitle%3DAltar%26redirect%3Dno) | See above |
+| ![]() | ![]() | **Heart of the Crypt** | Attacks must follow the music's rhythm | Crafted for free at an [Altar](https://terraria.gamepedia.com/Altar) | See above |
 
 The following is a list of Terraria's [music tracks](https://terraria.gamepedia.com/Music) and their beats per second.
+
+#### [Vanilla](https://terraria.gamepedia.com)
+
 <details>
 
-| Track Name | Beats per second | Plays: | Music Box |
-| ---------: | :--------------: | :----- | --------: |
+| Track Name | Beats per second | Plays: | Beats per minute |
+| ---------: | :--------------: | :----- | :--------------: |
 | Overworld Day | 2.49 | [Forest](https://terraria.gamepedia.com/Forest), Day |
 | Eerie | 1.68 | [Meteorite](https://terraria.gamepedia.com/Meteorite_(biome)), [Blood Moon](https://terraria.gamepedia.com/Blood_Moon)
 | Overworld Night | 2.03 | [Forest](https://terraria.gamepedia.com/Forest) and [Hallow](https://terraria.gamepedia.com/The_Hallow), Night |
@@ -305,25 +308,38 @@ The following is a list of Terraria's [music tracks](https://terraria.gamepedia.
 | Old One's Army | 2.26 | [Old One's Army](https://terraria.gamepedia.com/Old_One%27s_Army) |
 </details>
 
-The following is a list of the music tracks of Elasidel's dependencies and their beats per second. Only tracks that have a corresponding music box will be listed.
+#### [Thorium](https://thoriummod.gamepedia.com)
 <details>
 
-| Mod | Track | Beats per second | Plays: |
-| :-: | ----: | :--------------: | :----- |
-| [Thorium](https://thoriummod.gamepedia.com/Music_Box) | Aquatic Depths | 2.68 | [Aquatic Depths](https://thoriummod.gamepedia.com/Aquatic_Depths) |
-| Thorium | The Grand Thunder Bird | 2.44 | [Grand Thunder Bird](https://thoriummod.gamepedia.com/The_Grand_Thunder_Bird) |
-| Thorium | Borean Strider | 1.66 | [Borean Strider](https://thoriummod.gamepedia.com/Borean_Strider) |
-| Thorium | Fallen Beholder | 2.60 | [Coznix](https://thoriummod.gamepedia.com/Coznix,_The_Fallen_Beholder) |
-| Thorium | Viscount |  2.34| [Viscount](https://thoriummod.gamepedia.com/Viscount) |
-| [SacredTools](https://sacredtools.gamepedia.com/Music_Box) | Burning Horror | 2.42 | [Flaming Pumpkin](https://sacredtools.gamepedia.com/The_Flaming_Pumpkin) |
+| [Music Box](https://thoriummod.gamepedia.com/Music_Box) | Track | Beats per second | Plays: | Beats per minute |
+| :-----------------------------------------------------: | ----: | :--------------: | :----- | :--------------: |
+| ![](https://gamepedia.cursecdn.com/thoriummod_gamepedia_en/e/ef/Music_Box_%28Aquatic_Depths%29.png?version=fec84975b570f31f6f7f070e04253e91) | Aqua | 2.68 | [Aquatic Depths](https://thoriummod.gamepedia.com/Aquatic_Depths) |
+| ![](https://gamepedia.cursecdn.com/thoriummod_gamepedia_en/e/e7/Music_Box_%28Grand_Thunder_Bird%29.png?version=34c77b71812cd2b9ef2ce7f8cbe2c2fb) | Grand Thunder Bird | 2.44 | [Grand Thunder Bird](https://thoriummod.gamepedia.com/The_Grand_Thunder_Bird) |
+| ![](https://gamepedia.cursecdn.com/thoriummod_gamepedia_en/4/4f/Music_Box_%28Borean_Strider%29.png?version=5a82b8c3b0d514c0ce39cf6191a60ec8) | Lost in the Blizzard | 1.66 | [Borean Strider](https://thoriummod.gamepedia.com/Borean_Strider) |
+| ![](https://gamepedia.cursecdn.com/thoriummod_gamepedia_en/0/01/Music_Box_%28Fallen_Beholder%29.png?version=090ff2b48403cafc0f9e178f100fa50f) | A Sight To Behold | 2.60 | [Coznix](https://thoriummod.gamepedia.com/Coznix,_The_Fallen_Beholder) |
+| ![](https://gamepedia.cursecdn.com/thoriummod_gamepedia_en/c/c7/Music_Box_%28Viscount%29.png?version=9a10b48e99ba7b8c21d7a85ea3da4271) | Bat Ballad | 2.34 | [Viscount](https://thoriummod.gamepedia.com/Viscount) |
+</details>
+
+#### [SacredTools](https://sacredtools.gamepedia.com)
+<details>
+
+| [Music Box](https://sacredtools.gamepedia.com/Music_Box) | Track | Beats per second | Plays: | Beats per minute |
+| :------------------------------------------------------: | ----: | :--------------: | :----- | :--------------: |
+| ![]() | Burning Horror | 2.42 | [Flaming Pumpkin](https://sacredtools.gamepedia.com/The_Flaming_Pumpkin) | 145 |
 | SacredTools | Winged Wrath |  | [Jensen](https://sacredtools.gamepedia.com/Jensen) |
 | SacredTools | Queen's Dawn |  | [Raynare](https://sacredtools.gamepedia.com/Harpy_Queen,_Raynare) |
-| SacredTools | Insomnia |  | [Abaddon](https://sacredtools.gamepedia.com/Abaddon,_the_Emissary_of_Nightmares) |
-| SacredTools | Phoenixlands | 1.95 | [Flame Razed Forest](https://sacredtools.gamepedia.com/Flame_Razed_Forest) |
-| SacredTools | Thermal Beat | 1.95 | [Fiery Caves](https://sacredtools.gamepedia.com/Fiery_Caves) |
+| SacredTools | Insomnia | 3.10 | [Abaddon](https://sacredtools.gamepedia.com/Abaddon,_the_Emissary_of_Nightmares) | 186
+| SacredTools | Phoenixlands | 1.95 | [Flame Razed Forest](https://sacredtools.gamepedia.com/Flame_Razed_Forest) | 117 |
+| SacredTools | Thermal Beat | 1.95 | [Fiery Caves](https://sacredtools.gamepedia.com/Fiery_Caves) | 117 |
 | SacredTools | Fate forged in Flame |  | [Araghur](https://sacredtools.gamepedia.com/Araghur,_the_Flare_Serpent) (first phase) |
 | SacredTools | The Dark Guardian of Flames |  | [Araghur](https://sacredtools.gamepedia.com/Araghur,_the_Flare_Serpent) (second phase) |
 | SacredTools | High on Selenium |  | [The Lunarians](https://sacredtools.gamepedia.com/The_Lunarians) |
+
+#### [SacredTools](http://spiritmod.gamepedia.com)
+<details>
+
+| [Music Box](http://spiritmod.gamepedia.com) | Track | Beats per second | Plays: | Beats per minute |
+| :-----------------------------------------: | ----: | :--------------: | :----- | :--------------: |
 | [Spirit](http://spiritmod.gamepedia.com) | Blue Moon |  | [Blue Moon](https://spiritmod.gamepedia.com/Blue_Moon)
 | Spirit | Ethereal Umbra |  | [Ethereal Umbra](https://spiritmod.gamepedia.com/Ethereal_Umbra)
 | Spirit | Illuminant Master |  | [Illuminant Master](https://spiritmod.gamepedia.com/Illuminant_Master)
@@ -334,6 +350,7 @@ The following is a list of the music tracks of Elasidel's dependencies and their
 | Spirit | Starplate Raider |  | [Starplate Raider](https://spiritmod.gamepedia.com/Starplate_Raider)
 | Spirit | The Tide |  | [Tide](https://spiritmod.gamepedia.com/The_Tide)
 | Spirit | Vinewrath Bane |  | [Vinewrath Bane](https://spiritmod.gamepedia.com/Vinewrath_Bane)
+</details>
 </details>
 </details>
 </details>
