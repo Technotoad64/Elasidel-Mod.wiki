@@ -248,8 +248,7 @@ The Artist class has two main types of weapons: Scribblers and Painters. All wea
 
 | Image  | Name | Obtaining | Other | Tooltip | Projectile | Fluidity | Permanence | Setting Time |
 | :----: | :--: | --------- | :---: | ------- | :--------: | -------- | ---------- | ------------ |
-| ![]() | **Squidbrush** | TBA | | _"Woomy!"_ | | Medium | Low | High |
-| ![]() | **Octobrush** | TBA | | _"Veemo!"_ | | Medium | Low | Medium |
+| ![]() | **Carbon Roller** | Petroleum and a [Paint Roller](https://terraria.gamepedia.com/Paint_Roller) | | _"Woomy!"_ | | Medium | Low | High |
 </details>
 
 ### Sprayers
