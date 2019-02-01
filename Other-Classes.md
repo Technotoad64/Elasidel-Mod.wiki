@@ -328,15 +328,15 @@ The following is a list of Terraria's [music tracks](https://terraria.gamepedia.
 | ![](https://gamepedia.cursecdn.com/sacredtools_gamepedia_en/5/5d/Music_Box_%28Burning_Horror%29.png?version=df63e58654c2905d9faad543e2a1495b) | Burning Horror | 145 | [Flaming Pumpkin](https://sacredtools.gamepedia.com/The_Flaming_Pumpkin) |
 | ![](https://gamepedia.cursecdn.com/sacredtools_gamepedia_en/1/1c/Music_Box_%28Winged_Wrath%29.png?version=b2424fbdfdd541974533c99887b37de1) | Winged Wrath |  | [Jensen](https://sacredtools.gamepedia.com/Jensen) |
 | ![](https://gamepedia.cursecdn.com/sacredtools_gamepedia_en/b/ba/Music_Box_%28Queen%27s_Dawn%29.png?version=8342767dd7e273d42889f6ed379df99d) | Queen's Dawn |  | [Raynare](https://sacredtools.gamepedia.com/Harpy_Queen,_Raynare) |
-| ![](https://gamepedia.cursecdn.com/sacredtools_gamepedia_en/5/56/Music_Box_%28Insomnia%29.png?version=5ceda841dfa7299775170059bf0558c0) | Insomnia | 186 | [Abaddon](https://sacredtools.gamepedia.com/Abaddon,_the_Emissary_of_Nightmares) | 
+| ![](https://gamepedia.cursecdn.com/sacredtools_gamepedia_en/5/56/Music_Box_%28Insomnia%29.png?version=5ceda841dfa7299775170059bf0558c0) | Insomnia | 187 | [Abaddon](https://sacredtools.gamepedia.com/Abaddon,_the_Emissary_of_Nightmares) | 
 | ![](https://gamepedia.cursecdn.com/sacredtools_gamepedia_en/4/4f/Music_Box_%28Phoenixlands%29.png?version=1139bc9dc0accc41ac992b87cf455b67) | Phoenixlands | 117 | [Flame Razed Forest](https://sacredtools.gamepedia.com/Flame_Razed_Forest) |
 | ![](https://gamepedia.cursecdn.com/sacredtools_gamepedia_en/8/89/Music_Box_%28Thermal_Beat%29.png?version=8cb586811c151d1f4bcb50f3b374db2f) | Thermal Beat | 117 | [Fiery Caves](https://sacredtools.gamepedia.com/Fiery_Caves) |
 | ![](https://gamepedia.cursecdn.com/sacredtools_gamepedia_en/f/f4/Music_Box_%28Fate_forged_in_Flame%29.png?version=b5eb540469399d833c90e482e52363a6) | Fate forged in Flame |  | [Araghur](https://sacredtools.gamepedia.com/Araghur,_the_Flare_Serpent) (first phase) |
 | ![](https://gamepedia.cursecdn.com/sacredtools_gamepedia_en/7/77/Music_Box_%28The_Dark_Guardian_of_Flames%29.png?version=9e835404a8e9d5ad575de0111bbc223f) | The Dark Guardian of Flames |  | [Araghur](https://sacredtools.gamepedia.com/Araghur,_the_Flare_Serpent) (second phase) |
 | ![](https://gamepedia.cursecdn.com/sacredtools_gamepedia_en/4/49/Music_Box_%28High_on_Selenium%29.png?version=631347570a8c302421128bb2fad89d9f) | High on Selenium | 181 | [The Lunarians](https://sacredtools.gamepedia.com/The_Lunarians) |
-| ![](https://gamepedia.cursecdn.com/sacredtools_gamepedia_en/f/f0/Music_Box_%28Midnight_Rhapsody%29.png?version=b323ec0b8cef86cc06bc66f0e0f0206e) | Midnight Rhapsody |  |  |
+| ![](https://gamepedia.cursecdn.com/sacredtools_gamepedia_en/f/f0/Music_Box_%28Midnight_Rhapsody%29.png?version=b323ec0b8cef86cc06bc66f0e0f0206e) | Midnight Rhapsody | 154 |  |
 
-#### [SacredTools](http://spiritmod.gamepedia.com)
+#### [Spirit](http://spiritmod.gamepedia.com)
 <details>
 
 | [Music Box](http://spiritmod.gamepedia.com) | Track | Beats per second | Plays: | Beats per minute |
@@ -407,7 +407,6 @@ The following is a list of Terraria's [music tracks](https://terraria.gamepedia.
 
 | Image | Worn | Name | Head Recipe | Head Effects | Chest Recipe | Chest Effects | Legs Recipe | Legs Effects | Set Bonus | Notes |
 | :---: | :--: | :--: | ----------- | ------------ | ------------ | ------------- | ----------- | ------------ | --------- | ----- |
-| ![]() | ![]() | **Ice Climber Armor** | Eskimo Armor, Pink Eskimo Armor, and XX Gray Scale |  |  |  | Double tap [Down/Up] to switch between Popo and Nana, the other will follow as a minion | Popo has additional Melee speed and critical strike chance, and deals melee damage as a minion; Nana has additional Acrobatic critical strike chance, and deals acrobatic damage as a minion |
 | ![]() | ![]() | **Mountain Climber Armor** | XX Frigid Memorium and XX Macabre Memorium |  |  |  | Double tap [Down/Up] to switch between Madeline and Badeline, the other will follow as a minion; Double tap [Left/Right] to dash, dealing damage | Madeline has additional Melee speed and critical strike chance, and deals melee damage as a minion; Badeline has additional Hermetic critical strike chance, and deals hermetic damage as a minion |
 </details>
 </details>
