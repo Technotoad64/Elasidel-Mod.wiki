@@ -127,12 +127,12 @@ Below is a list of all bosses added in the Elasidel mod.
 </details>
 </details>
 
-## ![]() Monochromstrictor
+## ![](https://i.imgur.com/uFncEfE.png) ![](https://i.imgur.com/tyJp9KW.png) ![](https://i.imgur.com/flq1IL4.png) Grayscale Rematches
 <details>
 
-![](https://cdn.discordapp.com/attachments/414030761021145091/460274685675044865/Gravedigger_head.png)
+![]()
 
-> _Post-[Mechanical Trio](https://terraria.gamepedia.com/Mechanical_Bosses) Boss_
+> _[Mechanical Trio](https://terraria.gamepedia.com/Mechanical_Bosses) Alternative_
 
 > **Damage**: TBA/<u>_TBA_</u>
 
