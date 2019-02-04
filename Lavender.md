@@ -1,6 +1,12 @@
-If diluting solutions makes the Wither and Carnage, what happens if you mix them? As fate would have it, mixing Purple, Red, and Blue makes Lavender. The ancient spirits of light and dark, despite eons of eternal battle, have been forcefully blended into a homogeneous mixture. The Corruption's wrath, the Crimson's rage, and the Hallow's contempt have fought to the death, leaving only one thing. Unified hate against a common enemy: the Terrarian that dared to cram them together.
+The Hallow is holy. The Hallow is good. The Hallow was created with one purpose, and one purpose only: to cleanse the world of the corruption. This is a righteous cause. What is the purpose of the purity? The purity does not fight back. The purity does not cleanse. The purity, itself, becomes corrupted. This is against the cause. To destroy the corruption once and for all, the Hallow must destroy the purity. This is a righteous sacrifice. 
 
-The Lavender Biome is a mixture of the three vanilla spreading biomes, the Corruption, Crimson, and Hallow. The biome has a pale violet color scheme, with a theme of "poison, death, and curses".
+Time passes. The purity remains. The corruption remains.
+
+*The Hallow grows impatient.*
+
+What is the purpose of the Terrarian? The Terrarian preserves the purity. The Terrarian tolerates the corruption. The Terrarian keeps the Hallow from its righteous crusade. To destroy the corruption once and for all, the Hallow must destroy the Terrarian. This is a righteous sacrifice. To destroy the Terrarian, the Hallow must become the Lavender.
+
+The Lavender Biome is a more difficult version of the Hallow, which generates within the Hallow after the defeat of Van Ghost. The biome has a pale violet color scheme, with a theme of "poison, death, and curses".
 
 Herb:
 ![]()   **Lavender**
