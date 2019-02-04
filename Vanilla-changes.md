@@ -20,6 +20,7 @@ Elasidel adds usefulness to shortswords by giving the player the ability to thro
 | ![](https://d1u5p3l4wpay3k.cloudfront.net/terraria_gamepedia/5/54/Platinum_Shortsword.png?version=1af58c1c3cee3c4c088f70a4cfa4120b) | **[Platinum Shortsword](https://terraria.gamepedia.com/Platinum_Shortsword)** | 15 | 3 |
 | ![]() | **[Ligninium Dagger](https://github.com/Technotoad64/Elasidel-Mod/wiki/Other-Classes#others)** |  |  |
 | ![](https://i.imgur.com/NQrUGYS.png) | **[Ninjato](https://github.com/Technotoad64/Elasidel-Mod/wiki/Other-Classes#others)** |  |  |
+| ![]() | **[Neutrophil Knife](https://github.com/Technotoad64/Elasidel-Mod/wiki/Other-Classes#others)** |  |  |
 </details>
 
 ## Crafting Recipes
