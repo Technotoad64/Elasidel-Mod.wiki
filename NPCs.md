@@ -24,13 +24,28 @@ The **Agent** is an NPC that moves into any available housing after any boss is 
 #### Enlightenment
 <details>
 
+* Man, you sure picked a great place to build a base.
+* No, I'm not "THE" Agent <name of Agent>. That would be pretty cool, though.
+* I don't need to tell you about the wonders of Exotic Mana. I'm sure you already know.
+* You don't know how to craft things with XM? Me neither; Hulong won't tell me.
+* <Name of Party Girl> really knows how to paint the town green!
+* You'll be happy to know I set up a control field around this whole base. It's a frog colony now.
+* That's not the intended use for Resonators, but as long as it gets the job done, keep doing it.
 * 
 </details>
 
 #### Resistance
 <details>
 
-* 
+* Man, you sure picked a great place to build a base.
+* No, I'm not "THE" Agent <name of Agent>. Why did you even ask that?
+* I don't need to tell you about the dangers of Exotic Mana... I'm sure you already know.
+* You don't know how to craft things with XM? Me neither; Visur won't tell me.
+* <Name of Party Girl> really knows how to paint the town blue!
+* You'll be happy to know I set up a control field around this whole base. Welcome to Smurf village.
+* That's not the intended use for Resonators, but as long as it doesn't mess anything up, keep doing it.
+* Have no fear, the N'zeer are here! Not in person, but you get the idea.
+* Yeah, Mr. <name of player>! Yeah, science!
 </details>
 </details>
 
