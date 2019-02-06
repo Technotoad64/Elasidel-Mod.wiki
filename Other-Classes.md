@@ -408,6 +408,6 @@ The following is a list of Terraria's [music tracks](https://terraria.gamepedia.
 
 | Image | Worn | Name | Head Recipe | Head Effects | Chest Recipe | Chest Effects | Legs Recipe | Legs Effects | Set Bonus | Notes |
 | :---: | :--: | :--: | ----------- | ------------ | ------------ | ------------- | ----------- | ------------ | --------- | ----- |
-| ![]() | ![]() | **Mountain Climber Armor** | XX Frigid Memorium and XX Macabre Memorium |  |  |  | Double tap [Down/Up] to switch between Madeline and Badeline, the other will follow as a minion; Double tap [Left/Right] to dash, dealing damage | Madeline has additional Melee speed and critical strike chance, and deals melee damage as a minion; Badeline has additional Hermetic critical strike chance, and deals hermetic damage as a minion |
+| ![]() | ![]() | **Mountain Climber Armor** | XX Frigid Memorium and XX Macabre Memorium |  |  |  | Double tap [▲/▼] to switch between Madeline and Badeline, the other will follow as a minion; Double tap [◀/▶] to dash, dealing damage | Madeline has additional Acrobatic dexterity and damage, and deals melee damage as a minion; Badeline has additional Melee speed and critical strike chance, and deals acrobatic damage as a minion |
 </details>
 </details>
