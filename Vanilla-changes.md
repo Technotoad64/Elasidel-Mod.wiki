@@ -1,28 +1,27 @@
 This is a list of changes the Elasidel mod makes to vanilla content.
 
 
-## Shortswords
+## ![](https://gamepedia.cursecdn.com/terraria_gamepedia/8/8b/Copper_Shortsword.png?version=f715a047b0871ed83b797042a893471a) Shortswords
 <details>
 
 Elasidel adds usefulness to shortswords by giving the player the ability to throw them by right-clicking. Thrown shortswords fly in a direct line in the direction they are aimed for the first 16 tiles of distance, then suddenly start being affected by gravity and losing forward momentum.
 
-| Image | Name | Damage | Pierce |
-| :---: | :--: | :----: | :----: |
-| ![](https://d1u5p3l4wpay3k.cloudfront.net/terraria_gamepedia/8/8b/Copper_Shortsword.png?version=8cedeb2021a67cb7f57536b07b622f47) | **[Copper Shortsword](https://terraria.gamepedia.com/Copper_Shortsword)** | 8 | 0 |
-| ![](https://d1u5p3l4wpay3k.cloudfront.net/terraria_gamepedia/8/85/Tin_Shortsword.png?version=26dd8b4b7287f89dc1115894df402670) | **[Tin Shortsword](https://terraria.gamepedia.com/Tin_Shortsword)** | 9 | 0 |
-| ![](https://d1u5p3l4wpay3k.cloudfront.net/terraria_gamepedia/c/c8/Iron_Shortsword.png?version=efbfafbb511182048d7d034c5adf452d) | **[Iron Shortsword](https://terraria.gamepedia.com/Iron_Shortsword)** | 10 | 1 |
-| ![](https://d1u5p3l4wpay3k.cloudfront.net/terraria_gamepedia/3/35/Lead_Shortsword.png?version=34e3b774397f6ba24e1881441d55eb6e) | **[Lead Shortsword](https://terraria.gamepedia.com/Lead_Shortsword)** | 11 | 1 |
-| ![](https://d1u5p3l4wpay3k.cloudfront.net/terraria_gamepedia/6/61/Silver_Shortsword.png?version=7bc860c2ab3cfe87bbc9a14da599107f) | **[Silver Shortsword](https://terraria.gamepedia.com/Silver_Shortsword)** | 11 | 2 |
-| ![](https://d1u5p3l4wpay3k.cloudfront.net/terraria_gamepedia/7/75/Tungsten_Shortsword.png?version=ae96ed6bd79d87b384e1a3f194772bc3) | **[Tungsten Shortsword](https://terraria.gamepedia.com/Tungsten_Shortsword)** | 12 | 2 |
-| ![](https://d1u5p3l4wpay3k.cloudfront.net/terraria_gamepedia/0/07/Gold_Shortsword.png?version=9999a2fc92594ce015c58491a2032f56) | **[Gold Shortsword](https://terraria.gamepedia.com/Gold_Shortsword)** | 13 | 3 |
-| ![](https://d1u5p3l4wpay3k.cloudfront.net/terraria_gamepedia/5/54/Platinum_Shortsword.png?version=1af58c1c3cee3c4c088f70a4cfa4120b) | **[Platinum Shortsword](https://terraria.gamepedia.com/Platinum_Shortsword)** | 15 | 3 |
-| ![](https://d1u5p3l4wpay3k.cloudfront.net/terraria_gamepedia/5/54/Platinum_Shortsword.png?version=1af58c1c3cee3c4c088f70a4cfa4120b) | **[Platinum Shortsword](https://terraria.gamepedia.com/Platinum_Shortsword)** | 15 | 3 |
+| Image | Name | Stab | Throw | Pierce |
+| :---: | :--: | :--: | :---: | :----: |
+| ![](https://d1u5p3l4wpay3k.cloudfront.net/terraria_gamepedia/8/8b/Copper_Shortsword.png?version=8cedeb2021a67cb7f57536b07b622f47) | **[Copper Shortsword](https://terraria.gamepedia.com/Copper_Shortsword)** | 8 | 5 | 0 |
+| ![](https://d1u5p3l4wpay3k.cloudfront.net/terraria_gamepedia/8/85/Tin_Shortsword.png?version=26dd8b4b7287f89dc1115894df402670) | **[Tin Shortsword](https://terraria.gamepedia.com/Tin_Shortsword)** | 9 | 7 | 0 |
+| ![](https://d1u5p3l4wpay3k.cloudfront.net/terraria_gamepedia/c/c8/Iron_Shortsword.png?version=efbfafbb511182048d7d034c5adf452d) | **[Iron Shortsword](https://terraria.gamepedia.com/Iron_Shortsword)** | 10 | 8 | 1 |
+| ![](https://d1u5p3l4wpay3k.cloudfront.net/terraria_gamepedia/3/35/Lead_Shortsword.png?version=34e3b774397f6ba24e1881441d55eb6e) | **[Lead Shortsword](https://terraria.gamepedia.com/Lead_Shortsword)** | 11 | 9 | 1 |
+| ![](https://d1u5p3l4wpay3k.cloudfront.net/terraria_gamepedia/6/61/Silver_Shortsword.png?version=7bc860c2ab3cfe87bbc9a14da599107f) | **[Silver Shortsword](https://terraria.gamepedia.com/Silver_Shortsword)** | 11 | 9 | 2 |
+| ![](https://d1u5p3l4wpay3k.cloudfront.net/terraria_gamepedia/7/75/Tungsten_Shortsword.png?version=ae96ed6bd79d87b384e1a3f194772bc3) | **[Tungsten Shortsword](https://terraria.gamepedia.com/Tungsten_Shortsword)** | 12 | 10 | 2 |
+| ![](https://d1u5p3l4wpay3k.cloudfront.net/terraria_gamepedia/0/07/Gold_Shortsword.png?version=9999a2fc92594ce015c58491a2032f56) | **[Gold Shortsword](https://terraria.gamepedia.com/Gold_Shortsword)** | 13 | 11 | 3 |
+| ![](https://d1u5p3l4wpay3k.cloudfront.net/terraria_gamepedia/5/54/Platinum_Shortsword.png?version=1af58c1c3cee3c4c088f70a4cfa4120b) | **[Platinum Shortsword](https://terraria.gamepedia.com/Platinum_Shortsword)** | 15 | 13 | 3 |
 | ![]() | **[Ligninium Dagger](https://github.com/Technotoad64/Elasidel-Mod/wiki/Other-Classes#others)** |  |  |
 | ![](https://i.imgur.com/NQrUGYS.png) | **[Ninjato](https://github.com/Technotoad64/Elasidel-Mod/wiki/Other-Classes#others)** |  |  |
 | ![]() | **[Neutro Knife](https://github.com/Technotoad64/Elasidel-Mod/wiki/Other-Classes#others)** |  |  |
 </details>
 
-## Wet debuff
+## ![](https://gamepedia.cursecdn.com/terraria_gamepedia/5/59/Water_%28crafting_station%29.png?version=c546ee4d004c80cd73612856e464adc4) Wet debuff
 <details>
 
 Elasidel changes the role of the [Wet](https://terraria.gamepedia.com/Wet) debuff so that it's no longer merely cosmetic. If any enemy has the Wet debuff currently applied to them, they will receive and spread the  debuff to other enemies nearby, likewise with players.
@@ -48,7 +47,7 @@ The Wet debuff has the following effects:
 * Wearing a [Jellyfish Necklace](https://terraria.gamepedia.com/Jellyfish_Necklace) (or one of its upgrades) activates its glow
 </details>
 
-## Crafting Recipes
+## ![](https://gamepedia.cursecdn.com/terraria_gamepedia/9/91/Work_Bench.png?version=1ea57c882bc0776094cb448b78f5b9fb) Crafting Recipes
 <details>
 
 | Image | Name | Obtaining | Other |
@@ -67,7 +66,7 @@ The Wet debuff has the following effects:
 | [![](https://d1u5p3l4wpay3k.cloudfront.net/terraria_gamepedia/2/26/Solar_Fragment.png?version=0903e62095ce6708ac9757084b3e59f1)](https://terraria.gamepedia.com/Solar_Fragment) [![](https://d1u5p3l4wpay3k.cloudfront.net/terraria_gamepedia/e/e0/Vortex_Fragment.png?version=10071d4aea4c9891ce8c715ac69e45f5)](https://terraria.gamepedia.com/Vortex_Fragment) [![](https://d1u5p3l4wpay3k.cloudfront.net/terraria_gamepedia/b/b0/Nebula_Fragment.png?version=8c7b61c7a399952d06c4c9f6af15880c)](https://terraria.gamepedia.com/Nebula_Fragment) [![](https://d1u5p3l4wpay3k.cloudfront.net/terraria_gamepedia/e/ec/Stardust_Fragment.png?version=7d97b4c94203a1ea589ff493fd891c00)](https://terraria.gamepedia.com/Stardust_Fragment) | **Pillar Fragments** | Three of any Lunar Fragment at an [Ancient Manipulator](https://terraria.gamepedia.com/Ancient_Manipulator)
 </details>
 
-## NPC Quotes
+## ![](https://gamepedia.cursecdn.com/terraria_gamepedia/9/98/Map_Icon_Guide.png?version=32530f5fa37c747be60a75dbaa31473e) NPC Quotes
 <details>
 
 | NPC | Quote | Condition |
