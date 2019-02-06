@@ -2,10 +2,9 @@ This is a list of changes the Elasidel mod makes to vanilla content.
 
 
 ## Shortswords
+<details>
 
 Elasidel adds usefulness to shortswords by giving the player the ability to throw them by right-clicking. Thrown shortswords fly in a direct line in the direction they are aimed for the first 16 tiles of distance, then suddenly start being affected by gravity and losing forward momentum.
-
-<details>
 
 | Image | Name | Damage | Pierce |
 | :---: | :--: | :----: | :----: |
@@ -21,6 +20,32 @@ Elasidel adds usefulness to shortswords by giving the player the ability to thro
 | ![]() | **[Ligninium Dagger](https://github.com/Technotoad64/Elasidel-Mod/wiki/Other-Classes#others)** |  |  |
 | ![](https://i.imgur.com/NQrUGYS.png) | **[Ninjato](https://github.com/Technotoad64/Elasidel-Mod/wiki/Other-Classes#others)** |  |  |
 | ![]() | **[Neutro Knife](https://github.com/Technotoad64/Elasidel-Mod/wiki/Other-Classes#others)** |  |  |
+</details>
+
+## Wet debuff
+<details>
+
+Elasidel changes the role of the [Wet](https://terraria.gamepedia.com/Wet) debuff so that it's no longer merely cosmetic. If any enemy has the Wet debuff currently applied to them, they will receive and spread the  debuff to other enemies nearby, likewise with players.
+
+The following apply the Wet debuff:
+* Being hit by a [Water Gun](https://terraria.gamepedia.com/Water_Gun) (like normal)
+* Being hit by [Duke Fishron](https://terraria.gamepedia.com/Duke_Fishron#First_stage)'s Detonating Bubble attack (like normal)
+* Being hit by Duke Fishron's Sharknado or Cthulhunado attacks
+* Being hit by a [Dark Caster](https://terraria.gamepedia.com/Dark_Caster)'s Water Sphere attack
+* Being hit by a [Swordfish](https://terraria.gamepedia.com/Swordfish), [Aqua Scepter](https://terraria.gamepedia.com/Aqua_Scepter), [Water Bolt](https://terraria.gamepedia.com/Water_Bolt), [Nimbus Rod](https://terraria.gamepedia.com/Nimbus_Rod), [Piranha Gun](https://terraria.gamepedia.com/Piranha_Gun), [Tempest Staff](https://terraria.gamepedia.com/Tempest_Staff), [Flairon](https://terraria.gamepedia.com/Flairon), [Razorblade Typhoon](https://terraria.gamepedia.com/Razorblade_Typhoon), or [Bubble Gun](https://terraria.gamepedia.com/Bubble_Gun)
+* Entering [water](https://terraria.gamepedia.com/Water)
+* Going out in [Rain](https://terraria.gamepedia.com/Rain) (will not be applied if the player is underneath a ceiling)
+* Drinking [Bottled Water](https://terraria.gamepedia.com/Bottled_Water) or [Cup of Water](https://github.com/Technotoad64/Elasidel-Mod/wiki/NPCs#-coffee-machine)
+* Right-clicking on a [Sink](https://terraria.gamepedia.com/Sinks)
+* Wearing a [Fish Bowl](https://terraria.gamepedia.com/Fish_Bowl) as a helmet
+
+The Wet debuff has the following effects:
+* Being in a [Snow](https://terraria.gamepedia.com/Snow_biome) biome inflicts the [Chilled](https://terraria.gamepedia.com/Chilled) debuff
+* Immunity to [On Fire!](https://terraria.gamepedia.com/On_Fire!), [Frostburn](https://terraria.gamepedia.com/Frostburn), and [Shadowflame](https://terraria.gamepedia.com/Shadowflame), but not [Cursed Inferno](https://terraria.gamepedia.com/Cursed_Inferno) or [Burning](https://terraria.gamepedia.com/Burning)
+* Having the [Electrified](https://terraria.gamepedia.com/Electrified) debuff spreads it to others nearby (players cannot spread it to enemies or vice versa)
+* Activating the [Cute Fishron](https://terraria.gamepedia.com/Shrimpy_Truffle)'s boost (like normal)
+* Wearing [Neptune's Shell](https://terraria.gamepedia.com/Neptune%27s_Shell) (or one of its upgrades) provides the Merfolk buff
+* Wearing a [Jellyfish Necklace](https://terraria.gamepedia.com/Jellyfish_Necklace) (or one of its upgrades) activates its glow
 </details>
 
 ## Crafting Recipes
