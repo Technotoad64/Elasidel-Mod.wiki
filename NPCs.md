@@ -191,7 +191,7 @@ The Coffee Machine is functionally an NPC (in that it sells items), though it mo
 
 | Image | Name | Effect | Tooltip | Cost | Availability |
 | :---: | :--: | :----: | ------- | ---- | ------------ |
-| ![]() | **Cup of Water** | Heals 20hp | _Well, that was refreshing_ | 20 ![Copper Coins](https://d1u5p3l4wpay3k.cloudfront.net/terraria_gamepedia/4/43/Copper_Coin.png?version=2f785f0e29f3f6fc551c874e5e7f5f82) | Always
+| ![]() | **Cup of Water** | Restores 20hp, [Wet](https://terraria.gamepedia.com/Wet) | _Well, that was refreshing_ | 20 ![Copper Coins](https://d1u5p3l4wpay3k.cloudfront.net/terraria_gamepedia/4/43/Copper_Coin.png?version=2f785f0e29f3f6fc551c874e5e7f5f82) | Always
 | ![]() | **Cup of Americano** | [Caffeinated](https://github.com/Technotoad64/Elasidel-Mod/wiki/Buffs-and-Debuffs#buffs-from-potions) | _Your average plain coffee_ |  | When no other coffee is being sold
 | ![]() | **Cup of Espresso** | [Caffeinated](https://github.com/Technotoad64/Elasidel-Mod/wiki/Buffs-and-Debuffs#buffs-from-potions), [Swiftness](https://terraria.gamepedia.com/Swiftness_Potion) | _Very strong black coffee_ |  | At night
 | ![]() | **Cup of Affogato** | [Caffeinated](https://github.com/Technotoad64/Elasidel-Mod/wiki/Buffs-and-Debuffs#buffs-from-potions), [Cool](https://github.com/Technotoad64/Elasidel-Mod/wiki/Buffs-and-Debuffs#buffs-from-potions) | _Ice \< ice cream_ |  | Desert Biome
@@ -211,8 +211,8 @@ The Coffee Machine is functionally an NPC (in that it sells items), though it mo
 | ![]() | **Cup of Instant Smile** | [Happy!](https://terraria.gamepedia.com/Sunflower) | _"Number 12 looks just like you"_ |  |
 | ![]() | **Cup of Class-A Amnestic** | [Solomon's Seal](https://github.com/Technotoad64/Elasidel-Mod/wiki/Buffs-and-Debuffs#buffs-from-hermeticist-wands) (0 min 1s) | _Instantly cures most cognitohazards_ |  |
 | ![]() | **Cup of Life** | [Lifeforce](https://terraria.gamepedia.com/Lifeforce_Potion) | _You feel healthier than ever_ | When NPC is below full health |
-| ![]() | **Cup of Wrath** |  | _As opposed to a cup of rage_ | When NPC is below full health |
-| ![]() | **Cup of Rage** |  | _As opposed to a cup of wrath_ | When NPC is below full health |
+| ![]() | **Cup of Wrath** |  | _As opposed to a cup of rage_ | When NPC is below full health, Corruption world |
+| ![]() | **Cup of Rage** |  | _As opposed to a cup of wrath_ | When NPC is below full health, Crimson world |
 | ![]() | **Cup of Danger** | [Battle](https://terraria.gamepedia.com/Battle_Potion) | _"I am the one who knocks!"_ | When NPC is below full health |
 | ![]() | **Cup of Endurance** |  |  | |  |
 | ![]() | **Cup of Stealth** |  |  | |  |
