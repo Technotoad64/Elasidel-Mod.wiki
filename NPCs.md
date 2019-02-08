@@ -31,7 +31,9 @@ The **Agent** is an NPC that moves into any available housing after any boss is 
 * <Name of Party Girl> really knows how to paint the town green!
 * You'll be happy to know I set up a control field around this whole base. It's a frog colony now.
 * That's not the intended use for Resonators, but as long as it gets the job done, keep doing it.
-* 
+* Let's get in shape with our friends, the Shapers! Or rather, let's get our minds in shape.
+* <Name of Folklorist>/<name of Dye Trader>/<name of Stylist>/<name of Painter>/<name of Clothier> has a Scanner very similar to yours, but it's an older version. (one name of one of the above NPCs that are currently alive is chosen at random)
+* You have the Obsidian Shield?! Oh, nevermind, wrong one. (if the player has an [Obsidian Shield](https://terraria.gamepedia.com/Obsidian_Shield))
 </details>
 
 #### Resistance
@@ -39,13 +41,15 @@ The **Agent** is an NPC that moves into any available housing after any boss is 
 
 * Man, you sure picked a great place to build a base.
 * No, I'm not "THE" Agent <name of Agent>. Why did you even ask that?
-* I don't need to tell you about the dangers of Exotic Mana... I'm sure you already know.
+* I don't need to tell you about the dangers of Exotic Mana. I'm sure you already know.
 * You don't know how to craft things with XM? Me neither; Visur won't tell me.
 * <Name of Party Girl> really knows how to paint the town blue!
 * You'll be happy to know I set up a control field around this whole base. Welcome to Smurf village.
 * That's not the intended use for Resonators, but as long as it doesn't mess anything up, keep doing it.
 * Have no fear, the N'zeer are here! Not in person, but you get the idea.
 * Yeah, Mr. <name of player>! Yeah, science!
+* <Name of Guide>/<name of Nurse>/<name of Goblin Tinkerer>/<name of Mechanic >/<name of Steampunker> has a Scanner very similar to yours, but it's an older version. (one name of one of the above NPCs that are currently alive is chosen at random)
+* You have the Obsidian Shield?! Oh, nevermind, wrong one. (if the player has an [Obsidian Shield](https://terraria.gamepedia.com/Obsidian_Shield))
 </details>
 </details>
 
@@ -173,8 +177,8 @@ The Coffee Machine is functionally an NPC (in that it sells items), though it mo
 <details>
 
 * (A sign posted on it says, "Only personnel with LEVEL 2 OR HIGHER security clearance permitted")
-* (A sign posted on it says, "Dispensing of spontaneously reactive substances is STRICTLY FORBIDDEN")
-* (A sign posted on it says, "Dispensing of abstract concepts is restricted to EMERGENCIES ONLY")
+* (A sign posted on it says, "Dispensing spontaneously reactive substances is STRICTLY FORBIDDEN")
+* (A sign posted on it says, "Dispensing abstract concepts is for EMERGENCIES ONLY")
 * (A sign posted on it says, "Request 'iced tea and lemonade' - 'Arnold Palmer' will fail. Refer to Document SCP-294a, Addendum [SCP-294ag]")
 * (A sign posted on it says, "Request 'ginger ale with grenadine' - 'Shirley Temple' will fail. Refer to Document SCP-294a, Addendum [SCP-294ag]")
 * (A sign written in pink says, "dont steal my booze or else!!!") (if Calamity Mod is enabled)
@@ -292,7 +296,7 @@ The **Folklorist** is an NPC that moves into any available housing after being r
 
 | Image  | Name | Cost | Availability |
 | :----: | :--: | :--: | ------------ |
-| ![]() | ** Pillar** | TBA | Hardmode |
+| ![]() | **Ancient Pillar** | TBA | Hardmode |
 
 ¹This item is dependant on [Calamity](https://calamitymod.gamepedia.com) Mod
 </details>
@@ -399,8 +403,8 @@ The **Traveling Chemist** is an NPC that randomly spawns on the Overworld. The T
 * Electrum doesn't actually do any harm to the thing it's a "bane" to, it's just so appealing that those affected get distracted from fighting.
 * Can I bother you for a drink? All I've had is distilled water, and this stuff tastes *awful.* (in Desert)
 * Thermite burns at around two-and-a-half thousand degrees, so if that doesn't warm you up, I don't know what will. (in Snow)
-* Oh right, the poison. The poison for the Eater of Worlds. The poison chosen specially to kill the Eater of Worlds. The Eater of World's poison. That poison? Gotcha covered. (in Corruption)
-* Oh right, the poison. The poison for the Brain of Cthulhu. The poison chosen specially to kill the Brain of Cthulhu. The Brain of Cthulhu's poison. That poison? Gotcha covered. (in Crimson)
+* Oh right, the poison. The poison for the Eater of Worlds. The poison chosen specially to kill the Eater of Worlds. The Eater of World's poison. That poison? Gotcha covered. (in Corruption, if Eater of Worlds is defeated)
+* Oh right, the poison. The poison for the Brain of Cthulhu. The poison chosen specially to kill the Brain of Cthulhu. The Brain of Cthulhu's poison. That poison? Gotcha covered. (in Crimson, if Brain of Cthulhu is defeated)
 * Technically, the "Infrared Radiation" component is something that very intensely *produces* the actual radiation. (during Hardmode)
 * "If any living creature eat or drink... a mouthful, ere he has the time to think... though he took less than makes a grain of wheat... you’ll see him fall down dying at your feet." (in Hallow)
 </details>
@@ -476,7 +480,8 @@ The **Traveling Painter** is an NPC that randomly spawns on the Overworld. The T
 ### Quotes
 <details>
 
-* 
+* I don't make mistakes, only happy accidents.
+
 </details>
 
 ### Items sold
@@ -492,7 +497,7 @@ The **Traveling Painter** is an NPC that randomly spawns on the Overworld. The T
 | ![](https://d1u5p3l4wpay3k.cloudfront.net/terraria_gamepedia/f/f1/Lightless_Chasms.png) | **Lightless Chasms** | 1 ![](https://d1u5p3l4wpay3k.cloudfront.net/terraria_gamepedia/1/1f/Gold_Coin.png) | While in the [Corruption](https://terraria.gamepedia.com/The_Corruption) |
 | ![](https://d1u5p3l4wpay3k.cloudfront.net/terraria_gamepedia/3/37/Place_Above_the_Clouds.png) | **Place Above the Clouds** | 1 ![](https://d1u5p3l4wpay3k.cloudfront.net/terraria_gamepedia/1/1f/Gold_Coin.png) | While in [](https://terraria.gamepedia.com/) |
 | ![](https://d1u5p3l4wpay3k.cloudfront.net/terraria_gamepedia/9/9b/Evil_Presence.png) | **Evil Presence** | 1 ![](https://d1u5p3l4wpay3k.cloudfront.net/terraria_gamepedia/1/1f/Gold_Coin.png) | During a [Blood Moon](https://terraria.gamepedia.com/Blood_Moon) |
-| ![](https://d1u5p3l4wpay3k.cloudfront.net/terraria_gamepedia/2/22/Flowing_Magma_%28placed%29.png?version=d527fdd38822ae543b6a025f8154e2ae) | **Flowing Magma** | 1 ![](https://d1u5p3l4wpay3k.cloudfront.net/terraria_gamepedia/1/1f/Gold_Coin.png) | During a [Blood Moon](https://terraria.gamepedia.com/Blood_Moon) |
+| ![](https://c-7npsfqifvt0x24hbnfqfejbx2edvstfdeox2edpn.g00.gamepedia.com/g00/3_c-7ufssbsjb.hbnfqfejb.dpn_/c-7NPSFQIFVT0x24iuuqtx3ax2fx2fhbnfqfejb.dvstfdeo.dpnx2fufssbsjb_hbnfqfejbx2f5x2f53x2fEbsl_Tpvm_Sfbqfs.qohx3fwfstjpox3d31c009gg777ef0c9cd40477b03f89197x26j21d.nbslx3djnbhf_$/$/$/$/$) ![](https://c-7npsfqifvt0x24hbnfqfejbx2edvstfdeox2edpn.g00.gamepedia.com/g00/3_c-7ufssbsjb.hbnfqfejb.dpn_/c-7NPSFQIFVT0x24iuuqtx3ax2fx2fhbnfqfejb.dvstfdeo.dpnx2fufssbsjb_hbnfqfejbx2f8x2f89x2fEbsloftt_x2539Qbjoujohx2530.qohx3fwfstjpox3dd2fcd1294c049df60647gb4gf06e7d24x26j21d.nbslx3djnbhf_$/$/$/$/$) ![](https://c-7npsfqifvt0x24hbnfqfejbx2edvstfdeox2edpn.g00.gamepedia.com/g00/3_c-7ufssbsjb.hbnfqfejb.dpn_/c-7NPSFQIFVT0x24iuuqtx3ax2fx2fhbnfqfejb.dvstfdeo.dpnx2fufssbsjb_hbnfqfejbx2f9x2f9cx2fEfnpox2538t_Fzf.qohx3fwfstjpox3d821fbe32270b02931gd20de77d7458e1x26j21d.nbslx3djnbhf_$/$/$/$/$) ![](https://c-7npsfqifvt0x24hbnfqfejbx2edvstfdeox2edpn.g00.gamepedia.com/g00/3_c-7ufssbsjb.hbnfqfejb.dpn_/c-7NPSFQIFVT0x24iuuqtx3ax2fx2fhbnfqfejb.dvstfdeo.dpnx2fufssbsjb_hbnfqfejbx2f4x2f4bx2fGmpx78joh_Nbhnb.qohx3fwfstjpox3db7845g70e5174935574f412d868469bbx26j21d.nbslx3djnbhf_$/$/$/$/$) ![](https://c-7npsfqifvt0x24hbnfqfejbx2edvstfdeox2edpn.g00.gamepedia.com/g00/3_c-7ufssbsjb.hbnfqfejb.dpn_/c-7NPSFQIFVT0x24iuuqtx3ax2fx2fhbnfqfejb.dvstfdeo.dpnx2fufssbsjb_hbnfqfejbx2f8x2f86x2fIboe_Fbsui.qohx3fwfstjpox3d5c951c9877cce618c2fgc330439d024ex26j21d.nbslx3djnbhf_$/$/$/$/$) ![](https://c-7npsfqifvt0x24hbnfqfejbx2edvstfdeox2edpn.g00.gamepedia.com/g00/3_c-7ufssbsjb.hbnfqfejb.dpn_/c-7NPSFQIFVT0x24iuuqtx3ax2fx2fhbnfqfejb.dvstfdeo.dpnx2fufssbsjb_hbnfqfejbx2fgx2fg5x2fJnq_Gbdf.qohx3fwfstjpox3d2cf1ecce307g2bc2b2860c88c3dg8ggcx26j21d.nbslx3djnbhf_$/$/$/$/$) ![](https://c-7npsfqifvt0x24hbnfqfejbx2edvstfdeox2edpn.g00.gamepedia.com/g00/3_c-7ufssbsjb.hbnfqfejb.dpn_/c-7NPSFQIFVT0x24iuuqtx3ax2fx2fhbnfqfejb.dvstfdeo.dpnx2fufssbsjb_hbnfqfejbx2f2x2f2ex2fMblf_pg_Gjsf.qohx3fwfstjpox3d0b115047778bgg38b2126gbbe2f595bcx26j21d.nbslx3djnbhf_$/$/$/$/$) ![](https://c-7npsfqifvt0x24hbnfqfejbx2edvstfdeox2edpn.g00.gamepedia.com/g00/3_c-7ufssbsjb.hbnfqfejb.dpn_/c-7NPSFQIFVT0x24iuuqtx3ax2fx2fhbnfqfejb.dvstfdeo.dpnx2fufssbsjb_hbnfqfejbx2f6x2f67x2fMjwjoh_Hpsf.qohx3fwfstjpox3dgg6d8846d19cd6e54511d0573141g749x26j21d.nbslx3djnbhf_$/$/$/$/$) ![](https://c-7npsfqifvt0x24hbnfqfejbx2edvstfdeox2edpn.g00.gamepedia.com/g00/3_c-7ufssbsjb.hbnfqfejb.dpn_/c-7NPSFQIFVT0x24iuuqtx3ax2fx2fhbnfqfejb.dvstfdeo.dpnx2fufssbsjb_hbnfqfejbx2fcx2fcdx2fPnjopvt_Qsftfodf.qohx3fwfstjpox3dg89c06e5d53bf6cefdb966958g932d5ex26j21d.nbslx3djnbhf_$/$/$/$/$) ![](https://c-7npsfqifvt0x24hbnfqfejbx2edvstfdeox2edpn.g00.gamepedia.com/g00/3_c-7ufssbsjb.hbnfqfejb.dpn_/c-7NPSFQIFVT0x24iuuqtx3ax2fx2fhbnfqfejb.dvstfdeo.dpnx2fufssbsjb_hbnfqfejbx2f0x2f05x2fTijojoh_Nppo.qohx3fwfstjpox3d024114f0e9f49gd82gfe5d0620351b72x26j21d.nbslx3djnbhf_$/$/$/$/$) ![](https://c-7npsfqifvt0x24hbnfqfejbx2edvstfdeox2edpn.g00.gamepedia.com/g00/3_c-7ufssbsjb.hbnfqfejb.dpn_/c-7NPSFQIFVT0x24iuuqtx3ax2fx2fhbnfqfejb.dvstfdeo.dpnx2fufssbsjb_hbnfqfejbx2f8x2f83x2fTlfmfifbe.qohx3fwfstjpox3dd13216077f920c74009b0b60e1665772x26j21d.nbslx3djnbhf_$/$/$/$/$) ![](https://c-7npsfqifvt0x24hbnfqfejbx2edvstfdeox2edpn.g00.gamepedia.com/g00/3_c-7ufssbsjb.hbnfqfejb.dpn_/c-7NPSFQIFVT0x24iuuqtx3ax2fx2fhbnfqfejb.dvstfdeo.dpnx2fufssbsjb_hbnfqfejbx2f8x2f83x2fTlfmfifbe.qohx3fwfstjpox3dd13216077f920c74009b0b60e1665772x26j21d.nbslx3djnbhf_$/$/$/$/$) ![](https://c-7npsfqifvt0x24hbnfqfejbx2edvstfdeox2edpn.g00.gamepedia.com/g00/3_c-7ufssbsjb.hbnfqfejb.dpn_/c-7NPSFQIFVT0x24iuuqtx3ax2fx2fhbnfqfejb.dvstfdeo.dpnx2fufssbsjb_hbnfqfejbx2fex2fefx2fUsbqqfe_Hiptu.qohx3fwfstjpox3dgc92b033567cb1888d3be77722c8357dx26j21d.nbslx3djnbhf_$/$/$/$/$) | Random Underworld painting | 1 ![](https://d1u5p3l4wpay3k.cloudfront.net/terraria_gamepedia/1/1f/Gold_Coin.png) | During a [Blood Moon](https://terraria.gamepedia.com/Blood_Moon) |
 | ![](https://d1u5p3l4wpay3k.cloudfront.net/terraria_gamepedia/3/37/Place_Above_the_Clouds.png) | **Place Above the Clouds** | 1 ![](https://d1u5p3l4wpay3k.cloudfront.net/terraria_gamepedia/1/1f/Gold_Coin.png) | While in [](https://terraria.gamepedia.com/) |
 | ![]() | **Calm Waters** | 1 ![](https://d1u5p3l4wpay3k.cloudfront.net/terraria_gamepedia/1/1f/Gold_Coin.png) | While in, on, or at the [Ocean](https://terraria.gamepedia.com/Ocean) |
 | ![]() | **Take Me to Funkytown** | 1 ![](https://d1u5p3l4wpay3k.cloudfront.net/terraria_gamepedia/1/1f/Gold_Coin.png) | While in a [Mushroom Biome](https://terraria.gamepedia.com/Mushroom_Biome) |
