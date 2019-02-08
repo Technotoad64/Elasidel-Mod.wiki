@@ -75,9 +75,9 @@ The Wet debuff has the following effects:
 | **Guide** | Giant bulbous eye... it still can't find me somehow... what a loser, right? | Before defeating Eye of Cthulhu |
 | **Guide** | You can tell a Solar Flare has hit when the sun gets really bright. There is something about it that puts me in a *great* mood! | During a Solar Flare |
 | **Guide** | If you were to look up, you'd probably go blind right now, but who needs vision, right? | During a Solar Flare |
-| **Guide** | Hey, best friend! Know where any Fireblossom is? I'm totally not asking so I can go take it all for myself - promise! | During a Solar Flare |
+| **Guide** | Know where any Fireblossom is? I'm totally not asking so I can go take it all for myself - promise! | During a Solar Flare |
 | **Merchant** | Hurry, hurry! Big blowout sale! Limited edition items! Today only! Woooooooooo! | During a Solar Flare |
-| **Nurse** | You had better not go out and nearly get yourself killed like all these other guys are, you hear me? | During a Solar Flare, if the player is male |
+| **Nurse** | You had better not go out and get yourself nearly killed like all these other guys are, you hear me? | During a Solar Flare, if the player is male |
 | **Nurse** | And men wonder why they get charged more for insurance... | During a Solar Flare |
 | **Demolitionist** | You and I are going to play Fuse Chicken, and I'm not taking "no" for an answer! | During a Solar Flare |
 | **Dye Trader** | My Scimitar hungers for action! Care for a duel? | During a Solar Flare |
@@ -97,3 +97,10 @@ The Wet debuff has the following effects:
 | **Witch Doctor** | *Your* commodities are volatile as well, I see. | The player is carrying Hydrochloric Acid or a Hydrochloric Payload |
 | **Wizard** | Oh, hello, \<name of another NPC same gender as the player\>. My spells don't seem to be working properly. Do you happen to know anything about that? | The player is carrying Himalayan Salt or a Himalayan Payload |
 </details>
+
+## ![]() Miscellaneous
+<details>
+
+* [King Slime](https://terraria.gamepedia.com/King_Slime) spawns a [Pinky](https://terraria.gamepedia.com/Pinky) on death, and also a [Rainbow Slime](https://terraria.gamepedia.com/Rainbow_Slime) if defeated in the [Hallow](https://terraria.gamepedia.com/The_Hallow)
+* King Slime can drop a [Slime Staff](https://terraria.gamepedia.com/Slime_Staff) (7% chance)
+* [Mothron](https://terraria.gamepedia.com/Mothron) can drop [Butterfly Dust](https://terraria.gamepedia.com/Butterfly_Dust) Pre-Plantera (10% chance)
