@@ -269,13 +269,13 @@ The **Folklorist** is an NPC that moves into any available housing after being r
 #### Normal
 <details>
 
-* Well, sit right down, and you'll hear a tale, a tale of a – sorry, I have that song stuck in my head.
-* Just take a look, it's in a book, a reading – sorry, I've had that song in my head all day.
-* Books are fun, books are great, let's sit down with a – sorry, I'm sure you've heard how I am with catchy songs.
-* The sun is mass of incandescent gas, a gigantic nuclear furnace, where hydrogen - sorry, I keep thinking of that song every time it gets this bright. (during a Solar Flare)
+* Well, sit right down, and you'll hear a tale, a tale of a...
+* Just take a look, it's in a book, a reading...
+* Books are fun, books are great, let's sit down with a...
+* The sun is mass of incandescent gas, a gigantic nuclear furnace, where hydrogen - I keep thinking of that song every time it gets this bright. (during a Solar Flare)
 * Not a sports page, not a magazine, but a book, \*\*\*\*\*! A \*\*\*\*in' book, \*\*\*\*\*! (during a Blood Moon)
 * \<Name of Tavernkeep\> knows some very interesting legends from Etheria. \<Name of Dryad\> has a story to tell, too; she found herself visiting, somehow!
-* \<Name of Angler\> once told me that he 'has a story about the time he caught a fish *thiiiiis* big!' Children have such active imaginations.
+* \<Name of Angler\> told me that he 'has a story about the time he caught a fish *thiiiiis* big!' Children have such wonderful imaginations.
 * I've been trying to translate some ballads written by \<Name of Witch Doctor\>'s people. It's not easy keeping the rhyme and meter intact.
 * Wow, that's a lot of tchotchkes. There's a story behind every single one, I bet! (If the player has [Serendipity](https://github.com/Technotoad64/Elasidel-Mod/wiki/Other-Classes#hardmode))
 </details>
@@ -297,6 +297,16 @@ The **Folklorist** is an NPC that moves into any available housing after being r
 | Image  | Name | Cost | Availability |
 | :----: | :--: | :--: | ------------ |
 | ![]() | **Ancient Pillar** | TBA | Hardmode |
+| ![]() | **Blade of Edge** | TBA | Hardmode |
+| ![]() | **Wand Staff** | TBA | Hardmode |
+| ![]() | **Tome of Scepters** | TBA | Hardmode |
+| ![]() | **Repeating Repetitive Repeater** | TBA | Hardmode |
+| ![]() | **Shurikenspear Lance** | TBA | Hardmode |
+| ![]() | **Mysterious Mystery of Mystery** | TBA | Hardmode |
+| ![]() | **Hydrogen Monoxide** | TBA | Hardmode |
+| ![]() | **Paint Paintbrush** | TBA | Hardmode |
+| ![]() | **Lorem Ipsum** | TBA | Hardmode |
+| ![]() | **Sentry Turret Sentry** | TBA | Hardmode |
 
 ¹This item is dependant on [Calamity](https://calamitymod.gamepedia.com) Mod
 </details>
