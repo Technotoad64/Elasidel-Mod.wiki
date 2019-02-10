@@ -38,7 +38,7 @@ A crafting material is an item used to make one or more other items. Only items 
 | ![](https://i.imgur.com/Ojityav.png) | **Violet Thread** | Crafted with 3 [Corrupt Seeds](https://terraria.gamepedia.com/Corrupt_Seeds) at a [Loom](https://terraria.gamepedia.com/Loom) | [Violet Glove](https://github.com/Technotoad64/Elasidel-Mod/wiki/Illusionist-Class#tactile-fields), [Corporate Armor](https://github.com/Technotoad64/Elasidel-Mod/wiki/Illusionist-Class#armor) |  |
 | ![](https://i.imgur.com/VkhsyrJ.png) | **Red Thread** | Crafted with 3 [Crimson Seeds](https://terraria.gamepedia.com/Crimson_Seeds) at a [Loom](https://terraria.gamepedia.com/Loom) | [Red Glove](https://github.com/Technotoad64/Elasidel-Mod/wiki/Illusionist-Class#tactile-fields), [Karmazyni Armor](https://github.com/Technotoad64/Elasidel-Mod/wiki/Illusionist-Class#armor) |  |
 | ![]() | **Ligninium Ore** | From exposing Gold Ore or Platinum Ore to Grass or Ligninium Ore | [Woodland Wand](https://github.com/Technotoad64/Elasidel-Mod/wiki/Hermeticist-class#wands), [Ligninium Armor](https://github.com/Technotoad64/Elasidel-Mod/wiki/Hermeticist-class#armor) | Can be placed |
-| ![](https://i.imgur.com/reJcIUp.png) | **Ligninium Bar** | Crafted from four Ligninium Ore | [Woodland Wand](https://github.com/Technotoad64/Elasidel-Mod/wiki/Hermeticist-class#wands), [Ligninium Armor](https://github.com/Technotoad64/Elasidel-Mod/wiki/Hermeticist-class#armor) | Can be placed |
+| ![](https://i.imgur.com/yucwHRL.png) | **Ligninium Bar** | Crafted from four Ligninium Ore | [Woodland Wand](https://github.com/Technotoad64/Elasidel-Mod/wiki/Hermeticist-class#wands), [Ligninium Armor](https://github.com/Technotoad64/Elasidel-Mod/wiki/Hermeticist-class#armor) | Can be placed |
 </details>
 
 ### Post-Boss
