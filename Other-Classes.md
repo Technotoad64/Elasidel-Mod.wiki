@@ -147,12 +147,11 @@ Below is a list of class-specific content added in the Elasidel mod that is not 
 ## Magic
 <details>
 
+#### Gem Staves
+<details>
+
 | Image  | Name | Obtaining | Projectile |
 | :----: | :--: | --------- | :--------: |
-| ![]() | **Fiery Embers** | [Unbound Spell Tome](https://github.com/Technotoad64/Elasidel-Mod/wiki/Crafting-Materials#pre-hardmode) and 15 [Pink Gel](https://terraria.gamepedia.com/Pink_Gel) at a [Work Bench](https://terraria.gamepedia.com/Work_Bench) |
-| ![]() | **Flying Gashes** | [Unbound Spell Tome](https://github.com/Technotoad64/Elasidel-Mod/wiki/Crafting-Materials#pre-hardmode) and 5 [Fallen Stars](https://terraria.gamepedia.com/Fallen_Star) at a [Work Bench](https://terraria.gamepedia.com/Work_Bench) |
-| ![]() | **Caustic Stream** | [Unbound Spell Tome](https://github.com/Technotoad64/Elasidel-Mod/wiki/Crafting-Materials#pre-hardmode) and 2 [Lye](https://github.com/Technotoad64/Elasidel-Mod/wiki/Crafting-Materials#pre-hardmode) at a [Work Bench](https://terraria.gamepedia.com/Work_Bench) |
-| ![]() | **White-Noise Washout** | Noise Box (White) at a [Pre-Hardmode Anvil](https://terraria.gamepedia.com/Pre-Hardmode_Anvils) |
 | ![](https://i.imgur.com/Zvvt0DR.png) | **Pyrope Staff** | 10 [Pyrope](https://github.com/Technotoad64/Elasidel-Mod/wiki/Crafting-Materials) and 8 [Tin Bars](https://terraria.gamepedia.com/Tin_Bar) at a pre-hardmode anvil | ![]() |
 | ![](https://i.imgur.com/DJJ4qfg.png) | **Nesosil Dual-Staff** | A Pyrope Staff and a [Topaz Staff](https://terraria.gamepedia.com/Topaz_Staff) at a pre-hardmode anvil | ![]() |
 | ![](https://i.imgur.com/jdD7Ltw.png) | **Citrine Staff** | 10 [Citrine](https://github.com/Technotoad64/Elasidel-Mod/wiki/Crafting-Materials) and 8 [Copper Bars](https://terraria.gamepedia.com/Copper_Bar) at a pre-hardmode anvil | ![]() |
@@ -167,6 +166,14 @@ Below is a list of class-specific content added in the Elasidel mod that is not 
 | ![](https://i.imgur.com/B8ID0tB.png) | **α-Corundum Dual-Staff** | An α-Ruby Staff and an α-Sapphire Staff at a pre-hardmode anvil | ![]() |
 | ![](https://i.imgur.com/hBzuuU3.png) | **Limestone Staff** | 10 [Limestone](https://github.com/Technotoad64/Elasidel-Mod/wiki/Crafting-Materials) and 15 [Sturdy Fossil](https://terraria.gamepedia.com/Sturdy_Fossil) at a pre-hardmode anvil | ![]() |
 | ![](https://i.imgur.com/D7oa1jW.png) | **Fossil Dual-Staff** | A Limestone Staff and an [Amber Staff](https://terraria.gamepedia.com/Amber_Staff) at a pre-hardmode anvil | ![]() |
+</details>
+
+| Image  | Name | Obtaining | Projectile |
+| :----: | :--: | --------- | :--------: |
+| ![]() | **Fiery Embers** | [Unbound Spell Tome](https://github.com/Technotoad64/Elasidel-Mod/wiki/Crafting-Materials#pre-hardmode) and 15 [Pink Gel](https://terraria.gamepedia.com/Pink_Gel) at a [Work Bench](https://terraria.gamepedia.com/Work_Bench) |
+| ![]() | **Flying Gashes** | [Unbound Spell Tome](https://github.com/Technotoad64/Elasidel-Mod/wiki/Crafting-Materials#pre-hardmode) and 5 [Fallen Stars](https://terraria.gamepedia.com/Fallen_Star) at a [Work Bench](https://terraria.gamepedia.com/Work_Bench) |
+| ![]() | **Caustic Stream** | [Unbound Spell Tome](https://github.com/Technotoad64/Elasidel-Mod/wiki/Crafting-Materials#pre-hardmode) and 2 [Lye](https://github.com/Technotoad64/Elasidel-Mod/wiki/Crafting-Materials#pre-hardmode) at a [Work Bench](https://terraria.gamepedia.com/Work_Bench) |
+| ![]() | **White-Noise Washout** | Noise Box (White) at a [Pre-Hardmode Anvil](https://terraria.gamepedia.com/Pre-Hardmode_Anvils) |
 | ![]() | **L1 XM Pulse Burster** | Sold by Agent NPC | ![]() |
 | ![](https://i.imgur.com/Z3rnUrA.png) | **Ω-Corundum Blaster** | A Corundum Dual-Staff, an α-Corundum Dual-Staff, and 25 [Crystal Shard](https://terraria.gamepedia.com/Crystal_Shard) at a pre-hardmode anvil | ![]() |
 | ![](https://i.imgur.com/B1QddPN.png) | **Silicon Blaster** | A Quartz Dual-Staff, a Nesosil Dual-Staff, and 25 [Crystal Shard](https://terraria.gamepedia.com/Crystal_Shard) at a pre-hardmode anvil | ![]() |
