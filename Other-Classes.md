@@ -21,7 +21,7 @@ Below is a list of class-specific content added in the Elasidel mod that is not 
 
 | Image  | Name | Obtaining | Notes |
 | :----: | :--: | --------- | ----- |
-| ![]() | **Ligninium Sword** | 8 [Ligninium Bars](https://github.com/Technotoad64/Elasidel-Mod/wiki/Crafting-Materials#pre-boss) at a Pre-Hardmode Anvil |
+| ![](https://i.imgur.com/WxVAj5O.png) | **Ligninium Sword** | 8 [Ligninium Bars](https://github.com/Technotoad64/Elasidel-Mod/wiki/Crafting-Materials#pre-boss) at a Pre-Hardmode Anvil |
 | ![]() | **L1 XM Cutter** | Sold by Agent NPC |
 | ![](https://i.imgur.com/w7WcwV2.png) | **Hywelbane** | 12 [Lavendrite Bars](https://github.com/Technotoad64/Elasidel-Mod/wiki/Crafting-Materials#pre-plantera) at a [Hardmode Anvil](https://terraria.gamepedia.com/Hardmode_Anvils) | Killing an enemy releases a homing projectile |
 
@@ -70,7 +70,7 @@ Below is a list of class-specific content added in the Elasidel mod that is not 
 | Image  | Name | Obtaining | Projectile (if any) | Type | Notes |
 | :----: | :--: | --------- | :-----------------: | :--: | ----- |
 | ![](https://i.imgur.com/NQrUGYS.png) | **Ninjato** | Dropped by [King Slime](https://terraria.gamepedia.com/King_Slime) (33% chance) | | Shortsword |
-| ![]() | **Ligninium Dagger** | 7 [Ligninium Bars](https://github.com/Technotoad64/Elasidel-Mod/wiki/Crafting-Materials#pre-boss) at a Pre-Hardmode Anvil | | Shortsword |
+| ![](https://i.imgur.com/HacoeAU.png) | **Ligninium Dagger** | 7 [Ligninium Bars](https://github.com/Technotoad64/Elasidel-Mod/wiki/Crafting-Materials#pre-boss) at a Pre-Hardmode Anvil | | Shortsword |
 | ![]() | **Red-Noise Razor** | Sold by Traveling Artist | ![]() | [Arkhalis](https://terraria.gamepedia.com/Arkhalis) |
 | ![]() | **Osteoacutid** | Dropped by [Osteoarachnids](https://github.com/Technotoad64/Elasidel-Mod/wiki/Cavern-Expansion#boneyard) |  | Spear | Inflicts [Ossifying](https://github.com/Technotoad64/Elasidel-Mod/wiki/Buffs-and-Debuffs#damaging) |
 | ![]() | **Grayscale Tonfa** | TBA |  | Tonfa | Left-click attacks like spear; holding right-click reduces incoming damage by 10%, but prevents movement; tapping right-click just before being hit by a projectile will deflect it towards the cursor, making it damage enemies instead of players |
@@ -85,11 +85,12 @@ Below is a list of class-specific content added in the Elasidel mod that is not 
 
 | Image  | Name | Obtaining | Ammo | Notes |
 | :----: | :--: | --------- | ---- | ----- |
-| ![](https://i.imgur.com/lSTZWzl.png) | **Weed Burner** | Dropped by [King Slime](https://terraria.gamepedia.com/King_Slime) (33% chance) | [Gel](https://terraria.gamepedia.com/Gel)
-| ![]() | **Green-Noise Gatling** | Noise Box (Green) at a [Pre-Hardmode Anvil](https://terraria.gamepedia.com/Pre-Hardmode_Anvils) |
+| ![](https://i.imgur.com/2nn4HDA.png) | **Ligninium Bow** | Ligninium Bars at a Pre-Hardmode Anvil | Arrows |
+| ![]() | **Green-Noise Gatling** | Noise Box (Green) at a [Pre-Hardmode Anvil](https://terraria.gamepedia.com/Pre-Hardmode_Anvils) | Bullets | Very inaccurate, 66% chance not to consume bullets |
+| ![](https://i.imgur.com/lSTZWzl.png) | **Weed Burner** | Dropped by [King Slime](https://terraria.gamepedia.com/King_Slime) (33% chance) | [Gel](https://terraria.gamepedia.com/Gel) | Inflicts On Fire! |
 | ![]() | **L1 XM Striker** | Sold by Agent NPC | XM Round | Fires a laser, similarly to the [Space Gun](https://terraria.gamepedia.com/Space_Gun), but deals ranged damage |
-| ![]() | **Duck Launcher** | [Illegal Gun Parts](https://terraria.gamepedia.com/Illegal_Gun_Parts), 25 [Feather](https://terraria.gamepedia.com/Feather)s, and 5 [Souls of Flight](https://terraria.gamepedia.com/Soul_of_Flight) at a [Hardmode Anvil](https://terraria.gamepedia.com/Hardmode_Anvils) | [Duck](https://terraria.gamepedia.com/Duck)s or [Mallard Duck](https://terraria.gamepedia.com/Mallard_Duck)s
-| ![]() | **Moonlight Bow** | Dropped by [Artemis](https://github.com/Technotoad64/Elasidel-Mod/wiki/Olympian-Invasion) | Converts arrows to Moonlight Arrows |
+| ![]() | **Duck Launcher** | [Illegal Gun Parts](https://terraria.gamepedia.com/Illegal_Gun_Parts), 25 [Feather](https://terraria.gamepedia.com/Feather)s, and 5 [Souls of Flight](https://terraria.gamepedia.com/Soul_of_Flight) at a [Hardmode Anvil](https://terraria.gamepedia.com/Hardmode_Anvils) | [Ducks](https://terraria.gamepedia.com/Duck) or [Mallard Ducks](https://terraria.gamepedia.com/Mallard_Duck) | Ducks bob up and down in flight and aren't slowed by liquid |
+| ![]() | **Moonlight Bow** | Dropped by [Artemis](https://github.com/Technotoad64/Elasidel-Mod/wiki/Olympian-Invasion) | Converts arrows to Moonlight Arrows (33% recovery chance) | 
 </details>
 
 ### Magic
@@ -170,8 +171,15 @@ Below is a list of class-specific content added in the Elasidel mod that is not 
 | ![](https://i.imgur.com/SzEuSHG.png) | **Steel-Tipped Arrow** | 60 from 3 [Wood](https://terraria.gamepedia.com/Wood) and 1 [Iron](https://terraria.gamepedia.com/Iron_Bar)/[Lead](https://terraria.gamepedia.com/Lead_Bar) Bar at a [Pre-Hardmode Anvil](https://terraria.gamepedia.com/Pre-Hardmode_Anvils) | 10 | 4 | 7 | 2 | 75% |
 | ![](https://i.imgur.com/DGu7T7q.png) | **Tungsten Bullet** | 70 from 70 [Musket Balls](https://terraria.gamepedia.com/Musket_Ball) and one [Tungsten Bar](https://terraria.gamepedia.com/Tungsten_Bar) at a [Pre-Hardmode Anvil](https://terraria.gamepedia.com/Pre-Hardmode_Anvils); bought from [Arms Dealer](https://terraria.gamepedia.com/Arms_Dealer) during a Solar Flare or at any time in Hardmode | 10 | 4.5 | 3 | 1 | 0% |
 | ![](https://i.imgur.com/I23n2tx.png) | **Blood Arrow** | 5 from 5 [Wooden Arrows](https://terraria.gamepedia.com/Wooden_Arrow) and one [Crawler Fang](https://github.com/Technotoad64/Elasidel-Mod/wiki/Crafting-Materials) at a [Pre-Hardmode Anvil](https://terraria.gamepedia.com/Pre-Hardmode_Anvils); dropped by [Eye of Cthulhu](https://terraria.gamepedia.com/Eye_of_Cthulhu); bought from [Arms Dealer](https://terraria.gamepedia.com/Arms_Dealer) post-[EoW](https://terraria.gamepedia.com/Eater_of_Worlds)/[BoC](https://terraria.gamepedia.com/Brain_of_Cthulhu) at [night](https://terraria.gamepedia.com/Day_and_night_cycle) | 13 | 3.5 | 3 | 5 | 25% |
-| ![]() | **XM Round** | 500 from one [Exotic Mana Cube](https://github.com/Technotoad64/Elasidel-Mod/wiki/Crafting-Materials#post-boss)
+| ![](https://i.imgur.com/p58dpCm.png) | **L1 XM Round** | From opening an L1 [XM Ammo Pack](https://github.com/Technotoad64/Elasidel-Mod/wiki/NPCs#-agent)
+| ![](https://i.imgur.com/E1eSBKK.png) | **L2 XM Round** | From opening an L2 XM Ammo Pack
+| ![](https://i.imgur.com/YhJBYrB.png) | **L3 XM Round** | From opening an L3 XM Ammo Pack
+| ![](https://i.imgur.com/XOnDLAo.png) | **L4 XM Round** | From opening an L4 XM Ammo Pack
 | ![]() | **Buckshot Round** | 50 from 50 [Empty Bullets](https://terraria.gamepedia.com/Empty_Bullet) and 250 [Musket Balls](https://terraria.gamepedia.com/Musket_Ball) at a [Work Bench](https://terraria.gamepedia.com/Work_Bench) | 7-35 | 4 | 2-10 | 1 | 0% | Fires a close spread of five [Musket Balls](https://terraria.gamepedia.com/Musket_Ball) |
+| ![](https://i.imgur.com/UmvReJn.png) | **L5 XM Round** | From opening an L5 XM Ammo Pack
+| ![](https://i.imgur.com/CQpRRNm.png) | **L6 XM Round** | From opening an L6 XM Ammo Pack
+| ![](https://i.imgur.com/jbD4VUr.png) | **L7 XM Round** | From opening an L7 XM Ammo Pack
+| ![](https://i.imgur.com/cSYsoco.png) | **L8 XM Round** | From opening an L8 XM Ammo Pack
 </details>
 
 ### Baneful Progression
