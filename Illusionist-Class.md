@@ -32,8 +32,7 @@ Illusionists have two main types of weapons: Fields and Barriers. The fields and
 
 | Image | Name | Obtaining | Debuff | Other |
 | :---: | :--: | --------- | :----: | :---: |
-| ![](https://i.imgur.com/DnMm2R3.png) | **Iron Mirror** | 7 [Iron Bars](https://terraria.gamepedia.com/Iron_Bar) and 15 [Glass](https://terraria.gamepedia.com/Glass) at a [Pre-Hardmode Anvil](https://terraria.gamepedia.com/Pre-Hardmode_Anvils) | [Slow](https://terraria.gamepedia.com/Slow) |
-| ![](https://i.imgur.com/KfOeyWx.png) | **Lead Mirror** | 7 [Iron Bars](https://terraria.gamepedia.com/Iron_Bar) and 15 [Glass](https://terraria.gamepedia.com/Glass) at a [Pre-Hardmode Anvil](https://terraria.gamepedia.com/Pre-Hardmode_Anvils) | [Slow](https://terraria.gamepedia.com/Slow) |
+| ![](https://i.imgur.com/2HzeOs1.png) | **Ligninium Mirror** | 15 [Ligninium Bars](https://github.com/Technotoad64/Elasidel-Mod/wiki/Crafting-Materials#pre-hardmode) | [Slow](https://terraria.gamepedia.com/Slow) |
 | ![](https://i.imgur.com/5ABIAGi.png) | **Meteor Mirror** | 15 [Meteorite Bar](https://terraria.gamepedia.com/Meteorite_Bar)s at a Pre-Hardmode [Anvil](https://terraria.gamepedia.com/Pre-Hardmode_Anvils) | [On Fire](https://terraria.gamepedia.com/On_Fire!) |
 | ![]() | **Mirage Mirror** | Found in Desert biome chest in Dungeon | 
 </details>
