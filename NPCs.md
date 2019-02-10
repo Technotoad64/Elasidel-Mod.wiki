@@ -48,7 +48,7 @@ The **Agent** is an NPC that moves into any available housing after any boss is 
 * That's not the intended use for Resonators, but as long as it doesn't mess anything up, keep doing it.
 * Have no fear, the N'zeer are here! Not in person, but you get the idea.
 * Yeah, Mr. <name of player>! Yeah, science!
-* <Name of Guide>/<name of Nurse>/<name of Goblin Tinkerer>/<name of Mechanic >/<name of Steampunker> has a Scanner very similar to yours, but it's an older version. (one name of one of the above NPCs that are currently alive is chosen at random)
+* \<Name of Guide\>\/\<name of Nurse\>\/\<name of Goblin Tinkerer\>\/\<name of Mechanic\>\/\<name of Steampunker\> has a Scanner very similar to yours, but it's an older version. (one name of one of the above NPCs that are currently alive is chosen at random)
 * You have the Obsidian Shield?! Oh, nevermind, wrong one. (if the player has an [Obsidian Shield](https://terraria.gamepedia.com/Obsidian_Shield))
 </details>
 </details>
@@ -63,9 +63,9 @@ The **Agent** is an NPC that moves into any available housing after any boss is 
 | ![]() | **Unstable Cube** | 75 ![Silver Coins](https://d1u5p3l4wpay3k.cloudfront.net/terraria_gamepedia/4/4e/Silver_Coin.png?version=ef6f4e800d43064edf4b37feb40e8fe7) | All times |
 | ![]() | **Enlightened Mask** | 5 ![Gold Coins](https://d1u5p3l4wpay3k.cloudfront.net/terraria_gamepedia/1/1f/Gold_Coin.png?version=1d8ff35fcbace590318c748278310663) | All times, if the player has an Enlightenment Scanner |
 | ![]() | **Resistant Visor** | 5 ![Gold Coins](https://d1u5p3l4wpay3k.cloudfront.net/terraria_gamepedia/1/1f/Gold_Coin.png?version=1d8ff35fcbace590318c748278310663) | All times, if the player has a Resistance Scanner |
-| ![]() | **L1 XM Carapace** | 45 ![L1 XM Cubes](https://i.imgur.com/lsas6lH.png) | Post-King Slime |
-| ![]() | **L1 XM Greaves** | 35 ![L1 XM Cubes](https://i.imgur.com/lsas6lH.png) | Post-King Slime |
-| ![]() | **L1 XM Cutter** | 10 ![L1 XM Cubes](https://i.imgur.com/lsas6lH.png) | Post-King Slime |
+| ![](https://i.imgur.com/q8XhBzs.png) | **L1 XM Carapace** | 45 ![L1 XM Cubes](https://i.imgur.com/lsas6lH.png) | Post-King Slime |
+| ![](https://i.imgur.com/Whvvhl6.png) | **L1 XM Greaves** | 35 ![L1 XM Cubes](https://i.imgur.com/lsas6lH.png) | Post-King Slime |
+| ![](https://i.imgur.com/W2IjvYV.png) | **L1 XM Cutter** | 10 ![L1 XM Cubes](https://i.imgur.com/lsas6lH.png) | Post-King Slime |
 | ![]() | **L1 XM Striker** | 15 ![L1 XM Cubes](https://i.imgur.com/lsas6lH.png) | Post-King Slime |
 | ![]() | **L1 XM Pulse Burster** | 15 ![L1 XM Cubes](https://i.imgur.com/lsas6lH.png) | Post-King Slime |
 | ![]() | **L1 XM Chaser** | 25 ![L1 XM Cubes](https://i.imgur.com/lsas6lH.png) | Post-King Slime |
@@ -75,9 +75,9 @@ The **Agent** is an NPC that moves into any available housing after any boss is 
 | ![]() | **L1 XM Resonator** | 15 ![L1 XM Cubes](https://i.imgur.com/lsas6lH.png) | Post-King Slime |
 | ![]() | **L1 XM Refactor** | 20 ![L1 XM Cubes](https://i.imgur.com/lsas6lH.png) | Post-King Slime |
 | ![](https://i.imgur.com/DTCxK3V.png) | **L1 XM Ammo Pack** | 1 ![L1 XM Cube](https://i.imgur.com/lsas6lH.png) | Post-King Slime |
-| ![]() | **L2 XM Carapace** | 45 ![L2 XM Cubes](https://i.imgur.com/vfAoVax.png) | Post-Eye of Cthulhu |
-| ![]() | **L2 XM Greaves** | 35 ![L2 XM Cubes](https://i.imgur.com/vfAoVax.png) | Post-Eye of Cthulhu |
-| ![]() | **L2 XM Cutter** | 10 ![L2 XM Cubes](https://i.imgur.com/vfAoVax.png) | Post-Eye of Cthulhu |
+| ![](https://i.imgur.com/AatkG4u.png) | **L2 XM Carapace** | 45 ![L2 XM Cubes](https://i.imgur.com/vfAoVax.png) | Post-Eye of Cthulhu |
+| ![](https://i.imgur.com/bNFzl7i.png) | **L2 XM Greaves** | 35 ![L2 XM Cubes](https://i.imgur.com/vfAoVax.png) | Post-Eye of Cthulhu |
+| ![](https://i.imgur.com/X7eBsRG.png) | **L2 XM Cutter** | 10 ![L2 XM Cubes](https://i.imgur.com/vfAoVax.png) | Post-Eye of Cthulhu |
 | ![]() | **L2 XM Striker** | 15 ![L2 XM Cubes](https://i.imgur.com/vfAoVax.png) | Post-Eye of Cthulhu |
 | ![]() | **L2 XM Pulse Burster** | 15 ![L2 XM Cubes](https://i.imgur.com/vfAoVax.png) | Post-Eye of Cthulhu |
 | ![]() | **L2 XM Chaser** | 25 ![L2 XM Cubes](https://i.imgur.com/vfAoVax.png) | Post-Eye of Cthulhu |
@@ -87,9 +87,9 @@ The **Agent** is an NPC that moves into any available housing after any boss is 
 | ![]() | **L2 XM Resonator** | 15 ![L2 XM Cubes](https://i.imgur.com/vfAoVax.png) | Post-Eye of Cthulhu |
 | ![]() | **L2 XM Refactor** | 20 ![L2 XM Cubes](https://i.imgur.com/vfAoVax.png) | Post-Eye of Cthulhu |
 | ![](https://i.imgur.com/dVmqvAE.png) | **L2 XM Ammo Pack** | 1 ![L2 XM Cubes](https://i.imgur.com/vfAoVax.png) | Post-Eye of Cthulhu |
-| ![]() | **L3 XM Carapace** | 45 ![L3 XM Cubes](https://i.imgur.com/hGiJ9Zy.png) | Post-Eow/BoC |
-| ![]() | **L3 XM Greaves** | 35 ![L3 XM Cubes](https://i.imgur.com/hGiJ9Zy.png) | Post-Eow/BoC |
-| ![]() | **L3 XM Cutter** | 10 ![L3 XM Cubes](https://i.imgur.com/hGiJ9Zy.png) | Post-Eow/BoC |
+| ![](https://i.imgur.com/hUAiOWj.png) | **L3 XM Carapace** | 45 ![L3 XM Cubes](https://i.imgur.com/hGiJ9Zy.png) | Post-Eow/BoC |
+| ![](https://i.imgur.com/wiOMv18.png) | **L3 XM Greaves** | 35 ![L3 XM Cubes](https://i.imgur.com/hGiJ9Zy.png) | Post-Eow/BoC |
+| ![](https://i.imgur.com/diW3EUg.png) | **L3 XM Cutter** | 10 ![L3 XM Cubes](https://i.imgur.com/hGiJ9Zy.png) | Post-Eow/BoC |
 | ![]() | **L3 XM Striker** | 15 ![L3 XM Cubes](https://i.imgur.com/hGiJ9Zy.png) | Post-Eow/BoC |
 | ![]() | **L3 XM Pulse Burster** | 15 ![L3 XM Cubes](https://i.imgur.com/hGiJ9Zy.png) | Post-Eow/BoC |
 | ![]() | **L3 XM Chaser** | 25 ![L3 XM Cubes](https://i.imgur.com/hGiJ9Zy.png) | Post-Eow/BoC |
@@ -99,9 +99,9 @@ The **Agent** is an NPC that moves into any available housing after any boss is 
 | ![]() | **L3 XM Resonator** | 15 ![L3 XM Cubes](https://i.imgur.com/hGiJ9Zy.png) | Post-Eow/BoC |
 | ![]() | **L3 XM Refactor** | 20 ![L3 XM Cubes](https://i.imgur.com/hGiJ9Zy.png) | Post-Eow/BoC |
 | ![](https://i.imgur.com/l2mlMPu.png) | **L3 XM Ammo Pack** | 1 ![L3 XM Cubes](https://i.imgur.com/hGiJ9Zy.png) | Post-Eow/BoC |
-| ![]() | **L4 XM Carapace** | 45 ![L4 XM Cubes](https://i.imgur.com/kJr5z3d.png) | Post-Skeletron |
-| ![]() | **L4 XM Greaves** | 35 ![L4 XM Cubes](https://i.imgur.com/kJr5z3d.png) | Post-Skeletron |
-| ![]() | **L4 XM Cutter** | 10 ![L4 XM Cubes](https://i.imgur.com/kJr5z3d.png) | Post-Skeletron |
+| ![](https://i.imgur.com/6BSL2Sh.png) | **L4 XM Carapace** | 45 ![L4 XM Cubes](https://i.imgur.com/kJr5z3d.png) | Post-Skeletron |
+| ![](https://i.imgur.com/V3SQZaz.png) | **L4 XM Greaves** | 35 ![L4 XM Cubes](https://i.imgur.com/kJr5z3d.png) | Post-Skeletron |
+| ![](https://i.imgur.com/JE5bXHU.png) | **L4 XM Cutter** | 10 ![L4 XM Cubes](https://i.imgur.com/kJr5z3d.png) | Post-Skeletron |
 | ![]() | **L4 XM Striker** | 15 ![L4 XM Cubes](https://i.imgur.com/kJr5z3d.png) | Post-Skeletron |
 | ![]() | **L4 XM Pulse Burster** | 15 ![L4 XM Cubes](https://i.imgur.com/kJr5z3d.png) | Post-Skeletron |
 | ![]() | **L4 XM Chaser** | 25 ![L4 XM Cubes](https://i.imgur.com/kJr5z3d.png) | Post-Skeletron |
@@ -111,9 +111,9 @@ The **Agent** is an NPC that moves into any available housing after any boss is 
 | ![]() | **L4 XM Resonator** | 15 ![L4 XM Cubes](https://i.imgur.com/kJr5z3d.png) | Post-Skeletron |
 | ![]() | **L4 XM Refactor** | 20 ![L4 XM Cubes](https://i.imgur.com/kJr5z3d.png) | Post-Skeletron |
 | ![](https://i.imgur.com/5tWwAE5.png) | **L4 XM Ammo Pack** | 1 ![L4 XM Cubes](https://i.imgur.com/kJr5z3d.png) | Post-Skeletron |
-| ![]() | **L5 XM Carapace** | 45 ![L5 XM Cubes](https://i.imgur.com/A5kdSPU.png) | Hardmode |
-| ![]() | **L5 XM Greaves** | 35 ![L5 XM Cubes](https://i.imgur.com/A5kdSPU.png) | Hardmode |
-| ![]() | **L5 XM Cutter** | 10 ![L5 XM Cubes](https://i.imgur.com/A5kdSPU.png) | Hardmode |
+| ![](https://i.imgur.com/ef7Kl3n.png) | **L5 XM Carapace** | 45 ![L5 XM Cubes](https://i.imgur.com/A5kdSPU.png) | Hardmode |
+| ![](https://i.imgur.com/xkjzI8d.png) | **L5 XM Greaves** | 35 ![L5 XM Cubes](https://i.imgur.com/A5kdSPU.png) | Hardmode |
+| ![](https://i.imgur.com/VQnsXyQ.png) | **L5 XM Cutter** | 10 ![L5 XM Cubes](https://i.imgur.com/A5kdSPU.png) | Hardmode |
 | ![]() | **L5 XM Striker** | 15 ![L5 XM Cubes](https://i.imgur.com/A5kdSPU.png) | Hardmode |
 | ![]() | **L5 XM Pulse Burster** | 15 ![L5 XM Cubes](https://i.imgur.com/A5kdSPU.png) | Hardmode |
 | ![]() | **L5 XM Chaser** | 25 ![L5 XM Cubes](https://i.imgur.com/A5kdSPU.png) | Hardmode |
@@ -123,9 +123,9 @@ The **Agent** is an NPC that moves into any available housing after any boss is 
 | ![]() | **L5 XM Resonator** | 15 ![L5 XM Cubes](https://i.imgur.com/A5kdSPU.png) | Hardmode |
 | ![]() | **L5 XM Refactor** | 20 ![L5 XM Cubes](https://i.imgur.com/A5kdSPU.png) | Hardmode |
 | ![](https://i.imgur.com/xqWVR7G.png) | **L5 XM Ammo Pack** | 1 ![L5 XM Cubes](https://i.imgur.com/A5kdSPU.png) | Hardmode |
-| ![]() | **L6 XM Carapace** | 45 ![L6 XM Cubes](https://i.imgur.com/JJeLSvJ.png) | Post-Mech Trio |
-| ![]() | **L6 XM Greaves** | 35 ![L6 XM Cubes](https://i.imgur.com/JJeLSvJ.png) | Post-Mech Trio |
-| ![]() | **L6 XM Cutter** | 10 ![L6 XM Cubes](https://i.imgur.com/JJeLSvJ.png) | Post-Mech Trio |
+| ![](https://i.imgur.com/eY7wmUP.png) | **L6 XM Carapace** | 45 ![L6 XM Cubes](https://i.imgur.com/JJeLSvJ.png) | Post-Mech Trio |
+| ![](https://i.imgur.com/NtSAhax.png) | **L6 XM Greaves** | 35 ![L6 XM Cubes](https://i.imgur.com/JJeLSvJ.png) | Post-Mech Trio |
+| ![](https://i.imgur.com/E540UKZ.png) | **L6 XM Cutter** | 10 ![L6 XM Cubes](https://i.imgur.com/JJeLSvJ.png) | Post-Mech Trio |
 | ![]() | **L6 XM Striker** | 15 ![L6 XM Cubes](https://i.imgur.com/JJeLSvJ.png) | Post-Mech Trio |
 | ![]() | **L6 XM Pulse Burster** | 15 ![L6 XM Cubes](https://i.imgur.com/JJeLSvJ.png) | Post-Mech Trio |
 | ![]() | **L6 XM Chaser** | 25 ![L6 XM Cubes](https://i.imgur.com/JJeLSvJ.png) | Post-Mech Trio |
@@ -135,9 +135,9 @@ The **Agent** is an NPC that moves into any available housing after any boss is 
 | ![]() | **L6 XM Resonator** | 15 ![L6 XM Cubes](https://i.imgur.com/JJeLSvJ.png) | Post-Mech Trio |
 | ![]() | **L6 XM Refactor** | 20 ![L6 XM Cubes](https://i.imgur.com/JJeLSvJ.png) | Post-Mech Trio |
 | ![](https://i.imgur.com/be8LiKi.png) | **L6 XM Ammo Pack** | 1 ![L6 XM Cubes](https://i.imgur.com/JJeLSvJ.png) | Post-Mech Trio |
-| ![]() | **L7 XM Carapace** | 45 ![L7 XM Cubes](https://i.imgur.com/wRAtj2E.png) | Post-Plantera |
-| ![]() | **L7 XM Greaves** | 35 ![L7 XM Cubes](https://i.imgur.com/wRAtj2E.png) | Post-Plantera |
-| ![]() | **L7 XM Cutter** | 10 ![L7 XM Cubes](https://i.imgur.com/wRAtj2E.png) | Post-Plantera |
+| ![](https://i.imgur.com/r4rGOxX.png) | **L7 XM Carapace** | 45 ![L7 XM Cubes](https://i.imgur.com/wRAtj2E.png) | Post-Plantera |
+| ![](https://i.imgur.com/6S0xGdH.png) | **L7 XM Greaves** | 35 ![L7 XM Cubes](https://i.imgur.com/wRAtj2E.png) | Post-Plantera |
+| ![](https://i.imgur.com/mPjpTx0.png) | **L7 XM Cutter** | 10 ![L7 XM Cubes](https://i.imgur.com/wRAtj2E.png) | Post-Plantera |
 | ![]() | **L7 XM Striker** | 15 ![L7 XM Cubes](https://i.imgur.com/wRAtj2E.png) | Post-Plantera |
 | ![]() | **L7 XM Pulse Burster** | 15 ![L7 XM Cubes](https://i.imgur.com/wRAtj2E.png) | Post-Plantera |
 | ![]() | **L7 XM Chaser** | 25 ![L7 XM Cubes](https://i.imgur.com/wRAtj2E.png) | Post-Plantera |
@@ -147,9 +147,9 @@ The **Agent** is an NPC that moves into any available housing after any boss is 
 | ![]() | **L7 XM Resonator** | 15 ![L7 XM Cubes](https://i.imgur.com/wRAtj2E.png) | Post-Plantera |
 | ![]() | **L7 XM Refactor** | 20 ![L7 XM Cubes](https://i.imgur.com/wRAtj2E.png) | Post-Plantera |
 | ![](https://i.imgur.com/Zo6ADn6.png) | **L7 XM Ammo Pack** | 1 ![L7 XM Cubes](https://i.imgur.com/wRAtj2E.png) | Post-Plantera |
-| ![]() | **L8 XM Carapace** | 45 ![L8 XM Cubes](https://i.imgur.com/tRAWo88.png) | Post-Golem |
-| ![]() | **L8 XM Greaves** | 35 ![L8 XM Cubes](https://i.imgur.com/tRAWo88.png) | Post-Golem |
-| ![]() | **L8 XM Cutter** | 10 ![L8 XM Cubes](https://i.imgur.com/tRAWo88.png) | Post-Golem |
+| ![](https://i.imgur.com/oIFaOtD.png) | **L8 XM Carapace** | 45 ![L8 XM Cubes](https://i.imgur.com/tRAWo88.png) | Post-Golem |
+| ![](https://i.imgur.com/nTSAXqj.png) | **L8 XM Greaves** | 35 ![L8 XM Cubes](https://i.imgur.com/tRAWo88.png) | Post-Golem |
+| ![](https://i.imgur.com/UUZclyW.png) | **L8 XM Cutter** | 10 ![L8 XM Cubes](https://i.imgur.com/tRAWo88.png) | Post-Golem |
 | ![]() | **L8 XM Striker** | 15 ![L8 XM Cubes](https://i.imgur.com/tRAWo88.png) | Post-Golem |
 | ![]() | **L8 XM Pulse Burster** | 15 ![L8 XM Cubes](https://i.imgur.com/tRAWo88.png) | Post-Golem |
 | ![]() | **L8 XM Chaser** | 25 ![L8 XM Cubes](https://i.imgur.com/tRAWo88.png) | Post-Golem |
