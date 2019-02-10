@@ -376,7 +376,7 @@ The **Broker** is an NPC that moves into any available housing if the player has
 ## ![](https://i.imgur.com/FNxHsPj.png) Traveling Chemist
 <details>
 
-The **Traveling Chemist** is an NPC that randomly spawns on the Overworld. The Traveling Chemist will attack nearby enemies with a Scarlet Tallow Wand (with Thermite Payload) to defend himself. In Hardmode, he will upgrade to a Scarlet Ivory Wand (with Infrared Payload).
+The **Traveling Chemist** is an NPC that randomly spawns on the Overworld. The Traveling Chemist will attack nearby enemies with a Scarlet Tallow Wand to defend himself. In Hardmode, he will upgrade to a Scarlet Ivory Wand.
 
 ### Possible Names
 <details>
@@ -392,14 +392,17 @@ The **Traveling Chemist** is an NPC that randomly spawns on the Overworld. The T
 * Eli
 * Marcus
 * Cal X.
+* Cal C.
 
 </details>
 
 ### Quotes
 <details>
 
+* To obtain, something of equal value must be lost, so don't complain about my prices.
+* Why do I sell torches, you ask? Well, my mentor always told me, "nothing sells like arrows, yoyos, and torches."
 * Technically, the "Ultraviolet Light" component is a sort of prism or lens that filters out non-ultraviolet light so that you can shine very bright light and not make yourself blind.
-* How does Purification Powder turn Tungsten into Purified Silver? I dunno, ask \<name of Dryad\>
+* How does Purification Powder turn Tungsten into Purified Silver? I dunno, ask \<name of Dryad\>.
 * Electrum doesn't actually do any harm to the thing it's a "bane" to, it's just so appealing that those affected get distracted from fighting.
 * Can I bother you for a drink? All I've had is distilled water, and this stuff tastes *awful.* (in Desert)
 * Thermite burns at around two-and-a-half thousand degrees, so if that doesn't warm you up, I don't know what will. (in Snow)
@@ -452,10 +455,10 @@ The **Traveling Chemist** is an NPC that randomly spawns on the Overworld. The T
 </details>
 </details>
 
-## ![](https://i.imgur.com/KHyNZXu.png) Traveling Painter
+## ![](https://i.imgur.com/KHyNZXu.png) Traveling Artist
 <details>
 
-The **Traveling Painter** is an NPC that randomly spawns on the Overworld. The Traveling Painter will attack nearby enemies with a Foreground Filbert to defend herself.
+The **Traveling Artist** is an NPC that randomly spawns on the Overworld. The Traveling Painter will attack nearby enemies with a Foreground Filbert to defend herself.
 
 ### Possible Names
 <details>
@@ -480,8 +483,20 @@ The **Traveling Painter** is an NPC that randomly spawns on the Overworld. The T
 ### Quotes
 <details>
 
-* I don't make mistakes, only happy accidents.
-
+* We don't make mistakes, only happy accidents. Oh hey, I finally said it right.
+* We don't make steaks. No really, there's no cows anywhere. Where's the beef?
+* We don't make steaks, unless you count \<name of Angler\>'s tuna steak. It's pretty good.
+* We don't make stakes. You'll have to ask \<name of Arms Dealer\> about that.
+* We don't raise stakes, only call. No use in betting more than you need to. If you're going first, just check.
+* We don't make bad takes, only funny bloopers. Wait, that's a *performing* art...
+* If you don't watch it, I'm gonna turn you into an unhappy accident. (during Blood Moon)
+* Look at all these happy little trees! (in Purity)
+* Look at all these happy not-so-little trees! (in Jungle)
+* These trees seem a little *too* happy... (in Hallow)
+* These trees don't seem happy... (in Corruption, Crimson, or Lavender)
+* It's a shame \<name of Dye Trader\>'s dyes are so runny; I would've liked to try painting with them.
+* \<Name of Painter\> is more of a craftsman than an artist, if you ask me. The paintings he sells aren't his, and he didn't design his wallpapers, either. He *is* good at mixing paints, though.
+* How am I supposed to paint now? I can't see anything! (during Eclipse or XM Anomaly)
 </details>
 
 ### Items sold
@@ -495,10 +510,10 @@ The **Traveling Painter** is an NPC that randomly spawns on the Overworld. The T
 | ![](https://d1u5p3l4wpay3k.cloudfront.net/terraria_gamepedia/d/dc/Do_Not_Step_on_the_Grass.png) | **Do Not Step on the Grass** | 1 ![](https://d1u5p3l4wpay3k.cloudfront.net/terraria_gamepedia/1/1f/Gold_Coin.png) | While in the [Jungle](https://terraria.gamepedia.com/Jungle) |
 | ![](https://d1u5p3l4wpay3k.cloudfront.net/terraria_gamepedia/a/a5/Deadland_Comes_Alive.png) | **Deadland Comes Alive** | 1 ![](https://d1u5p3l4wpay3k.cloudfront.net/terraria_gamepedia/1/1f/Gold_Coin.png) | While in the [Crimson](https://terraria.gamepedia.com/The_Crimson) |
 | ![](https://d1u5p3l4wpay3k.cloudfront.net/terraria_gamepedia/f/f1/Lightless_Chasms.png) | **Lightless Chasms** | 1 ![](https://d1u5p3l4wpay3k.cloudfront.net/terraria_gamepedia/1/1f/Gold_Coin.png) | While in the [Corruption](https://terraria.gamepedia.com/The_Corruption) |
-| ![](https://d1u5p3l4wpay3k.cloudfront.net/terraria_gamepedia/3/37/Place_Above_the_Clouds.png) | **Place Above the Clouds** | 1 ![](https://d1u5p3l4wpay3k.cloudfront.net/terraria_gamepedia/1/1f/Gold_Coin.png) | While in [](https://terraria.gamepedia.com/) |
+| ![](https://d1u5p3l4wpay3k.cloudfront.net/terraria_gamepedia/3/37/Place_Above_the_Clouds.png) | **Place Above the Clouds** | 1 ![](https://d1u5p3l4wpay3k.cloudfront.net/terraria_gamepedia/1/1f/Gold_Coin.png) | During Full Moon |
 | ![](https://d1u5p3l4wpay3k.cloudfront.net/terraria_gamepedia/9/9b/Evil_Presence.png) | **Evil Presence** | 1 ![](https://d1u5p3l4wpay3k.cloudfront.net/terraria_gamepedia/1/1f/Gold_Coin.png) | During a [Blood Moon](https://terraria.gamepedia.com/Blood_Moon) |
 | ![](https://c-7npsfqifvt0x24hbnfqfejbx2edvstfdeox2edpn.g00.gamepedia.com/g00/3_c-7ufssbsjb.hbnfqfejb.dpn_/c-7NPSFQIFVT0x24iuuqtx3ax2fx2fhbnfqfejb.dvstfdeo.dpnx2fufssbsjb_hbnfqfejbx2f5x2f53x2fEbsl_Tpvm_Sfbqfs.qohx3fwfstjpox3d31c009gg777ef0c9cd40477b03f89197x26j21d.nbslx3djnbhf_$/$/$/$/$) ![](https://c-7npsfqifvt0x24hbnfqfejbx2edvstfdeox2edpn.g00.gamepedia.com/g00/3_c-7ufssbsjb.hbnfqfejb.dpn_/c-7NPSFQIFVT0x24iuuqtx3ax2fx2fhbnfqfejb.dvstfdeo.dpnx2fufssbsjb_hbnfqfejbx2f8x2f89x2fEbsloftt_x2539Qbjoujohx2530.qohx3fwfstjpox3dd2fcd1294c049df60647gb4gf06e7d24x26j21d.nbslx3djnbhf_$/$/$/$/$) ![](https://c-7npsfqifvt0x24hbnfqfejbx2edvstfdeox2edpn.g00.gamepedia.com/g00/3_c-7ufssbsjb.hbnfqfejb.dpn_/c-7NPSFQIFVT0x24iuuqtx3ax2fx2fhbnfqfejb.dvstfdeo.dpnx2fufssbsjb_hbnfqfejbx2f9x2f9cx2fEfnpox2538t_Fzf.qohx3fwfstjpox3d821fbe32270b02931gd20de77d7458e1x26j21d.nbslx3djnbhf_$/$/$/$/$) ![](https://c-7npsfqifvt0x24hbnfqfejbx2edvstfdeox2edpn.g00.gamepedia.com/g00/3_c-7ufssbsjb.hbnfqfejb.dpn_/c-7NPSFQIFVT0x24iuuqtx3ax2fx2fhbnfqfejb.dvstfdeo.dpnx2fufssbsjb_hbnfqfejbx2f4x2f4bx2fGmpx78joh_Nbhnb.qohx3fwfstjpox3db7845g70e5174935574f412d868469bbx26j21d.nbslx3djnbhf_$/$/$/$/$) ![](https://c-7npsfqifvt0x24hbnfqfejbx2edvstfdeox2edpn.g00.gamepedia.com/g00/3_c-7ufssbsjb.hbnfqfejb.dpn_/c-7NPSFQIFVT0x24iuuqtx3ax2fx2fhbnfqfejb.dvstfdeo.dpnx2fufssbsjb_hbnfqfejbx2f8x2f86x2fIboe_Fbsui.qohx3fwfstjpox3d5c951c9877cce618c2fgc330439d024ex26j21d.nbslx3djnbhf_$/$/$/$/$) ![](https://c-7npsfqifvt0x24hbnfqfejbx2edvstfdeox2edpn.g00.gamepedia.com/g00/3_c-7ufssbsjb.hbnfqfejb.dpn_/c-7NPSFQIFVT0x24iuuqtx3ax2fx2fhbnfqfejb.dvstfdeo.dpnx2fufssbsjb_hbnfqfejbx2fgx2fg5x2fJnq_Gbdf.qohx3fwfstjpox3d2cf1ecce307g2bc2b2860c88c3dg8ggcx26j21d.nbslx3djnbhf_$/$/$/$/$) ![](https://c-7npsfqifvt0x24hbnfqfejbx2edvstfdeox2edpn.g00.gamepedia.com/g00/3_c-7ufssbsjb.hbnfqfejb.dpn_/c-7NPSFQIFVT0x24iuuqtx3ax2fx2fhbnfqfejb.dvstfdeo.dpnx2fufssbsjb_hbnfqfejbx2f2x2f2ex2fMblf_pg_Gjsf.qohx3fwfstjpox3d0b115047778bgg38b2126gbbe2f595bcx26j21d.nbslx3djnbhf_$/$/$/$/$) ![](https://c-7npsfqifvt0x24hbnfqfejbx2edvstfdeox2edpn.g00.gamepedia.com/g00/3_c-7ufssbsjb.hbnfqfejb.dpn_/c-7NPSFQIFVT0x24iuuqtx3ax2fx2fhbnfqfejb.dvstfdeo.dpnx2fufssbsjb_hbnfqfejbx2f6x2f67x2fMjwjoh_Hpsf.qohx3fwfstjpox3dgg6d8846d19cd6e54511d0573141g749x26j21d.nbslx3djnbhf_$/$/$/$/$) ![](https://c-7npsfqifvt0x24hbnfqfejbx2edvstfdeox2edpn.g00.gamepedia.com/g00/3_c-7ufssbsjb.hbnfqfejb.dpn_/c-7NPSFQIFVT0x24iuuqtx3ax2fx2fhbnfqfejb.dvstfdeo.dpnx2fufssbsjb_hbnfqfejbx2fcx2fcdx2fPnjopvt_Qsftfodf.qohx3fwfstjpox3dg89c06e5d53bf6cefdb966958g932d5ex26j21d.nbslx3djnbhf_$/$/$/$/$) ![](https://c-7npsfqifvt0x24hbnfqfejbx2edvstfdeox2edpn.g00.gamepedia.com/g00/3_c-7ufssbsjb.hbnfqfejb.dpn_/c-7NPSFQIFVT0x24iuuqtx3ax2fx2fhbnfqfejb.dvstfdeo.dpnx2fufssbsjb_hbnfqfejbx2f0x2f05x2fTijojoh_Nppo.qohx3fwfstjpox3d024114f0e9f49gd82gfe5d0620351b72x26j21d.nbslx3djnbhf_$/$/$/$/$) ![](https://c-7npsfqifvt0x24hbnfqfejbx2edvstfdeox2edpn.g00.gamepedia.com/g00/3_c-7ufssbsjb.hbnfqfejb.dpn_/c-7NPSFQIFVT0x24iuuqtx3ax2fx2fhbnfqfejb.dvstfdeo.dpnx2fufssbsjb_hbnfqfejbx2f8x2f83x2fTlfmfifbe.qohx3fwfstjpox3dd13216077f920c74009b0b60e1665772x26j21d.nbslx3djnbhf_$/$/$/$/$) ![](https://c-7npsfqifvt0x24hbnfqfejbx2edvstfdeox2edpn.g00.gamepedia.com/g00/3_c-7ufssbsjb.hbnfqfejb.dpn_/c-7NPSFQIFVT0x24iuuqtx3ax2fx2fhbnfqfejb.dvstfdeo.dpnx2fufssbsjb_hbnfqfejbx2fex2fefx2fUsbqqfe_Hiptu.qohx3fwfstjpox3dgc92b033567cb1888d3be77722c8357dx26j21d.nbslx3djnbhf_$/$/$/$/$) | Random Underworld painting | 1 ![](https://d1u5p3l4wpay3k.cloudfront.net/terraria_gamepedia/1/1f/Gold_Coin.png) | During a [Blood Moon](https://terraria.gamepedia.com/Blood_Moon) |
-| ![](https://d1u5p3l4wpay3k.cloudfront.net/terraria_gamepedia/3/37/Place_Above_the_Clouds.png) | **Place Above the Clouds** | 1 ![](https://d1u5p3l4wpay3k.cloudfront.net/terraria_gamepedia/1/1f/Gold_Coin.png) | While in [](https://terraria.gamepedia.com/) |
+| ![](https://d1u5p3l4wpay3k.cloudfront.net/terraria_gamepedia/3/37/Place_Above_the_Clouds.png) | **Place Above the Clouds** | 1 ![](https://d1u5p3l4wpay3k.cloudfront.net/terraria_gamepedia/1/1f/Gold_Coin.png) | During Full Moon, Hardmode |
 | ![]() | **Calm Waters** | 1 ![](https://d1u5p3l4wpay3k.cloudfront.net/terraria_gamepedia/1/1f/Gold_Coin.png) | While in, on, or at the [Ocean](https://terraria.gamepedia.com/Ocean) |
 | ![]() | **Take Me to Funkytown** | 1 ![](https://d1u5p3l4wpay3k.cloudfront.net/terraria_gamepedia/1/1f/Gold_Coin.png) | While in a [Mushroom Biome](https://terraria.gamepedia.com/Mushroom_Biome) |
 | ![](https://d1u5p3l4wpay3k.cloudfront.net/terraria_gamepedia/0/08/The_Land_of_Deceiving_Looks.png) | **The Land of Deceiving Looks** | 1 ![](https://d1u5p3l4wpay3k.cloudfront.net/terraria_gamepedia/1/1f/Gold_Coin.png) | While in the [Hallow](https://terraria.gamepedia.com/The_Hallow) during [Hardmode](https://terraria.gamepedia.com/Hardmode) |
