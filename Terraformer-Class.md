@@ -8,6 +8,7 @@ Weapons that deal Null damage include the [Flare Gun](https://terraria.gamepedia
 
 | Image  | Name | Obtaining | Pickaxe | Hammer | Axe | Use Time | Tool Speed | Damage | Knockback | Notes |
 | :----: | :--: | --------- | :-----: | :----: | :-: | :------: | :--------: | :----: | :-------: | ----- |
+| ![](https://i.imgur.com/oQj0qn3.png) | **Ligninium Hamaxe** |
 | ![]() | **Pink-Noise Pick** | Noise Box (Pink) at a pre-hardmode anvil | 55% | 0% | 0% | 15 | 16 | 9 | 1.5 |
 | ![]() | **Bone Axe** | Dropped by [Undead Lumberjack](https://github.com/Technotoad64/Elasidel-Mod/wiki/Solar-Flare#pre-hardmode) | 0% | 0% | 55% | 23 | 10 | 9 | 5 |
 | ![]() | **Mercurial Pickaxe** | 12 [Mercurial Fragments](https://github.com/Technotoad64/Elasidel-Mod/wiki/Crafting-Materials#post-lunatic-cultist) and 10 [Luminite Bars](https://terraria.gamepedia.com/Luminite_Bar) at an [ Manipulator](https://terraria.gamepedia.com/Ancient_Manipulator) | 225% | 0% | 0% | 11 | 6 | 80 | 5.5 | +4 Range |
