@@ -570,6 +570,7 @@ The **Kishin** is an NPC that moves into a vacant house built in the Ebony biome
 ### Quotes
 <details>
 
+* Ever been to Nevada? It's lovely this time of year.
 * \*Cough, gag\* Is that *garlic* I smell? That's the most vile and putrid thing I ever... \*cough\* Ugh... (if the player has Concentrated Allicin or an Allicin Payload)
 * Oh, what a night! What a lovely night! (during a Blood Moon)
 </details>
@@ -628,12 +629,15 @@ The **Maniac** is an NPC that moves into a vacant house built in the Carnage bio
 ### Quotes
 <details>
 
+* Once, when \<name of Kishin\> was in trouble, I offered to help, but he said, "Das ist *mein* kampf!" Er schätzt ehre, it's very respectable.
+* Du bist was du isst! Ich eat only pflanzen, but die pflanzen here are made of fleisch.
+* Radda. Radda radda radda, radda radda-radda. Just kidding.
 * Guten tag, herr bürgermeister! (day, if player is male)
 * Guten tag, frau bürgermeister! (day, if player is female)
 * Guten nacht, herr bürgermeister! (night, if player is male)
 * Guten nacht, frau bürgermeister! (night, if player is female)
 * Es ist eine *beautiful* nacht! (during a blood moon)
-* Meine nase itches... Mein kopf aches... (if the player has Ferrous Sulfate or Ferrous Payload)
+* Mein kopf aches... (if the player has Ferrous Sulfate or Ferrous Payload)
 * With all due respekt, you are ein hamsterer! (if the player has [Serendipity](https://github.com/Technotoad64/Elasidel-Mod/wiki/Other-Classes#hardmode))
 </details>
 
