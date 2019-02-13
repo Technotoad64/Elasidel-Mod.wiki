@@ -4,6 +4,8 @@
 
 * Dissipation speed: how quickly Barriers disappear. All Illusory Barrier weapons have a base dissipation speed, which can be increased or reduced by a percentage. Multiple reductions in decay speed are combined additively, preventing diminishing returns, but cannot go beyond -70%.
 
+* Placement speed: how quickly Barriers can be placed.
+
 * Magnification: a bonus to how large a field is when it's deployed. Magnification caps at +150%.
 
 * Reach: a bonus to how far away from the player barriers can be placed, in tiles. Reach caps at +10.
