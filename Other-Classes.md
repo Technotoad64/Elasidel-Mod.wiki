@@ -1,6 +1,9 @@
 Below is a list of class-specific content added in the Elasidel mod that is not added as part of a new class or expansion to the summoner or throwing classes.
 
-## Melee
+# Melee
+<details>
+
+## Weapons
 <details>
 
 ### Beam Swords
@@ -76,8 +79,9 @@ Below is a list of class-specific content added in the Elasidel mod that is not 
 | ![]() | **Chain Spear** | Dropped by [Ares](https://github.com/Technotoad64/Elasidel-Mod/wiki/Olympian-Invasion) | | [Anchor](https://terraria.gamepedia.com/Anchor) |
 | ![](https://i.imgur.com/VqKK7Mp.png) | **Phosphor** | 5 [Light Bulbs](https://github.com/Technotoad64/Elasidel-Mod/wiki/Crafting-Materials#pre-hardmode) and 10 [Macabre Memorium Bars](https://github.com/Technotoad64/Elasidel-Mod/wiki/Crafting-Materials) at a Hardmode Anvil | ![](https://i.imgur.com/wZakus0.png) | Thrown Flail |
 </details>
+</details>
 
-### Flasks
+## Flasks
 <details>
 
 | Image  | Name | Effect | Obtaining | Buff Name |
@@ -92,12 +96,21 @@ Below is a list of class-specific content added in the Elasidel mod that is not 
 | ![]() | **Flask of Hydrochloric Acid** | Melee attacks inflict Bane of s | A [Bottled Water](https://terraria.gamepedia.com/Bottled_Water) and a [Hydrochloric Acid](https://github.com/Technotoad64/Elasidel-Mod/wiki/Banes#bane-list) at an [Imbuing Station](https://terraria.gamepedia.com/Imbuing_Station) | [Weapon Imbue Hydrochloric Acid](https://github.com/Technotoad64/Elasidel-Mod/wiki/Buffs-and-Debuffs#buffs-from-potions) |
 | ![]() | **Flask of Himalayan Salt** | Melee attacks inflict Bane of the Otherworldly | A [Bottled Water](https://terraria.gamepedia.com/Bottled_Water) and a [Himalayan Salt](https://github.com/Technotoad64/Elasidel-Mod/wiki/Banes#bane-list) at an [Imbuing Station](https://terraria.gamepedia.com/Imbuing_Station) | [Weapon Imbue Himalayan Salt](https://github.com/Technotoad64/Elasidel-Mod/wiki/Buffs-and-Debuffs#buffs-from-potions) |
 </details>
-</details>
 
-## Ranged
+## Accessories
 <details>
 
-### Weapons
+| Image  | Worn | Name | Effect | Obtaining | Notes |
+| :----: | :--: | :--: | ------ | --------- | ----- |
+| ![]() | ![]() | **Brass Knuckles** | 7 Defense, increased enemy aggro, spreads damaging cogs on the ground on melee hit (cogs behave like thrown [Spiky Balls](https://terraria.gamepedia.com/Spiky_Ball)) | [Flesh Knuckles](https://terraria.gamepedia.com/Flesh_Knuckles) and 20 [Cogs](https://terraria.gamepedia.com/Cog) at a Hardmode Anvil |
+| ![]() | ![]() | **Spiked Gauntlet** | Increased melee knockback, inflicts On Fire! and spreads damaging cogs on the ground on melee hit, 10% increased melee damage and speed, 7 Defense, increased enemy aggro | Brass Knuckles and [Fire Gauntlet](https://terraria.gamepedia.com/Fire_Gauntlet) at a Tinkerer's Workshop |
+</details>
+</details>
+
+# Ranged
+<details>
+
+## Weapons
 <details>
 
 | Image  | Name | Obtaining | Ammo | Notes |
@@ -111,10 +124,10 @@ Below is a list of class-specific content added in the Elasidel mod that is not 
 | ![]() | **Moonlight Bow** | Dropped by [Artemis](https://github.com/Technotoad64/Elasidel-Mod/wiki/Olympian-Invasion) | Converts arrows to Moonlight Arrows (33% recovery chance) | 
 </details>
 
-### Ammo
+## Ammo
 <details>
 
-#### Main Progression
+### Main Progression
 <details>
 
 | Image  | Name | Obtaining | Damage | Velocity | Knockback | Hits | Recovery | Notes |
@@ -134,7 +147,7 @@ Below is a list of class-specific content added in the Elasidel mod that is not 
 | ![](https://i.imgur.com/cSYsoco.png) | **L8 XM Round** | From opening an L8 XM Ammo Pack
 </details>
 
-#### Baneful Progression
+### Baneful Progression
 <details>
 
 | Image  | Name | Obtaining | Applies |
@@ -158,12 +171,45 @@ Below is a list of class-specific content added in the Elasidel mod that is not 
 | ![](https://i.imgur.com/Yu4nPmY.png) | **Himalayan-Tipped Arrow** | 150 from 150 Steel-Tipped Arrows and a [Himalayan Salt](https://github.com/Technotoad64/Elasidel-Mod/wiki/Banes#bane-list) at an [Electroplater](https://github.com/Technotoad64/Elasidel-Mod/wiki/Placeables#electroplater) | Bane of the Otherworldly |
 </details>
 </details>
-</details>
 
-## Magic
+## Armor
 <details>
 
-#### Gem Staves
+| Image | Worn | Name | Head Recipe | Head Effects | Chest Recipe | Chest Effects | Legs Recipe | Legs Effects | Set Bonus | Notes |
+| :---: | :--: | :--: | ----------- | ------------ | ------------ | ------------- | ----------- | ------------ | --------- | ----- |
+| ![]() | ![]() | **Powdered Armor** | 20 [Taupewood](https://github.com/Technotoad64/Elasidel-Mod/wiki/Crafting-Materials#pre-boss)/[Penumbrawood](https://github.com/Technotoad64/Elasidel-Mod/wiki/Crafting-Materials#pre-boss), 8 [Antlion Mandibles](https://terraria.gamepedia.com/Antlion_Mandible), and 13 [Stable Powder](https://github.com/Technotoad64/Elasidel-Mod/wiki/Crafting-Materials#pre-boss) at a Work Bench | 2 Defense, 3% increased ranged damage | 30 [Taupewood](https://github.com/Technotoad64/Elasidel-Mod/wiki/Crafting-Materials#pre-boss)/[Penumbrawood](https://github.com/Technotoad64/Elasidel-Mod/wiki/Crafting-Materials#pre-boss), 10 [Antlion Mandibles](https://terraria.gamepedia.com/Antlion_Mandible), and 20 [Stable Powder](https://github.com/Technotoad64/Elasidel-Mod/wiki/Crafting-Materials#pre-boss) at a Work Bench | 3 Defense, 3% increased ranged damage | 25 [Taupewood](https://github.com/Technotoad64/Elasidel-Mod/wiki/Crafting-Materials#pre-boss)/[Penumbrawood](https://github.com/Technotoad64/Elasidel-Mod/wiki/Crafting-Materials#pre-boss), 6 [Antlion Mandibles](https://terraria.gamepedia.com/Antlion_Mandible), and 17 [Stable Powder](https://github.com/Technotoad64/Elasidel-Mod/wiki/Crafting-Materials#pre-boss) at a Work Bench | 2 Defense, 3% increased ranged damage | 1 Defense, 4% increased ranged critical strike chance
+</details>
+
+## Potions
+<details>
+
+| Image  | Name | Effect | Obtaining | Buff Name |
+| :----: | :--: | ------ | --------- | :-------: |
+| ![]() | **Marksmanship Potion** | 20% increased bullet speed and damage | A [Bottled Water](https://terraria.gamepedia.com/Bottled_Water), a [Shiverthorn](https://terraria.gamepedia.com/Shiverthorn), and a [Lens](https://terraria.gamepedia.com/Lens) at a [Placed Bottle](https://terraria.gamepedia.com/Placed_Bottle) or [Alchemy Table](https://terraria.gamepedia.com/Alchemy_Table) | [Marksmanship](https://github.com/Technotoad64/Elasidel-Mod/wiki/Buffs-and-Debuffs#buffs-from-potions) |
+</details>
+</details>
+
+# Magic
+<details>
+
+## Weapons
+<details>
+
+| Image  | Name | Obtaining | Projectile |
+| :----: | :--: | --------- | :--------: |
+| ![]() | **Fiery Embers** | [Unbound Spell Tome](https://github.com/Technotoad64/Elasidel-Mod/wiki/Crafting-Materials#pre-hardmode) and 15 [Pink Gel](https://terraria.gamepedia.com/Pink_Gel) at a [Work Bench](https://terraria.gamepedia.com/Work_Bench) |
+| ![]() | **Flying Gashes** | [Unbound Spell Tome](https://github.com/Technotoad64/Elasidel-Mod/wiki/Crafting-Materials#pre-hardmode) and 5 [Fallen Stars](https://terraria.gamepedia.com/Fallen_Star) at a [Work Bench](https://terraria.gamepedia.com/Work_Bench) |
+| ![]() | **Caustic Stream** | [Unbound Spell Tome](https://github.com/Technotoad64/Elasidel-Mod/wiki/Crafting-Materials#pre-hardmode) and 2 [Lye](https://github.com/Technotoad64/Elasidel-Mod/wiki/Crafting-Materials#pre-hardmode) at a [Work Bench](https://terraria.gamepedia.com/Work_Bench) |
+| ![]() | **White-Noise Washout** | Noise Box (White) at a [Pre-Hardmode Anvil](https://terraria.gamepedia.com/Pre-Hardmode_Anvils) |
+| ![]() | **L1 XM Pulse Burster** | Sold by Agent NPC | ![]() |
+| ![](https://i.imgur.com/Z3rnUrA.png) | **Ω-Corundum Blaster** | A Corundum Dual-Staff, an α-Corundum Dual-Staff, and 25 [Crystal Shard](https://terraria.gamepedia.com/Crystal_Shard) at a pre-hardmode anvil | ![]() |
+| ![](https://i.imgur.com/B1QddPN.png) | **Silicon Blaster** | A Quartz Dual-Staff, a Nesosil Dual-Staff, and 25 [Crystal Shard](https://terraria.gamepedia.com/Crystal_Shard) at a pre-hardmode anvil | ![]() |
+| ![](https://i.imgur.com/4ImHe9a.png) | **Cyclosil Blaster** | A Beryl Dual-Staff, a Carbon Dual-Staff, and 25 [Crystal Shard](https://terraria.gamepedia.com/Crystal_Shard) at a pre-hardmode anvil | ![]() |
+| ![]() | **Tome of the Unknown Soldier** | TBA | ![]() |
+| ![]() | **Book of Omichles** | Dropped by [Hecate](https://github.com/Technotoad64/Elasidel-Mod/wiki/Olympian-Invasion) |
+| ![](https://i.imgur.com/KmwnPxR.png) | **Rose Thorn Storm** | 5 Black Blood and a [Nettle Burst](https://terraria.gamepedia.com/Nettle_Burst) at a [Hardmode Anvil](https://terraria.gamepedia.com/Hardmode_Anvils) | 
+| ![](https://i.imgur.com/0Sh4CEv.png) | **Arachne Head** | 5 Black Blood and a [Medusa Head](https://terraria.gamepedia.com/Medusa_Head) at a [Hardmode Anvil](https://terraria.gamepedia.com/Hardmode_Anvils) |
+### Gem Staves
 <details>
 
 | Image  | Name | Obtaining | Projectile |
@@ -183,23 +229,12 @@ Below is a list of class-specific content added in the Elasidel mod that is not 
 | ![](https://i.imgur.com/hBzuuU3.png) | **Limestone Staff** | 10 [Limestone](https://github.com/Technotoad64/Elasidel-Mod/wiki/Crafting-Materials) and 15 [Sturdy Fossil](https://terraria.gamepedia.com/Sturdy_Fossil) at a pre-hardmode anvil | ![]() |
 | ![](https://i.imgur.com/D7oa1jW.png) | **Fossil Dual-Staff** | A Limestone Staff and an [Amber Staff](https://terraria.gamepedia.com/Amber_Staff) at a pre-hardmode anvil | ![]() |
 </details>
+</details>
+</details>
+</details>
 
-| Image  | Name | Obtaining | Projectile |
-| :----: | :--: | --------- | :--------: |
-| ![]() | **Fiery Embers** | [Unbound Spell Tome](https://github.com/Technotoad64/Elasidel-Mod/wiki/Crafting-Materials#pre-hardmode) and 15 [Pink Gel](https://terraria.gamepedia.com/Pink_Gel) at a [Work Bench](https://terraria.gamepedia.com/Work_Bench) |
-| ![]() | **Flying Gashes** | [Unbound Spell Tome](https://github.com/Technotoad64/Elasidel-Mod/wiki/Crafting-Materials#pre-hardmode) and 5 [Fallen Stars](https://terraria.gamepedia.com/Fallen_Star) at a [Work Bench](https://terraria.gamepedia.com/Work_Bench) |
-| ![]() | **Caustic Stream** | [Unbound Spell Tome](https://github.com/Technotoad64/Elasidel-Mod/wiki/Crafting-Materials#pre-hardmode) and 2 [Lye](https://github.com/Technotoad64/Elasidel-Mod/wiki/Crafting-Materials#pre-hardmode) at a [Work Bench](https://terraria.gamepedia.com/Work_Bench) |
-| ![]() | **White-Noise Washout** | Noise Box (White) at a [Pre-Hardmode Anvil](https://terraria.gamepedia.com/Pre-Hardmode_Anvils) |
-| ![]() | **L1 XM Pulse Burster** | Sold by Agent NPC | ![]() |
-| ![](https://i.imgur.com/Z3rnUrA.png) | **Ω-Corundum Blaster** | A Corundum Dual-Staff, an α-Corundum Dual-Staff, and 25 [Crystal Shard](https://terraria.gamepedia.com/Crystal_Shard) at a pre-hardmode anvil | ![]() |
-| ![](https://i.imgur.com/B1QddPN.png) | **Silicon Blaster** | A Quartz Dual-Staff, a Nesosil Dual-Staff, and 25 [Crystal Shard](https://terraria.gamepedia.com/Crystal_Shard) at a pre-hardmode anvil | ![]() |
-| ![](https://i.imgur.com/4ImHe9a.png) | **Cyclosil Blaster** | A Beryl Dual-Staff, a Carbon Dual-Staff, and 25 [Crystal Shard](https://terraria.gamepedia.com/Crystal_Shard) at a pre-hardmode anvil | ![]() |
-| ![]() | **Tome of the Unknown Soldier** | TBA | ![]() |
-| ![]() | **Book of Omichles** | Dropped by [Hecate](https://github.com/Technotoad64/Elasidel-Mod/wiki/Olympian-Invasion) |
-| ![](https://i.imgur.com/KmwnPxR.png) | **Rose Thorn Storm** | 5 Black Blood and a [Nettle Burst](https://terraria.gamepedia.com/Nettle_Burst) at a [Hardmode Anvil](https://terraria.gamepedia.com/Hardmode_Anvils) | 
-| ![](https://i.imgur.com/0Sh4CEv.png) | **Arachne Head** | 5 Black Blood and a [Medusa Head](https://terraria.gamepedia.com/Medusa_Head) at a [Hardmode Anvil](https://terraria.gamepedia.com/Hardmode_Anvils) |
-</details>
-</details>
+# Multi-Class
+<details>
 
 ## Potions
 <details>
@@ -209,7 +244,6 @@ Below is a list of class-specific content added in the Elasidel mod that is not 
 | ![]() | **Cool Potion** | Reduces damage from heat-themed enemies (anything that can inflict [On Fire!](https://terraria.gamepedia.com/On_Fire!), as well as [Hellbats](https://terraria.gamepedia.com/Hellbat), [Lava Slimes](https://terraria.gamepedia.com/Lava_Slime), and [Lava Bats](https://terraria.gamepedia.com/Lava_Bat)) by 30% | A [Bottled Water](https://terraria.gamepedia.com/Bottled_Water), a [Waterleaf](https://terraria.gamepedia.com/Waterleaf), and a [Cactus](https://terraria.gamepedia.com/Cactus#Cactus_item) at a [Placed Bottle](https://terraria.gamepedia.com/Placed_Bottle) or [Alchemy Table](https://terraria.gamepedia.com/Alchemy_Table) | [Cool](https://github.com/Technotoad64/Elasidel-Mod/wiki/Buffs-and-Debuffs#buffs-from-potions) |
 | ![]() | Coffee-based drinks | Increase critical strike chance by 2% and movement speed by 10%, but reduce defense by 4 | Sold by the [Coffee Machine](https://github.com/Technotoad64/Elasidel-Mod/wiki/NPCs#-coffee-machine) in many varieties | [Caffeinated](https://github.com/Technotoad64/Elasidel-Mod/wiki/Buffs-and-Debuffs#buffs-from-potions) |
 | ![]() | **Vitality Potion** | 40 increased maximum hp | A [Bottled Water](https://terraria.gamepedia.com/Bottled_Water), a [Duskweed](https://github.com/Technotoad64/Elasidel-Mod/wiki/Crafting-Materials#pre-boss), and a [Withered](https://github.com/Technotoad64/Elasidel-Mod/wiki/Crafting-Materials#pre-boss) or [Carnal](https://github.com/Technotoad64/Elasidel-Mod/wiki/Crafting-Materials#pre-boss) Mushroom at a [Placed Bottle](https://terraria.gamepedia.com/Placed_Bottle) or [Alchemy Table](https://terraria.gamepedia.com/Alchemy_Table) | [Vitality](https://github.com/Technotoad64/Elasidel-Mod/wiki/Buffs-and-Debuffs#buffs-from-potions) |
-| ![]() | **Marksmanship Potion** | 20% increased bullet speed and damage | A [Bottled Water](https://terraria.gamepedia.com/Bottled_Water), a [Shiverthorn](https://terraria.gamepedia.com/Shiverthorn), and a [Lens](https://terraria.gamepedia.com/Lens) at a [Placed Bottle](https://terraria.gamepedia.com/Placed_Bottle) or [Alchemy Table](https://terraria.gamepedia.com/Alchemy_Table) | [Marksmanship](https://github.com/Technotoad64/Elasidel-Mod/wiki/Buffs-and-Debuffs#buffs-from-potions) |
 | ![]() | **Atrium Potion** | 50 increased maximum hp, 10% increased damage, and 10% increased critical chance | A [Bottled Water](https://terraria.gamepedia.com/Bottled_Water), a [Withered](https://github.com/Technotoad64/Elasidel-Mod/wiki/Crafting-Materials#pre-boss)/[Carnal](https://github.com/Technotoad64/Elasidel-Mod/wiki/Crafting-Materials#pre-boss) Mushroom, an [Ebonkoi](https://terraria.gamepedia.com/Ebonkoi), a [Hemopiranha](https://terraria.gamepedia.com/Hemopiranha), and a [Princess Fish](https://terraria.gamepedia.com/Princess_Fish) at a [Placed Bottle](https://terraria.gamepedia.com/Placed_Bottle) or [Alchemy Table](https://terraria.gamepedia.com/Alchemy_Table) | [Vitality](https://github.com/Technotoad64/Elasidel-Mod/wiki/Buffs-and-Debuffs#buffs-from-potions), [Wrath](https://terraria.gamepedia.com/Wrath_Potion), [Rage](https://terraria.gamepedia.com/Rage_Potion) |
 </details>
 
@@ -223,8 +257,8 @@ Below is a list of class-specific content added in the Elasidel mod that is not 
 | :----: | :--: | :--: | ------ | --------- | ----- |
 | ![]() | ![]() | **Heavy Horseshoe** | 2 Defense, negates fall damage, grants immunity to fire blocks, and provides normal movement underwater and in Space | [Obsidian Horseshoe](https://terraria.gamepedia.com/Obsidian_Horseshoe) and 5 [Iron](https://terraria.gamepedia.com/Iron_Bar)/[Lead](https://terraria.gamepedia.com/Lead_Bar) Bars at a Tinkerer's Workshop | |
 | ![]() | ![]() | **Spiked Choker** | Increases armor penetration by 5 and allows the ability to climb walls | [Shark Tooth Necklace](https://terraria.gamepedia.com/Shark_Tooth_Necklace), and [Tiger Climbing Gear](https://terraria.gamepedia.com/Tiger_Climbing_Gear) at a Tinkerer's Workshop | |
-| ![]() | ![]() | **Obsidian Cuffs** | 2 Defense, grants immunity to fire blocks, reduces damage from touching lava, and inflicts fire damage on attack | [Shackle](https://terraria.gamepedia.com/Shackle), [Obsidian Skull](https://terraria.gamepedia.com/Obsidian_Skull), [Obsidian Rose](https://terraria.gamepedia.com/Obsidian_Rose), and [Magma Stone](https://terraria.gamepedia.com/Magma_Stone) at a Tinkerer's Workshop | |
-| ![]() | ![]() | **Obsidian Bracing** | 2 Defense, increases armor penetration by 5, allows the ability to climb walls, grants immunity to fire blocks, reduces damage from touching lava, and inflicts fire damage on attack | Spiked Choker and Obsidian Cuffs at a Tinkerer's Workshop | _"Gwahahaha!"_ |
+| ![]() | ![]() | **Obsidian Cuffs** | 2 Defense, grants immunity to fire blocks, reduces damage from touching lava, and inflicts fire damage on melee or ranged attack | [Shackle](https://terraria.gamepedia.com/Shackle), [Obsidian Skull](https://terraria.gamepedia.com/Obsidian_Skull), [Obsidian Rose](https://terraria.gamepedia.com/Obsidian_Rose), and [Magma Stone](https://terraria.gamepedia.com/Magma_Stone) at a Tinkerer's Workshop | |
+| ![]() | ![]() | **Obsidian Bracing** | 2 Defense, increases armor penetration by 5, allows the ability to climb walls, grants immunity to fire blocks, reduces damage from touching lava, and inflicts fire damage on melee or ranged attack | Spiked Choker and Obsidian Cuffs at a Tinkerer's Workshop | _"Gwahahaha!"_ |
 </details>
 
 ### Hardmode
@@ -233,9 +267,7 @@ Below is a list of class-specific content added in the Elasidel mod that is not 
 | Image  | Worn | Name | Effect | Obtaining | Notes |
 | :----: | :--: | :--: | ------ | --------- | ----- |
 | ![]() | ![]() | **Putrid Scarf** | 5% increased damage and critical strike chance, reduced enemy aggro, 17% reduced damage taken | [Putrid Scent](https://terraria.gamepedia.com/Putrid_Scent) and [Worm Scarf](https://terraria.gamepedia.com/Worm_Scarf) at a Hardmode Anvil |
-| ![]() | ![]() | **Brass Knuckles** | 7 Defense, increased enemy aggro, spreads damaging cogs on the ground on melee hit (cogs behave like thrown [Spiky Balls](https://terraria.gamepedia.com/Spiky_Ball)) | [Flesh Knuckles](https://terraria.gamepedia.com/Flesh_Knuckles) and 20 [Cogs](https://terraria.gamepedia.com/Cog) at a Hardmode Anvil |
-| ![]() | ![]() | **Spiked Gauntlet** | Increased melee knockback, inflicts On Fire! and spreads damaging cogs on the ground on attack, 10% increased melee damage and speed, 7 Defense, increased enemy aggro | Brass Knuckles and [Fire Gauntlet](https://terraria.gamepedia.com/Fire_Gauntlet) at a Tinkerer's Workshop |
-| ![]() | ![]() | **Exotic Mana Shield** | 15% of incoming damage is drained from mana instead of health |  | Amount drained is calculated after defense and damage reduction |
+| ![]() | ![]() | **Exotic Mana Shield** | 15% of incoming damage is drained from mana and inspiration instead of health |  | Amount drained is calculated after defense and damage reduction |
 | ![]() | ![]() | **Exotic Mana Force Amp** | Increases outgoing damage by 10% and knockback by 50% |
 | ![]() | ![]() | **Exotic Mana Heat Sink** | Decreases mana, imagination, thrown weapon, and ammo consumption by 25% |
 | ![]() | ![]() | **Exotic Mana Fracker** | Decreases all items' use time by 30% |
@@ -372,31 +404,6 @@ The following is a list of Terraria's [music tracks](https://terraria.gamepedia.
 ## Armor
 <details>
 
-### Melee
-<details>
-
-| Image | Worn | Name | Head Recipe | Head Effects | Chest Recipe | Chest Effects | Legs Recipe | Legs Effects | Set Bonus | Notes |
-| :---: | :--: | :--: | ----------- | ------------ | ------------ | ------------- | ----------- | ------------ | --------- | ----- |
-</details>
-
-### Ranged
-<details>
-
-| Image | Worn | Name | Head Recipe | Head Effects | Chest Recipe | Chest Effects | Legs Recipe | Legs Effects | Set Bonus | Notes |
-| :---: | :--: | :--: | ----------- | ------------ | ------------ | ------------- | ----------- | ------------ | --------- | ----- |
-| ![]() | ![]() | **Powdered Armor** | 20 [Taupewood](https://github.com/Technotoad64/Elasidel-Mod/wiki/Crafting-Materials#pre-boss)/[Penumbrawood](https://github.com/Technotoad64/Elasidel-Mod/wiki/Crafting-Materials#pre-boss), 8 [Antlion Mandibles](https://terraria.gamepedia.com/Antlion_Mandible), and 13 [Stable Powder](https://github.com/Technotoad64/Elasidel-Mod/wiki/Crafting-Materials#pre-boss) at a Work Bench | 2 Defense, 3% increased ranged damage | 30 [Taupewood](https://github.com/Technotoad64/Elasidel-Mod/wiki/Crafting-Materials#pre-boss)/[Penumbrawood](https://github.com/Technotoad64/Elasidel-Mod/wiki/Crafting-Materials#pre-boss), 10 [Antlion Mandibles](https://terraria.gamepedia.com/Antlion_Mandible), and 20 [Stable Powder](https://github.com/Technotoad64/Elasidel-Mod/wiki/Crafting-Materials#pre-boss) at a Work Bench | 3 Defense, 3% increased ranged damage | 25 [Taupewood](https://github.com/Technotoad64/Elasidel-Mod/wiki/Crafting-Materials#pre-boss)/[Penumbrawood](https://github.com/Technotoad64/Elasidel-Mod/wiki/Crafting-Materials#pre-boss), 6 [Antlion Mandibles](https://terraria.gamepedia.com/Antlion_Mandible), and 17 [Stable Powder](https://github.com/Technotoad64/Elasidel-Mod/wiki/Crafting-Materials#pre-boss) at a Work Bench | 2 Defense, 3% increased ranged damage | 1 Defense, 4% increased ranged critical strike chance
-</details>
-
-### Magic
-<details>
-
-| Image | Worn | Name | Head Recipe | Head Effects | Chest Recipe | Chest Effects | Legs Recipe | Legs Effects | Set Bonus | Notes |
-| :---: | :--: | :--: | ----------- | ------------ | ------------ | ------------- | ----------- | ------------ | --------- | ----- |
-</details>
-
-### Classless
-<details>
-
 | Image | Worn | Name | Head Recipe | Head Effects | Chest Recipe | Chest Effects | Legs Recipe | Legs Effects | Set Bonus | Notes |
 | :---: | :--: | :--: | ----------- | ------------ | ------------ | ------------- | ----------- | ------------ | --------- | ----- |
 | ![]() | ![]() | **Taupewood Armor** | 75 [Taupewood](https://github.com/Technotoad64/Elasidel-Mod/wiki/Crafting-Materials#pre-boss) (Helmet: 20, Breastplate: 30, Greaves: 25) at a [Work Bench](https://terraria.gamepedia.com/Work_Benches) | 1 Defense | 2 Defense | 1 Defense | 1 Defense |
@@ -421,13 +428,6 @@ The following is a list of Terraria's [music tracks](https://terraria.gamepedia.
 | ![](https://i.imgur.com/gqKODRH.png)  | ![](https://i.imgur.com/Ye4h7hb.png) | **Titanium Visor** | 13 [Titanium Bar](https://terraria.gamepedia.com/Titanium_Bar)s at a [Hardmode Anvil](https://terraria.gamepedia.com/Hardmode_Anvils) | TBA |  |  | Briefly become invulnerable after striking an enemy
 | ![](https://i.imgur.com/6I7oclv.png)  | ![](https://i.imgur.com/D30KxtD.png) | **Hallowed Visor** | 12 [Hallowed Bar](https://terraria.gamepedia.com/Hallowed_Bar)s at a [Hardmode Anvil](https://terraria.gamepedia.com/Hardmode_Anvils) | TBA |  |  | TBA
 | ![](https://i.imgur.com/3de4Pxa.png)  | ![](https://i.imgur.com/WQZctfC.png) | **Chlorophyte Visor** | 12 [Chlorophyte Bar](https://terraria.gamepedia.com/Chlorophyte_Bar)s at a [Hardmode Anvil](https://terraria.gamepedia.com/Hardmode_Anvils) | TBA |  |  | Summons a powerful leaf crystal to shoot at nearby enemies
-</details>
-
-### Multi-Class
-<details>
-
-| Image | Worn | Name | Head Recipe | Head Effects | Chest Recipe | Chest Effects | Legs Recipe | Legs Effects | Set Bonus | Notes |
-| :---: | :--: | :--: | ----------- | ------------ | ------------ | ------------- | ----------- | ------------ | --------- | ----- |
 | ![]() | ![]() | **Mountain Climber Armor** | XX Frigid Memorium and XX Macabre Memorium |  |  |  | Double tap [▲/▼] to switch between Madeline and Badeline, the other will follow as a minion; Double tap [◀/▶] to dash, dealing damage | Madeline has additional Acrobatic dexterity and damage, and deals melee damage as a minion; Badeline has additional Melee speed and critical strike chance, and deals acrobatic damage as a minion |
 </details>
 </details>
