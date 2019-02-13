@@ -1,14 +1,20 @@
 [**Home**](https://github.com/Technotoad64/Elasidel-Mod/wiki/)
 
-**Classes:**
+**Elasidel Classes:**
 * [**Acrobat**](https://github.com/Technotoad64/Elasidel-Mod/wiki/Acrobat-Class)
 * [**Artist**](https://github.com/Technotoad64/Elasidel-Mod/wiki/Artist-Class)
 * [**Illusionist**](https://github.com/Technotoad64/Elasidel-Mod/wiki/Illusionist-Class)
 * [**Hermeticist**](https://github.com/Technotoad64/Elasidel-Mod/wiki/Hermeticist-class)
 * [**Terraformer**](https://github.com/Technotoad64/Elasidel-Mod/wiki/Terraformer-Class)
-* [**Others**](https://github.com/Technotoad64/Elasidel-Mod/wiki/Other-Classes)
-* [**Summoner Expansion**](https://github.com/Technotoad64/Elasidel-Mod/wiki/Summoner-Class-Expanded)
-* [**Throwing Expansion**](https://github.com/Technotoad64/Elasidel-Mod/wiki/Throwing-Class-Expanded)
+
+**Vanilla Classes:**
+* [**Warrior**](https://github.com/Technotoad64/Elasidel-Mod/wiki/Warrior-Class)
+* [**Ranger**](https://github.com/Technotoad64/Elasidel-Mod/wiki/Ranger-Class)
+* [**Sorcerer**](https://github.com/Technotoad64/Elasidel-Mod/wiki/Sorcerer-Class)
+* [**Summoner**](https://github.com/Technotoad64/Elasidel-Mod/wiki/Summoner-Class)
+* [**Ninja** (Throwing)](https://github.com/Technotoad64/Elasidel-Mod/wiki/Ninja-(Throwing)-Class)
+
+[**Multi-Class**](https://github.com/Technotoad64/Elasidel-Mod/wiki/Multi-Class)
 
 **Biomes:**
 * [**Wither**](https://github.com/Technotoad64/Elasidel-Mod/wiki/Wither)
