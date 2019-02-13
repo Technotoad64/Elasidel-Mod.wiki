@@ -2,10 +2,7 @@ Below is a list of every crafting material added in the Elasidel mod.
 
 A crafting material is an item used to make one or more other items. Only items whose main purpose is to craft other items will be shown.
 
-## Pre-Hardmode
-<details>
-
-### Pre-Boss
+## Pre-Boss
 <details>
 
 | Image  | Name | Obtaining | Used to Craft | Other |
@@ -41,7 +38,7 @@ A crafting material is an item used to make one or more other items. Only items 
 | ![](https://i.imgur.com/yucwHRL.png) | **Ligninium Bar** | Crafted from four Ligninium Ore | [Woodland Wand](https://github.com/Technotoad64/Elasidel-Mod/wiki/Hermeticist-class#wands), [Ligninium Armor](https://github.com/Technotoad64/Elasidel-Mod/wiki/Hermeticist-class#armor) | Can be placed |
 </details>
 
-### Post-Boss
+## Pre-Hardmode
 <details>
 
 | Image  | Name | Obtaining | Used to Craft | Other |
@@ -56,10 +53,7 @@ A crafting material is an item used to make one or more other items. Only items 
 </details>
 </details>
 
-## Hardmode
-<details>
-
-### Pre-[Plantera](https://terraria.gamepedia.com/Plantera)
+## Pre-[Plantera](https://terraria.gamepedia.com/Plantera)
 <details>
 
 | Image  | Name | Obtaining | Used to Craft | Other |
@@ -72,7 +66,7 @@ A crafting material is an item used to make one or more other items. Only items 
 | ![](https://i.imgur.com/DEZ0NsS.png) | **Hemacite Shards** | [Hemacite Sword](https://github.com/Technotoad64/Elasidel-Mod/wiki/Other-Classes#non-beam-swords), [Hemacite Javelin](https://github.com/Technotoad64/Elasidel-Mod/wiki/Throwing-Class-Expanded), [Hemacite Bow](https://github.com/Technotoad64/Elasidel-Mod/wiki/Other-Classes#weapons), [Grim Pen](https://github.com/Technotoad64/Elasidel-Mod/wiki/Artist-Class#ballpoint-pens), [Coin of Myths](https://github.com/Technotoad64/Elasidel-Mod/wiki/Other-Classes#serendipity-components), [Life Crystal](https://terraria.gamepedia.com/Life_Crystal)
 </details>
 
-### Post-[Plantera](https://terraria.gamepedia.com/Plantera)
+## Post-[Plantera](https://terraria.gamepedia.com/Plantera)
 <details>
 
 | Image  | Name | Obtaining | Used to Craft | Other |
@@ -84,7 +78,7 @@ A crafting material is an item used to make one or more other items. Only items 
 | ![](https://i.imgur.com/bOMd08F.png) | **Frigid Memorium Bar** | TBA | [Memorium Kaleidoscope](https://github.com/Technotoad64/Elasidel-Mod/wiki/Artist-Class#accessories), [Alaskan](https://github.com/Technotoad64/Elasidel-Mod/wiki/Acrobat-Class#loopers), [Phlegmatic](https://github.com/Technotoad64/Elasidel-Mod/wiki/Acrobat-Class#main-progression) |  |
 </details>
 
-### Post-[Lunatic Cultist](https://terraria.gamepedia.com/Lunatic_Cultist)
+## Post-[Lunatic Cultist](https://terraria.gamepedia.com/Lunatic_Cultist)
 <details>
 
 | Image  | Name | Obtaining | Used to Craft | Other |
@@ -101,7 +95,7 @@ A crafting material is an item used to make one or more other items. Only items 
 </details>
 </details>
 
-## Non-Elasidel item recipes
+## Cross-Mod recipes
 <details>
 
 | Image | Name | Obtaining | Other |
