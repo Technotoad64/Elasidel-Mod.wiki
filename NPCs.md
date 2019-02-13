@@ -61,8 +61,8 @@ The **Agent** is an NPC that moves into any available housing after any boss is 
 | ![]() | **Enlightenment Scanner** | 1 ![Gold Coin](https://d1u5p3l4wpay3k.cloudfront.net/terraria_gamepedia/1/1f/Gold_Coin.png?version=1d8ff35fcbace590318c748278310663) | If the player does not have either scanner |
 | ![]() | **Resistance Scanner** | 1 ![Gold Coin](https://d1u5p3l4wpay3k.cloudfront.net/terraria_gamepedia/1/1f/Gold_Coin.png?version=1d8ff35fcbace590318c748278310663) | If the player does not have either scanner |
 | ![]() | **Unstable Cube** | 75 ![Silver Coins](https://d1u5p3l4wpay3k.cloudfront.net/terraria_gamepedia/4/4e/Silver_Coin.png?version=ef6f4e800d43064edf4b37feb40e8fe7) | All times |
-| ![]() | **Enlightened Mask** | 5 ![Gold Coins](https://d1u5p3l4wpay3k.cloudfront.net/terraria_gamepedia/1/1f/Gold_Coin.png?version=1d8ff35fcbace590318c748278310663) | All times, if the player has an Enlightenment Scanner |
-| ![]() | **Resistant Visor** | 5 ![Gold Coins](https://d1u5p3l4wpay3k.cloudfront.net/terraria_gamepedia/1/1f/Gold_Coin.png?version=1d8ff35fcbace590318c748278310663) | All times, if the player has a Resistance Scanner |
+| ![](https://i.imgur.com/HpxWABW.png) | **Enlightened Mask** | 5 ![Gold Coins](https://d1u5p3l4wpay3k.cloudfront.net/terraria_gamepedia/1/1f/Gold_Coin.png?version=1d8ff35fcbace590318c748278310663) | All times, if the player has an Enlightenment Scanner |
+| ![](https://i.imgur.com/M1waYbN.png) | **Resistant Visor** | 5 ![Gold Coins](https://d1u5p3l4wpay3k.cloudfront.net/terraria_gamepedia/1/1f/Gold_Coin.png?version=1d8ff35fcbace590318c748278310663) | All times, if the player has a Resistance Scanner |
 | ![](https://i.imgur.com/q8XhBzs.png) | **L1 XM Carapace** | 45 ![L1 XM Cubes](https://i.imgur.com/lsas6lH.png) | Post-King Slime |
 | ![](https://i.imgur.com/Whvvhl6.png) | **L1 XM Greaves** | 35 ![L1 XM Cubes](https://i.imgur.com/lsas6lH.png) | Post-King Slime |
 | ![](https://i.imgur.com/W2IjvYV.png) | **L1 XM Cutter** | 10 ![L1 XM Cubes](https://i.imgur.com/lsas6lH.png) | Post-King Slime |
