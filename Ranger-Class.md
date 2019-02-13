@@ -9,7 +9,7 @@
 | ![]() | **L1 XM Striker** | Sold by Agent NPC | XM Round | Fires a laser, similarly to the [Space Gun](https://terraria.gamepedia.com/Space_Gun), but deals ranged damage |
 | ![](https://i.imgur.com/Dwxmzvr.png) | **Hemacite Bow** | 12 [Hemacite Shards](https://github.com/Technotoad64/Elasidel-Mod/wiki/Crafting-Materials#pre-plantera) at a Hardmode Anvil | Converts all arrows to Hemacite Arrows |
 | ![]() | **Duck Launcher** | [Illegal Gun Parts](https://terraria.gamepedia.com/Illegal_Gun_Parts), 25 [Feather](https://terraria.gamepedia.com/Feather)s, and 5 [Souls of Flight](https://terraria.gamepedia.com/Soul_of_Flight) at a [Hardmode Anvil](https://terraria.gamepedia.com/Hardmode_Anvils) | [Ducks](https://terraria.gamepedia.com/Duck) or [Mallard Ducks](https://terraria.gamepedia.com/Mallard_Duck) | Ducks bob up and down in flight and aren't slowed by liquid |
-| ![]() | **Moonlight Bow** | Dropped by [Artemis](https://github.com/Technotoad64/Elasidel-Mod/wiki/Olympian-Invasion) | Converts arrows to Moonlight Arrows (33% recovery chance) | 
+| ![]() | **Moonlight Bow** | Dropped by [Artemis](https://github.com/Technotoad64/Elasidel-Mod/wiki/Olympian-Invasion) | Converts Wooden arrows to Moonlight Arrows (33% recovery chance) | 
 </details>
 
 ## Ammo
