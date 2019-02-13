@@ -1,10 +1,10 @@
 ## Stats
 
-* Decay speed: how quickly Fields shrink. All Illusory Field weapons have a base decay speed, which can be increased or reduced by a percentage. Multiple reductions in decay speed are combined additively, preventing diminishing returns, but cannot go beyond -70%.
+* Decay: how quickly Fields shrink. All Illusory Field weapons have a base decay speed, which can be increased or reduced by a percentage. Multiple reductions in decay speed are combined additively, preventing diminishing returns, but are hard-capped to -70%.
 
-* Dissipation speed: how quickly Barriers disappear. All Illusory Barrier weapons have a base dissipation speed, which can be increased or reduced by a percentage. Multiple reductions in decay speed are combined additively, preventing diminishing returns, but cannot go beyond -70%.
+* Dissipation: how quickly Barriers disappear. All Illusory Barrier weapons have a base dissipation speed, which can be increased or reduced by a percentage. Multiple reductions in decay are combined additively, preventing diminishing returns, but are hard-capped to -70%.
 
-* Placement speed: how quickly Barriers can be placed.
+* Barrier speed: how quickly Barriers can be placed. This does not benefit from tile or wall placement speed.
 
 * Magnification: a bonus to how large a field is when it's deployed. Magnification caps at +150%.
 
