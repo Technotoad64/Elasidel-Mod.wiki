@@ -8,7 +8,7 @@ Below is a list of all summoner-related content added in the Elasidel mod.
 | Image | Name | Obtaining | Summons | Minion Image | Notes | Base | Head |
 | :---: | :--: | --------- | ------- | :----------: | ----- | :--: | :--: |
 | ![]() | **L1 XM Defender** | Sold by Agent NPC |
-| ![]() | Pyroclastic Cane | Dropped by [Hephaestus](https://github.com/Technotoad64/Elasidel-Mod/wiki/Olympian-Invasion) | Tectonic Turret | ![]() | Attacks using flamethrower if target is within 24 tiles, attacks using fast but innacurate slag minigun otherwise |
+| ![]() | **Pyroclastic Cane** | Dropped by [Hephaestus](https://github.com/Technotoad64/Elasidel-Mod/wiki/Olympian-Invasion) | Tectonic Turret | ![]() | Attacks using flamethrower if target is within 24 tiles, attacks using fast but innacurate slag minigun otherwise |
 | ![](https://i.imgur.com/cVJZiqV.png) | Red Mini-Sentry Staff | 12 [Wire](https://terraria.gamepedia.com/Wire), a [Red Wrench](https://terraria.gamepedia.com/Wrench), a [Junction Box](https://terraria.gamepedia.com/Junction_Box), and a [Wire Bulb](https://terraria.gamepedia.com/Wire_Bulb) at an [Anvil](https://terraria.gamepedia.com/Pre-Hardmode_Anvils) | Mini-Sentry (RED) | ![](https://i.imgur.com/zbRokaj.png) | Cannot aim any more than 45° up or down | ![](https://i.imgur.com/OOSjU5G.png) | ![](https://i.imgur.com/XLGGSRB.png) |
 | ![](https://i.imgur.com/nbcBmnb.png) | Blue Mini-Sentry Staff | 12 [Wire](https://terraria.gamepedia.com/Wire), a [Red Wrench](https://terraria.gamepedia.com/Wrench), a [Junction Box](https://terraria.gamepedia.com/Junction_Box), and a [Wire Bulb](https://terraria.gamepedia.com/Wire_Bulb) at an [Anvil](https://terraria.gamepedia.com/Pre-Hardmode_Anvils) | Mini-Sentry (BLU) | ![](https://i.imgur.com/ezIVpTH.png) | Cannot aim any more than 45° up or down |
 </details>
@@ -18,11 +18,11 @@ Below is a list of all summoner-related content added in the Elasidel mod.
 
 | Image  | Name | Obtaining | Summons | Minion Image | Notes | Walking | Attacking | Returning |
 | :----: | :--: | --------- | ------- | :----------: | ----- | :-----: | :-------: | :-------: |
-| ![]() | Purple-Noise Populace | Noise Box (Purple) at a [Pre-Hardmode Anvil](https://terraria.gamepedia.com/Pre-Hardmode_Anvils) | Purple People | ![](https://i.imgur.com/NrRHBxR.png) | Each minion takes up 0.25 minion slots | ![](https://i.imgur.com/zAE2rFg.gif) | ![](https://i.imgur.com/Ushkrrf.gif) | ![](https://i.imgur.com/9lx53Lx.gif)
-| ![]() | Origami Staff | 20 [Paper](https://github.com/Technotoad64/Elasidel-Mod/wiki/Crafting-Materials#pre-hardmode) at a [Work Bench](https://terraria.gamepedia.com/Work_Bench) | Little Hanzo | ![]() | Attacks inflict Bleeding
-| ![](https://i.imgur.com/qNnyiIH.png) | Unholy Goat Staff | 9 [Demonite Bar](https://terraria.gamepedia.com/Demonite_Bar)s at an [Anvil](https://terraria.gamepedia.com/Pre-Hardmode_Anvils) | Demonite Goat | 
-| ![](https://i.imgur.com/teg78GF.png) | Bloody Goat Staff | 9 [Crimtane Bar](https://terraria.gamepedia.com/Crimtane_Bar)s at an [Anvil](https://terraria.gamepedia.com/Pre-Hardmode_Anvils) | Crimtane Goat | ![](https://i.imgur.com/f1UTl0F.png) |  | ![](https://cdn.discordapp.com/attachments/414226376674115595/482740928063471627/Blood_Goat_Walk.gif) | ![](https://cdn.discordapp.com/attachments/414226376674115595/482772954200145922/Blood_Goat_Ram_clone.gif)
-| ![](https://i.imgur.com/R6maj4y.png) | Serpent Staff | 8 [Jungle Spore](https://terraria.gamepedia.com/Jungle_Spores)s, 5 [Stinger](https://terraria.gamepedia.com/Stinger)s, and 1 [Vine](https://terraria.gamepedia.com/Vine) at an [Anvil](https://terraria.gamepedia.com/Pre-Hardmode_Anvils) | Mahogany Snake | ![](https://i.imgur.com/c3h8kaC.png) | Attacks inflict Poisoned | ![](https://i.imgur.com/1pswsC5.gif) | ![](https://i.imgur.com/fSfWs82.gif) | ![](https://i.imgur.com/rrRjkNG.gif) |
+| ![]() | **Purple-Noise Populace** | Noise Box (Purple) at a [Pre-Hardmode Anvil](https://terraria.gamepedia.com/Pre-Hardmode_Anvils) | Purple People | ![](https://i.imgur.com/NrRHBxR.png) | Each minion takes up 0.25 minion slots | ![](https://i.imgur.com/zAE2rFg.gif) | ![](https://i.imgur.com/Ushkrrf.gif) | ![](https://i.imgur.com/9lx53Lx.gif)
+| ![]() | **Origami Staff** | 20 [Paper](https://github.com/Technotoad64/Elasidel-Mod/wiki/Crafting-Materials#pre-hardmode) at a [Work Bench](https://terraria.gamepedia.com/Work_Bench) | Little Hanzo | ![]() | Attacks inflict Bleeding
+| ![](https://i.imgur.com/qNnyiIH.png) | **Unholy Goat Staff** | 9 [Demonite Bar](https://terraria.gamepedia.com/Demonite_Bar)s at an [Anvil](https://terraria.gamepedia.com/Pre-Hardmode_Anvils) | Demonite Goat | 
+| ![](https://i.imgur.com/teg78GF.png) | **Bloody Goat Staff** | 9 [Crimtane Bar](https://terraria.gamepedia.com/Crimtane_Bar)s at an [Anvil](https://terraria.gamepedia.com/Pre-Hardmode_Anvils) | Crimtane Goat | ![](https://i.imgur.com/f1UTl0F.png) |  | ![](https://cdn.discordapp.com/attachments/414226376674115595/482740928063471627/Blood_Goat_Walk.gif) | ![](https://cdn.discordapp.com/attachments/414226376674115595/482772954200145922/Blood_Goat_Ram_clone.gif)
+| ![](https://i.imgur.com/R6maj4y.png) | **Serpent Staff** | 8 [Jungle Spore](https://terraria.gamepedia.com/Jungle_Spores)s, 5 [Stinger](https://terraria.gamepedia.com/Stinger)s, and 1 [Vine](https://terraria.gamepedia.com/Vine) at an [Anvil](https://terraria.gamepedia.com/Pre-Hardmode_Anvils) | Mahogany Snake | ![](https://i.imgur.com/c3h8kaC.png) | Attacks inflict Poisoned | ![](https://i.imgur.com/1pswsC5.gif) | ![](https://i.imgur.com/fSfWs82.gif) | ![](https://i.imgur.com/rrRjkNG.gif) |
 </details>
 
 ### Unicorn [AI](https://terraria.gamepedia.com/AI) (ID 26) minions
@@ -30,10 +30,9 @@ Below is a list of all summoner-related content added in the Elasidel mod.
 
 | Image  | Name | Obtaining | Summons | Minion Image | Notes | Walking | Charging | Returning |
 | :----: | :--: | --------- | ------- | :----------: | ----- | :-----: | :------: | :-------: |
-| ![](https://i.imgur.com/8a6x74q.png) | Lion Staff | 10 [Ancient Cobalt Bar](https://github.com/Technotoad64/Elasidel-Mod/wiki/Crafting-Materials)s at an [Anvil](https://terraria.gamepedia.com/Pre-Hardmode_Anvils) or found in a [Dungeon](https://terraria.gamepedia.com/Dungeon) chest | Ancient Lion | ![](https://i.imgur.com/AQhvNOE.png) |  | ![](https://i.imgur.com/KsjHbtZ.gif) | ![](https://i.imgur.com/73fkucB.gif) |
-| ![](https://i.imgur.com/RrFOZsZ.png) | Night's Beast | A Bloody/Unholy Goat Staff, a Serpent Staff, a Lion Staff, and an [Imp Staff](https://terraria.gamepedia.com/Imp_Staff) at a [Crimson/Demon Altar](https://terraria.gamepedia.com/Altar) | Chimera
-| ![](https://i.imgur.com/7q4aMAd.png) | Light's Steed | 12 [Hallowed Bar](https://terraria.gamepedia.com/Hallowed_Bar)s at a [Hardmode Anvil](https://terraria.gamepedia.com/Hardmode_Anvils) | Unicorn | ![](https://i.imgur.com/i1gOlEJ.png)
-| ![]() | Kyrkogrim Staff | 12 [Lavendrite Bar](https://github.com/Technotoad64/Elasidel-Mod/wiki/Crafting-Materials)s at a [Hardmode Anvil](https://terraria.gamepedia.com/Hardmode_Anvils) | Church Grim | ![]()
+| ![](https://i.imgur.com/8a6x74q.png) | **Lion Staff** | 10 [Ancient Cobalt Bar](https://github.com/Technotoad64/Elasidel-Mod/wiki/Crafting-Materials)s at an [Anvil](https://terraria.gamepedia.com/Pre-Hardmode_Anvils) or found in a [Dungeon](https://terraria.gamepedia.com/Dungeon) chest | Ancient Lion | ![](https://i.imgur.com/AQhvNOE.png) |  | ![](https://i.imgur.com/KsjHbtZ.gif) | ![](https://i.imgur.com/73fkucB.gif) |
+| ![](https://i.imgur.com/7q4aMAd.png) | **Light's Steed** | 12 [Hallowed Bar](https://terraria.gamepedia.com/Hallowed_Bar)s at a [Hardmode Anvil](https://terraria.gamepedia.com/Hardmode_Anvils) | Unicorn | ![](https://i.imgur.com/i1gOlEJ.png)
+| ![]() | **Kyrkogrim Staff** | 12 [Lavendrite Bar](https://github.com/Technotoad64/Elasidel-Mod/wiki/Crafting-Materials)s at a [Hardmode Anvil](https://terraria.gamepedia.com/Hardmode_Anvils) | Church Grim | ![]()
 </details>
 
 ### Flying Fish [AI](https://terraria.gamepedia.com/AI) (ID 44) minions
@@ -41,9 +40,9 @@ Below is a list of all summoner-related content added in the Elasidel mod.
 
 | Image  | Name | Obtaining | Summons | Minion Image | Notes | Flying |
 | :----: | :--: | --------- | ------- | :----------: | ----- | :----: |
-| ![]() | Lovely Staff | Dropped by [Aphrodite](https://github.com/Technotoad64/Elasidel-Mod/wiki/Olympian-Invasion) | Dove
-| ![]() | Shadowflame Staff | Dropped by [Goblin Summoner](https://terraria.gamepedia.com/Goblin_Summoner) | Shadowflame Apparition | ![](https://i.imgur.com/wfu7mPt.png) |  | ![](https://i.imgur.com/eOeZFlB.gif) |
-| ![]() | Drone Staff | Dropped by [Martian Saucer](https://terraria.gamepedia.com/Martian_Saucer) | Martian Drone | ![]() |  | ![]() |
+| ![]() | **Lovely Staff** | Dropped by [Aphrodite](https://github.com/Technotoad64/Elasidel-Mod/wiki/Olympian-Invasion) | Dove
+| ![]() | **Shadowflame Staff** | Dropped by [Goblin Summoner](https://terraria.gamepedia.com/Goblin_Summoner) | Shadowflame Apparition | ![](https://i.imgur.com/wfu7mPt.png) |  | ![](https://i.imgur.com/eOeZFlB.gif) |
+| ![]() | **Drone Staff** | Dropped by [Martian Saucer](https://terraria.gamepedia.com/Martian_Saucer) | Martian Drone | ![]() |  | ![]() |
 </details>
 
 ### Others
@@ -51,16 +50,18 @@ Below is a list of all summoner-related content added in the Elasidel mod.
 
 | Image  | Name | Obtaining | Summons | Behaviour | Minion Image | Notes | Walking | Charging | Flying |
 | :----: | :--: | --------- | ------- | --------- | :----------: | ----- | :-----: | :------: | :----: |
-| ![](https://i.imgur.com/crfjv1b.png) | True Night's Beast | A Night's Beast and a [Broken Hero Sword](https://terraria.gamepedia.com/Broken_Hero_Sword) at a [Hardmode Anvil](https://terraria.gamepedia.com/Hardmode_Anvils) | Winged Chimera | Unicorn AI if target is within 15 tiles, Bat AI (ID 14) otherwise
-| ![]() | True Light's Steed | A Light's Steed and a [Broken Hero Sword](https://terraria.gamepedia.com/Broken_Hero_Sword) at a [Hardmode Anvil](https://terraria.gamepedia.com/Hardmode_Anvils) | Winged Unicorn | Unicorn AI if target is within 15 tiles, Hovering AI (ID 22) otherwise | ![](https://i.imgur.com/lY8K1Fp.png) |
-| ![](https://i.imgur.com/viFyU0I.png) | Mater Terra Vult | A True Light's Steed and a True Night's Beast at a [Hardmode Anvil](https://terraria.gamepedia.com/Hardmode_Anvils) | Draconequus | Unicorn AI if target is within 15 tiles, Flying AI (ID 5) otherwise
-| ![]() | Enthrallment Staff | Found in Forgotten biome chest in the Dungeon | Slime Thrall, Fighter Thrall, Flying Thrall, Worm Thrall, Caster Thrall, Bat Thrall, Swimming Thrall, Hovering Thrall, Unicorn Thrall, or Tortoise Thrall¹² | Herpling AI (41), Fighter AI (3), Flying AI (5) with a projectile attack, Worm AI (6), Caster AI (8), Bat AI (14), Swimming AI (16), Hovering AI (22) (slower than Fighter Thrall), Unicorn AI (26), and Tortoise AI (39), respectively |  | Thralls are summoned by killing enemies with minions summoned by this staff.³ Using the staff summons a single Slime Thrall if the player currently has no minions from this staff summoned  |
+| ![](https://i.imgur.com/RrFOZsZ.png) | **Night's Beast** | A Bloody/Unholy Goat Staff, a Serpent Staff, a Lion Staff, and an [Imp Staff](https://terraria.gamepedia.com/Imp_Staff) at a [Crimson/Demon Altar](https://terraria.gamepedia.com/Altar) | Chimera | Goat, Serpent, and Lion heads attack independently, targeting enemies within reach of the body; body moves with Unicorn AI; Goat and Lion behave like the weapon's components' Goat and Lion, while Serpent head spits fire like an Imp minion |
+| ![](https://i.imgur.com/crfjv1b.png) | **True Night's Beast** | A Night's Beast and a [Broken Hero Sword](https://terraria.gamepedia.com/Broken_Hero_Sword) at a [Hardmode Anvil](https://terraria.gamepedia.com/Hardmode_Anvils) | Winged Chimera | Same as Night's Beast, but body now follows Flying Fish AI |
+| ![]() | **True Light's Steed** | A Light's Steed and a [Broken Hero Sword](https://terraria.gamepedia.com/Broken_Hero_Sword) at a [Hardmode Anvil](https://terraria.gamepedia.com/Hardmode_Anvils) | Winged Unicorn | Unicorn AI if target is within 15 tiles, Hovering AI (ID 22) otherwise | ![](https://i.imgur.com/lY8K1Fp.png) |
+| ![](https://i.imgur.com/viFyU0I.png) | **Mater Terra Vult** | A True Light's Steed and a True Night's Beast at a [Hardmode Anvil](https://terraria.gamepedia.com/Hardmode_Anvils) | Draconequus | Only one Draconequus is summoned, using the weapon more adds additional segments to its worm-like body; all segments deal contact damage; head segment breathes a stream of Hellenic Flames when in range of enemies |
+| ![]() | **Enthrallment Staff** | Found in Forgotten biome chest in the Dungeon | Slime Thrall, Fighter Thrall, Flying Thrall, Worm Thrall, Caster Thrall, Bat Thrall, Swimming Thrall, Hovering Thrall, Unicorn Thrall, or Tortoise Thrall¹² | Herpling AI (41), Fighter AI (3), Flying AI (5) with a projectile attack, Worm AI (6), Caster AI (8), Bat AI (14), Swimming AI (16), Hovering AI (22) (slower than Fighter Thrall), Unicorn AI (26), and Tortoise AI (39), respectively |  | Thralls are summoned by killing enemies with minions summoned by this staff.³ Using the staff summons a single Slime Thrall if the player currently has no minions from this staff summoned |
+| ![]() | **Reflection Staff** | XX Macabre Memorium Bars and XX Frigid Memorium Bars | Madeline or Badeline | Only one Madeline is summoned, using the weapon more summons Badelines that follow behind her; Madeline repeatedly dashes into enemies, while Badelines fire quick, solid laser beams and seeking orbs |
 
 ¹Each type of thrall uses a separate minion buff, letting the player easily dismiss unwanted ones
 
 ²The Slime Thrall, Fighter Thrall, Flying Thrall, Worm Thrall, Caster Thrall, Bat Thrall, Swimming Thrall, Hovering Thrall, Unicorn Thrall, and Tortoise Thrall [Buffs](https://github.com/Technotoad64/Elasidel-Mod/wiki/Buffs-and-Debuffs#buffs-from-summoner-staves) act as debuffs that prevent the use of the Enthrallment Staff to summon minions
 
-³Killing an enemy with AIs 1 or 41 yields a Slime Thrall, AIs 3, 25, 38, 40, 42, and 107 yield a Fighter Thrall, AIs 2, 5, 10, 17, 49, 62, and 96 yield a Flying Thrall, AIs 6, 13, 19, and 103 yield a Worm Thrall, AIs 8 and 97 yield a Caster Thrall, AIs 14, 44, 56, 63, 74, 85, and 108 yield a Bat Thrall, AIs 16 and 18 yield a Swimming Thrall, AIs 22, 91, and 111 yield a Hovering Thrall, AIs 26 and 75 yield a Unicorn Thrall, and AIs 23 and 39 yield a Tortoise Thrall
+³Killing an enemy with AIs 1 or 41 yields a Slime Thrall, AIs 3, 25, 38, 40, 42, and 107 yield a Fighter Thrall, AIs 2, 5, 10, 17, 49, 62, and 96 yield a Flying Thrall, AIs 6, 13, 19, and 103 yield a Worm Thrall, AIs 8 and 97 yield a Caster Thrall, AIs 14, 44, 56, 63, 74, 85, and 108 yield a Bat Thrall, AIs 16 and 18 yield a Swimming Thrall, AIs 22, 91, and 111 yield a Hovering Thrall, AIs 26 and 75 yield a Unicorn Thrall, and AIs 23 and 39 yield a Tortoise Thrall; enemies spawned from statues can still yield Thralls
 
 </details>
 
