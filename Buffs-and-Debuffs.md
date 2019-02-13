@@ -50,7 +50,7 @@ Below is the list of all buffs and debuffs added in the Elasidel mod.
 | ![](https://i.imgur.com/lC8kkpO.png) | **Yang Current** | 9% increased damage dealt, enemy spawn rate increased by 9% | _Warm, bright, active, creative..._ | Day's Ferocity and True Day's Ferocity
 | ![](https://i.imgur.com/C9FzHi8.png) | **Dragon Current** | 9% reduced damage taken, 9% increased damage dealt, [Thorns](https://terraria.gamepedia.com/Thorns_Potion) effect, 3HP/s additional regen | _You are at one with the world..._ | Lung Mei
 | ![]() | **Fishron Scales** | Immune to Salty | _You're beginning to feel just like a Fishron_ | Tidal Wand
-| ![]() | **Fishron Strength** | 8% increased damage dealt and 33% increased movement speed | _The Fishron becomes you!_ | From having Fishron Scales when wet, submerged in liquid, or below 50% max health
+| ![]() | **Fishron Strength** | 8% increased damage dealt and 33% increased movement speed | _The Fishron becomes you!_ | From having Fishron Scales when [Wet](), submerged in liquid, or below 50% max health
 
 </details>
 
@@ -87,10 +87,10 @@ Below is the list of all buffs and debuffs added in the Elasidel mod.
 | ![Surrealism buff icon](https://i.imgur.com/l5u6okS.png) | **Surrealism** | Imagination regen is increased by biomes and events that normally decrease it, but decreased by biomes and events that normally increase it | _Extra Imagination regen in eerie circumstances_ | [Stijlmeester Armor](https://github.com/Technotoad64/Elasidel-Mod/wiki/Artist-Class#armor) set bonus |
 | ![]() | **Ice Tail** | Imagination regen is increased by horizontal speed, but decreased by moving vertical speed | _Extra Imagination regen moving horizontally_ | [Comet Tail Armor](https://github.com/Technotoad64/Elasidel-Mod/wiki/Artist-Class#armor) set bonus |
 | ![]() | **Gas Tail** | Imagination regen is increased by vertical speed, but decreased by moving horizontal speed | _Extra Imagination regen moving vertically_ | [Comet Tail Armor](https://github.com/Technotoad64/Elasidel-Mod/wiki/Artist-Class#armor) set bonus |
-| ![]() | **Lunacy** | Imagination regen is increased by height above the surface, but decreased by height below the surface | _Extra Imagination above ground_ | [TBA](https://github.com/Technotoad64/Elasidel-Mod/wiki/Artist-Class#armor) set bonus |
-| ![]() | **TBA** | Imagination regen is increased by height below the surface, but decreased by height above the surface | _Extra Imagination regen underground_ | [TBA](https://github.com/Technotoad64/Elasidel-Mod/wiki/Artist-Class#armor) set bonus |
-| ![](https://i.imgur.com/9UJtnXq.png) | **A-Side** | TBA | _Madeline is leading_ | [Mountain Climber Armor](https://github.com/Technotoad64/Elasidel-Mod/wiki/Other-Classes#armor)
-| ![](https://i.imgur.com/0yr2RQf.png) | **B-Side** | TBA | _Badeline is leading_ | [Mountain Climber Armor](https://github.com/Technotoad64/Elasidel-Mod/wiki/Other-Classes#armor)
+| ![]() | **Lunatic** | Imagination regen is increased by height above the surface, but decreased by height below the surface | _Extra Imagination above ground_ | [TBA](https://github.com/Technotoad64/Elasidel-Mod/wiki/Artist-Class#armor) set bonus |
+| ![]() | **Down-to-Earth** | Imagination regen is increased by height below the surface, but decreased by height above the surface | _Extra Imagination regen underground_ | [TBA](https://github.com/Technotoad64/Elasidel-Mod/wiki/Artist-Class#armor) set bonus |
+| ![](https://i.imgur.com/9UJtnXq.png) | **A-Side** | Additional melee speed and damage, summons a free [Madeline/Badeline minion](https://github.com/Technotoad64/Elasidel-Mod/wiki/Summoner-Class-Expanded#others) | _Controlling your dark side_ | [Mountain Climber Armor](https://github.com/Technotoad64/Elasidel-Mod/wiki/Other-Classes#armor)
+| ![](https://i.imgur.com/0yr2RQf.png) | **B-Side** | Additional minion knockback and damage, summons a free [Madeline/Badeline minion](https://github.com/Technotoad64/Elasidel-Mod/wiki/Summoner-Class-Expanded#others) | _Embracing your dark side_ | [Mountain Climber Armor](https://github.com/Technotoad64/Elasidel-Mod/wiki/Other-Classes#armor) |
 </details>
 
 ### From other sources
