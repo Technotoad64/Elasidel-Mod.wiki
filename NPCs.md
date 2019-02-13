@@ -268,6 +268,7 @@ The **Folklorist** is an NPC that moves into any available housing after being r
 
 #### Normal
 <details>
+
 * Books are fun, books are great, let's sit down with a...
 * You put your hands in the air, and grab a bird from the sky, and eat it whole so that you may absorb its power of flight...
 * Well, sit right down, and you'll hear a tale, a tale of a fateful trip... (when in, on, or at Ocean)
