@@ -111,18 +111,18 @@ The **Agent** is an NPC that moves into any available housing after any boss is 
 | ![]() | **[L4 XM Resonator]** | 15 ![L4 XM Cubes](https://i.imgur.com/kJr5z3d.png) | Post-Skeletron |
 | ![]() | **[L4 XM Refactor]** | 20 ![L4 XM Cubes](https://i.imgur.com/kJr5z3d.png) | Post-Skeletron |
 | ![](https://i.imgur.com/5tWwAE5.png) | **[L4 XM Ammo Pack](https://github.com/Technotoad64/Elasidel-Mod/wiki/Ranger-Class#ammo)** | 1 ![L4 XM Cubes](https://i.imgur.com/kJr5z3d.png) | Post-Skeletron |
-| ![](https://i.imgur.com/ef7Kl3n.png) | **[L5 XM Carapace](https://github.com/Technotoad64/Elasidel-Mod/wiki/Multi-Class#armor)** | 45 ![L5 XM Cubes](https://i.imgur.com/A5kdSPU.png) | Hardmode |
-| ![](https://i.imgur.com/xkjzI8d.png) | **[L5 XM Greaves](https://github.com/Technotoad64/Elasidel-Mod/wiki/Multi-Class#armor)** | 35 ![L5 XM Cubes](https://i.imgur.com/A5kdSPU.png) | Hardmode |
-| ![](https://i.imgur.com/VQnsXyQ.png) | **[L5 XM Cutter](https://github.com/Technotoad64/Elasidel-Mod/wiki/Warrior-Class#weapons)** | 10 ![L5 XM Cubes](https://i.imgur.com/A5kdSPU.png) | Hardmode |
-| ![]() | **[L5 XM Striker](https://github.com/Technotoad64/Elasidel-Mod/wiki/Ranger-Class#weapons)** | 15 ![L5 XM Cubes](https://i.imgur.com/A5kdSPU.png) | Hardmode |
-| ![]() | **[L5 XM Pulse Burster]** | 15 ![L5 XM Cubes](https://i.imgur.com/A5kdSPU.png) | Hardmode |
-| ![]() | **[L5 XM Chaser]** | 25 ![L5 XM Cubes](https://i.imgur.com/A5kdSPU.png) | Hardmode |
-| ![]() | **[L5 XM Defender]** | 20 ![L5 XM Cubes](https://i.imgur.com/A5kdSPU.png) | Hardmode |
-| ![]() | **[L5 XM Spinner]** | 10 ![L5 XM Cubes](https://i.imgur.com/A5kdSPU.png) | Hardmode |
-| ![]() | **[L5 XM Painter]** | 20 ![L5 XM Cubes](https://i.imgur.com/A5kdSPU.png) | Hardmode |
-| ![]() | **[L5 XM Resonator]** | 15 ![L5 XM Cubes](https://i.imgur.com/A5kdSPU.png) | Hardmode |
-| ![]() | **[L5 XM Refactor]** | 20 ![L5 XM Cubes](https://i.imgur.com/A5kdSPU.png) | Hardmode |
-| ![](https://i.imgur.com/xqWVR7G.png) | **[L5 XM Ammo Pack](https://github.com/Technotoad64/Elasidel-Mod/wiki/Ranger-Class#ammo)** | 1 ![L5 XM Cubes](https://i.imgur.com/A5kdSPU.png) | Hardmode |
+| ![](https://i.imgur.com/c6Uzb4o.png) | **[L5 XM Carapace](https://github.com/Technotoad64/Elasidel-Mod/wiki/Multi-Class#armor)** | 45 ![L5 XM Cubes](https://i.imgur.com/3V4scsL.png) | Hardmode |
+| ![](https://i.imgur.com/IsJdvEu.png) | **[L5 XM Greaves](https://github.com/Technotoad64/Elasidel-Mod/wiki/Multi-Class#armor)** | 35 ![L5 XM Cubes](https://i.imgur.com/3V4scsL.png) | Hardmode |
+| ![](https://i.imgur.com/GzGGNhb.png) | **[L5 XM Cutter](https://github.com/Technotoad64/Elasidel-Mod/wiki/Warrior-Class#weapons)** | 10 ![L5 XM Cubes](https://i.imgur.com/3V4scsL.png) | Hardmode |
+| ![]() | **[L5 XM Striker](https://github.com/Technotoad64/Elasidel-Mod/wiki/Ranger-Class#weapons)** | 15 ![L5 XM Cubes](https://i.imgur.com/3V4scsL.png) | Hardmode |
+| ![]() | **[L5 XM Pulse Burster]** | 15 ![L5 XM Cubes](https://i.imgur.com/3V4scsL.png) | Hardmode |
+| ![]() | **[L5 XM Chaser]** | 25 ![L5 XM Cubes](https://i.imgur.com/3V4scsL.png) | Hardmode |
+| ![]() | **[L5 XM Defender]** | 20 ![L5 XM Cubes](https://i.imgur.com/3V4scsL.png) | Hardmode |
+| ![]() | **[L5 XM Spinner]** | 10 ![L5 XM Cubes](https://i.imgur.com/3V4scsL.png) | Hardmode |
+| ![]() | **[L5 XM Painter]** | 20 ![L5 XM Cubes](https://i.imgur.com/3V4scsL.png) | Hardmode |
+| ![]() | **[L5 XM Resonator]** | 15 ![L5 XM Cubes](https://i.imgur.com/3V4scsL.png) | Hardmode |
+| ![]() | **[L5 XM Refactor]** | 20 ![L5 XM Cubes](https://i.imgur.com/3V4scsL.png) | Hardmode |
+| ![](https://i.imgur.com/rynT2NC.png) | **[L5 XM Ammo Pack](https://github.com/Technotoad64/Elasidel-Mod/wiki/Ranger-Class#ammo)** | 1 ![L5 XM Cubes](https://i.imgur.com/3V4scsL.png) | Hardmode |
 | ![](https://i.imgur.com/eY7wmUP.png) | **[L6 XM Carapace](https://github.com/Technotoad64/Elasidel-Mod/wiki/Multi-Class#armor)** | 45 ![L6 XM Cubes](https://i.imgur.com/JJeLSvJ.png) | Post-Mech Trio |
 | ![](https://i.imgur.com/NtSAhax.png) | **[L6 XM Greaves](https://github.com/Technotoad64/Elasidel-Mod/wiki/Multi-Class#armor)** | 35 ![L6 XM Cubes](https://i.imgur.com/JJeLSvJ.png) | Post-Mech Trio |
 | ![](https://i.imgur.com/E540UKZ.png) | **[L6 XM Cutter](https://github.com/Technotoad64/Elasidel-Mod/wiki/Warrior-Class#weapons)** | 10 ![L6 XM Cubes](https://i.imgur.com/JJeLSvJ.png) | Post-Mech Trio |
