@@ -15,6 +15,8 @@
 | ![]() | **Book of Omichles** | Dropped by [Hecate](https://github.com/Technotoad64/Elasidel-Mod/wiki/Olympian-Invasion) |
 | ![](https://i.imgur.com/KmwnPxR.png) | **Rose Thorn Storm** | 5 Black Blood and a [Nettle Burst](https://terraria.gamepedia.com/Nettle_Burst) at a [Hardmode Anvil](https://terraria.gamepedia.com/Hardmode_Anvils) | 
 | ![](https://i.imgur.com/0Sh4CEv.png) | **Arachne Head** | 5 Black Blood and a [Medusa Head](https://terraria.gamepedia.com/Medusa_Head) at a [Hardmode Anvil](https://terraria.gamepedia.com/Hardmode_Anvils) |
+| ![]() | **Solar Beam** | [TBA, materials dropped from Plantera and Golem] |
+
 ### Gem Staves
 <details>
 
@@ -37,4 +39,12 @@
 </details>
 </details>
 </details>
+</details>
+
+## Armor
+<details>
+
+| Image | Worn | Name | Head Recipe | Head Effects | Chest Recipe | Chest Effects | Legs Recipe | Legs Effects | Set Bonus | Notes |
+| :---: | :--: | :--: | ----------- | ------------ | ------------ | ------------- | ----------- | ------------ | --------- | ----- |
+| ![]() | ![]() | **Pocket Monster Armor** | [TBA, materials dropped from Plantera and Golem] | TBA, Reduces charge time of Solar Beam | TBA | TBA, double tap [↑/↓] to quickly regenerate health | TBA | TBA | Become a [Mudkip](https://github.com/Technotoad64/Elasidel-Mod/wiki/Buffs-and-Debuffs#buffs) when [Wet](https://github.com/Technotoad64/Elasidel-Mod/wiki/Vanilla-changes#-wet-debuff) | Movement speed is lowered by 75% when regenerating health, unless in Mudkip form |
 </details>
