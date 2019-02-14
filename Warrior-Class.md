@@ -9,6 +9,10 @@
 | ![]() | **Wrap Assassin** | 20 [Paper](https://github.com/Technotoad64/Elasidel-Mod/wiki/Crafting-Materials#pre-hardmode) and 6 [Glass](https://terraria.gamepedia.com/Glass) at a Work Bench | ![]() | Projectile inflicts [Bleeding](https://terraria.gamepedia.com/Bleeding) |
 | ![](https://i.imgur.com/vvaLuXD.png) | **Uncanny Sword** | 5 Black Blood and a [Muramasa](https://terraria.gamepedia.com/Muramasa) at a [Hardmode Anvil](https://terraria.gamepedia.com/Hardmode_Anvils) | ![](https://i.imgur.com/PYFiAwo.gif) 
 | ![]() | **Earthen Claymore** | Found in Caverns biome chest in the Dungeon |
+| ![](https://i.imgur.com/GzGGNhb.png) | **L5 XM Cutter** | Sold by Agent NPC |
+| ![](https://i.imgur.com/E540UKZ.png) | **L6 XM Cutter** | Sold by Agent NPC |
+| ![](https://i.imgur.com/mPjpTx0.png) | **L7 XM Cutter** | Sold by Agent NPC |
+| ![](https://i.imgur.com/oP4xIUw.png) | **L8 XM Cutter** | Sold by Agent NPC |
 </details>
 
 ### Non-Beam Swords
@@ -17,7 +21,10 @@
 | Image  | Name | Obtaining | Notes |
 | :----: | :--: | --------- | ----- |
 | ![](https://i.imgur.com/WxVAj5O.png) | **Ligninium Sword** | 8 [Ligninium Bars](https://github.com/Technotoad64/Elasidel-Mod/wiki/Crafting-Materials#pre-boss) at a Pre-Hardmode Anvil |
-| ![]() | **L1 XM Cutter** | Sold by Agent NPC |
+| ![](https://i.imgur.com/W2IjvYV.png) | **L1 XM Cutter** | Sold by Agent NPC |
+| ![](https://i.imgur.com/X7eBsRG.png) | **L2 XM Cutter** | Sold by Agent NPC |
+| ![](https://i.imgur.com/diW3EUg.png) | **L3 XM Cutter** | Sold by Agent NPC |
+| ![](https://i.imgur.com/JE5bXHU.png) | **L4 XM Cutter** | Sold by Agent NPC |
 | ![](https://i.imgur.com/w7WcwV2.png) | **Hywelbane** | 12 [Lavendrite Bars](https://github.com/Technotoad64/Elasidel-Mod/wiki/Crafting-Materials#pre-plantera) at a [Hardmode Anvil](https://terraria.gamepedia.com/Hardmode_Anvils) | Killing an enemy releases a homing projectile |
 | ![](https://i.imgur.com/OY5Ulrv.png) | **Hemacite Sword** | 12 [Hemacite Shards](https://github.com/Technotoad64/Elasidel-Mod/wiki/Crafting-Materials#pre-plantera) at a Hardmode Anvil | 50% lifesteal |
 
