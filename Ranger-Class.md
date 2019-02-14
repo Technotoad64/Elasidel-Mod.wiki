@@ -30,7 +30,7 @@
 | ![](https://i.imgur.com/XOnDLAo.png) | **L4 XM Round** | From opening an L4 XM Ammo Pack
 | ![](https://i.imgur.com/yL5oJyw.png) | **Hemacite Arrow** | Fired by Hemacite Bow | =¹ | = | = | = | 0% | 50% lifesteal |
 | ![]() | **Buckshot Round** | 50 from 50 [Empty Bullets](https://terraria.gamepedia.com/Empty_Bullet) and 250 [Musket Balls](https://terraria.gamepedia.com/Musket_Ball) at a [Work Bench](https://terraria.gamepedia.com/Work_Bench) | 7-35 | 4 | 2-10 | 1 | 0% | Fires a close spread of five [Musket Balls](https://terraria.gamepedia.com/Musket_Ball) |
-| ![](https://i.imgur.com/UmvReJn.png) | **L5 XM Round** | From opening an L5 XM Ammo Pack
+| ![](https://i.imgur.com/3MLSuOi.png) | **L5 XM Round** | From opening an L5 XM Ammo Pack
 | ![](https://i.imgur.com/CQpRRNm.png) | **L6 XM Round** | From opening an L6 XM Ammo Pack
 | ![](https://i.imgur.com/jbD4VUr.png) | **L7 XM Round** | From opening an L7 XM Ammo Pack
 | ![](https://i.imgur.com/cSYsoco.png) | **L8 XM Round** | From opening an L8 XM Ammo Pack
