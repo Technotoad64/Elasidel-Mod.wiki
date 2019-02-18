@@ -1,12 +1,12 @@
 ## Stats
 
-* Decay: how quickly Fields shrink. All Illusory Field weapons have a base decay speed, which can be increased or reduced by a percentage. Multiple reductions in decay speed are combined additively, preventing diminishing returns, but are hard-capped to -70%.
+* Decay: how quickly Fields shrink. All Illusory Field weapons have a base decay speed, which can be increased or reduced by a percentage. Multiple reductions in decay speed are combined additively, preventing diminishing returns, with a default cap of -35%.
 
-* Dissipation: how quickly Barriers disappear. All Illusory Barrier weapons have a base dissipation speed, which can be increased or reduced by a percentage. Multiple reductions in decay are combined additively, preventing diminishing returns, but are hard-capped to -70%.
+* Dissipation: how quickly Barriers disappear. All Illusory Barrier weapons have a base dissipation speed, which can be increased or reduced by a percentage. Multiple reductions in decay are combined additively, preventing diminishing returns, with a default cap of -35%.
 
-* Barrier speed: how quickly Barriers can be placed. This does not benefit from tile or wall placement speed.
+* Barrier speed: how quickly Barriers can be placed. This does not benefit from tile or wall placement speed. No hard cap.
 
-* Magnification: a bonus to how large a field is when it's deployed. Magnification caps at +150%.
+* Magnification: a bonus to how large a field is when it's deployed. Multiple increases to magnification are combined additively with a hard cap at +150%.
 
 * Reach: a bonus to how far away from the player barriers can be placed, in tiles. Reach caps at +10.
 
@@ -117,7 +117,8 @@ Illusionists have two main types of weapons: Fields and Barriers. The fields and
 
 | Image | Name | Obtaining | Other |
 | :---: | :--: | --------- | :---: |
-| ![]() | **Yellow-Noise Yell** | Noise Box (Yellow) at a pre-hardmode anvil |  |  |
+| ![]() | **Yellow Yell** | Sold by Traveling Artist |  |  |
+| ![]() | **Vulpine Flute** | Dropped by [Plantera](https://terraria.gamepedia.com/Plantera) (15% chance) |  |  |
 </details>
 
 #### Tactile Barriers
@@ -138,8 +139,11 @@ Illusionists have two main types of weapons: Fields and Barriers. The fields and
 
 | Image  | Name | Effect | Obtaining | Buff Name |
 | :----: | :--: | ------ | --------- | :-------: |
-| ![]() | **Barrier Potion** | Increases Barrier placement speed and reach | A [Bottled Water](https://terraria.gamepedia.com/Bottled_Water), a [Light Bulb](https://github.com/Technotoad64/Elasidel-Mod/wiki/Crafting-Materials#pre-hardmode), and a [Blinkroot](https://terraria.gamepedia.com/Blinkroot) at a [Placed Bottle](https://terraria.gamepedia.com/Bottle_(crafting_station)) or [Alchemy Table](https://terraria.gamepedia.com/Alchemy_Table) | [Barrier](https://github.com/Technotoad64/Elasidel-Mod/wiki/Buffs-and-Debuffs#buffs-from-potions) |
-| ![]() | **Field Potion** | Increases Field magnification and decreases decay speed | A [Bottled Water](https://terraria.gamepedia.com/Bottled_Water), a [Canvas](https://github.com/Technotoad64/Elasidel-Mod/wiki/Crafting-Materials#pre-boss), and a [Fireblossom](https://terraria.gamepedia.com/Fireblossom) at a [Placed Bottle](https://terraria.gamepedia.com/Bottle_(crafting_station)) or [Alchemy Table](https://terraria.gamepedia.com/Alchemy_Table) | [Field](https://github.com/Technotoad64/Elasidel-Mod/wiki/Buffs-and-Debuffs#buffs-from-potions) |
+| ![]() | **Luminosity Potion** | Gives optical illusions a set 18% chance to critically hit | A [Bottled Water](https://terraria.gamepedia.com/Bottled_Water), a [Light Bulb](https://github.com/Technotoad64/Elasidel-Mod/wiki/Crafting-Materials#pre-hardmode), and a [Blinkroot](https://terraria.gamepedia.com/Blinkroot) at a [Placed Bottle](https://terraria.gamepedia.com/Bottle_(crafting_station)) or [Alchemy Table](https://terraria.gamepedia.com/Alchemy_Table) | [Barrier](https://github.com/Technotoad64/Elasidel-Mod/wiki/Buffs-and-Debuffs#buffs-from-potions) |
+| ![]() | **Fielding Potion** | Increases Field magnification and decreases decay speed | A [Bottled Water](https://terraria.gamepedia.com/Bottled_Water), a [Canvas](https://github.com/Technotoad64/Elasidel-Mod/wiki/Crafting-Materials#pre-boss), and a [Mind Unit](https://github.com/Technotoad64/Elasidel-Mod/wiki/Crafting-Materials) at a [Placed Bottle](https://terraria.gamepedia.com/Bottle_(crafting_station)) or [Alchemy Table](https://terraria.gamepedia.com/Alchemy_Table) | [Field](https://github.com/Technotoad64/Elasidel-Mod/wiki/Buffs-and-Debuffs#buffs-from-potions) |
+| ![]() | **TBA** | Permanently increases decay/dissipation reduction cap to -70% | TBA | N/A |
+
+
 </details>
 
 ## Accessories
@@ -147,6 +151,8 @@ Illusionists have two main types of weapons: Fields and Barriers. The fields and
 
 | Image  | Name | Effect | Obtaining | Notes |
 | :----: | :--: | ------ | --------- | ----- |
+| ![]() | **TBA** | TBA | TBA |  |
+| ![]() | **TBA** | Increases barrier placement speed by 50% | TBA |  |
 | ![]() | **TBA** | TBA | TBA |  |
 </details>
 
