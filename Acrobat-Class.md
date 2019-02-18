@@ -98,10 +98,8 @@ Spinners are deployed on click, traveling along the floor, whether solid tile or
 | ![]() | **Chiseled Granite Plate** | 10 [Chiseled Granite Chunks](https://github.com/Technotoad64/Elasidel-Mod/wiki/Crafting-Materials#pre-boss) at a [Pre-Hardmode Anvil](https://terraria.gamepedia.com/Pre-Hardmode_Anvils) | Three tiles tall, shatters on hitting a wall, dealing damage in an area | ![]() |
 | ![]() | **L1 XM Spinner** | Sold by Agent NPC | Hovers one tile above the ground | ![]() |
 | ![]() | **Rattleback** | 18 [Sturdy Fossil](https://terraria.gamepedia.com/Sturdy_Fossil) at a Pre-Hardmode Anvil | Reverses direction every second, as if hitting a wall | ![]() |
-| ![]() | **L'abeille** | Dropped by [Queen Bee](https://terraria.gamepedia.com/Queen_Bee) (33% chance) | Inflicts [Poisoned](https://terraria.gamepedia.com/Poisoned) | ![]() |
 | ![](https://i.imgur.com/KUCCGt3.png) | **Plastic Plate** | 12 [Plastic](https://github.com/Technotoad64/Elasidel-Mod/wiki/Crafting-Materials#post-boss) at a [Pre-Hardmode Anvil](https://terraria.gamepedia.com/Pre-Hardmode_Anvils) | Three tiles tall | ![]() |
 | ![](https://i.imgur.com/lylhyop.png) | **Icy Saucer** | 10 [Ancient Titanium Bars](https://github.com/Technotoad64/Elasidel-Mod/wiki/Crafting-Materials#post-boss) at a [Pre-Hardmode Anvil](https://terraria.gamepedia.com/Pre-Hardmode_Anvils) | Three tiles tall, shatters on hitting a wall, dealing damage in an area | ![]() |
-| ![]() | **L'abeille Reine** | L'abeille and 15 [Spider Fangs](https://terraria.gamepedia.com/Spider_Fang) at a [Pre-Hardmode Anvil](https://terraria.gamepedia.com/Pre-Hardmode_Anvils) | Inflicts [Venom](https://terraria.gamepedia.com/Venom) | ![]() |
 | ![]() | **Ivory Plate** | 20 [Eldritch Ivory](https://github.com/Technotoad64/Elasidel-Mod/wiki/Crafting-Materials#pre-plantera) at a [Pre-Hardmode Anvil](https://terraria.gamepedia.com/Pre-Hardmode_Anvils) | Three tiles tall, shatters on hitting a wall, dealing damage in an area | ![]() |
 | ![]() | **Cobalt Top** | Crafted from 10 [Cobalt Bars](https://terraria.gamepedia.com/Cobalt_Bar) at a Pre-Hardmode Anvil |
 | ![]() | **Palladium Top** | Crafted from 12 [Palladium Bars](https://terraria.gamepedia.com/Palladium_Bar) at a Pre-Hardmode Anvil |
@@ -110,6 +108,7 @@ Spinners are deployed on click, traveling along the floor, whether solid tile or
 | ![]() | **Adamantite Top** | Crafted from 12 [Adamantite Bars](https://terraria.gamepedia.com/Adamantite_Bar) at a Hardmode Anvil |
 | ![]() | **Titanium Top** | Crafted from 13 [Titanium Bars](https://terraria.gamepedia.com/Titanium_Bar) at a Hardmode Anvil |
 | ![](https://i.imgur.com/xOzY0lZ.png) | **Brass Platter** | 26 [Cogs](https://terraria.gamepedia.com/Cog) at a [Hardmode Anvil](https://terraria.gamepedia.com/Hardmode_Anvils) | Three tiles tall | ![]() |
+| ![]() | **L'abeille** | Dropped by [Plantera](https://terraria.gamepedia.com/Plantera) (20% chance) | Inflicts [Venom](https://terraria.gamepedia.com/Venom), shoots stingers in random directions while deployed | ![]() |
 | ![]() | **Plutonic Platter** | 20 Charoite Shards at a [Hardmode Anvil](https://terraria.gamepedia.com/Hardmode_Anvils) | Three tiles tall, shatters on hitting a wall, dealing damage in an area | ![]() |
 | ![]() | **Pião Ardente** | Crafted from 10 [Scorching Memorium Bars](https://github.com/Technotoad64/Elasidel-Mod/wiki/Crafting-Materials#pre-plantera) at a Hardmode Anvil |
 | ![]() | **Lihzahrd Earthenware** | Dropped by [Golem](https://terraria.gamepedia.com/Golem) | Three tiles tall, shatters on hitting a wall, dealing damage in an area | ![]() |
