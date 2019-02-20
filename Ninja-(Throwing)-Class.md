@@ -54,7 +54,7 @@ Below is a list of all throwing-related content added in the Elasidel mod.
 | ![]() | Arcing Thunderbolt | 75-100 dropped by [Zeus](https://github.com/Technotoad64/Elasidel-Mod/wiki/Olympian-Invasion) | Bounces between enemies like a Crystal Dart |
 | ![]() | Konjac Stalk | 75-100 dropped by [Plantera](https://terraria.gamepedia.com/Plantera) | Killing an enemy releases a Konjac Jack, which behaves as a caltrop |
 | ![](https://i.imgur.com/2ffUNwA.png) | Stynger Javelin | One from one [Stynger Bolt](https://terraria.gamepedia.com/Stynger_Bolt) at a Work Bench |
-| ![](https://i.imgur.com/nn0potA.png) | South Pole | One from one [North Pole](https://terraria.gamepedia.com/North_Pole) at a Work Bench | Not consumed on use
+| ![](https://i.imgur.com/nn0potA.png) | South Pole | Dropped by [Ice Queen](https://terraria.gamepedia.com/Ice_Queen) | Not consumed on use
 </details>
 
 ### Grenades
@@ -62,7 +62,7 @@ Below is a list of all throwing-related content added in the Elasidel mod.
 
 | Image  | Name | Obtaining | Notes |
 | :----: | :--: | --------- | ----- |
-| ![]() | Orange-Noise Orb | Noise Box (Orange) at a [Pre-Hardmode Anvil](https://terraria.gamepedia.com/Pre-Hardmode_Anvils) | Explosion releases secondary bombs |
+| ![]() | Orange Orb | Sold by Traveling Artist | Explosion releases tiny secondary bombs |
 | ![](https://i.imgur.com/ixY2mxL.png) | Jack 'O 'Nade | One from one [Explosive Jack 'O Lantern](https://terraria.gamepedia.com/Explosive_Jack_%27O_Lantern) By Hand |
 | ![]() | Pomegrenade | 75-100 dropped by [Hades](https://github.com/Technotoad64/Elasidel-Mod/wiki/Olympian-Invasion) | Explodes, releasing explosive pomegranate seeds |
 </details>
@@ -81,7 +81,7 @@ Below is a list of all throwing-related content added in the Elasidel mod.
 
 | Image  | Worn | Name | Effect | Obtaining | Notes |
 | :----: | :--: | :--: | ------ | --------- | ----- |
-| ![](https://i.imgur.com/FvNIVhu.png) | ![]() | Ninja Emblem | Increases Throwing damage by 15% | Dropped by [Wall of Flesh](https://terraria.gamepedia.com/Wall_of_Flesh) or crafted from a [Blank Emblem](https://github.com/Technotoad64/Elasidel-Mod/wiki/Crafting-Materials#pre-plantera) at a [Tinkerer's Workshop](https://terraria.gamepedia.com/Tinkerer%27s_Workshop) | Will not drop from Wall of Flesh if Thorium, Calamity, Spirit, or SacredTools mods are present, but will still be craftable
+| ![](https://i.imgur.com/FvNIVhu.png) | ![]() | Ninja Emblem | Increases Throwing damage by 15% | Dropped by [Wall of Flesh](https://terraria.gamepedia.com/Wall_of_Flesh) or crafted from a [Blank Emblem](https://github.com/Technotoad64/Elasidel-Mod/wiki/Crafting-Materials#pre-plantera) at a [Tinkerer's Workshop](https://terraria.gamepedia.com/Tinkerer%27s_Workshop) | Will not drop from Wall of Flesh if Thorium, Spirit, or SacredTools mods are present, but will still be craftable
 </details>
 
 ## Armor
