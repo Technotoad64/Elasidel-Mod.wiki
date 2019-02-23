@@ -8,6 +8,8 @@ Weapons that deal Null damage include the [Flare Gun](https://terraria.gamepedia
 
 | Image  | Name | Obtaining | Pickaxe | Hammer | Axe | Use Time | Tool Speed | Damage | Knockback | Notes |
 | :----: | :--: | --------- | :-----: | :----: | :-: | :------: | :--------: | :----: | :-------: | ----- |
+| ![](https://i.imgur.com/nt8s2JP.png) | **Taupewood Hammer** | 8 [Taupewood](https://github.com/Technotoad64/Elasidel-Mod/wiki/Crafting-Materials#pre-boss) at a Work Bench | 0% | 35% | 0% | 30 | 20 | 6 | 5.5 |
+| ![]() | **Penumbrawood Hammer** | 8 [Penumbrawood](https://github.com/Technotoad64/Elasidel-Mod/wiki/Crafting-Materials#pre-boss) at a Work Bench | 0% | 35% | 0% | 30 | 20 | 6 | 5.5 |
 | ![](https://i.imgur.com/oQj0qn3.png) | **Ligninium Hamaxe** |
 | ![]() | **Pink-Noise Pick** | Noise Box (Pink) at a pre-hardmode anvil | 55% | 0% | 0% | 15 | 16 | 9 | 1.5 |
 | ![]() | **Bone Axe** | Dropped by [Undead Lumberjack](https://github.com/Technotoad64/Elasidel-Mod/wiki/Solar-Flare#pre-hardmode) | 0% | 0% | 55% | 23 | 10 | 9 | 5 |
