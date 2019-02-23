@@ -1,7 +1,21 @@
 ## Weapons
 <details>
 
-### Non-Beam Swords
+### Shortswords
+<details>
+
+| Image  | Name | Obtaining | Notes |
+| :----: | :--: | --------- | ----- |
+| ![](https://i.imgur.com/NQrUGYS.png) | **Ninjato** | Dropped by [King Slime](https://terraria.gamepedia.com/King_Slime) (33% chance) | |
+| ![](https://i.imgur.com/HacoeAU.png) | **Ligninium Dagger** | 7 [Ligninium Bars](https://github.com/Technotoad64/Elasidel-Mod/wiki/Crafting-Materials#pre-boss) at a Pre-Hardmode Anvil | |
+| ![](https://i.imgur.com/W2IjvYV.png) | **L1 XM Cutter** | Sold by Agent NPC |
+| ![](https://i.imgur.com/X7eBsRG.png) | **L2 XM Cutter** | Sold by Agent NPC |
+| ![](https://i.imgur.com/diW3EUg.png) | **L3 XM Cutter** | Sold by Agent NPC |
+| ![](https://i.imgur.com/JE5bXHU.png) | **L4 XM Cutter** | Sold by Agent NPC |
+| ![]() | **Neutro Knife** | TBA | |
+</details>
+
+### Non-Beam Broadswords
 <details>
 
 | Image  | Name | Obtaining | Notes |
@@ -9,10 +23,6 @@
 | ![](https://i.imgur.com/jvpLJmL.png) | **Taupewood Sword** | 7 [Taupewood](https://github.com/Technotoad64/Elasidel-Mod/wiki/Crafting-Materials#pre-boss) at a Work Bench |
 | ![](https://i.imgur.com/YrcVqyt.png) | **Penumbrawood Sword** | 7 [Penumbrawood](https://github.com/Technotoad64/Elasidel-Mod/wiki/Crafting-Materials#pre-boss) at a Work Bench |
 | ![](https://i.imgur.com/WxVAj5O.png) | **Ligninium Sword** | 8 [Ligninium Bars](https://github.com/Technotoad64/Elasidel-Mod/wiki/Crafting-Materials#pre-boss) at a Pre-Hardmode Anvil |
-| ![](https://i.imgur.com/W2IjvYV.png) | **L1 XM Cutter** | Sold by Agent NPC |
-| ![](https://i.imgur.com/X7eBsRG.png) | **L2 XM Cutter** | Sold by Agent NPC |
-| ![](https://i.imgur.com/diW3EUg.png) | **L3 XM Cutter** | Sold by Agent NPC |
-| ![](https://i.imgur.com/JE5bXHU.png) | **L4 XM Cutter** | Sold by Agent NPC |
 | ![](https://i.imgur.com/w7WcwV2.png) | **Hywelbane** | 12 [Lavendrite Bars](https://github.com/Technotoad64/Elasidel-Mod/wiki/Crafting-Materials#pre-plantera) at a [Hardmode Anvil](https://terraria.gamepedia.com/Hardmode_Anvils) | Killing an enemy releases a homing projectile |
 | ![](https://i.imgur.com/OY5Ulrv.png) | **Hemacite Sword** | 12 [Hemacite Shards](https://github.com/Technotoad64/Elasidel-Mod/wiki/Crafting-Materials#pre-plantera) at a Hardmode Anvil | 50% lifesteal |
 
@@ -74,12 +84,9 @@
 
 | Image  | Name | Obtaining | Projectile (if any) | Type | Notes |
 | :----: | :--: | --------- | :-----------------: | :--: | ----- |
-| ![](https://i.imgur.com/NQrUGYS.png) | **Ninjato** | Dropped by [King Slime](https://terraria.gamepedia.com/King_Slime) (33% chance) | | Shortsword |
-| ![](https://i.imgur.com/HacoeAU.png) | **Ligninium Dagger** | 7 [Ligninium Bars](https://github.com/Technotoad64/Elasidel-Mod/wiki/Crafting-Materials#pre-boss) at a Pre-Hardmode Anvil | | Shortsword |
 | ![]() | **Red-Noise Razor** | Sold by Traveling Artist | ![]() | [Arkhalis](https://terraria.gamepedia.com/Arkhalis) |
 | ![]() | **Osteoacutid** | Dropped by [Osteoarachnids](https://github.com/Technotoad64/Elasidel-Mod/wiki/Cavern-Expansion#boneyard) |  | Spear | Inflicts [Ossifying](https://github.com/Technotoad64/Elasidel-Mod/wiki/Buffs-and-Debuffs#damaging) |
 | ![]() | **Grayscale Tonfa** | TBA |  | Tonfa | Left-click attacks like spear; holding right-click reduces incoming damage by 10%, but prevents movement; tapping right-click just before being hit by a projectile will deflect it towards the cursor, making it damage enemies instead of players |
-| ![]() | **Neutro Knife** | TBA | | Shortsword |
 | ![]() | **Chain Spear** | Dropped by [Ares](https://github.com/Technotoad64/Elasidel-Mod/wiki/Olympian-Invasion) | | [Anchor](https://terraria.gamepedia.com/Anchor) |
 | ![](https://i.imgur.com/VqKK7Mp.png) | **Phosphor** | 5 [Light Bulbs](https://github.com/Technotoad64/Elasidel-Mod/wiki/Crafting-Materials#pre-hardmode) and 10 [Macabre Memorium Bars](https://github.com/Technotoad64/Elasidel-Mod/wiki/Crafting-Materials) at a Hardmode Anvil | ![](https://i.imgur.com/wZakus0.png) | Thrown Flail |
 </details>
