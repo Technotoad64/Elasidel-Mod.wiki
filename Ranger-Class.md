@@ -3,7 +3,7 @@
 
 | Image  | Name | Obtaining | Ammo | Notes |
 | :----: | :--: | --------- | ---- | ----- |
-| ![]() | **Taupewood Bow** | 10 [Taupewood](https://github.com/Technotoad64/Elasidel-Mod/wiki/Crafting-Materials#pre-boss) at a Work Bench | 
+| ![](https://i.imgur.com/Zp7B0ih.png) | **Taupewood Bow** | 10 [Taupewood](https://github.com/Technotoad64/Elasidel-Mod/wiki/Crafting-Materials#pre-boss) at a Work Bench | 
 | ![](https://i.imgur.com/2nn4HDA.png) | **Ligninium Bow** | Ligninium Bars at a Pre-Hardmode Anvil | Arrows |
 | ![]() | **Green Gatling** | Sold by Traveling Artist | Bullets | Very fast and inaccurate, 66% chance not to consume bullets |
 | ![](https://i.imgur.com/lSTZWzl.png) | **Weed Burner** | Dropped by [King Slime](https://terraria.gamepedia.com/King_Slime) (33% chance) | [Gel](https://terraria.gamepedia.com/Gel) | Inflicts On Fire! |
