@@ -138,8 +138,8 @@ Crafted from 15 [**Wood**](Terraria.gamepedia.com/Wood) (any), 15 [**Wire**](htt
 ## Banners
 <details>
 
-| Icon | Placed | Name | Obtaining | Other |
-| :--: | :----: | :--: | --------- | ----- |
+| Icon | Placed | Name | Dimensions | Obtaining |
+| :--: | :----: | :--: | ---------- | --------- |
 | ![](https://i.imgur.com/BY8yGZ3.png) | ![](https://i.imgur.com/eWLfdLH.png) | Pink Banner | 1 wide × 3 high | 3 [Silk](https://terraria.gamepedia.com/Silk) at a [Loom](https://terraria.gamepedia.com/Loom)
 | ![](https://i.imgur.com/suBBA8S.png) | ![](https://i.imgur.com/yOD1v7E.png) | White Banner | 1 wide × 3 high | 3 [Silk](https://terraria.gamepedia.com/Silk) at a [Loom](https://terraria.gamepedia.com/Loom)
 | ![](https://i.imgur.com/H3XzTJ8.png) | ![](https://i.imgur.com/3IZxJmd.png) | Enlightened Banner | 1 wide × 3 high | A Green Banner at a [Loom](https://terraria.gamepedia.com/Loom)
