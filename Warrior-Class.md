@@ -12,7 +12,7 @@
 | ![](https://i.imgur.com/X7eBsRG.png) | **L2 XM Cutter** | Sold by Agent NPC |
 | ![](https://i.imgur.com/diW3EUg.png) | **L3 XM Cutter** | Sold by Agent NPC |
 | ![](https://i.imgur.com/JE5bXHU.png) | **L4 XM Cutter** | Sold by Agent NPC |
-| ![]() | **Neutro Knife** | TBA | |
+| ![](https://i.imgur.com/hqNcV6X.png) | **Neutro Knife** | XX Cytocrescus at a Hardmode Anvil | |
 </details>
 
 ### Non-Beam Broadswords
