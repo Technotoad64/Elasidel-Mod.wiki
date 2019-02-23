@@ -20,6 +20,7 @@
 
 | Image  | Name | Obtaining | Notes |
 | :----: | :--: | --------- | ----- |
+| ![]() | **Taupewood Sword** | 7 [Taupewood](https://github.com/Technotoad64/Elasidel-Mod/wiki/Crafting-Materials#pre-boss) |
 | ![](https://i.imgur.com/WxVAj5O.png) | **Ligninium Sword** | 8 [Ligninium Bars](https://github.com/Technotoad64/Elasidel-Mod/wiki/Crafting-Materials#pre-boss) at a Pre-Hardmode Anvil |
 | ![](https://i.imgur.com/W2IjvYV.png) | **L1 XM Cutter** | Sold by Agent NPC |
 | ![](https://i.imgur.com/X7eBsRG.png) | **L2 XM Cutter** | Sold by Agent NPC |
