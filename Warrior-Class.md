@@ -1,26 +1,12 @@
 ## Weapons
 <details>
 
-### Beam Swords
-<details>
-
-| Image  | Name | Obtaining | Projectile | Notes |
-| :----: | :--: | --------- | :--------: | ----- |
-| ![]() | **Wrap Assassin** | 20 [Paper](https://github.com/Technotoad64/Elasidel-Mod/wiki/Crafting-Materials#pre-hardmode) and 6 [Glass](https://terraria.gamepedia.com/Glass) at a Work Bench | ![]() | Projectile inflicts [Bleeding](https://terraria.gamepedia.com/Bleeding) |
-| ![](https://i.imgur.com/vvaLuXD.png) | **Uncanny Sword** | 5 Black Blood and a [Muramasa](https://terraria.gamepedia.com/Muramasa) at a [Hardmode Anvil](https://terraria.gamepedia.com/Hardmode_Anvils) | ![](https://i.imgur.com/PYFiAwo.gif) 
-| ![]() | **Earthen Claymore** | Found in Caverns biome chest in the Dungeon |
-| ![](https://i.imgur.com/GzGGNhb.png) | **L5 XM Cutter** | Sold by Agent NPC |
-| ![](https://i.imgur.com/E540UKZ.png) | **L6 XM Cutter** | Sold by Agent NPC |
-| ![](https://i.imgur.com/mPjpTx0.png) | **L7 XM Cutter** | Sold by Agent NPC |
-| ![](https://i.imgur.com/oP4xIUw.png) | **L8 XM Cutter** | Sold by Agent NPC |
-</details>
-
 ### Non-Beam Swords
 <details>
 
 | Image  | Name | Obtaining | Notes |
 | :----: | :--: | --------- | ----- |
-| ![]() | **Taupewood Sword** | 7 [Taupewood](https://github.com/Technotoad64/Elasidel-Mod/wiki/Crafting-Materials#pre-boss) |
+| ![](https://i.imgur.com/jvpLJmL.png) | **Taupewood Sword** | 7 [Taupewood](https://github.com/Technotoad64/Elasidel-Mod/wiki/Crafting-Materials#pre-boss) |
 | ![](https://i.imgur.com/WxVAj5O.png) | **Ligninium Sword** | 8 [Ligninium Bars](https://github.com/Technotoad64/Elasidel-Mod/wiki/Crafting-Materials#pre-boss) at a Pre-Hardmode Anvil |
 | ![](https://i.imgur.com/W2IjvYV.png) | **L1 XM Cutter** | Sold by Agent NPC |
 | ![](https://i.imgur.com/X7eBsRG.png) | **L2 XM Cutter** | Sold by Agent NPC |
@@ -66,6 +52,20 @@
 
 ¹This item is dependant on [Thorium Mod](https://thoriummod.gamepedia.com)
 </details>
+</details>
+
+### Beam Swords
+<details>
+
+| Image  | Name | Obtaining | Projectile | Notes |
+| :----: | :--: | --------- | :--------: | ----- |
+| ![]() | **Wrap Assassin** | 20 [Paper](https://github.com/Technotoad64/Elasidel-Mod/wiki/Crafting-Materials#pre-hardmode) and 6 [Glass](https://terraria.gamepedia.com/Glass) at a Work Bench | ![]() | Projectile inflicts [Bleeding](https://terraria.gamepedia.com/Bleeding) |
+| ![](https://i.imgur.com/vvaLuXD.png) | **Uncanny Sword** | 5 Black Blood and a [Muramasa](https://terraria.gamepedia.com/Muramasa) at a [Hardmode Anvil](https://terraria.gamepedia.com/Hardmode_Anvils) | ![](https://i.imgur.com/PYFiAwo.gif) 
+| ![]() | **Earthen Claymore** | Found in Caverns biome chest in the Dungeon |
+| ![](https://i.imgur.com/GzGGNhb.png) | **L5 XM Cutter** | Sold by Agent NPC |
+| ![](https://i.imgur.com/E540UKZ.png) | **L6 XM Cutter** | Sold by Agent NPC |
+| ![](https://i.imgur.com/mPjpTx0.png) | **L7 XM Cutter** | Sold by Agent NPC |
+| ![](https://i.imgur.com/oP4xIUw.png) | **L8 XM Cutter** | Sold by Agent NPC |
 </details>
 
 ### Others
