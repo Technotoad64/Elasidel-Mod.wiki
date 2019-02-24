@@ -132,7 +132,7 @@ Crafted from 15 [**Wood**](Terraria.gamepedia.com/Wood) (any), 15 [**Wire**](htt
 | ![](https://i.imgur.com/RHDzVTA.png) | ![](https://i.imgur.com/s8rd4OR.png) | Taupestone Brick | 2 [Taupestone](https://github.com/Technotoad64/Elasidel-Mod/wiki/Wither#terrain) or [Taupesand](https://github.com/Technotoad64/Elasidel-Mod/wiki/Wither#terrain) at a [Furnace](https://terraria.gamepedia.com/Furnace)
 | ![](https://i.imgur.com/IRS2L6c.png) | ![](https://i.imgur.com/6iScTPp.png) | **Taupewood** | Harvested from [Withertrees](https://github.com/Technotoad64/Elasidel-Mod/wiki/Wither#vegetation) | Used for [crafting](https://github.com/Technotoad64/Elasidel-Mod/wiki/Crafting-Materials#pre-boss)
 | ![](https://i.imgur.com/rYpP4vx.png) | ![](https://i.imgur.com/TcuVunr.png) | Carnalsand Brick | 2 [Carnalstone](https://github.com/Technotoad64/Elasidel-Mod/wiki/Carnage#terrain) or [Carnalsand](https://github.com/Technotoad64/Elasidel-Mod/wiki/Carnage#terrain) at a [Furnace](https://terraria.gamepedia.com/Furnace)
-| ![](https://i.imgur.com/mK1MxyZ.png) | ![](https://i.imgur.com/7Gg5Pa6.png) | Penumbrawood | Harvested from [Carnagetrees](https://github.com/Technotoad64/Elasidel-Mod/wiki/Carnage#vegetation) | Used for [crafting](https://github.com/Technotoad64/Elasidel-Mod/wiki/Crafting-Materials#pre-boss)
+| ![](https://i.imgur.com/4jfIFm8.png) | ![](https://i.imgur.com/qMprSaj.png) | **Penumbrawood** | Harvested from [Carnagetrees](https://github.com/Technotoad64/Elasidel-Mod/wiki/Carnage#vegetation) | Used for [crafting](https://github.com/Technotoad64/Elasidel-Mod/wiki/Crafting-Materials#pre-boss)
 </details>
 
 ## Banners
