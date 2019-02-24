@@ -123,7 +123,7 @@ The Artist class has two main types of weapons: Scribblers and Painters. All wea
 
 | Image  | Name | Obtaining | Notes | Tooltip | Projectile |
 | :----: | :--: | --------- | ----- | ------- | :--------: |
-| ![](https://i.imgur.com/W5YuRJ8.png) | **Wood Pencil**  | Crafted with 12 [Wood](https://terraria.gamepedia.com/Wood) and 5 [Iron](https://terraria.gamepedia.com/Iron_Bar)/[Lead](https://terraria.gamepedia.com/Lead_Bar) Bars |  | _HB, huh? Does that stand for "Hyper-Basic"?_ | ![](https://i.imgur.com/k6tZfRw.png) |
+| ![](https://i.imgur.com/bSJ2NCx.png) | **Wood Pencil**  | Crafted with 12 [Wood](https://terraria.gamepedia.com/Wood) and 5 [Iron](https://terraria.gamepedia.com/Iron_Bar)/[Lead](https://terraria.gamepedia.com/Lead_Bar) Bars |  | _HB, huh? Does that stand for "Hyper-Basic"?_ | ![](https://i.imgur.com/k6tZfRw.png) |
 | ![](https://i.imgur.com/ZZ6PIyl.png) | **Pine Pencil**  | Crafted with 12 [Pine Tree Block](https://terraria.gamepedia.com/Pine_Tree_Block)s and 5 [Iron](https://terraria.gamepedia.com/Iron_Bar)/[Lead](https://terraria.gamepedia.com/Lead_Bar) Bars |  | _It's pine-scented-- how festive!_ | ![](https://i.imgur.com/NhOs2cb.png) |
 | ![](https://i.imgur.com/hwNrE8R.png) | **Pumpkin Pencil**  | Crafted with 12 [Pumpkin](https://terraria.gamepedia.com/Pumpkin) and 5 [Iron](https://terraria.gamepedia.com/Iron_Bar)/[Lead](https://terraria.gamepedia.com/Lead_Bar) Bars |  | _No, it's not a churro_ | ![]() ![]() |
 | ![](https://i.imgur.com/p8x1oCc.png) | **Palm Pencil**  | Crafted with 12 [Palm Wood](https://terraria.gamepedia.com/Palm_Wood) and 5 [Iron](https://terraria.gamepedia.com/Iron_Bar)/[Lead](https://terraria.gamepedia.com/Lead_Bar) Bars |  | _Be sure to hold it correctly_ |
