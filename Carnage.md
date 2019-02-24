@@ -64,7 +64,7 @@ NPCs can live in Carnage, as Carnage tiles do not contribute to a house's "[Corr
 
 | Image | Name | Block | Location | Drops | Notes |
 | :---: | :--: | :---: | :------: | :---: | ----- |
-| ![](https://i.imgur.com/BXjs3dD.png) | **Carnage Grass** | Dirt | Forest | None |
+| ![](https://i.imgur.com/G89P26r.png) | **Carnage Grass** | Dirt | Forest | None |
 | ![]() | **Carnage Vine** | Carnage Grass (bottom) | Forest | [Vine Rope](https://terraria.gamepedia.com/Rope) (if [Guide to Plant Fiber Cordage](https://terraria.gamepedia.com/Guide_to_Plant_Fiber_Cordage) is equipped) |
 | ![]() | **Carnage Sapling** | Carnage Grass (top) | Forest | None | An [Acorn](https://terraria.gamepedia.com/Acorn) must be planted |
 | ![](https://i.imgur.com/a2S0vZi.png) | **Carnagetree** | Carnage Grass (top) | Forest | Penumbrawood | Starts as Carnage Sapling |
