@@ -192,6 +192,7 @@ Slings act as loopers on left-click and off-strings on right-click. For slings w
 | ![]() | ![]() | **Purple Counterweight Balloon** | Allows the holder to double jump, increases jump height; during second jump, a counterweight orbits the holder | A Purple [Counterweight](https://terraria.gamepedia.com/Counterweight) and a [Sharkron Balloon](https://terraria.gamepedia.com/Sharkron_Balloon) at a [Tinkerer's Workshop](https://terraria.gamepedia.com/Tinkerer%27s_Workshop) | |
 | ![]() | ![]() | **Counterweight Balloon Bundle** | Allows the holder to quadruple jump, increases jump height; during second through fourth jumps, a counterweight orbits the holder | A Blue Counterweight Balloon, a Red Counterweight Balloon, and a Yellow Counterweight Balloon at a [Tinkerer's Workshop](https://terraria.gamepedia.com/Tinkerer%27s_Workshop) | Counts as wings for [Wing Slot](https://forums.terraria.org/index.php?threads/abluescarabs-mods.47835/#WingSlot) |
 | ![]() | ![]() | **Counterweight Balloon Cluster** | Allows the holder to sextuple jump, increases jump height; during second through sixth jumps, a counterweight orbits the holder | A Bundle of Counterweight Balloons, a Green Counterweight Balloon, and a Purple Counterweight Balloon at a [Tinkerer's Workshop](https://terraria.gamepedia.com/Tinkerer%27s_Workshop) | Counts as wings for [Wing Slot](https://forums.terraria.org/index.php?threads/abluescarabs-mods.47835/#WingSlot); _"So long, boys!"_ |
+|
 </details>
 
 ## Armor
