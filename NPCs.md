@@ -270,15 +270,16 @@ The **Folklorist** is an NPC that moves into any available housing after being r
 #### Normal
 <details>
 
-* Books are fun, books are great, let's sit down with a...
-* You put your hands in the air, and grab a bird from the sky, and eat it whole so that you may absorb its power of flight...
-* Well, sit right down, and you'll hear a tale, a tale of a fateful trip... (when in, on, or at Ocean)
-* Just take a look, it's in a book, a reading rainbow... (in Hallow)
-* The sun is mass of incandescent gas, a gigantic nuclear furnace, where hydrogen - I keep thinking of that song every time it gets this bright. (during a Solar Flare)
-* Not a sports page, not a magazine, but a book, \*\*\*\*\*! A \*\*\*\*in' book, \*\*\*\*\*! (during a Blood Moon)
+* "Books are fun, books are great, let's sit down with a book today!"
+* "You put your hands in the air, and grab a bird from the sky, and eat it whole so that you may absorb its power of flight."
+* "Well, sit right down, and you'll hear a tale, a tale of a fateful trip..." (when in, on, or at Ocean)
+* "Just take a look, it's in a book, a reading rainbow." (in Hallow)
+* "The sun is mass of incandescent gas, a gigantic nuclear furnace, where hydrogen built into helium, at a temperature of millions of degrees." (during a Solar Flare)
+* "Not a sports page, not a magazine, but a book, \*\*\*\*\*! A \*\*\*\*in' book, \*\*\*\*\*!" (during a Blood Moon)
 * \<Name of Tavernkeep\> knows some very interesting legends from Etheria. \<Name of Dryad\> has a story to tell, too; she found herself visiting, somehow!
 * \<Name of Angler\> told me that he 'has a story about the time he caught a fish *thiiiiis* big!' Children have such wonderful imaginations.
 * I've been trying to translate some ballads written by \<Name of Witch Doctor\>'s people. It's not easy keeping the rhyme and meter intact.
+* While you fought the Wall of Flesh, I fought the Wall of Text.
 * Wow, that's a lot of tchotchkes. There's a story behind every single one, I bet! (If the player has [Serendipity](https://github.com/Technotoad64/Elasidel-Mod/wiki/Other-Classes#hardmode))
 </details>
 
@@ -317,7 +318,7 @@ The **Folklorist** is an NPC that moves into any available housing after being r
 ## ![]() Broker
 <details>
 
-The **Broker** is an NPC that moves into any available housing if the player has a [Defender Medal](https://terraria.gamepedia.com/Defender_Medal), [Vanquisher Medal¹](https://thoriummod.gamepedia.com/Vanquisher_Medal), [Blank Glyph²](https://spiritmod.gamepedia.com/Blank_Glyph), or [Lunar Coin³](https://sacredtools.gamepedia.com/Lunar_Coin), and there are at least 3 NPCs in the world. Selecting the "Exchange" option in the dialogue window will have the Broker give the player one of the aforementioned currencies at the cost of one gold coin. This can only be done once per in-game day, and the player will only receive a currency that at least one living NPC will accept. The Broker will attack nearby enemies with his Iodine Pen to defend himself.
+The **Broker** is an NPC that moves into any available housing if the player has a [Defender Medal](https://terraria.gamepedia.com/Defender_Medal), [XM Cube](https://github.com/Technotoad64/Elasidel-Mod/wiki/NPCs#-agent) (any tier), [Vanquisher Medal¹](https://thoriummod.gamepedia.com/Vanquisher_Medal), [Blank Glyph²](https://spiritmod.gamepedia.com/Blank_Glyph), or [Lunar Coin³](https://sacredtools.gamepedia.com/Lunar_Coin), and there are at least 3 NPCs in the world. Selecting the "Exchange" option in the dialogue window will have the Broker give the player one of the aforementioned currencies at the cost of ten gold coins. This can only be done once per character per in-game day, and the player can only receive a currency that at least one living NPC will currently accept. The Broker will attack nearby enemies with his Iodine Pen to defend himself.
 
 ### Possible Names
 <details>
@@ -339,19 +340,40 @@ The **Broker** is an NPC that moves into any available housing if the player has
 ### Quotes
 <details>
 
+#### Normal
+<details>
+
+* I don't make any plugged nickels.
+* "I'm not a gambler, I'm an entrepreneur. One's a job and the other's a mental sickness."
+* Put that coffee down, it's for closers onl-- oh, it's you! Yeah, you can have some.
 * It's not *what* you know, but *who* you know.
-* 'One of a kind'? No such thing!
-* The price is right!
-* Let's make a deal!
-* Deal or no deal?
+* "One of a kind"? No such thing.
+* Greed, for lack of a better word, is good. Greed is right. Greed works.
+* "The rich get richer, that's the law of the land." Maybe I should try selling land.
+* Money doesn't buy happiness, but it does a lot to prevent misery.
+* The price is right, so let's make a deal! Well? Deal or no deal?
+* I hear there's a pyramid with ten thousand coins of treasure in it.
 * Uh-oh, I think we might be in jeopardy... (During a Blood Moon)
-* Today, I feel like giving my entire life's savings to one lucky winner! Who wants to be a millionaire? (During a Solar Flare)
-* I hear that, out in the desert, there's a pyramid with ten thousand coins' worth of treasure in it.
-* The way our taxes are calculated is weird. Is living here some kind of subscription service? (if Tax Collector is present)
+* Who wants to be a millionaire? (During a Solar Flare)
+* The best art is the art of the deal. Well, that and interior decorating. (if Painter is present)
+* Our taxes are weird. Is living here some kind of subscription service? (if Tax Collector is present)
 * I tried to buy stock from \<Name of Arms Dealer\>, but I wound up the butt of his jokes.
-* Interesting to see that, in this day and age, some people still choose to barter. (if Angler or Dye Trader is present)
+* Odd that, in this day and age, people still barter. (if Angler or Dye Trader is present)
 * \<Name of Cyborg\> tried to show me how he does markup; his version seems to involve a lot of brackets, slashes, and parentheses.
 * That's quite the collection of antiques. As a buyer and seller of the rare and unusual, I respect that. (if the player has [Serendipity](https://github.com/Technotoad64/Elasidel-Mod/wiki/Other-Classes#hardmode))
+</details>
+
+#### "Exchange"
+<details>
+
+* This is the genuine article, you have my guarantee.
+* Sorry I can't get you more than this, but the exchange rate is nuts!
+* I had to pull a lot of strings to get you this, and I don't mean the drawstrings on the sack.
+* Ladies and gentlemen, we got it.
+* I had to pull a lot of strings to get you this.
+* Sorry, it's gonna be awhile before the next one. (when on cooldown)
+* Yeah, yeah, I'm working on it! (when on cooldown)
+* Argh, why can't everyone just use regular money? (when on cooldown)
 </details>
 
 ### Items sold
@@ -412,16 +434,16 @@ The **Traveling Chemist** is an NPC that randomly spawns on the Overworld. The T
 <details>
 
 * To obtain, something of equal value must be lost, so don't complain about my prices.
-* Why do I sell torches, you ask? Well, my mentor always told me, "nothing sells like arrows, yoyos, and torches."
+* My mentor always told me, "people always need arrows, yoyos, and torches."
 * Technically, the "Ultraviolet Light" component is a sort of prism or lens that filters out non-ultraviolet light so that you can shine very bright light and not make yourself blind.
 * How does Purification Powder turn Tungsten into Purified Silver? I dunno, ask \<name of Dryad\>.
 * Electrum doesn't actually do any harm to the thing it's a "bane" to, it's just so appealing that those affected get distracted from fighting.
 * Can I bother you for a drink? All I've had is distilled water, and this stuff tastes *awful.* (in Desert)
 * Thermite burns at around two-and-a-half thousand degrees, so if that doesn't warm you up, I don't know what will. (in Snow)
-* Oh right, the poison. The poison for the Eater of Worlds. The poison chosen specially to kill the Eater of Worlds. The Eater of World's poison. That poison? Gotcha covered. (in Corruption, if Eater of Worlds is defeated)
-* Oh right, the poison. The poison for the Brain of Cthulhu. The poison chosen specially to kill the Brain of Cthulhu. The Brain of Cthulhu's poison. That poison? Gotcha covered. (in Crimson, if Brain of Cthulhu is defeated)
-* Technically, the "Infrared Radiation" component is something that very intensely *produces* the actual radiation. (during Hardmode)
-* "If any living creature eat or drink... a mouthful, ere he has the time to think... though he took less than makes a grain of wheat... you’ll see him fall down dying at your feet." (in Hallow)
+* Oh right, the poison. The poison for the Eater. The poison chosen specially to kill the Eater. The Eater's poison. That poison? Gotcha covered. (in Corruption, if Eater of Worlds is defeated)
+* Oh right, the poison. The poison for the Brain. The poison chosen specially to kill the Brain. The Brain's poison. That poison? Gotcha covered. (in Crimson, if Brain of Cthulhu is defeated)
+* Technically, the "Infrared Radiation" component is something that *produces* the actual radiation. (during Hardmode)
+* "If any living creature eat or drink, a mouthful ere he has the time to think, though he took less than makes a grain of wheat, you’ll see him fall down dying at your feet." (in Hallow)
 </details>
 
 ### Items sold
@@ -488,8 +510,6 @@ The **Traveling Artist** is an NPC that randomly spawns on the Overworld. The Tr
 * Mauve
 * Azula
 * Sienna
-* Melanie
-* Kelly
 </details>
 
 ### Quotes
@@ -499,7 +519,7 @@ The **Traveling Artist** is an NPC that randomly spawns on the Overworld. The Tr
 * We don't make steaks. No really, there's no cows anywhere. Where's the beef?
 * We don't make steaks, unless you count \<name of Angler\>'s tuna steak. It's pretty good.
 * We don't make stakes. You'll have to ask \<name of Arms Dealer\> about that.
-* We don't raise stakes, only call. No use in betting more than you need to. If you're going first, just check.
+* We don't raise stakes, only call. No use in betting more than you need to.
 * We don't make bad takes, only funny bloopers. Wait, that's a *performing* art...
 * If you don't watch it, I'm gonna turn you into an unhappy accident. (during Blood Moon)
 * Look at all these happy little trees! (in Purity)
@@ -507,7 +527,7 @@ The **Traveling Artist** is an NPC that randomly spawns on the Overworld. The Tr
 * These trees seem a little *too* happy... (in Hallow)
 * These trees don't seem happy... (in Corruption, Crimson, or Lavender)
 * It's a shame \<name of Dye Trader\>'s dyes are so runny; I would've liked to try painting with them.
-* \<Name of Painter\> is more of a craftsman than an artist, if you ask me. The paintings he sells aren't his, and he didn't design his wallpapers, either. He *is* good at mixing paints, though.
+* \<Name of Painter\> is more of a craftsman than an artist, if you ask me. The paintings he sells are reproductions. He *is* good at mixing and applying paints, though.
 * How am I supposed to paint now? I can't see anything! (during Eclipse or XM Anomaly)
 </details>
 
@@ -572,9 +592,17 @@ The **Kishin** is an NPC that moves into a vacant house built in the Ebony biome
 ### Quotes
 <details>
 
+* "Why are you suddenly wearing clothes?" Because nakedness is so wrong. I prefer the macho look. (when homeless)
+* I don't use the Purple Ooze Pen because Artistic weapons terrify me. After all, the root of all fear is imagination.
+* Hey. My blood is black, you know. Just felt like mentioning it.
+* My eyes are up here. (Yes, I have more than one.)
+* \<name of Santa Claus or any traveling NPC present\> isn't going to put me in that sack, right?
+* \<name of Maniac\> and I go way back. 
 * Ever been to Nevada? It's lovely this time of year.
+* That isn't *the* "Excalibur" by chance, is it? Phew, I was worried I'd have to listen to his awful singing. (if the player has Excalibur or True Excalibur)
 * \*Cough, gag\* Is that *garlic* I smell? That's the most vile and putrid thing I ever... \*cough\* Ugh... (if the player has Concentrated Allicin or an Allicin Payload)
 * Oh, what a night! What a lovely night! (during a Blood Moon)
+* Oh, what a day! What a lovely day! (during an Eclipse)
 </details>
 
 ### Items sold
@@ -631,13 +659,13 @@ The **Maniac** is an NPC that moves into a vacant house built in the Carnage bio
 ### Quotes
 <details>
 
-* Once, when \<name of Kishin\> was in trouble, I offered to help, but he said, "Das ist *mein* kampf!" Er schätzt ehre, it's very respectable.
-* Du bist was du isst! Ich eat only pflanzen, but die pflanzen here are made of fleisch.
+* Du bist was du isst! Ich eat only pflanzen, but mein pflanzen are made of fleisch.
 * Radda. Radda radda radda, radda radda-radda. Just kidding.
 * Guten tag, herr bürgermeister! (day, if player is male)
 * Guten tag, frau bürgermeister! (day, if player is female)
 * Guten nacht, herr bürgermeister! (night, if player is male)
 * Guten nacht, frau bürgermeister! (night, if player is female)
+* Guten nacht, herr weaponmeister! Wait, you are not \<name of Kishin\>... (night)
 * Es ist eine *beautiful* nacht! (during a blood moon)
 * Mein kopf aches... (if the player has Ferrous Sulfate or Ferrous Payload)
 * With all due respekt, you are ein hamsterer! (if the player has [Serendipity](https://github.com/Technotoad64/Elasidel-Mod/wiki/Other-Classes#hardmode))
