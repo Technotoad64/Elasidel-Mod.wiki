@@ -375,6 +375,7 @@ The **Broker** is an NPC that moves into any available housing if the player has
 * Yeah, yeah, I'm working on it! (when on cooldown)
 * Argh, why can't everyone just use regular money? (when on cooldown)
 </details>
+</details>
 
 ### Items sold
 <details>
