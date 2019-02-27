@@ -344,7 +344,7 @@ The **Broker** is an NPC that moves into any available housing if the player has
 <details>
 
 * I don't make any plugged nickels.
-* "I'm not a gambler, I'm an entrepreneur. One's a job and the other's a mental sickness."
+* I'm not a gambler, I'm an entrepreneur. One's a job and the other's a mental sickness.
 * Put that coffee down, it's for closers onl-- oh, it's you! Yeah, you can have some.
 * It's not *what* you know, but *who* you know.
 * "One of a kind"? No such thing.
