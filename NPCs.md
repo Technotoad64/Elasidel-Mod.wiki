@@ -60,10 +60,10 @@ The **Agent** is an NPC that moves into any available housing after any boss is 
 | :----: | :--: | :--: | ------------ |
 | ![]() | **Enlightenment Scanner** | 1 ![Gold Coin]() | If the player does not have either scanner |
 | ![]() | **Resistance Scanner** | 1 ![Gold Coin]() | If the player does not have either scanner |
-| ![](https://github.com/Technotoad64/Elasidel-Mod/wiki/Crafting-Materials#pre-hardmode) | **Mind Control Unit** | 15 ![Silver Coins]()
-| ![]() | **Unstable Cube** | 75 ![Silver Coins]() | All times |
-| ![](https://i.imgur.com/HpxWABW.png) | **[Enlightened Mask](https://github.com/Technotoad64/Elasidel-Mod/wiki/Multi-Class#armor)** | 5 ![Gold Coins]() | All times, if the player has an Enlightenment Scanner |
-| ![](https://i.imgur.com/M1waYbN.png) | **[Resistant Visor](https://github.com/Technotoad64/Elasidel-Mod/wiki/Multi-Class#armor)** | 5 ![Gold Coins]() | All times, if the player has a Resistance Scanner |
+| ![](https://github.com/Technotoad64/Elasidel-Mod/wiki/Crafting-Materials#pre-hardmode) | **Mind Control Unit** | 15 ![Silver Coins](https://i.imgur.com/9jhvX78.png)
+| ![]() | **Unstable Cube** | 75 ![Silver Coins](https://i.imgur.com/9jhvX78.png) | All times |
+| ![](https://i.imgur.com/HpxWABW.png) | **[Enlightened Mask](https://github.com/Technotoad64/Elasidel-Mod/wiki/Multi-Class#armor)** | 5 ![Gold Coins](https://i.imgur.com/rIMFSGV.png) | All times, if the player has an Enlightenment Scanner |
+| ![](https://i.imgur.com/M1waYbN.png) | **[Resistant Visor](https://github.com/Technotoad64/Elasidel-Mod/wiki/Multi-Class#armor)** | 5 ![Gold Coins](https://i.imgur.com/rIMFSGV.png) | All times, if the player has a Resistance Scanner |
 | ![](https://i.imgur.com/q8XhBzs.png) | **[L1 XM Carapace](https://github.com/Technotoad64/Elasidel-Mod/wiki/Multi-Class#armor)** | 45 ![L1 XM Cubes](https://i.imgur.com/lsas6lH.png) | Post-King Slime |
 | ![](https://i.imgur.com/Whvvhl6.png) | **[L1 XM Greaves](https://github.com/Technotoad64/Elasidel-Mod/wiki/Multi-Class#armor)** | 35 ![L1 XM Cubes](https://i.imgur.com/lsas6lH.png) | Post-King Slime |
 | ![](https://i.imgur.com/W2IjvYV.png) | **[L1 XM Cutter](https://github.com/Technotoad64/Elasidel-Mod/wiki/Warrior-Class#weapons)** | 10 ![L1 XM Cubes](https://i.imgur.com/lsas6lH.png) | Post-King Slime |
@@ -196,12 +196,12 @@ The Coffee Machine is functionally an NPC (in that it sells items), though it mo
 
 | Image | Name | Effect | Tooltip | Cost | Availability |
 | :---: | :--: | :----: | ------- | ---- | ------------ |
-| ![]() | **Cup of Water** | Restores 20hp, [Wet](https://terraria.gamepedia.com/Wet) | _Well, that was refreshing_ | 20 ![Copper Coins]() | Always
+| ![]() | **Cup of Water** | Restores 20hp, [Wet](https://terraria.gamepedia.com/Wet) | _Well, that was refreshing_ | 20 ![Copper Coins](https://i.imgur.com/pjRtpVm.png) | Always
 | ![]() | **Cup of Americano** | [Caffeinated](https://github.com/Technotoad64/Elasidel-Mod/wiki/Buffs-and-Debuffs#buffs-from-potions) | _Your average plain coffee_ |  | When no other coffee is being sold
 | ![]() | **Cup of Espresso** | [Caffeinated](https://github.com/Technotoad64/Elasidel-Mod/wiki/Buffs-and-Debuffs#buffs-from-potions), [Swiftness](https://terraria.gamepedia.com/Swiftness_Potion) | _Very strong black coffee_ |  | At night
 | ![]() | **Cup of Affogato** | [Caffeinated](https://github.com/Technotoad64/Elasidel-Mod/wiki/Buffs-and-Debuffs#buffs-from-potions), [Cool](https://github.com/Technotoad64/Elasidel-Mod/wiki/Buffs-and-Debuffs#buffs-from-potions) | _Ice \< ice cream_ |  | Desert Biome
 | ![]() | **Cup of Mocha** | [Caffeinated](https://github.com/Technotoad64/Elasidel-Mod/wiki/Buffs-and-Debuffs#buffs-from-potions), [Warmth](https://terraria.gamepedia.com/Warmth_Potion) | _Like hot chocolate, but caffeinated_ |  | Snow Biome
-| ![]() | **Cup of Vodka** | [Tipsy](https://terraria.gamepedia.com/Tipsy) (3 min) | _Чики-брики!_ | 5 ![Silver Coins]() | When no other alcohol is being sold
+| ![]() | **Cup of Vodka** | [Tipsy](https://terraria.gamepedia.com/Tipsy) (3 min) | _Чики-брики!_ | 5 ![Silver Coins](https://i.imgur.com/9jhvX78.png) | When no other alcohol is being sold
 | ![]() | **Cup of Omiki** | [Tipsy](https://terraria.gamepedia.com/Tipsy) (3 min), [Purity](https://github.com/Technotoad64/Elasidel-Mod/wiki/Hermeticist-Class#potions) | _"Snake? Snake! Saaaaake."_ | At night |
 | ![]() | **Cup of Tequila** | [Tipsy](https://terraria.gamepedia.com/Tipsy) (3 min), [Cool](https://github.com/Technotoad64/Elasidel-Mod/wiki/Buffs-and-Debuffs#buffs-from-potions) | _¡Viva México!_ |  | Desert Biome
 | ![]() | **Cup of Brandy** | [Tipsy](https://terraria.gamepedia.com/Tipsy) (3 min), [Warmth](https://terraria.gamepedia.com/Warmth_Potion) | _"Woof, woof!"_ |  | Snow Biome
@@ -211,8 +211,8 @@ The Coffee Machine is functionally an NPC (in that it sells items), though it mo
 | ![]() | **Cup of Red Wine** | [Heartreach](https://terraria.gamepedia.com/Heartreach_Potion), [Lovestruck](https://terraria.gamepedia.com/Love_Potion)  | _The world seems to shine_ |  |
 | ![]() | **Cup of Mead** | [Tipsy](https://terraria.gamepedia.com/Tipsy), [Mining](https://terraria.gamepedia.com/Mining_Potion) | _"Born underground, suckled from a teat of stone"_ |  |
 | ![]() | **Cup of Carrot Juice** | [Night Owl](https://terraria.gamepedia.com/Night_Owl_Potion) | _High in Vitamin A_ |  |
-| ![]() | **Cup of Soup** | [Well Fed](https://terraria.gamepedia.com/Well_Fed) | _Tastes like spinach_ | 10 ![Silver Coins]() |
-| ![]() | **Cup of Strange Brew** | Restores 400 mana and 80hp | _It looks and smells terrible_ | 5 ![Silver Coins]() |
+| ![]() | **Cup of Soup** | [Well Fed](https://terraria.gamepedia.com/Well_Fed) | _Tastes like spinach_ | 10 ![Silver Coins](https://i.imgur.com/9jhvX78.png) |
+| ![]() | **Cup of Strange Brew** | Restores 400 mana and 80hp | _It looks and smells terrible_ | 5 ![Silver Coins](https://i.imgur.com/9jhvX78.png) |
 | ![]() | **Cup of Instant Smile** | [Happy!](https://terraria.gamepedia.com/Sunflower) | _"Number 12 looks just like you"_ |  |
 | ![]() | **Cup of Class-A Amnestic** | [Solomon's Seal](https://github.com/Technotoad64/Elasidel-Mod/wiki/Buffs-and-Debuffs#buffs-from-hermeticist-wands) (0 min 1s) | _Instantly cures most cognitohazards_ |  |
 | ![]() | **Cup of Life** | [Lifeforce](https://terraria.gamepedia.com/Lifeforce_Potion) | _You feel healthier than ever_ | When NPC is below full health |
@@ -224,17 +224,17 @@ The Coffee Machine is functionally an NPC (in that it sells items), though it mo
 | ![]() | **Cup of Magic** |  | |  |
 | ![]() | **Cup of Mana** |  | |  |
 | ![]() | **Cup of Light** | [Shine](https://terraria.gamepedia.com/Shine_Potion) | _You've got a "healthy" glow_ | When NPC is below full health |
-| ![]() | **Cup of Ichor** | [Weapon Imbue: Ichor](https://terraria.gamepedia.com/Flask_of_Ichor) | _You coat your weapon with it, not drink it_ | 25 ![Silver Coins]() | Crimson or Carnage Biome, Hardmode 
-| ![]() | **Cup of Cursed Flames** | [Weapon Imbue: Cursed Flames](https://terraria.gamepedia.com/Flask_of_Cursed_Flames) | _You coat your weapon with it, not drink it_ | 25 ![Silver Coins]() | Corruption or Wither Biome, Hardmode 
-| ![]() | **Cup of Poison** | [Weapon Imbue: Poison](https://terraria.gamepedia.com/Flask_of_Poison) | _You coat your weapon with it, not drink it_ | 25 ![Silver Coins]() | Jungle Biome, pre-Hardmode 
-| ![]() | **Cup of Venom** | [Weapon Imbue: Venom](https://terraria.gamepedia.com/Flask_of_Venom) | _You coat your weapon with it, not drink it_ | 2 ![Gold Coins]() 50 ![Silver Coins]() | Jungle Biome, during Hardmode 
-| ![]() | **Cup of Cactus Fruit Juice¹** | [Prickly and Tasty](https://thoriummod.gamepedia.com/Cactus_Fruit) | _Thankfully, the cup contains no spikes_ | 8 ![Silver Coins]() | Desert Biome, after [The Grand Thunder Bird](https://thoriummod.gamepedia.com/The_Grand_Thunder_Bird) has been defeated
-| ![]() | **Cup of Midnight Oil¹** | Restores 80 hp, [Midnight Oil](https://thoriummod.gamepedia.com/Midnight_Oil) | _Enemies are less interested in you_ | 4 ![Gold Coins]() | Night, after Skeletron has been defeated
-| ![]() | **Cup of Life Water¹** | Restores 120 hp, [Life Water's Gift](https://thoriummod.gamepedia.com/Life_Water) | _Fuelled with intense life-giving properties_ | 10 ![Silver Coins]() | Hardmode
-| ![]() | **Cup of Christ's Blood¹** | [Holy Power](https://thoriummod.gamepedia.com/Holy_Potion) (2 min 25s) | _"Hic est enim Calix Sánguinis mei"_ | 75 ![Silver Coins]() | Hallow Biome
-| ![]() | **Cup of Dungeon Spirit²** | [Drunk](https://spiritmod.gamepedia.com/Dungeon_Spirit_(Potion)) (7 min 50s) | _"It has had millennia to mature"_ | 75 ![Silver Coins]() | Night, after Plantera has been defeated |
-| ![]() | **Cup of Aerodynamics³** | [One with the Storm](https://sacredtools.gamepedia.com/Wind_Resistance_Potion) (6 min) | _The wind seems to blow through you_ | 5 ![Gold Coins]() | In desert, during a sandstorm |
-| ![]() | **Cup of Witch's Brew⁴** | [Abyssal Weapon](https://calamitymod.gamepedia.com/Calamitas%27_Brew) (4 min 50s) | _Adds abyssal flames to your melee weapons_ | 75 ![Silver Coins]() | Night, after [Calamitas](https://calamitymod.gamepedia.com/Calamitas) has been defeated |
+| ![]() | **Cup of Ichor** | [Weapon Imbue: Ichor](https://terraria.gamepedia.com/Flask_of_Ichor) | _You coat your weapon with it, not drink it_ | 25 ![Silver Coins](https://i.imgur.com/9jhvX78.png) | Crimson or Carnage Biome, Hardmode 
+| ![]() | **Cup of Cursed Flames** | [Weapon Imbue: Cursed Flames](https://terraria.gamepedia.com/Flask_of_Cursed_Flames) | _You coat your weapon with it, not drink it_ | 25 ![Silver Coins](https://i.imgur.com/9jhvX78.png) | Corruption or Wither Biome, Hardmode 
+| ![]() | **Cup of Poison** | [Weapon Imbue: Poison](https://terraria.gamepedia.com/Flask_of_Poison) | _You coat your weapon with it, not drink it_ | 25 ![Silver Coins](https://i.imgur.com/9jhvX78.png) | Jungle Biome, pre-Hardmode 
+| ![]() | **Cup of Venom** | [Weapon Imbue: Venom](https://terraria.gamepedia.com/Flask_of_Venom) | _You coat your weapon with it, not drink it_ | 2 ![Gold Coins](https://i.imgur.com/rIMFSGV.png) 50 ![Silver Coins](https://i.imgur.com/9jhvX78.png) | Jungle Biome, during Hardmode 
+| ![]() | **Cup of Cactus Fruit Juice¹** | [Prickly and Tasty](https://thoriummod.gamepedia.com/Cactus_Fruit) | _Thankfully, the cup contains no spikes_ | 8 ![Silver Coins](https://i.imgur.com/9jhvX78.png) | Desert Biome, after [The Grand Thunder Bird](https://thoriummod.gamepedia.com/The_Grand_Thunder_Bird) has been defeated
+| ![]() | **Cup of Midnight Oil¹** | Restores 80 hp, [Midnight Oil](https://thoriummod.gamepedia.com/Midnight_Oil) | _Enemies are less interested in you_ | 4 ![Gold Coins](https://i.imgur.com/rIMFSGV.png) | Night, after Skeletron has been defeated
+| ![]() | **Cup of Life Water¹** | Restores 120 hp, [Life Water's Gift](https://thoriummod.gamepedia.com/Life_Water) | _Fuelled with intense life-giving properties_ | 10 ![Silver Coins](https://i.imgur.com/9jhvX78.png) | Hardmode
+| ![]() | **Cup of Christ's Blood¹** | [Holy Power](https://thoriummod.gamepedia.com/Holy_Potion) (2 min 25s) | _"Hic est enim Calix Sánguinis mei"_ | 75 ![Silver Coins](https://i.imgur.com/9jhvX78.png) | Hallow Biome
+| ![]() | **Cup of Dungeon Spirit²** | [Drunk](https://spiritmod.gamepedia.com/Dungeon_Spirit_(Potion)) (7 min 50s) | _"It has had millennia to mature"_ | 75 ![Silver Coins](https://i.imgur.com/9jhvX78.png) | Night, after Plantera has been defeated |
+| ![]() | **Cup of Aerodynamics³** | [One with the Storm](https://sacredtools.gamepedia.com/Wind_Resistance_Potion) (6 min) | _The wind seems to blow through you_ | 5 ![Gold Coins](https://i.imgur.com/rIMFSGV.png) | In desert, during a sandstorm |
+| ![]() | **Cup of Witch's Brew⁴** | [Abyssal Weapon](https://calamitymod.gamepedia.com/Calamitas%27_Brew) (4 min 50s) | _Adds abyssal flames to your melee weapons_ | 75 ![Silver Coins](https://i.imgur.com/9jhvX78.png) | Night, after [Calamitas](https://calamitymod.gamepedia.com/Calamitas) has been defeated |
 | ![]() | **Cup of Red Roast⁵** | [Caffeinated](https://github.com/Technotoad64/Elasidel-Mod/wiki/Buffs-and-Debuffs#buffs-from-potions) (3 min), [Defender](https://forums.terraria.org/index.php?threads/expanded-sentries.63170/) (5 min) | _"Brewed in the Badlands"_ |  | Desert, at night, after Skeletron has been defeated
 | ![]() | **Cup of Blu Streak⁵** | [Tipsy](https://terraria.gamepedia.com/Tipsy) (3 min), [Defender](https://forums.terraria.org/index.php?threads/expanded-sentries.63170/) (5 min) | _"Brewed in the Badlands"_ |  | Desert, during day, after Skeletron has been defeated
 
@@ -382,23 +382,23 @@ The **Broker** is an NPC that moves into any available housing if the player has
 
 | Image  | Name | Cost | Availability |
 | :----: | :--: | :--: | ------------ |
-| ![]() | **Iodine Pen** | 2 ![Gold Coins]() 50![Silver Coins]() | At all times |
-| ![]() | **Foreground Filbert** | 2 ![Gold Coins]() 50![Silver Coins]() | During the Night |
-| ![](https://d1u5p3l4wpay3k.cloudfront.net/terraria_gamepedia/8/84/Green_Cap.png?version=9387a38002a9886bb27680422dd6159d) | **Green Cap** | 1 ![Gold Coins]() | If the [Guide](https://terraria.gamepedia.com/Guide) is present |
-| ![](https://d1u5p3l4wpay3k.cloudfront.net/terraria_gamepedia/3/36/Exotic_Scimitar.png?version=2d2c41eae05bc0c082fea410766e4f4a) | **Exotic Scimitar** | 2 ![Gold Coins]() 50![Silver Coins]() | If the [Dye Trader](https://terraria.gamepedia.com/Dye_Trader) is present |
-| ![](https://d1u5p3l4wpay3k.cloudfront.net/terraria_gamepedia/d/d1/Ale_Tosser.png?version=14ceabdd6ae16987fc60afd3ea1ca0fd) | **Ale Tosser** | 5 ![Silver Coins]() | If the [Tavernkeep](https://terraria.gamepedia.com/Tavernkeep) is present |
-| ![](https://d1u5p3l4wpay3k.cloudfront.net/terraria_gamepedia/9/90/Stylish_Scissors.png?version=5216a37178a112eba898ec84d7d5a2b7) | **Stylish Scissors** | 2 ![Gold Coins]() 50![Silver Coins]() | If the [Stylist](https://terraria.gamepedia.com/Stylist) is present |
-| ![](https://d1u5p3l4wpay3k.cloudfront.net/terraria_gamepedia/b/b0/Paintball_Gun.png?version=1e2a54bc6bf9622620557d1ddb119fda) | **Paintball Gun** |  2 ![Gold Coins]() 50![Silver Coins]() | If the [Painter](https://terraria.gamepedia.com/Painter) is present |
-| ![](https://d1u5p3l4wpay3k.cloudfront.net/terraria_gamepedia/8/8a/Red_Hat.png?version=d095a4feac3252ff79ca697079edc543) | **Red Hat** | 1 ![Gold Coins]() | If the [Clothier](https://terraria.gamepedia.com/Clothier) is present |
-| ![](https://d1u5p3l4wpay3k.cloudfront.net/terraria_gamepedia/9/9e/Happy_Grenade.png?version=ce0a7fcfdb991a54b9c22a07f5ab6649) | **Happy Grenade** | 2 ![Silver Coins]() | If the [Party Girl](https://terraria.gamepedia.com/Party_Girl) is present |
-| ![](https://d1u5p3l4wpay3k.cloudfront.net/terraria_gamepedia/7/7d/Classy_Cane.png?version=88672a33ce37f1c31fbe1330c220a880) | **Classy Cane** | 2 ![Gold Coins]() 50![Silver Coins]() | If the [Tax Collector](https://terraria.gamepedia.com/Tax_Collector) is present |
-| ![](https://d1u5p3l4wpay3k.cloudfront.net/terraria_gamepedia/f/fb/Peddler%27s_Hat.png?version=05d07693b482fbd05c5c4b717331c1f4) | **Peddler's Hat** | 1 ![Gold Coins]() 25![Silver Coins]() | During the day |
-| ![](https://d1u5p3l4wpay3k.cloudfront.net/thoriummod_gamepedia_en/f/fd/Family_Heirloom.png?version=7476026cb1436cc6c68944bb02d2c14d) | **Family Heirloom¹** | 2 ![Platinum Coins]() 50 ![Gold Coins]() | During the night |
-| ![](https://d1u5p3l4wpay3k.cloudfront.net/thoriummod_gamepedia_en/8/83/Thorium_Cube.png?version=3d09c1d6dbf5f3472de8cca7ec599351) | **Thorium Cube¹** | 1 ![Gold Coins]() 25![Silver Coins]() | If the [Diverman](https://thoriummod.gamepedia.com/Diverman) is present |
-| ![](https://d1u5p3l4wpay3k.cloudfront.net/thoriummod_gamepedia_en/9/98/Exile%27s_Helmet.png?version=5d04d8df63e0742aeaa3d675967816d3) | **Exile's Helmet¹** | 16 ![Gold Coins]() 25![Silver Coins]() | If the [Weapon Master](https://thoriummod.gamepedia.com/Weapon_Master) is present |
-| ![](https://d1u5p3l4wpay3k.cloudfront.net/thoriummod_gamepedia_en/3/3d/The_Ebon_Hammer.png?version=214e127bc108ddeafcb59eff39523923) | **The Ebon Hammer¹** | 5 ![Gold Coins]() | If the [Blacksmith](https://thoriummod.gamepedia.com/Blacksmith) is present |
-| ![](https://d1u5p3l4wpay3k.cloudfront.net/spiritmod_gamepedia_en/5/5a/Keystone_Shard.png?version=de54891b7d261979ddd9771fe97ff879) | **Keystone Shard²** | 80 ![Silver Coins]() | During the night |
-| ![](https://d1u5p3l4wpay3k.cloudfront.net/sacredtools_gamepedia_en/f/f9/Infusion_Crystal.png?version=a6be2ae17d3772f36f972c9da8f165c3) | **Infusion Crystal³** | 2 ![Platinum Coins]() 50 ![Gold Coins]() | After [The Lunarians](https://sacredtools.gamepedia.com/The_Lunarians) have been defeated, if [Nuba](https://sacredtools.gamepedia.com/Nuba) and the [Pandolar Salvager](https://sacredtools.gamepedia.com/Pandolar_Salvager) are present |
+| ![]() | **Iodine Pen** | 2 ![Gold Coins](https://i.imgur.com/rIMFSGV.png) 50![Silver Coins](https://i.imgur.com/9jhvX78.png) | At all times |
+| ![]() | **Foreground Filbert** | 2 ![Gold Coins](https://i.imgur.com/rIMFSGV.png) 50![Silver Coins](https://i.imgur.com/9jhvX78.png) | During the Night |
+| ![](https://d1u5p3l4wpay3k.cloudfront.net/terraria_gamepedia/8/84/Green_Cap.png?version=9387a38002a9886bb27680422dd6159d) | **Green Cap** | 1 ![Gold Coins](https://i.imgur.com/rIMFSGV.png) | If the [Guide](https://terraria.gamepedia.com/Guide) is present |
+| ![](https://d1u5p3l4wpay3k.cloudfront.net/terraria_gamepedia/3/36/Exotic_Scimitar.png?version=2d2c41eae05bc0c082fea410766e4f4a) | **Exotic Scimitar** | 2 ![Gold Coins](https://i.imgur.com/rIMFSGV.png) 50![Silver Coins](https://i.imgur.com/9jhvX78.png) | If the [Dye Trader](https://terraria.gamepedia.com/Dye_Trader) is present |
+| ![](https://d1u5p3l4wpay3k.cloudfront.net/terraria_gamepedia/d/d1/Ale_Tosser.png?version=14ceabdd6ae16987fc60afd3ea1ca0fd) | **Ale Tosser** | 5 ![Silver Coins](https://i.imgur.com/9jhvX78.png) | If the [Tavernkeep](https://terraria.gamepedia.com/Tavernkeep) is present |
+| ![](https://d1u5p3l4wpay3k.cloudfront.net/terraria_gamepedia/9/90/Stylish_Scissors.png?version=5216a37178a112eba898ec84d7d5a2b7) | **Stylish Scissors** | 2 ![Gold Coins](https://i.imgur.com/rIMFSGV.png) 50![Silver Coins](https://i.imgur.com/9jhvX78.png) | If the [Stylist](https://terraria.gamepedia.com/Stylist) is present |
+| ![](https://d1u5p3l4wpay3k.cloudfront.net/terraria_gamepedia/b/b0/Paintball_Gun.png?version=1e2a54bc6bf9622620557d1ddb119fda) | **Paintball Gun** |  2 ![Gold Coins](https://i.imgur.com/rIMFSGV.png) 50![Silver Coins](https://i.imgur.com/9jhvX78.png) | If the [Painter](https://terraria.gamepedia.com/Painter) is present |
+| ![](https://d1u5p3l4wpay3k.cloudfront.net/terraria_gamepedia/8/8a/Red_Hat.png?version=d095a4feac3252ff79ca697079edc543) | **Red Hat** | 1 ![Gold Coins](https://i.imgur.com/rIMFSGV.png) | If the [Clothier](https://terraria.gamepedia.com/Clothier) is present |
+| ![](https://d1u5p3l4wpay3k.cloudfront.net/terraria_gamepedia/9/9e/Happy_Grenade.png?version=ce0a7fcfdb991a54b9c22a07f5ab6649) | **Happy Grenade** | 2 ![Silver Coins](https://i.imgur.com/9jhvX78.png) | If the [Party Girl](https://terraria.gamepedia.com/Party_Girl) is present |
+| ![](https://d1u5p3l4wpay3k.cloudfront.net/terraria_gamepedia/7/7d/Classy_Cane.png?version=88672a33ce37f1c31fbe1330c220a880) | **Classy Cane** | 2 ![Gold Coins](https://i.imgur.com/rIMFSGV.png) 50![Silver Coins](https://i.imgur.com/9jhvX78.png) | If the [Tax Collector](https://terraria.gamepedia.com/Tax_Collector) is present |
+| ![](https://d1u5p3l4wpay3k.cloudfront.net/terraria_gamepedia/f/fb/Peddler%27s_Hat.png?version=05d07693b482fbd05c5c4b717331c1f4) | **Peddler's Hat** | 1 ![Gold Coins](https://i.imgur.com/rIMFSGV.png) 25![Silver Coins](https://i.imgur.com/9jhvX78.png) | During the day |
+| ![](https://d1u5p3l4wpay3k.cloudfront.net/thoriummod_gamepedia_en/f/fd/Family_Heirloom.png?version=7476026cb1436cc6c68944bb02d2c14d) | **Family Heirloom¹** | 2 ![Platinum Coins](https://i.imgur.com/LRfuD5I.png) 50 ![Gold Coins](https://i.imgur.com/rIMFSGV.png) | During the night |
+| ![](https://d1u5p3l4wpay3k.cloudfront.net/thoriummod_gamepedia_en/8/83/Thorium_Cube.png?version=3d09c1d6dbf5f3472de8cca7ec599351) | **Thorium Cube¹** | 1 ![Gold Coins](https://i.imgur.com/rIMFSGV.png) 25![Silver Coins](https://i.imgur.com/9jhvX78.png) | If the [Diverman](https://thoriummod.gamepedia.com/Diverman) is present |
+| ![](https://d1u5p3l4wpay3k.cloudfront.net/thoriummod_gamepedia_en/9/98/Exile%27s_Helmet.png?version=5d04d8df63e0742aeaa3d675967816d3) | **Exile's Helmet¹** | 16 ![Gold Coins](https://i.imgur.com/rIMFSGV.png) 25![Silver Coins](https://i.imgur.com/9jhvX78.png) | If the [Weapon Master](https://thoriummod.gamepedia.com/Weapon_Master) is present |
+| ![](https://d1u5p3l4wpay3k.cloudfront.net/thoriummod_gamepedia_en/3/3d/The_Ebon_Hammer.png?version=214e127bc108ddeafcb59eff39523923) | **The Ebon Hammer¹** | 5 ![Gold Coins](https://i.imgur.com/rIMFSGV.png) | If the [Blacksmith](https://thoriummod.gamepedia.com/Blacksmith) is present |
+| ![](https://d1u5p3l4wpay3k.cloudfront.net/spiritmod_gamepedia_en/5/5a/Keystone_Shard.png?version=de54891b7d261979ddd9771fe97ff879) | **Keystone Shard²** | 80 ![Silver Coins](https://i.imgur.com/9jhvX78.png) | During the night |
+| ![](https://d1u5p3l4wpay3k.cloudfront.net/sacredtools_gamepedia_en/f/f9/Infusion_Crystal.png?version=a6be2ae17d3772f36f972c9da8f165c3) | **Infusion Crystal³** | 2 ![Platinum Coins](https://i.imgur.com/LRfuD5I.png) 50 ![Gold Coins](https://i.imgur.com/rIMFSGV.png) | After [The Lunarians](https://sacredtools.gamepedia.com/The_Lunarians) have been defeated, if [Nuba](https://sacredtools.gamepedia.com/Nuba) and the [Pandolar Salvager](https://sacredtools.gamepedia.com/Pandolar_Salvager) are present |
 
 ¹This item is dependant on [Thorium](http://thoriummod.gamepedia.com) Mod
 
@@ -611,31 +611,31 @@ The **Kishin** is an NPC that moves into a vacant house built in the Ebony biome
 
 | Image  | Name | Cost | Availability |
 | :----: | :--: | :--: | ------------ |
-| ![](https://d1u5p3l4wpay3k.cloudfront.net/terraria_gamepedia/0/04/Rotten_Chunk.png) | **Rotten Chunk** | 10 ![Copper Coins]() | At all times |
-| ![](https://d1u5p3l4wpay3k.cloudfront.net/terraria_gamepedia/2/23/Worm_Tooth.png) | **Worm Tooth** | 1 ![Silver Coins]() | At all times |
-| ![](https://d1u5p3l4wpay3k.cloudfront.net/terraria_gamepedia/8/88/Vile_Powder.png) | **Vile Powder** | 1 ![Silver Coins]() | At all times |
-| ![](https://i.imgur.com/36hVYnl.png) | **Duskweed Planter Box** | 1 ![Silver Coins]() | At all times |
-| ![](https://d1u5p3l4wpay3k.cloudfront.net/terraria_gamepedia/a/a6/Deathweed_Planter_Box.png?version=681b1c3ac67ec1b1713aa1f1e947becb) | **Deathweed Planter Box** | 1 ![Silver Coins]() | At all times |
-| ![](https://i.imgur.com/IK98nrn.png) | **Duskweed Seeds** | 80 ![Copper Coins]() | During the day |
-| ![](https://d1u5p3l4wpay3k.cloudfront.net/terraria_gamepedia/5/54/Deathweed_Seeds.png) | **Deathweed Seeds** | 80 ![Copper Coins]() | [Moon Phase](https://terraria.gamepedia.com/Moon_phase) 1 or during a Blood Moon |
-| ![](https://d1u5p3l4wpay3k.cloudfront.net/terraria_gamepedia/6/65/Corrupt_Grass_Wall.png) | **Corrupt Grass Wall** | 10 ![Copper Coins]() | At all times |
-| ![](https://d1u5p3l4wpay3k.cloudfront.net/terraria_gamepedia/f/fa/Ebonstone_Wall.png) | **Ebonstone Wall** | 10 ![Copper Coins]() | At all times |
-| ![](https://d1u5p3l4wpay3k.cloudfront.net/terraria_gamepedia/8/80/Corrupt_Seeds.png) | **Corrupt Seeds** | 5 ![Silver Coins]() | At all times in a Corrupt world |
-| ![](https://d1u5p3l4wpay3k.cloudfront.net/terraria_gamepedia/c/c9/Unholy_Water.png) | **Unholy Water** | 2 ![Silver Coins]() | At all times in a Corrupt world |
-| ![](https://i.imgur.com/XCw5WsZ.png) | **Shade Water** | 2 ![Silver Coins]() | At all times |
-| ![](https://i.imgur.com/2gTsn35.png) | **Tainted Water** | 3 ![Silver Coins]() | After Eater of Worlds has been defeated in a Corrupt world|
-| ![](https://d1u5p3l4wpay3k.cloudfront.net/terraria_gamepedia/8/80/Corrupt_Seeds.png) | **Corrupt Seeds** | 6 ![Silver Coins]() | After Skeletron has been defeated in a Crimson world |
-| ![](https://d1u5p3l4wpay3k.cloudfront.net/terraria_gamepedia/c/c9/Unholy_Water.png) | **Unholy Water** | 3 ![Silver Coins]() | After Skeletron has been defeated in a Crimson world |
-| ![]() | **Purple Ooze Pen** | 3 ![Gold Coins]() 75 ![Silver Coins]() | If the Dye Trader is present |
-| ![](https://d1u5p3l4wpay3k.cloudfront.net/terraria_gamepedia/b/b2/Cursed_Torch.png) | **Cursed Torch** | 3 ![Silver Coins]() | During [Hardmode](https://terraria.gamepedia.com/Hardmode) |
-| ![](https://d1u5p3l4wpay3k.cloudfront.net/terraria_gamepedia/1/19/Cursed_Flame.png) | **Cursed Flame** | 40 ![Silver Coins]() | During [Hardmode](https://terraria.gamepedia.com/Hardmode) at or below [Cavern](https://terraria.gamepedia.com/Cavern) Depth |
-| ![](https://d1u5p3l4wpay3k.cloudfront.net/terraria_gamepedia/0/02/Soul_of_Night.gif) | **Soul of Night** | 10 ![Silver Coins]() | During [Hardmode](https://terraria.gamepedia.com/Hardmode) at night, at or below [Cavern](https://terraria.gamepedia.com/Cavern) Depth |
-| ![](https://d1u5p3l4wpay3k.cloudfront.net/terraria_gamepedia/1/18/Blindfold.png) | **Blindfold** | 10 ![Gold Coins]() | During [Hardmode](https://terraria.gamepedia.com/Hardmode), [Moon Phase](https://terraria.gamepedia.com/Moon_phase) 1-2 |
-| ![](https://d1u5p3l4wpay3k.cloudfront.net/terraria_gamepedia/a/a4/Vitamins.png) | **Vitamins** | 10 ![Gold Coins]() | During [Hardmode](https://terraria.gamepedia.com/Hardmode), [Moon Phase](https://terraria.gamepedia.com/Moon_phase) 3-4 |
-| ![](https://d1u5p3l4wpay3k.cloudfront.net/terraria_gamepedia/1/16/Nazar.png) | **Nazar** | 10 ![Gold Coins]() | During [Hardmode](https://terraria.gamepedia.com/Hardmode), [Moon Phase](https://terraria.gamepedia.com/Moon_phase) 5-6 |
-| ![](https://d1u5p3l4wpay3k.cloudfront.net/terraria_gamepedia/1/14/Purple_Solution.png) | **Purple Solution** | 25 ![Silver Coins]() | After any [Mechanical Boss](https://terraria.gamepedia.com/Mechanical_Bosses) has been defeated |
-| ![](https://i.imgur.com/14t8zlU.png) | **Diluted Purple Solution** | 12 ![Silver Coins]() | After any [Mechanical Boss](https://terraria.gamepedia.com/Mechanical_Bosses) has been defeated |
-| ![](https://i.imgur.com/LovJt4u.png) | **Black Blood** | 2 ![Gold Coins]() | During Hardmode, when Maniac is present and Plantera has been defeated |
+| ![](https://d1u5p3l4wpay3k.cloudfront.net/terraria_gamepedia/0/04/Rotten_Chunk.png) | **Rotten Chunk** | 10 ![Copper Coins](https://i.imgur.com/pjRtpVm.png) | At all times |
+| ![](https://d1u5p3l4wpay3k.cloudfront.net/terraria_gamepedia/2/23/Worm_Tooth.png) | **Worm Tooth** | 1 ![Silver Coins](https://i.imgur.com/9jhvX78.png) | At all times |
+| ![](https://d1u5p3l4wpay3k.cloudfront.net/terraria_gamepedia/8/88/Vile_Powder.png) | **Vile Powder** | 1 ![Silver Coins](https://i.imgur.com/9jhvX78.png) | At all times |
+| ![](https://i.imgur.com/36hVYnl.png) | **Duskweed Planter Box** | 1 ![Silver Coins](https://i.imgur.com/9jhvX78.png) | At all times |
+| ![](https://d1u5p3l4wpay3k.cloudfront.net/terraria_gamepedia/a/a6/Deathweed_Planter_Box.png?version=681b1c3ac67ec1b1713aa1f1e947becb) | **Deathweed Planter Box** | 1 ![Silver Coins](https://i.imgur.com/9jhvX78.png) | At all times |
+| ![](https://i.imgur.com/IK98nrn.png) | **Duskweed Seeds** | 80 ![Copper Coins](https://i.imgur.com/pjRtpVm.png) | During the day |
+| ![](https://d1u5p3l4wpay3k.cloudfront.net/terraria_gamepedia/5/54/Deathweed_Seeds.png) | **Deathweed Seeds** | 80 ![Copper Coins](https://i.imgur.com/pjRtpVm.png) | [Moon Phase](https://terraria.gamepedia.com/Moon_phase) 1 or during a Blood Moon |
+| ![](https://d1u5p3l4wpay3k.cloudfront.net/terraria_gamepedia/6/65/Corrupt_Grass_Wall.png) | **Corrupt Grass Wall** | 10 ![Copper Coins](https://i.imgur.com/pjRtpVm.png) | At all times |
+| ![](https://d1u5p3l4wpay3k.cloudfront.net/terraria_gamepedia/f/fa/Ebonstone_Wall.png) | **Ebonstone Wall** | 10 ![Copper Coins](https://i.imgur.com/pjRtpVm.png) | At all times |
+| ![](https://d1u5p3l4wpay3k.cloudfront.net/terraria_gamepedia/8/80/Corrupt_Seeds.png) | **Corrupt Seeds** | 5 ![Silver Coins](https://i.imgur.com/9jhvX78.png) | At all times in a Corrupt world |
+| ![](https://d1u5p3l4wpay3k.cloudfront.net/terraria_gamepedia/c/c9/Unholy_Water.png) | **Unholy Water** | 2 ![Silver Coins](https://i.imgur.com/9jhvX78.png) | At all times in a Corrupt world |
+| ![](https://i.imgur.com/XCw5WsZ.png) | **Shade Water** | 2 ![Silver Coins](https://i.imgur.com/9jhvX78.png) | At all times |
+| ![](https://i.imgur.com/2gTsn35.png) | **Tainted Water** | 3 ![Silver Coins](https://i.imgur.com/9jhvX78.png) | After Eater of Worlds has been defeated in a Corrupt world|
+| ![](https://d1u5p3l4wpay3k.cloudfront.net/terraria_gamepedia/8/80/Corrupt_Seeds.png) | **Corrupt Seeds** | 6 ![Silver Coins](https://i.imgur.com/9jhvX78.png) | After Skeletron has been defeated in a Crimson world |
+| ![](https://d1u5p3l4wpay3k.cloudfront.net/terraria_gamepedia/c/c9/Unholy_Water.png) | **Unholy Water** | 3 ![Silver Coins](https://i.imgur.com/9jhvX78.png) | After Skeletron has been defeated in a Crimson world |
+| ![]() | **Purple Ooze Pen** | 3 ![Gold Coins](https://i.imgur.com/rIMFSGV.png) 75 ![Silver Coins](https://i.imgur.com/9jhvX78.png) | If the Dye Trader is present |
+| ![](https://d1u5p3l4wpay3k.cloudfront.net/terraria_gamepedia/b/b2/Cursed_Torch.png) | **Cursed Torch** | 3 ![Silver Coins](https://i.imgur.com/9jhvX78.png) | During [Hardmode](https://terraria.gamepedia.com/Hardmode) |
+| ![](https://d1u5p3l4wpay3k.cloudfront.net/terraria_gamepedia/1/19/Cursed_Flame.png) | **Cursed Flame** | 40 ![Silver Coins](https://i.imgur.com/9jhvX78.png) | During [Hardmode](https://terraria.gamepedia.com/Hardmode) at or below [Cavern](https://terraria.gamepedia.com/Cavern) Depth |
+| ![](https://d1u5p3l4wpay3k.cloudfront.net/terraria_gamepedia/0/02/Soul_of_Night.gif) | **Soul of Night** | 10 ![Silver Coins](https://i.imgur.com/9jhvX78.png) | During [Hardmode](https://terraria.gamepedia.com/Hardmode) at night, at or below [Cavern](https://terraria.gamepedia.com/Cavern) Depth |
+| ![](https://d1u5p3l4wpay3k.cloudfront.net/terraria_gamepedia/1/18/Blindfold.png) | **Blindfold** | 10 ![Gold Coins](https://i.imgur.com/rIMFSGV.png) | During [Hardmode](https://terraria.gamepedia.com/Hardmode), [Moon Phase](https://terraria.gamepedia.com/Moon_phase) 1-2 |
+| ![](https://d1u5p3l4wpay3k.cloudfront.net/terraria_gamepedia/a/a4/Vitamins.png) | **Vitamins** | 10 ![Gold Coins](https://i.imgur.com/rIMFSGV.png) | During [Hardmode](https://terraria.gamepedia.com/Hardmode), [Moon Phase](https://terraria.gamepedia.com/Moon_phase) 3-4 |
+| ![](https://d1u5p3l4wpay3k.cloudfront.net/terraria_gamepedia/1/16/Nazar.png) | **Nazar** | 10 ![Gold Coins](https://i.imgur.com/rIMFSGV.png) | During [Hardmode](https://terraria.gamepedia.com/Hardmode), [Moon Phase](https://terraria.gamepedia.com/Moon_phase) 5-6 |
+| ![](https://d1u5p3l4wpay3k.cloudfront.net/terraria_gamepedia/1/14/Purple_Solution.png) | **Purple Solution** | 25 ![Silver Coins](https://i.imgur.com/9jhvX78.png) | After any [Mechanical Boss](https://terraria.gamepedia.com/Mechanical_Bosses) has been defeated |
+| ![](https://i.imgur.com/14t8zlU.png) | **Diluted Purple Solution** | 12 ![Silver Coins](https://i.imgur.com/9jhvX78.png) | After any [Mechanical Boss](https://terraria.gamepedia.com/Mechanical_Bosses) has been defeated |
+| ![](https://i.imgur.com/LovJt4u.png) | **Black Blood** | 2 ![Gold Coins](https://i.imgur.com/rIMFSGV.png) | During Hardmode, when Maniac is present and Plantera has been defeated |
 </details>
 </details>
 
@@ -677,29 +677,30 @@ The **Maniac** is an NPC that moves into a vacant house built in the Carnage bio
 
 | Image  | Name | Cost | Availability |
 | :---: | :---: | :---: | --- |
-| ![](https://d1u5p3l4wpay3k.cloudfront.net/terraria_gamepedia/f/f2/Vertebrae.png) | **Vertebrae** | 10 ![Copper Coins]() | At all times |
-| ![](https://d1u5p3l4wpay3k.cloudfront.net/terraria_gamepedia/d/d2/Vicious_Powder.png) | **Vicious Powder** | 1 ![Silver Coins]() | At all times |
-| ![](https://i.imgur.com/QsmKsnd.png) | **Duskweed Planter Box** | 1 ![Silver Coins]() | At all times |
-| ![](https://d1u5p3l4wpay3k.cloudfront.net/terraria_gamepedia/4/48/Crimsonweed_Planter_Box.png?version=06e965e4f663f632eabe259949666205) | **Deathweed Planter Box** | 1 ![Silver Coins]() | At all times |
-| ![](https://i.imgur.com/IK98nrn.png) | **Duskweed Seeds** | 80 ![Copper Coins]() | During the day |
-| ![](https://d1u5p3l4wpay3k.cloudfront.net/terraria_gamepedia/5/54/Deathweed_Seeds.png) | **Deathweed Seeds** | 80 ![Copper Coins]() | [Moon Phase](https://terraria.gamepedia.com/Moon_phase) 1 |
-| ![](https://d1u5p3l4wpay3k.cloudfront.net/terraria_gamepedia/8/85/Crimson_Grass_Wall.png) | **Crimson Grass Wall** | 10 ![Copper Coins]() | At all times |
-| ![](https://d1u5p3l4wpay3k.cloudfront.net/terraria_gamepedia/0/0c/Crimstone_Wall.png) | **Crimstone Wall** | 10 ![Copper Coins]() | At all times |
-| ![](https://d1u5p3l4wpay3k.cloudfront.net/terraria_gamepedia/d/d3/Crimson_Seeds.png) | **Crimson Seeds** | 5 ![Silver Coins]() | At all times in a Crimson world |
-| ![](https://d1u5p3l4wpay3k.cloudfront.net/terraria_gamepedia/e/ec/Blood_Water.png) | **Blood Water** | 2 ![Silver Coins]() | At all times in a Crimson world |
-| ![](https://i.imgur.com/2gTsn35.png) | **Tainted Water** | 2 ![Silver Coins]() | At all times |
-| ![](https://i.imgur.com/XCw5WsZ.png) | **Shade Water** | 3 ![Silver Coins]() | After Brain of Cthulhu has been defeated in a Crimson world|
-| ![](https://d1u5p3l4wpay3k.cloudfront.net/terraria_gamepedia/d/d3/Crimson_Seeds.png) | **Crimson Seeds** | 6 ![Silver Coins]() | After Skeletron has been defeated in a Corrupt world |
-| ![](https://d1u5p3l4wpay3k.cloudfront.net/terraria_gamepedia/e/ec/Blood_Water.png) | **Blood Water** | 3 ![Silver Coins]() | After Skeletron has been defeated in a Corrupt world |
-| ![]() | **Purple Ooze Pen** | 3 ![Gold Coins]() 75 ![Silver Coins]() | If the Dye Trader is present |
-| ![](https://d1u5p3l4wpay3k.cloudfront.net/terraria_gamepedia/e/ef/Ichor_Torch.png) | **Ichor Torch** | 3 ![Silver Coins]() | During [Hardmode](https://terraria.gamepedia.com/Hardmode) |
-| ![](https://d1u5p3l4wpay3k.cloudfront.net/terraria_gamepedia/4/47/Ichor.png) | **Ichor** | 45 ![Silver Coins]() | During [Hardmode](https://terraria.gamepedia.com/Hardmode) at or below [Cavern](https://terraria.gamepedia.com/Cavern) Depth |
-| ![](https://d1u5p3l4wpay3k.cloudfront.net/terraria_gamepedia/0/02/Soul_of_Night.gif) | **Soul of Night** | 10 ![Silver Coins]() | During [Hardmode](https://terraria.gamepedia.com/Hardmode) at night, at or below [Cavern](https://terraria.gamepedia.com/Cavern) Depth |
-| ![](https://d1u5p3l4wpay3k.cloudfront.net/terraria_gamepedia/1/18/Blindfold.png) | **Blindfold** | 10 ![Gold Coins]() | During [Hardmode](https://terraria.gamepedia.com/Hardmode), [Moon Phase](https://terraria.gamepedia.com/Moon_phase) 3-4 |
-| ![](https://d1u5p3l4wpay3k.cloudfront.net/terraria_gamepedia/a/a4/Vitamins.png) | **Vitamins** | 10 ![Gold Coins]() | During [Hardmode](https://terraria.gamepedia.com/Hardmode), [Moon Phase](https://terraria.gamepedia.com/Moon_phase) 5-6 |
-| ![](https://d1u5p3l4wpay3k.cloudfront.net/terraria_gamepedia/1/16/Nazar.png) | **Nazar** | 10 ![Gold Coins]() | During [Hardmode](https://terraria.gamepedia.com/Hardmode), [Moon Phase](https://terraria.gamepedia.com/Moon_phase) 7-8 |
-| ![](https://d1u5p3l4wpay3k.cloudfront.net/terraria_gamepedia/5/5d/Red_Solution.png) | **Red Solution** | 25 ![Silver Coins]() | After any [Mechanical Boss](https://terraria.gamepedia.com/Mechanical_Bosses) has been defeated |
-| ![](https://i.imgur.com/TVsZsBD.png) | **Diluted Red Solution** | 12 ![Silver Coins]() | After any [Mechanical Boss](https://terraria.gamepedia.com/Mechanical_Bosses) has been defeated |
-| ![](https://i.imgur.com/LovJt4u.png) | **Black Blood** | 2 ![Gold Coins]() | During Hardmode, when Kishin is present and Plantera has been defeated |
+| ![](https://d1u5p3l4wpay3k.cloudfront.net/terraria_gamepedia/f/f2/Vertebrae.png) | **Vertebrae** | 10 ![Copper Coins](https://i.imgur.com/pjRtpVm.png) | At all times |
+| ![](https://d1u5p3l4wpay3k.cloudfront.net/terraria_gamepedia/d/d2/Vicious_Powder.png) | **Vicious Powder** | 1 ![Silver Coins](https://i.imgur.com/9jhvX78.png) | At all times |
+| ![](https://i.imgur.com/QsmKsnd.png) | **Duskweed Planter Box** | 1 ![Silver Coins](https://i.imgur.com/9jhvX78.png) | At all times |
+| ![](https://d1u5p3l4wpay3k.cloudfront.net/terraria_gamepedia/4/48/Crimsonweed_Planter_Box.png?version=06e965e4f663f632eabe259949666205) | **Deathweed Planter Box** | 1 ![Silver Coins](https://i.imgur.com/9jhvX78.png) | At all times |
+| ![](https://i.imgur.com/IK98nrn.png) | **Duskweed Seeds** | 80 ![Copper Coins](https://i.imgur.com/pjRtpVm.png) | During the day |
+| ![](https://d1u5p3l4wpay3k.cloudfront.net/terraria_gamepedia/5/54/Deathweed_Seeds.png) | **Deathweed Seeds** | 80 ![Copper Coins](https://i.imgur.com/pjRtpVm.png) | [Moon Phase](https://terraria.gamepedia.com/Moon_phase) 1 |
+| ![](https://d1u5p3l4wpay3k.cloudfront.net/terraria_gamepedia/8/85/Crimson_Grass_Wall.png) | **Crimson Grass Wall** | 10 ![Copper Coins](https://i.imgur.com/pjRtpVm.png) | At all times |
+| ![](https://d1u5p3l4wpay3k.cloudfront.net/terraria_gamepedia/0/0c/Crimstone_Wall.png) | **Crimstone Wall** | 10 ![Copper Coins](https://i.imgur.com/pjRtpVm.png) | At all times |
+| ![](https://d1u5p3l4wpay3k.cloudfront.net/terraria_gamepedia/d/d3/Crimson_Seeds.png) | **Crimson Seeds** | 5 ![Silver Coins](https://i.imgur.com/9jhvX78.png) | At all times in a Crimson world |
+| ![](https://d1u5p3l4wpay3k.cloudfront.net/terraria_gamepedia/e/ec/Blood_Water.png) | **Blood Water** | 2 ![Silver Coins](https://i.imgur.com/9jhvX78.png) | At all times in a Crimson world |
+| ![](https://i.imgur.com/2gTsn35.png) | **Tainted Water** | 2 ![Silver Coins](https://i.imgur.com/9jhvX78.png) | At all times |
+| ![](https://i.imgur.com/XCw5WsZ.png) | **Shade Water** | 3 ![Silver Coins](https://i.imgur.com/9jhvX78.png) | After Brain of Cthulhu has been defeated in a Crimson world|
+| ![](https://d1u5p3l4wpay3k.cloudfront.net/terraria_gamepedia/d/d3/Crimson_Seeds.png) | **Crimson Seeds** | 6 ![Silver Coins](https://i.imgur.com/9jhvX78.png) | After Skeletron has been defeated in a Corrupt world |
+| ![](https://d1u5p3l4wpay3k.cloudfront.net/terraria_gamepedia/e/ec/Blood_Water.png) | **Blood Water** | 3 ![Silver Coins](https://i.imgur.com/9jhvX78.png) | After Skeletron has been defeated in a Corrupt world |
+| ![]() | **Purple Ooze Pen** | 3 ![Gold Coins](https://i.imgur.com/rIMFSGV.png) 75 ![Silver Coins](https://i.imgur.com/9jhvX78.png) | If the Dye Trader is present |
+| ![](https://d1u5p3l4wpay3k.cloudfront.net/terraria_gamepedia/e/ef/Ichor_Torch.png) | **Ichor Torch** | 3 ![Silver Coins](https://i.imgur.com/9jhvX78.png) | During [Hardmode](https://terraria.gamepedia.com/Hardmode) |
+| ![](https://d1u5p3l4wpay3k.cloudfront.net/terraria_gamepedia/4/47/Ichor.png) | **Ichor** | 45 ![Silver Coins](https://i.imgur.com/9jhvX78.png) | During [Hardmode](https://terraria.gamepedia.com/Hardmode) at or below [Cavern](https://terraria.gamepedia.com/Cavern) Depth |
+| ![](https://d1u5p3l4wpay3k.cloudfront.net/terraria_gamepedia/0/02/Soul_of_Night.gif) | **Soul of Night** | 10 ![Silver Coins](https://i.imgur.com/9jhvX78.png) | During [Hardmode](https://terraria.gamepedia.com/Hardmode) at night, at or below [Cavern](https://terraria.gamepedia.com/Cavern) Depth |
+| ![](https://d1u5p3l4wpay3k.cloudfront.net/terraria_gamepedia/1/18/Blindfold.png) | **Blindfold** | 10 ![Gold Coins](https://i.imgur.com/rIMFSGV.png) | During [Hardmode](https://terraria.gamepedia.com/Hardmode), [Moon Phase](https://terraria.gamepedia.com/Moon_phase) 3-4 |
+| ![](https://d1u5p3l4wpay3k.cloudfront.net/terraria_gamepedia/a/a4/Vitamins.png) | **Vitamins** | 10 ![Gold Coins](https://i.imgur.com/rIMFSGV.png) | During [Hardmode](https://terraria.gamepedia.com/Hardmode), [Moon Phase](https://terraria.gamepedia.com/Moon_phase) 5-6 |
+| ![](https://d1u5p3l4wpay3k.cloudfront.net/terraria_gamepedia/1/16/Nazar.png) | **Nazar** | 10 ![Gold Coins](https://i.imgur.com/rIMFSGV.png) | During [Hardmode](https://terraria.gamepedia.com/Hardmode), [Moon Phase](https://terraria.gamepedia.com/Moon_phase) 7-8 |
+| ![](https://d1u5p3l4wpay3k.cloudfront.net/terraria_gamepedia/5/5d/Red_Solution.png) | **Red Solution** | 25 ![Silver Coins](https://i.imgur.com/9jhvX78.png) | After any [Mechanical Boss](https://terraria.gamepedia.com/Mechanical_Bosses) has been defeated |
+| ![](https://i.imgur.com/TVsZsBD.png) | **Diluted Red Solution** | 12 ![Silver Coins](https://i.imgur.com/9jhvX78.png) | After any [Mechanical Boss](https://terraria.gamepedia.com/Mechanical_Bosses) has been defeated |
+| ![](https://i.imgur.com/LovJt4u.png) | **Black Blood** | 2 ![Gold Coins](https://i.imgur.com/rIMFSGV.png) | During Hardmode, when Kishin is present and Plantera has been defeated |
 </details>
 </details>
+
