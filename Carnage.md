@@ -88,7 +88,7 @@ NPCs can live in Carnage, as Carnage tiles do not contribute to a house's "[Corr
 
 | Dropped | Placed | Name | Replaces |
 | :-----: | :----: | :--: | -------- |
-| ![](https://i.imgur.com/U3t9bEf.png) | ![](https://i.imgur.com/H9U6B9d.png) | **Carnalstone** | Stone or Crimstone
+| ![](https://i.imgur.com/rLYJCb4.png) | ![](https://i.imgur.com/COXLEr7.png) | **Carnalstone** | Stone or Crimstone
 | ![](https://i.imgur.com/ciqb2rb.png) | ![](https://i.imgur.com/gnssncx.png) | **Carnalsand** | Sand or Crimsand
 | ![]() | ![]() | **Hardened Carnalsand** | Hardened Sand or Hardened Crimsand
 | ![]() | ![]() | **Carnalsandstone** | Sandstone or Crimsandstone
