@@ -475,18 +475,18 @@ The **Traveling Chemist** is an NPC that randomly spawns on the Overworld. The T
 | ![]() | **Flask of Diatomite** | TBA | While in the [Jungle](https://terraria.gamepedia.com/Jungle) after [Queen Bee](https://terraria.gamepedia.com/Queen_Bee) has been defeated |
 | ![]() | **Flask of Liquid Air** | TBA | During a [Blood Moon](https://terraria.gamepedia.com/Blood_Moon) |
 | ![]() | **Flask of Acid** | TBA | While in the [Jungle](https://terraria.gamepedia.com/Jungle) after [Golem](https://terraria.gamepedia.com/Golem) has been defeated |
-| ![](https://d1u5p3l4wpay3k.cloudfront.net/terraria_gamepedia/4/4e/Yellow_Torch.png?version=3b29f0efe0eb95da95290b9778f91977) | **Yellow Torch** | 1 ![Silver Coin]()| Day, while no other [torch](https://terraria.gamepedia.com/Torch) is being sold |
-| ![]() | **Brown Torch** | 1 ![Silver Coin]()| Night, while no other [torch](https://terraria.gamepedia.com/Torch) is being sold |
-| ![](https://d1u5p3l4wpay3k.cloudfront.net/terraria_gamepedia/d/d4/Orange_Torch.png?version=aaa222d77837033d72ab4a5c10398882) | **Orange Torch** | 1 ![Silver Coin]()| Day, while in the [Desert](https://terraria.gamepedia.com/Desert) |
-| ![]() | **Lime Torch** | 1 ![Silver Coin]()| Night, while in the [Desert](https://terraria.gamepedia.com/Desert) |
-| ![](https://d1u5p3l4wpay3k.cloudfront.net/terraria_gamepedia/8/83/Blue_Torch.png?version=736701c3bdea78d8810ac872349c8ff7) | **Blue Torch** | 1 ![Silver Coin]()| Day, while in the [Snow Biome](https://terraria.gamepedia.com/Snow_biome) |
-| ![]() | **Cyan Torch** | 1 ![Silver Coin]()| Night, while in the [Snow Biome](https://terraria.gamepedia.com/Snow_biome) |
-| ![](https://d1u5p3l4wpay3k.cloudfront.net/terraria_gamepedia/f/fb/Purple_Torch.png?version=9141ec78392da126f4b5fe6460ecf571) | **Purple Torch** | 1 ![Silver Coin]() |
-| ![](https://d1u5p3l4wpay3k.cloudfront.net/terraria_gamepedia/8/83/Red_Torch.png?version=3e6ca3250a0abe5065daa66493306283) | **Red Torch** | 1 ![Silver Coin]()| While in the [Crimson](https://terraria.gamepedia.com/Crimson) |
-| ![](https://d1u5p3l4wpay3k.cloudfront.net/terraria_gamepedia/2/2e/Green_Torch.png?version=98967d864b148e48e0a3f7f3ef7c9ed6) | **Green Torch** | 1 ![Silver Coin]()| Day, while in the [Jungle](https://terraria.gamepedia.com/Jungle) |
-| ![]() | **Teal Torch** | 1 ![Silver Coin]()| Night, while in the [Jungle](https://terraria.gamepedia.com/Jungle) |
-| ![](https://d1u5p3l4wpay3k.cloudfront.net/terraria_gamepedia/2/2b/White_Torch.png?version=95b92fc678dafc76625ea5c44a3a21df) | **White Torch** | 1 ![Silver Coin]()| During a Full Moon or a Blood Moon |
-| ![]() | **Gray Torch** | 1 ![Silver Coin]()| During a New Moon or an Eclipse |
+| ![](https://d1u5p3l4wpay3k.cloudfront.net/terraria_gamepedia/4/4e/Yellow_Torch.png?version=3b29f0efe0eb95da95290b9778f91977) | **Yellow Torch** | 1 ![Silver Coin](https://i.imgur.com/9jhvX78.png) | Day, while no other [torch](https://terraria.gamepedia.com/Torch) is being sold |
+| ![]() | **Brown Torch** | 1 ![Silver Coin](https://i.imgur.com/9jhvX78.png) | Night, while no other [torch](https://terraria.gamepedia.com/Torch) is being sold |
+| ![](https://d1u5p3l4wpay3k.cloudfront.net/terraria_gamepedia/d/d4/Orange_Torch.png?version=aaa222d77837033d72ab4a5c10398882) | **Orange Torch** | 1 ![Silver Coin](https://i.imgur.com/9jhvX78.png) | Day, while in the [Desert](https://terraria.gamepedia.com/Desert) |
+| ![]() | **Lime Torch** | 1 ![Silver Coin](https://i.imgur.com/9jhvX78.png) | Night, while in the [Desert](https://terraria.gamepedia.com/Desert) |
+| ![](https://d1u5p3l4wpay3k.cloudfront.net/terraria_gamepedia/8/83/Blue_Torch.png?version=736701c3bdea78d8810ac872349c8ff7) | **Blue Torch** | 1 ![Silver Coin](https://i.imgur.com/9jhvX78.png) | Day, while in the [Snow Biome](https://terraria.gamepedia.com/Snow_biome) |
+| ![]() | **Cyan Torch** | 1 ![Silver Coin](https://i.imgur.com/9jhvX78.png) | Night, while in the [Snow Biome](https://terraria.gamepedia.com/Snow_biome) |
+| ![](https://d1u5p3l4wpay3k.cloudfront.net/terraria_gamepedia/f/fb/Purple_Torch.png?version=9141ec78392da126f4b5fe6460ecf571) | **Purple Torch** | 1 ![Silver Coin](https://i.imgur.com/9jhvX78.png) |
+| ![](https://d1u5p3l4wpay3k.cloudfront.net/terraria_gamepedia/8/83/Red_Torch.png?version=3e6ca3250a0abe5065daa66493306283) | **Red Torch** | 1 ![Silver Coin](https://i.imgur.com/9jhvX78.png) | While in the [Crimson](https://terraria.gamepedia.com/Crimson) |
+| ![](https://d1u5p3l4wpay3k.cloudfront.net/terraria_gamepedia/2/2e/Green_Torch.png?version=98967d864b148e48e0a3f7f3ef7c9ed6) | **Green Torch** | 1 ![Silver Coin](https://i.imgur.com/9jhvX78.png) | Day, while in the [Jungle](https://terraria.gamepedia.com/Jungle) |
+| ![]() | **Teal Torch** | 1 ![Silver Coin](https://i.imgur.com/9jhvX78.png) | Night, while in the [Jungle](https://terraria.gamepedia.com/Jungle) |
+| ![](https://d1u5p3l4wpay3k.cloudfront.net/terraria_gamepedia/2/2b/White_Torch.png?version=95b92fc678dafc76625ea5c44a3a21df) | **White Torch** | 1 ![Silver Coin](https://i.imgur.com/9jhvX78.png) | During a Full Moon or a Blood Moon |
+| ![]() | **Gray Torch** | 1 ![Silver Coin](https://i.imgur.com/9jhvX78.png) | During a New Moon or an Eclipse |
 </details>
 </details>
 
@@ -703,5 +703,6 @@ The **Maniac** is an NPC that moves into a vacant house built in the Carnage bio
 | ![](https://i.imgur.com/LovJt4u.png) | **Black Blood** | 2 ![Gold Coins](https://i.imgur.com/rIMFSGV.png) | During Hardmode, when Kishin is present and Plantera has been defeated |
 </details>
 </details>
+
 
 
