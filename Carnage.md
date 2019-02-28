@@ -43,8 +43,8 @@ NPCs can live in Carnage, as Carnage tiles do not contribute to a house's "[Corr
 
 | Image | Name | Value | Chance | Notes |
 | :---: | :--: | :---: | :----: | ----- |
-| ![](https://d1u5p3l4wpay3k.cloudfront.net/terraria_gamepedia/9/9d/Hemopiranha.png?version=5ca1fee30975c1119b2831b382c43cd8) | **Hemopiranha** | 15 ![Silver Coin](https://d1u5p3l4wpay3k.cloudfront.net/terraria_gamepedia/4/4e/Silver_Coin.png?version=ef6f4e800d43064edf4b37feb40e8fe7) | 1:7 | Used in [Rage Potion](https://terraria.gamepedia.com/Rage_Potion) |
-| ![](https://d1u5p3l4wpay3k.cloudfront.net/terraria_gamepedia/c/cc/Crimson_Tigerfish.png?version=4166c4e926caf2da0121747fca66ef96) | **Crimson Tigerfish** | 7 ![Silver Coin](https://d1u5p3l4wpay3k.cloudfront.net/terraria_gamepedia/4/4e/Silver_Coin.png?version=ef6f4e800d43064edf4b37feb40e8fe7) 50 ![Copper Coin](https://d1u5p3l4wpay3k.cloudfront.net/terraria_gamepedia/4/43/Copper_Coin.png?version=2f785f0e29f3f6fc551c874e5e7f5f82) | 1:5 | Used in [Heartreach Potion](https://terraria.gamepedia.com/Heartreach_Potion) |
+| ![](https://d1u5p3l4wpay3k.cloudfront.net/terraria_gamepedia/9/9d/Hemopiranha.png?version=5ca1fee30975c1119b2831b382c43cd8) | **Hemopiranha** | 15 ![Silver Coin](https://i.imgur.com/9jhvX78.png) | 1:7 | Used in [Rage Potion](https://terraria.gamepedia.com/Rage_Potion) |
+| ![](https://d1u5p3l4wpay3k.cloudfront.net/terraria_gamepedia/c/cc/Crimson_Tigerfish.png?version=4166c4e926caf2da0121747fca66ef96) | **Crimson Tigerfish** | 7 ![Silver Coin](https://i.imgur.com/9jhvX78.png) 50 ![Copper Coin](https://i.imgur.com/pjRtpVm.png) | 1:5 | Used in [Heartreach Potion](https://terraria.gamepedia.com/Heartreach_Potion) |
 </details>
 
 ### Hardmode
@@ -52,7 +52,7 @@ NPCs can live in Carnage, as Carnage tiles do not contribute to a house's "[Corr
 
 | Image | Name | Value | Chance | Notes |
 | :---: | :--: | :---: | :----: | ----- |
-| ![](https://d1u5p3l4wpay3k.cloudfront.net/terraria_gamepedia/9/98/Bladetongue.png?version=6dac73c1cc3b0ccaae95ecee515e66b8) | **Bladetongue** | 4 ![Gold Coin](https://d1u5p3l4wpay3k.cloudfront.net/terraria_gamepedia/1/1f/Gold_Coin.png?version=1d8ff35fcbace590318c748278310663) | 1:200 | Used as melee [weapon](https://terraria.gamepedia.com/Bladetongue) |
+| ![](https://d1u5p3l4wpay3k.cloudfront.net/terraria_gamepedia/9/98/Bladetongue.png?version=6dac73c1cc3b0ccaae95ecee515e66b8) | **Bladetongue** | 4 ![Gold Coin](https://i.imgur.com/rIMFSGV.png) | 1:200 | Used as melee [weapon](https://terraria.gamepedia.com/Bladetongue) |
 </details>
 </details>
 
