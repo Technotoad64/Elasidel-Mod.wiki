@@ -58,21 +58,21 @@
 
 ### Heart of the Crypt
 <details>
-The Heart of the Crypt is an accessory that removes auto-reuse, sets all weapons' base damage to an amount dependent on boss progression, sets all weapons' use time to 10, and reduces all damage by 99%, but increases all damage by 100% if the player clicks and the time since their most recent previous click is within 25% of (1/60x), where x is the beats-per-minute of the music track currently playing.
+The Heart of the Crypt is an accessory that removes auto-reuse, sets all weapons' base damage to an amount dependent on boss progression, sets all weapons' use time to 10, and reduces all damage by 99%, but increases all damage by 100% if the player clicks and the time since their most recent previous click is within 25% of (1/60x), where x is the beats-per-minute of the music track currently playing. Both left and right click count as a "click", whether they make anything happen or not.
 
 
 | Image  | Worn | Name | Effect | Obtaining | Notes |
 | :----: | :--: | :--: | ------ | --------- | ----- |
-| ![]() | ![]() | **Heart of the Crypt** | Attacks must follow the music's rhythm | Crafted for free at an [Altar](https://terraria.gamepedia.com/Altar) | See above |
+| ![]() | ![]() | **Heart of the Crypt** | Weapons buffed per bosses beaten, but must follow music's rhythm | Crafted from  a [Life Crystal](https://terraria.gamepedia.com/Life_Crystal) at an [Altar](https://terraria.gamepedia.com/Altar) | See above |
 
-The following is a list of Terraria's [music tracks](https://terraria.gamepedia.com/Music) and their beats per second.
+The following is a list of Terraria's [music tracks](https://terraria.gamepedia.com/Music) and their beats per minute.
 
 #### [Vanilla](https://terraria.gamepedia.com)
 
 <details>
 
-| Track Name | Beats per second | Plays: | Beats per minute |
-| ---------: | :--------------: | :----- | :--------------: |
+| Track Name | Beats per minute | Plays: |
+| ---------: | :--------------: | :----- |
 | Overworld Day | 2.49 | [Forest](https://terraria.gamepedia.com/Forest), Day |
 | Eerie | 1.68 | [Meteorite](https://terraria.gamepedia.com/Meteorite_(biome)), [Blood Moon](https://terraria.gamepedia.com/Blood_Moon)
 | Overworld Night | 2.03 | [Forest](https://terraria.gamepedia.com/Forest) and [Hallow](https://terraria.gamepedia.com/The_Hallow), Night |
