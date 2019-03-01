@@ -1,6 +1,7 @@
 Below is a list of all summoner-related content added in the Elasidel mod.
 
 ## Weapons
+<details>
 
 ### Stationary [AI](https://terraria.gamepedia.com/AI) (ID 0) minions (Sentries)
 <details>
@@ -62,8 +63,18 @@ Below is a list of all summoner-related content added in the Elasidel mod.
 ²The Slime Thrall, Fighter Thrall, Flying Thrall, Worm Thrall, Caster Thrall, Bat Thrall, Swimming Thrall, Hovering Thrall, Unicorn Thrall, and Tortoise Thrall [Buffs](https://github.com/Technotoad64/Elasidel-Mod/wiki/Buffs-and-Debuffs#buffs-from-summoner-staves) act as debuffs that prevent the use of the Enthrallment Staff to summon minions
 
 ³Killing an enemy with AIs 1 or 41 yields a Slime Thrall, AIs 3, 25, 38, 40, 42, and 107 yield a Fighter Thrall, AIs 2, 5, 10, 17, 49, 62, and 96 yield a Flying Thrall, AIs 6, 13, 19, and 103 yield a Worm Thrall, AIs 8 and 97 yield a Caster Thrall, AIs 14, 44, 56, 63, 74, 85, and 108 yield a Bat Thrall, AIs 16 and 18 yield a Swimming Thrall, AIs 22, 91, and 111 yield a Hovering Thrall, AIs 26 and 75 yield a Unicorn Thrall, and AIs 23 and 39 yield a Tortoise Thrall; enemies spawned from statues can still yield Thralls
-
 </details>
+</details>
+
+## Accessories
+<details>
+
+### Pre-Hardmode
+<details>
+
+| Image  | Worn | Name | Effect | Obtaining | Notes |
+| :----: | :--: | :--: | ------ | --------- | ----- |
+| ![]() | ![]() | **TBA** | Minions benefit from critical strike chance bonuses, but only last 7 seconds | Crafted from  a [Mana Crystal](https://terraria.gamepedia.com/Mana_Crystal) at an [Altar](https://terraria.gamepedia.com/Altar) |  |
 
 ## Armor
 <details>
