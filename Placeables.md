@@ -134,6 +134,9 @@ Crafted from 15 [**Wood**](Terraria.gamepedia.com/Wood) (any), 15 [**Wire**](htt
 | ![](https://i.imgur.com/rYpP4vx.png) | ![](https://i.imgur.com/TcuVunr.png) | Carnalsand Brick | 2 [Carnalstone](https://github.com/Technotoad64/Elasidel-Mod/wiki/Carnage#terrain) or [Carnalsand](https://github.com/Technotoad64/Elasidel-Mod/wiki/Carnage#terrain) at a [Furnace](https://terraria.gamepedia.com/Furnace)
 | ![](https://i.imgur.com/rLYJCb4.png) | ![](https://i.imgur.com/COXLEr7.png) | **Carnalstone** | Found in [Carnage](https://github.com/Technotoad64/Elasidel-Mod/wiki/Carnage#terrain) |
 | ![](https://i.imgur.com/4jfIFm8.png) | ![](https://i.imgur.com/qMprSaj.png) | **Penumbrawood** | Harvested from [Carnagetrees](https://github.com/Technotoad64/Elasidel-Mod/wiki/Carnage#vegetation) | [Material](https://github.com/Technotoad64/Elasidel-Mod/wiki/Crafting-Materials#pre-boss)
+| ![](https://i.imgur.com/Qtlxl1b.png) | ![](https://i.imgur.com/T1SMEk5.png) | **Xenocite Brick** | 5 from 3 stone blocks, 2 XM Cubes, and 1 MU |
+| ![](https://i.imgur.com/IXnR9u5.png) | ![](https://i.imgur.com/G8MQYJm.png) | **Resistant Xenocite Brick** | 5 from 3 stone blocks, 2 XM Cubes, and 1 Resistance MU |
+| ![](https://i.imgur.com/KuMlBYN.png) | ![](https://i.imgur.com/0fZV3a6.png) | **Enlightened Xenocite Brick** | 5 from 3 stone blocks, 2 XM Cubes, and 1 Enlightenment MU |
 </details>
 
 ## Banners
