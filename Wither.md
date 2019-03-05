@@ -87,7 +87,7 @@ NPCs can live in Wither, as Withered tiles do not contribute to a house's "[Corr
 | Dropped | Placed | Name | Replaces |
 | :-----: | :----: | :--: | -------- |
 | ![](https://i.imgur.com/ofFrXDr.png) | ![](https://i.imgur.com/CE0rmNo.png) | **Taupestone** | Stone or Ebonstone
-| ![](https://i.imgur.com/Inbf84A.png) | ![](https://i.imgur.com/QgriDbX.png) | **Taupesand** | Sand or Ebonsand
+| ![](https://i.imgur.com/oKK9rIa.png) | ![](https://i.imgur.com/B4k3Rf7.png) | **Taupesand** | Sand or Ebonsand
 | ![](https://i.imgur.com/HkHjMdM.png) | ![](https://i.imgur.com/oQqMzCO.png) | **Hardened Taupesand** | Hardened Sand or Hardened Ebonsand
 | ![](https://i.imgur.com/uaSGlQw.png) | ![](https://i.imgur.com/LNZlrGb.png) | **Taupesandstone** | Sandstone or Ebonsandstone
 | ![](https://i.imgur.com/9nSgSyi.png) | ![](https://i.imgur.com/ESR7Fgk.png) | **Purplish Ice** | Ice or Purple Ice
