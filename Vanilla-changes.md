@@ -24,7 +24,7 @@ Elasidel adds usefulness to shortswords by giving the player the ability to thro
 ## ![](https://gamepedia.cursecdn.com/terraria_gamepedia/5/59/Water_%28crafting_station%29.png?version=c546ee4d004c80cd73612856e464adc4) Wet debuff
 <details>
 
-Elasidel changes the role of the [Wet](https://terraria.gamepedia.com/Wet) debuff so that it's no longer merely cosmetic. If any enemy has the Wet debuff currently applied to them, they will receive and spread the  debuff to other enemies nearby, likewise with players.
+Elasidel changes the role of the [Wet](https://terraria.gamepedia.com/Wet) debuff so that it's no longer merely cosmetic. 
 
 The following apply the Wet debuff:
 * Being hit by a [Water Gun](https://terraria.gamepedia.com/Water_Gun) (like normal)
@@ -69,12 +69,28 @@ The Wet debuff has the following effects:
 | [![](https://d1u5p3l4wpay3k.cloudfront.net/terraria_gamepedia/2/26/Solar_Fragment.png?version=0903e62095ce6708ac9757084b3e59f1)](https://terraria.gamepedia.com/Solar_Fragment) [![](https://d1u5p3l4wpay3k.cloudfront.net/terraria_gamepedia/e/e0/Vortex_Fragment.png?version=10071d4aea4c9891ce8c715ac69e45f5)](https://terraria.gamepedia.com/Vortex_Fragment) [![](https://d1u5p3l4wpay3k.cloudfront.net/terraria_gamepedia/b/b0/Nebula_Fragment.png?version=8c7b61c7a399952d06c4c9f6af15880c)](https://terraria.gamepedia.com/Nebula_Fragment) [![](https://d1u5p3l4wpay3k.cloudfront.net/terraria_gamepedia/e/ec/Stardust_Fragment.png?version=7d97b4c94203a1ea589ff493fd891c00)](https://terraria.gamepedia.com/Stardust_Fragment) | **Pillar Fragments** | Three of any Lunar Fragment at an [Ancient Manipulator](https://terraria.gamepedia.com/Ancient_Manipulator)
 </details>
 
+## ![](https://c-7npsfqifvt0x24hbnfqfejbx2edvstfdeox2edpn.g00.gamepedia.com/g00/3_c-7ufssbsjb.hbnfqfejb.dpn_/c-7NPSFQIFVT0x24iuuqtx3ax2fx2fhbnfqfejb.dvstfdeo.dpnx2fufssbsjb_hbnfqfejbx2f8x2f83x2fHpmefo_Gjtijoh_Spe.qohx3fwfstjpox3d1de3407671f9eg4244015411cfce1d20x26j21d.nbslx3djnbhf_$/$/$/$/$) Angler Quest Rewards
+<details>
+
+Some rare fishing catches can be received as rewards from the Angler's fishing quests.
+
+| Image | Name | Chance |
+| :---: | :--: | :----: |
+| ![]() | **** | % |
+<details>
+
 ## ![](https://gamepedia.cursecdn.com/terraria_gamepedia/9/98/Map_Icon_Guide.png?version=32530f5fa37c747be60a75dbaa31473e) NPC Quotes
+<details>
+
+### Solar Flare
+<details>
+
+### Banes
 <details>
 
 | NPC | Quote | Condition |
 | --- | ----- | --------- |
-| **Wizard** | Did you know that sixty  ago, I invented the Magic Power Potion? I should've patented it like the Greater Mana Potion. | The player is carrying a Magic Power Potion, during day |
+| **Wizard** | Did you know that sixty years ago, I invented the Magic Power Potion? I should've patented it like the Greater Mana Potion. | The player is carrying a Magic Power Potion, during day |
 | **Guide** | Giant bulbous eye... it still can't find me somehow... what a loser, right? | Before defeating Eye of Cthulhu |
 | **Guide** | You can tell a Solar Flare has hit when the sun gets really bright. There is something about it that puts me in a *great* mood! | During a Solar Flare |
 | **Guide** | If you were to look up, you'd probably go blind right now, but who needs vision, right? | During a Solar Flare |
