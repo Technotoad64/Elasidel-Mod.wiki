@@ -142,6 +142,7 @@ The following is a list of Terraria's [music tracks](https://terraria.gamepedia.
 | ![](https://gamepedia.cursecdn.com/sacredtools_gamepedia_en/7/77/Music_Box_%28The_Dark_Guardian_of_Flames%29.png?version=9e835404a8e9d5ad575de0111bbc223f) | The Dark Guardian of Flames | 142 | [Araghur](https://sacredtools.gamepedia.com/Araghur,_the_Flare_Serpent) (second phase) |
 | ![](https://gamepedia.cursecdn.com/sacredtools_gamepedia_en/4/49/Music_Box_%28High_on_Selenium%29.png?version=631347570a8c302421128bb2fad89d9f) | High on Selenium | 181 | [The Lunarians](https://sacredtools.gamepedia.com/The_Lunarians) |
 | ![](https://gamepedia.cursecdn.com/sacredtools_gamepedia_en/f/f0/Music_Box_%28Midnight_Rhapsody%29.png?version=b323ec0b8cef86cc06bc66f0e0f0206e) | Duel of the Dark Flame | 154 | Erazor |
+</details>
 
 #### [Spirit](http://spiritmod.gamepedia.com)
 <details>
