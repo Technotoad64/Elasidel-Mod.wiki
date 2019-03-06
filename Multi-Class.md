@@ -73,17 +73,17 @@ The following is a list of Terraria's [music tracks](https://terraria.gamepedia.
 
 | Track Name | Beats per minute | Plays: |
 | ---------: | :--------------: | :----- |
-| Overworld Day | 2.49 | [Forest](https://terraria.gamepedia.com/Forest), Day |
-| Eerie | 1.68 | [Meteorite](https://terraria.gamepedia.com/Meteorite_(biome)), [Blood Moon](https://terraria.gamepedia.com/Blood_Moon)
-| Overworld Night | 2.03 | [Forest](https://terraria.gamepedia.com/Forest) and [Hallow](https://terraria.gamepedia.com/The_Hallow), Night |
-| Title Screen | 1.68 | Only from crafted [Music Box](https://terraria.gamepedia.com/Music_Boxes) |
-| Underground | 2.00 | [Underground](https://terraria.gamepedia.com/Underground), [Caverns](https://terraria.gamepedia.com/Cavern) |
-| Boss 1 | 2.34 | [King Slime](https://terraria.gamepedia.com/King_Slime), [Eye of Cthulhu](https://terraria.gamepedia.com/Eye_of_Cthulhu), [Eater of Worlds](https://terraria.gamepedia.com/Eater_of_Worlds), [Skeletron](https://terraria.gamepedia.com/Skeletron), [Skeletron Prime](https://terraria.gamepedia.com/Skeletron_Prime), [Duke Fishron](https://terraria.gamepedia.com/Duke_Fishron) |
-| Jungle | 1.67 | [Jungle](https://terraria.gamepedia.com/Jungle), [Underground Jungle](https://terraria.gamepedia.com/Underground_Jungle) |
-| Corruption | 1.72 | [Corruption](https://terraria.gamepedia.com/The_Corruption) |
-| Underground Corruption | 1.94 | [Underground Corruption](https://terraria.gamepedia.com/Underground_Corruption) |
-| The Hallow | 2.22 | [Hallow](https://terraria.gamepedia.com/The_Hallow) |
-| Boss 2 | 2.54 | [Wall of Flesh](https://terraria.gamepedia.com/Wall_of_Flesh), [The Twins](https://terraria.gamepedia.com/The_Twins) |
+| Overworld Day | 150 | [Forest](https://terraria.gamepedia.com/Forest), Day |
+| Eerie | 100 | [Meteorite](https://terraria.gamepedia.com/Meteorite_(biome)), [Blood Moon](https://terraria.gamepedia.com/Blood_Moon)
+| Overworld Night | 120 | [Forest](https://terraria.gamepedia.com/Forest) and [Hallow](https://terraria.gamepedia.com/The_Hallow), Night |
+| Title Screen | 100 | Only from crafted [Music Box](https://terraria.gamepedia.com/Music_Boxes) |
+| Underground | 120 | [Underground](https://terraria.gamepedia.com/Underground), [Caverns](https://terraria.gamepedia.com/Cavern) |
+| Boss 1 | 140 | [King Slime](https://terraria.gamepedia.com/King_Slime), [Eye of Cthulhu](https://terraria.gamepedia.com/Eye_of_Cthulhu), [Eater of Worlds](https://terraria.gamepedia.com/Eater_of_Worlds), [Skeletron](https://terraria.gamepedia.com/Skeletron), [Skeletron Prime](https://terraria.gamepedia.com/Skeletron_Prime), [Duke Fishron](https://terraria.gamepedia.com/Duke_Fishron) |
+| Jungle | 100 | [Jungle](https://terraria.gamepedia.com/Jungle), [Underground Jungle](https://terraria.gamepedia.com/Underground_Jungle) |
+| Corruption | 102 | [Corruption](https://terraria.gamepedia.com/The_Corruption) |
+| Underground Corruption | 116 | [Underground Corruption](https://terraria.gamepedia.com/Underground_Corruption) |
+| The Hallow | 132 | [Hallow](https://terraria.gamepedia.com/The_Hallow) |
+| Boss 2 | 152 | [Wall of Flesh](https://terraria.gamepedia.com/Wall_of_Flesh), [The Twins](https://terraria.gamepedia.com/The_Twins) |
 | Underground Hallow | 2.12 | [Underground Hallow](https://terraria.gamepedia.com/Underground_Hallow)|
 | Boss 3 | 1.54 | [The Destroyer](https://terraria.gamepedia.com/The_Destroyer), [Brain of Cthulhu](https://terraria.gamepedia.com/Brain_of_Cthulhu), [Frost Legion](https://terraria.gamepedia.com/Frost_Legion) |
 | Ocean | 1.55 | [Ocean](https://terraria.gamepedia.com/Ocean) |
