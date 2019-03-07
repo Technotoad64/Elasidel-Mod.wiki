@@ -1,4 +1,12 @@
 
+The Lavender Biome is a more difficult version of the Hallow, which generates within the Hallow after the defeat of Van Ghost, with the message *"The Hallow grows impatient."* The biome has a pale violet color scheme, with a theme of "poison, death, and curses".
+
+Although the Hallow still spreads as normal, the Elasidel Mod's changes to the Corruption's spread still apply to the Lavender. Lavender does not spread to any biome except Hallow, but Lavender will convert non-Hallow tiles to Hallow at a much faster rate than Hallow normally spreads itself. The Lavender's spread through the Hallow is not as fast as the Hallow's spread through purity.
+
+Lavender enemies are stronger than, but similar to, the Hallow's, but the spawn rates are higher, and [Hallowed Keys](https://terraria.gamepedia.com/Biome_Key) and [Souls of Light](https://terraria.gamepedia.com/Soul_of_Light) will drop at higher rates. 
+NPCs cannot live in Lavender, as Lavender tiles *do* contribute to a house's "[Corruption/Crimson rating](https://terraria.gamepedia.com/House#Location)", but they will still sell any items that they would sell in a Hallow biome if they present in it (such as through use of a King/Queen statue). 
+
+
 ## Lore
 
 <details>
@@ -10,14 +18,6 @@ Time passes. The purity remains. The corruption remains.
 
 What is the purpose of the Terrarian? The Terrarian preserves the purity. The Terrarian tolerates the corruption. The Terrarian keeps the Hallow from its righteous crusade. To destroy the corruption once and for all, the Hallow must destroy the Terrarian. This is a righteous sacrifice. To destroy the Terrarian, the Hallow must end its frivolous play. This is a time for war.
 </details>
-
-
-The Lavender Biome is a more difficult version of the Hallow, which generates within the Hallow after the defeat of Van Ghost, with the message *"The Hallow grows impatient."* The biome has a pale violet color scheme, with a theme of "poison, death, and curses".
-
-Although the Hallow still spreads as normal, the Elasidel Mod's changes to the Corruption's spread still apply to the Lavender. Lavender does not spread to any biome except Hallow, but Lavender will convert non-Hallow tiles to Hallow at a much faster rate than Hallow normally spreads itself. The Lavender's spread through the Hallow is not as fast as the Hallow's spread through purity.
-
-Lavender enemies are stronger than, but similar to, the Hallow's, but the spawn rates are higher, and [Hallowed Keys](https://terraria.gamepedia.com/Biome_Key) and [Souls of Light](https://terraria.gamepedia.com/Soul_of_Light) will drop at higher rates. 
-NPCs cannot live in Lavender, as Lavender tiles *do* contribute to a house's "[Corruption/Crimson rating](https://terraria.gamepedia.com/House#Location)", but they will still sell any items that they would sell in a Hallow biome if they present in it (such as through use of a King/Queen statue). 
 
 ## Enemies
 <details>
