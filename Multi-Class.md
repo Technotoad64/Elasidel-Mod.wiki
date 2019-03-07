@@ -97,21 +97,21 @@ The following is a list of Terraria's [music tracks](https://terraria.gamepedia.
 | Lihzahrd | 106 | [Jungle Temple](https://terraria.gamepedia.com/Jungle_Temple) |
 | Ice | 112 | [Snow](https://terraria.gamepedia.com/Snow_Biome)
 | Plantera | 100 | [Plantera](https://terraria.gamepedia.com/Plantera) | 
-| Dungeon | 1.90 | [Dungeon](https://terraria.gamepedia.com/Dungeon) |
-| Lunar Boss | 2.26 | [Lunar Events](https://terraria.gamepedia.com/Lunar_Events) |
-| Alternate Underground | 2.01 | [Underground](https://terraria.gamepedia.com/Underground), [Caverns](https://terraria.gamepedia.com/Cavern) |
-| Underground Crimson | 1.85 | [Underground Crimson](https://terraria.gamepedia.com/Underground_Crimson) |
-| Goblin Army | 1.68 | [Goblin Invasion](https://terraria.gamepedia.com/Goblin_Invasion) |
-| Moon Lord | 2.34 | [Moon Lord](https://terraria.gamepedia.com/Moon_Lord) |
+| Dungeon | 112 | [Dungeon](https://terraria.gamepedia.com/Dungeon) |
+| Lunar Boss | 135 | [Lunar Events](https://terraria.gamepedia.com/Lunar_Events) |
+| Alternate Underground | 120 | [Underground](https://terraria.gamepedia.com/Underground), [Caverns](https://terraria.gamepedia.com/Cavern) |
+| Underground Crimson | 110 | [Underground Crimson](https://terraria.gamepedia.com/Underground_Crimson) |
+| Goblin Army | 100 | [Goblin Invasion](https://terraria.gamepedia.com/Goblin_Invasion) |
+| Moon Lord | 140 | [Moon Lord](https://terraria.gamepedia.com/Moon_Lord) |
 | Underground Ice | 125 | [Underground Snow](https://terraria.gamepedia.com/Underground_Snow) |
-| Hell | 2.34 | [Underworld](https://terraria.gamepedia.com/The_Underworld) |
-| Boss 5 | 2.48 | [Queen Bee](https://terraria.gamepedia.com/Queen_Bee) |
-| Pirate Invasion | 2.21 | [Pirate Invasion](https://terraria.gamepedia.com/Pirate_Invasion) |
-| Martian Madness | 2.35 | [Martian Madness](https://terraria.gamepedia.com/Martian_Madness) |
-| Pumpkin Moon | 1.68 | [Pumpkin Moon](https://terraria.gamepedia.com/Pumpkin_Moon) |
-| Frost Moon | 2.12 | [Frost Moon](https://terraria.gamepedia.com/Frost_Moon) |
-| Desert | 2.50 | [Desert](https://terraria.gamepedia.com/Desert) |
-| Sandstorm | 2.28 | Desert, during a [Sandstorm](https://terraria.gamepedia.com/Sandstorm) |
+| Hell | 140 | [Underworld](https://terraria.gamepedia.com/The_Underworld) |
+| Boss 5 | 148 | [Queen Bee](https://terraria.gamepedia.com/Queen_Bee) |
+| Pirate Invasion | 132 | [Pirate Invasion](https://terraria.gamepedia.com/Pirate_Invasion) |
+| Martian Madness | 140 | [Martian Madness](https://terraria.gamepedia.com/Martian_Madness) |
+| Pumpkin Moon | 100 | [Pumpkin Moon](https://terraria.gamepedia.com/Pumpkin_Moon) |
+| Frost Moon | 126 | [Frost Moon](https://terraria.gamepedia.com/Frost_Moon) |
+| Desert | 150 | [Desert](https://terraria.gamepedia.com/Desert) |
+| Sandstorm | 136~137 | Desert, during a [Sandstorm](https://terraria.gamepedia.com/Sandstorm) |
 | Old One's Army | 2.26 | [Old One's Army](https://terraria.gamepedia.com/Old_One%27s_Army) |
 </details>
 
