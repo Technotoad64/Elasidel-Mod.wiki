@@ -73,46 +73,46 @@ The following is a list of Terraria's [music tracks](https://terraria.gamepedia.
 
 | Track Name | Beats per minute | Plays: |
 | ---------: | :--------------: | :----- |
-| Overworld Day | 150 | [Forest](https://terraria.gamepedia.com/Forest), Day |
-| Eerie | 100 | [Meteorite](https://terraria.gamepedia.com/Meteorite_(biome)), [Blood Moon](https://terraria.gamepedia.com/Blood_Moon)
-| Overworld Night | 120 | [Forest](https://terraria.gamepedia.com/Forest) and [Hallow](https://terraria.gamepedia.com/The_Hallow), Night |
-| Title Screen | 100 | Only from crafted [Music Box](https://terraria.gamepedia.com/Music_Boxes) |
-| Underground | 120 | [Underground](https://terraria.gamepedia.com/Underground), [Caverns](https://terraria.gamepedia.com/Cavern) |
-| Boss 1 | 140 | [King Slime](https://terraria.gamepedia.com/King_Slime), [Eye of Cthulhu](https://terraria.gamepedia.com/Eye_of_Cthulhu), [Eater of Worlds](https://terraria.gamepedia.com/Eater_of_Worlds), [Skeletron](https://terraria.gamepedia.com/Skeletron), [Skeletron Prime](https://terraria.gamepedia.com/Skeletron_Prime), [Duke Fishron](https://terraria.gamepedia.com/Duke_Fishron) |
-| Jungle | 100 | [Jungle](https://terraria.gamepedia.com/Jungle), [Underground Jungle](https://terraria.gamepedia.com/Underground_Jungle) |
-| Corruption | 102 | [Corruption](https://terraria.gamepedia.com/The_Corruption) |
-| Underground Corruption | 116 | [Underground Corruption](https://terraria.gamepedia.com/Underground_Corruption) |
-| The Hallow | 132 | [Hallow](https://terraria.gamepedia.com/The_Hallow) |
-| Boss 2 | 152 | [Wall of Flesh](https://terraria.gamepedia.com/Wall_of_Flesh), [The Twins](https://terraria.gamepedia.com/The_Twins) |
-| Underground Hallow | 127 | [Underground Hallow](https://terraria.gamepedia.com/Underground_Hallow)|
-| Boss 3 | 92 | [The Destroyer](https://terraria.gamepedia.com/The_Destroyer), [Brain of Cthulhu](https://terraria.gamepedia.com/Brain_of_Cthulhu), [Frost Legion](https://terraria.gamepedia.com/Frost_Legion) |
 | Ocean | 92 | [Ocean](https://terraria.gamepedia.com/Ocean) |
-| Eclipse | 104 | [Solar Eclipse](https://terraria.gamepedia.com/Solar_Eclipse) |
-| Rain | 150 | [Forest](https://terraria.gamepedia.com/Forest), [Rain](https://terraria.gamepedia.com/Rain) |
-| Alternate Day | 150 | [Forest](https://terraria.gamepedia.com/Forest), Day |
+| Boss 3 | 92 | [The Destroyer](https://terraria.gamepedia.com/The_Destroyer), [Brain of Cthulhu](https://terraria.gamepedia.com/Brain_of_Cthulhu), [Frost Legion](https://terraria.gamepedia.com/Frost_Legion) |
 | Space | 95 | [Space](https://terraria.gamepedia.com/Space) |
-| Golem | 150 | [Golem](https://terraria.gamepedia.com/Golem), [Lunatic Cultist](https://terraria.gamepedia.com/Lunatic_Cultist) |
+| Title Screen | 100 | Only from crafted [Music Box](https://terraria.gamepedia.com/Music_Boxes) |
+| Eerie | 100 | [Meteorite](https://terraria.gamepedia.com/Meteorite_(biome)), [Blood Moon](https://terraria.gamepedia.com/Blood_Moon) |
+| Goblin Army | 100 | [Goblin Invasion](https://terraria.gamepedia.com/Goblin_Invasion) |
+| Jungle | 100 | [Jungle](https://terraria.gamepedia.com/Jungle), [Underground Jungle](https://terraria.gamepedia.com/Underground_Jungle) |
+| Plantera | 100 | [Plantera](https://terraria.gamepedia.com/Plantera) | 
+| Pumpkin Moon | 100 | [Pumpkin Moon](https://terraria.gamepedia.com/Pumpkin_Moon) |
+| Corruption | 102 | [Corruption](https://terraria.gamepedia.com/The_Corruption) |
+| Eclipse | 104 | [Solar Eclipse](https://terraria.gamepedia.com/Solar_Eclipse) |
+| Lihzahrd | 106 | [Jungle Temple](https://terraria.gamepedia.com/Jungle_Temple) |
 | Mushrooms | 110 | [Mushroom Biome](https://terraria.gamepedia.com/Mushroom_Biome) |
 | Crimson | 110 | [Crimson](https://terraria.gamepedia.com/The_Crimson) |
-| Lihzahrd | 106 | [Jungle Temple](https://terraria.gamepedia.com/Jungle_Temple) |
-| Ice | 112 | [Snow](https://terraria.gamepedia.com/Snow_Biome)
-| Plantera | 100 | [Plantera](https://terraria.gamepedia.com/Plantera) | 
-| Dungeon | 112 | [Dungeon](https://terraria.gamepedia.com/Dungeon) |
-| Lunar Boss | 135 | [Lunar Events](https://terraria.gamepedia.com/Lunar_Events) |
-| Alternate Underground | 120 | [Underground](https://terraria.gamepedia.com/Underground), [Caverns](https://terraria.gamepedia.com/Cavern) |
 | Underground Crimson | 110 | [Underground Crimson](https://terraria.gamepedia.com/Underground_Crimson) |
-| Goblin Army | 100 | [Goblin Invasion](https://terraria.gamepedia.com/Goblin_Invasion) |
-| Moon Lord | 140 | [Moon Lord](https://terraria.gamepedia.com/Moon_Lord) |
+| Ice | 112 | [Snow](https://terraria.gamepedia.com/Snow_Biome)
+| Dungeon | 112 | [Dungeon](https://terraria.gamepedia.com/Dungeon) |
+| Underground Corruption | 116 | [Underground Corruption](https://terraria.gamepedia.com/Underground_Corruption) |
+| Overworld Night | 120 | [Forest](https://terraria.gamepedia.com/Forest) and [Hallow](https://terraria.gamepedia.com/The_Hallow), Night |
+| Underground | 120 | [Underground](https://terraria.gamepedia.com/Underground), [Caverns](https://terraria.gamepedia.com/Cavern) |
+| Alternate Underground | 120 | [Underground](https://terraria.gamepedia.com/Underground), [Caverns](https://terraria.gamepedia.com/Cavern) |
 | Underground Ice | 125 | [Underground Snow](https://terraria.gamepedia.com/Underground_Snow) |
-| Hell | 140 | [Underworld](https://terraria.gamepedia.com/The_Underworld) |
-| Boss 5 | 148 | [Queen Bee](https://terraria.gamepedia.com/Queen_Bee) |
-| Pirate Invasion | 132 | [Pirate Invasion](https://terraria.gamepedia.com/Pirate_Invasion) |
-| Martian Madness | 140 | [Martian Madness](https://terraria.gamepedia.com/Martian_Madness) |
-| Pumpkin Moon | 100 | [Pumpkin Moon](https://terraria.gamepedia.com/Pumpkin_Moon) |
 | Frost Moon | 126 | [Frost Moon](https://terraria.gamepedia.com/Frost_Moon) |
+| Underground Hallow | 127 | [Underground Hallow](https://terraria.gamepedia.com/Underground_Hallow)|
+| The Hallow | 132 | [Hallow](https://terraria.gamepedia.com/The_Hallow) |
+| Pirate Invasion | 132 | [Pirate Invasion](https://terraria.gamepedia.com/Pirate_Invasion) |
+| Lunar Boss | 135 | [Lunar Events](https://terraria.gamepedia.com/Lunar_Events) |
+| Old One's Army | ~135-136 | [Old One's Army](https://terraria.gamepedia.com/Old_One%27s_Army) |
+| Sandstorm | ~136-137 | Desert, during a [Sandstorm](https://terraria.gamepedia.com/Sandstorm) |
+| Hell | 140 | [Underworld](https://terraria.gamepedia.com/The_Underworld) |
+| Martian Madness | 140 | [Martian Madness](https://terraria.gamepedia.com/Martian_Madness) |
+| Boss 1 | 140 | [King Slime](https://terraria.gamepedia.com/King_Slime), [Eye of Cthulhu](https://terraria.gamepedia.com/Eye_of_Cthulhu), [Eater of Worlds](https://terraria.gamepedia.com/Eater_of_Worlds), [Skeletron](https://terraria.gamepedia.com/Skeletron), [Skeletron Prime](https://terraria.gamepedia.com/Skeletron_Prime), [Duke Fishron](https://terraria.gamepedia.com/Duke_Fishron) |
+| Moon Lord | 140 | [Moon Lord](https://terraria.gamepedia.com/Moon_Lord) |
+| Boss 5 | 148 | [Queen Bee](https://terraria.gamepedia.com/Queen_Bee) |
+| Overworld Day | 150 | [Forest](https://terraria.gamepedia.com/Forest), Day |
+| Alternate Day | 150 | [Forest](https://terraria.gamepedia.com/Forest), Day |
 | Desert | 150 | [Desert](https://terraria.gamepedia.com/Desert) |
-| Sandstorm | 136~137 | Desert, during a [Sandstorm](https://terraria.gamepedia.com/Sandstorm) |
-| Old One's Army | 2.26 | [Old One's Army](https://terraria.gamepedia.com/Old_One%27s_Army) |
+| Rain | 150 | [Forest](https://terraria.gamepedia.com/Forest), [Rain](https://terraria.gamepedia.com/Rain) |
+| Golem | 150 | [Golem](https://terraria.gamepedia.com/Golem), [Lunatic Cultist](https://terraria.gamepedia.com/Lunatic_Cultist) |
+| Boss 2 | 152 | [Wall of Flesh](https://terraria.gamepedia.com/Wall_of_Flesh), [The Twins](https://terraria.gamepedia.com/The_Twins) |
 </details>
 
 #### [Thorium](https://thoriummod.gamepedia.com)
