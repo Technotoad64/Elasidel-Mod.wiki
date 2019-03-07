@@ -84,26 +84,26 @@ The following is a list of Terraria's [music tracks](https://terraria.gamepedia.
 | Underground Corruption | 116 | [Underground Corruption](https://terraria.gamepedia.com/Underground_Corruption) |
 | The Hallow | 132 | [Hallow](https://terraria.gamepedia.com/The_Hallow) |
 | Boss 2 | 152 | [Wall of Flesh](https://terraria.gamepedia.com/Wall_of_Flesh), [The Twins](https://terraria.gamepedia.com/The_Twins) |
-| Underground Hallow | 2.12 | [Underground Hallow](https://terraria.gamepedia.com/Underground_Hallow)|
-| Boss 3 | 1.54 | [The Destroyer](https://terraria.gamepedia.com/The_Destroyer), [Brain of Cthulhu](https://terraria.gamepedia.com/Brain_of_Cthulhu), [Frost Legion](https://terraria.gamepedia.com/Frost_Legion) |
-| Ocean | 1.55 | [Ocean](https://terraria.gamepedia.com/Ocean) |
-| Eclipse | 1.75 | [Solar Eclipse](https://terraria.gamepedia.com/Solar_Eclipse) |
-| Rain | 2.51 | [Forest](https://terraria.gamepedia.com/Forest), [Rain](https://terraria.gamepedia.com/Rain) |
-| Alternate Day | 2.52 | [Forest](https://terraria.gamepedia.com/Forest), Day |
-| Space | 1.60 | [Space](https://terraria.gamepedia.com/Space) |
-| Golem | 2.52 | [Golem](https://terraria.gamepedia.com/Golem), [Lunatic Cultist](https://terraria.gamepedia.com/Lunatic_Cultist) |
-| Mushrooms | 1.85 | [Mushroom Biome](https://terraria.gamepedia.com/Mushroom_Biome) |
-| Crimson | 1.84 | [Crimson](https://terraria.gamepedia.com/The_Crimson) |
-| Lihzahrd | 1.78 | [Jungle Temple](https://terraria.gamepedia.com/Jungle_Temple) |
-| Ice | 1.88 | [Snow](https://terraria.gamepedia.com/Snow_Biome)
-| Plantera | 1.68 | [Plantera](https://terraria.gamepedia.com/Plantera) | 
+| Underground Hallow | 127 | [Underground Hallow](https://terraria.gamepedia.com/Underground_Hallow)|
+| Boss 3 | 92 | [The Destroyer](https://terraria.gamepedia.com/The_Destroyer), [Brain of Cthulhu](https://terraria.gamepedia.com/Brain_of_Cthulhu), [Frost Legion](https://terraria.gamepedia.com/Frost_Legion) |
+| Ocean | 92 | [Ocean](https://terraria.gamepedia.com/Ocean) |
+| Eclipse | 104 | [Solar Eclipse](https://terraria.gamepedia.com/Solar_Eclipse) |
+| Rain | 150 | [Forest](https://terraria.gamepedia.com/Forest), [Rain](https://terraria.gamepedia.com/Rain) |
+| Alternate Day | 150 | [Forest](https://terraria.gamepedia.com/Forest), Day |
+| Space | 95 | [Space](https://terraria.gamepedia.com/Space) |
+| Golem | 150 | [Golem](https://terraria.gamepedia.com/Golem), [Lunatic Cultist](https://terraria.gamepedia.com/Lunatic_Cultist) |
+| Mushrooms | 110 | [Mushroom Biome](https://terraria.gamepedia.com/Mushroom_Biome) |
+| Crimson | 110 | [Crimson](https://terraria.gamepedia.com/The_Crimson) |
+| Lihzahrd | 106 | [Jungle Temple](https://terraria.gamepedia.com/Jungle_Temple) |
+| Ice | 112 | [Snow](https://terraria.gamepedia.com/Snow_Biome)
+| Plantera | 100 | [Plantera](https://terraria.gamepedia.com/Plantera) | 
 | Dungeon | 1.90 | [Dungeon](https://terraria.gamepedia.com/Dungeon) |
 | Lunar Boss | 2.26 | [Lunar Events](https://terraria.gamepedia.com/Lunar_Events) |
 | Alternate Underground | 2.01 | [Underground](https://terraria.gamepedia.com/Underground), [Caverns](https://terraria.gamepedia.com/Cavern) |
 | Underground Crimson | 1.85 | [Underground Crimson](https://terraria.gamepedia.com/Underground_Crimson) |
 | Goblin Army | 1.68 | [Goblin Invasion](https://terraria.gamepedia.com/Goblin_Invasion) |
 | Moon Lord | 2.34 | [Moon Lord](https://terraria.gamepedia.com/Moon_Lord) |
-| Underground Ice | 2.10 | [Underground Snow](https://terraria.gamepedia.com/Underground_Snow) |
+| Underground Ice | 125 | [Underground Snow](https://terraria.gamepedia.com/Underground_Snow) |
 | Hell | 2.34 | [Underworld](https://terraria.gamepedia.com/The_Underworld) |
 | Boss 5 | 2.48 | [Queen Bee](https://terraria.gamepedia.com/Queen_Bee) |
 | Pirate Invasion | 2.21 | [Pirate Invasion](https://terraria.gamepedia.com/Pirate_Invasion) |
