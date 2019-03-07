@@ -74,7 +74,9 @@ Below is a list of all summoner-related content added in the Elasidel mod.
 
 | Image  | Worn | Name | Effect | Obtaining | Notes |
 | :----: | :--: | :--: | ------ | --------- | ----- |
-| ![]() | ![]() | **TBA** | Minions benefit from critical strike chance bonuses, but only last 7 seconds | Crafted from  a [Mana Crystal](https://terraria.gamepedia.com/Mana_Crystal) at an [Altar](https://terraria.gamepedia.com/Altar) |  |
+| ![]() | ![]() | **Agitation Star** | Minions gain a 5% critical strike chance and benefit from critical strike chance bonuses, but only last 7 seconds | Crafted from 7 [Astracite](https://github.com/Technotoad64/Elasidel-Mod/wiki/Crafting-Materials) and 7 [Bee Wax](https://terraria.gamepedia.com/Bee_Wax) at an [Altar](https://terraria.gamepedia.com/Altar) |  |
+</details>
+</details>
 
 ## Armor
 <details>
@@ -90,3 +92,4 @@ Below is a list of all summoner-related content added in the Elasidel mod.
 | ![](https://i.imgur.com/DpNXOJ6.png)  | ![](https://i.imgur.com/DdiSLOV.png) | **Titanium Crown** | 13 [Titanium Bar](https://terraria.gamepedia.com/Titanium_Bar)s at a [Hardmode Anvil](https://terraria.gamepedia.com/Hardmode_Anvils) | TBA |  |  | Briefly become invulnerable after striking an enemy
 | ![](https://i.imgur.com/awElABN.png)  | ![](https://i.imgur.com/rAwoN71.png) | **Hallowed Crown** | 12 [Hallowed Bar](https://terraria.gamepedia.com/Hallowed_Bar)s at a [Hardmode Anvil](https://terraria.gamepedia.com/Hardmode_Anvils) | TBA |  |  | TBA
 | ![](https://i.imgur.com/UWNVPuX.png)  | ![](https://i.imgur.com/Zt76CDD.png) | **Chlorophyte Crown** | 12 [Chlorophyte Bar](https://terraria.gamepedia.com/Chlorophyte_Bar)s at a [Hardmode Anvil](https://terraria.gamepedia.com/Hardmode_Anvils) | TBA |  |  | Summons a powerful leaf crystal to shoot at nearby enemies
+</details>
