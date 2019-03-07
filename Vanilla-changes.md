@@ -76,8 +76,15 @@ Some rare fishing catches can be received as rewards from the Angler's fishing q
 
 | Image | Name | Chance |
 | :---: | :--: | :----: |
+| ![](https://c-7npsfqifvt0x24hbnfqfejbx2edvstfdeox2edpn.g00.gamepedia.com/g00/3_c-7ufssbsjb.hbnfqfejb.dpn_/c-7NPSFQIFVT0x24iuuqtx3ax2fx2fhbnfqfejb.dvstfdeo.dpnx2fufssbsjb_hbnfqfejbx2f5x2f54x2fAfqizs_Gjti.qohx3fwfstjpox3d2g67618g07bf8d82gb2fg644c15c32dcx26j21d.nbslx3djnbhf_$/$/$/$/$) | **[Zephyr Fish](https://terraria.gamepedia.com/Zephyr_Fish)** | 0.2% |
+| ![](https://c-7npsfqifvt0x24hbnfqfejbx2edvstfdeox2edpn.g00.gamepedia.com/g00/3_c-7ufssbsjb.hbnfqfejb.dpn_/c-7NPSFQIFVT0x24iuuqtx3ax2fx2fhbnfqfejb.dvstfdeo.dpnx2fufssbsjb_hbnfqfejbx2f0x2f0gx2fGsph_Mfh.qohx3fwfstjpox3d7055e3fd83b4eb93309b5dg59c099922x26j21d.nbslx3djnbhf_$/$/$/$/$) | **[Frog Leg](https://terraria.gamepedia.com/Frog_Leg)** | 2% |
+| ![](https://c-7npsfqifvt0x24hbnfqfejbx2edvstfdeox2edpn.g00.gamepedia.com/g00/3_c-7ufssbsjb.hbnfqfejb.dpn_/c-7NPSFQIFVT0x24iuuqtx3ax2fx2fhbnfqfejb.dvstfdeo.dpnx2fufssbsjb_hbnfqfejbx2fdx2fd0x2fUpyjlbsq.qohx3fwfstjpox3d4g336ed379dfgdc4bb08724e7f3b544cx26j21d.nbslx3djnbhf_$/$/$/$/$) | **[Toxikarp](https://terraria.gamepedia.com/Toxikarp)** | 1% |
+| ![](https://c-7npsfqifvt0x24hbnfqfejbx2edvstfdeox2edpn.g00.gamepedia.com/g00/3_c-7ufssbsjb.hbnfqfejb.dpn_/c-7NPSFQIFVT0x24iuuqtx3ax2fx2fhbnfqfejb.dvstfdeo.dpnx2fufssbsjb_hbnfqfejbx2f0x2f09x2fCmbefupohvf.qohx3fwfstjpox3dg3g6bc6b01724915e5f41de16bcbgdb1x26j21d.nbslx3djnbhf_$/$/$/$/$) | **[Bladetongue](https://terraria.gamepedia.com/Bladetongue)** | 1% |
+| ![](https://c-7npsfqifvt0x24hbnfqfejbx2edvstfdeox2edpn.g00.gamepedia.com/g00/3_c-7ufssbsjb.hbnfqfejb.dpn_/c-7NPSFQIFVT0x24iuuqtx3ax2fx2fhbnfqfejb.dvstfdeo.dpnx2fufssbsjb_hbnfqfejbx2f1x2f16x2fDsztubm_Tfsqfou.qohx3fwfstjpox3d63ccfb7g40790df0d3bcgf1c5726f23cx26j21d.nbslx3djnbhf_$/$/$/$/$) | **[Crystal Serpent](https://terraria.gamepedia.com/Crystal_Serpent)** | 1% |
 | ![]() | **** | % |
-<details>
+| ![]() | **** | % |
+| ![]() | **** | % |
+</details>
 
 ## ![](https://gamepedia.cursecdn.com/terraria_gamepedia/9/98/Map_Icon_Guide.png?version=32530f5fa37c747be60a75dbaa31473e) NPC Quotes
 <details>
@@ -85,13 +92,8 @@ Some rare fishing catches can be received as rewards from the Angler's fishing q
 ### Solar Flare
 <details>
 
-### Banes
-<details>
-
 | NPC | Quote | Condition |
 | --- | ----- | --------- |
-| **Wizard** | Did you know that sixty years ago, I invented the Magic Power Potion? I should've patented it like the Greater Mana Potion. | The player is carrying a Magic Power Potion, during day |
-| **Guide** | Giant bulbous eye... it still can't find me somehow... what a loser, right? | Before defeating Eye of Cthulhu |
 | **Guide** | You can tell a Solar Flare has hit when the sun gets really bright. There is something about it that puts me in a *great* mood! | During a Solar Flare |
 | **Guide** | If you were to look up, you'd probably go blind right now, but who needs vision, right? | During a Solar Flare |
 | **Guide** | Know where any Fireblossom is? I'm totally not asking so I can go take it all for myself - promise! | During a Solar Flare |
@@ -107,9 +109,16 @@ Some rare fishing catches can be received as rewards from the Angler's fishing q
 | **Wizard** | I'm fit as a fiddle, see? Watch what my hip can do! \*click, whirl, CRACK\* Nevermind, I broke it. | During a Solar Flare |
 | **Pirate** | I'm gonna plunder all the booty in the world, ya hearr me? Allllllll the booty! All of it! | During a Solar Flare |
 | **Cyborg** | ERROR:  positioning system offline... locomotion compromised... main() {cout << "Help!";} | During a Solar Flare |
-| **Tavernkeep** | That shiny thing there would be great goblin bait, and I mean both kinds of goblin! | The player is carrying Electrum or an Electrum Payload |
+</details>
+
+### Banes
+<details>
+
+| NPC | Quote | Condition |
+| --- | ----- | --------- |
+| **Tavernkeep** | That shiny thing there would be great goblin bait, and I mean both kinds of goblin. | The player is carrying Electrum or an Electrum Payload |
 | **Pirate** | That's a fine bit o' booty! Be it for sale? | The player is carrying Electrum or an Electrum Payload |
-| **Skeleton Merchant** | My joints are achin'! Either this sack's getting heavy, or somebody's plotting something... | The player is carrying Cadmium or a Cadmium Payload |
+| **Skeleton Merchant** | My joints are aching. Either this sack's getting heavy, or somebody's plotting something... | The player is carrying Cadmium or a Cadmium Payload |
 | **Party Girl** | Is it just me, or did it get kinda chilly in here? | The player is carrying Cold-Wrought Iron or a Cold-Wrought Payload |
 | **Cyborg** | CRITICAL ERROR: 0100100001100101011011000111000000100000011011010110010100100001 | The player is carrying Infrared Radiation or an Infrared Payload |
 | **Mechanic** | Weird, something's setting off the Geiger counter. | The player is carrying Enriched Uranium or a Uranium Payload |
@@ -117,9 +126,20 @@ Some rare fishing catches can be received as rewards from the Angler's fishing q
 | **Wizard** | Oh, hello, \<name of another NPC same gender as the player\>. My spells don't seem to be working properly. Do you happen to know anything about that? | The player is carrying Himalayan Salt or a Himalayan Payload |
 </details>
 
-## ![]() Miscellaneous
+### Others
+<details>
+
+| NPC | Quote | Condition |
+| --- | ----- | --------- |
+| **Wizard** | Did you know that sixty years ago, I invented the Magic Power Potion? I should've patented it like the Greater Mana one. | The player is carrying a Magic Power Potion, during day |
+| **Guide** | Giant bulbous eye, it still can't find me somehow, what a loser, right? | Before defeating Eye of Cthulhu |
+</details>
+</details>
+
+## ![]() Miscellaneous Changes
 <details>
 
 * [King Slime](https://terraria.gamepedia.com/King_Slime) spawns a [Pinky](https://terraria.gamepedia.com/Pinky) on death, and also a [Rainbow Slime](https://terraria.gamepedia.com/Rainbow_Slime) if defeated in the [Hallow](https://terraria.gamepedia.com/The_Hallow)
 * King Slime can drop a [Slime Staff](https://terraria.gamepedia.com/Slime_Staff) (7% chance)
 * [Mothron](https://terraria.gamepedia.com/Mothron) can drop [Butterfly Dust](https://terraria.gamepedia.com/Butterfly_Dust) Pre-Plantera (10% chance)
+</details>
