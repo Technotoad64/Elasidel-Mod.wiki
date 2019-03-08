@@ -58,7 +58,7 @@
 
 ### Heart of the Crypt
 <details>
-The Heart of the Crypt is an accessory that removes auto-reuse, sets all weapons' base damage to an amount dependent on boss progression, sets all weapons' use time to 10, and reduces all damage by 99%, but increases all damage by 100% if the player clicks and the time since their most recent previous click is within 25% of (1/60x), where x is the beats-per-minute of the music track currently playing. Both left and right click count as a "click", whether they make anything happen or not.
+The Heart of the Crypt is an accessory that removes auto-reuse, sets all weapons' base damage to an amount dependent on boss progression, sets all weapons' use time to 10, and reduces all damage by 99%, but increases all damage by 100% if the player clicks and the time since their most recent previous click is within 25% of (1/60x) seconds, where x is the beats-per-minute of the music track currently playing. Both left and right click count as a "click", whether they make anything happen or not.
 
 
 | Image  | Worn | Name | Effect | Obtaining | Notes |
@@ -100,8 +100,8 @@ The following is a list of Terraria's [music tracks](https://terraria.gamepedia.
 | The Hallow | 132 | [Hallow](https://terraria.gamepedia.com/The_Hallow) |
 | Pirate Invasion | 132 | [Pirate Invasion](https://terraria.gamepedia.com/Pirate_Invasion) |
 | Lunar Boss | 135 | [Lunar Events](https://terraria.gamepedia.com/Lunar_Events) |
-| Old One's Army | ~135-136 | [Old One's Army](https://terraria.gamepedia.com/Old_One%27s_Army) |
-| Sandstorm | ~136-137 | Desert, during a [Sandstorm](https://terraria.gamepedia.com/Sandstorm) |
+| Old One's Army | 135 | [Old One's Army](https://terraria.gamepedia.com/Old_One%27s_Army) |
+| Sandstorm | 136 | Desert, during a [Sandstorm](https://terraria.gamepedia.com/Sandstorm) |
 | Hell | 140 | [Underworld](https://terraria.gamepedia.com/The_Underworld) |
 | Martian Madness | 140 | [Martian Madness](https://terraria.gamepedia.com/Martian_Madness) |
 | Boss 1 | 140 | [King Slime](https://terraria.gamepedia.com/King_Slime), [Eye of Cthulhu](https://terraria.gamepedia.com/Eye_of_Cthulhu), [Eater of Worlds](https://terraria.gamepedia.com/Eater_of_Worlds), [Skeletron](https://terraria.gamepedia.com/Skeletron), [Skeletron Prime](https://terraria.gamepedia.com/Skeletron_Prime), [Duke Fishron](https://terraria.gamepedia.com/Duke_Fishron) |
@@ -118,13 +118,13 @@ The following is a list of Terraria's [music tracks](https://terraria.gamepedia.
 #### [Thorium](https://thoriummod.gamepedia.com)
 <details>
 
-| [Music Box](https://thoriummod.gamepedia.com/Music_Box) | Track | Beats per second | Plays: | Beats per minute |
-| :-----------------------------------------------------: | ----: | :--------------: | :----- | :--------------: |
-| ![](https://gamepedia.cursecdn.com/thoriummod_gamepedia_en/e/ef/Music_Box_%28Aquatic_Depths%29.png?version=fec84975b570f31f6f7f070e04253e91) | Aqua | 2.68 | [Aquatic Depths](https://thoriummod.gamepedia.com/Aquatic_Depths) |
-| ![](https://gamepedia.cursecdn.com/thoriummod_gamepedia_en/e/e7/Music_Box_%28Grand_Thunder_Bird%29.png?version=34c77b71812cd2b9ef2ce7f8cbe2c2fb) | Grand Thunder Bird | 2.44 | [Grand Thunder Bird](https://thoriummod.gamepedia.com/The_Grand_Thunder_Bird) |
-| ![](https://gamepedia.cursecdn.com/thoriummod_gamepedia_en/4/4f/Music_Box_%28Borean_Strider%29.png?version=5a82b8c3b0d514c0ce39cf6191a60ec8) | Lost in the Blizzard | 1.66 | [Borean Strider](https://thoriummod.gamepedia.com/Borean_Strider) |
-| ![](https://gamepedia.cursecdn.com/thoriummod_gamepedia_en/0/01/Music_Box_%28Fallen_Beholder%29.png?version=090ff2b48403cafc0f9e178f100fa50f) | A Sight To Behold | 2.60 | [Coznix](https://thoriummod.gamepedia.com/Coznix,_The_Fallen_Beholder) |
-| ![](https://gamepedia.cursecdn.com/thoriummod_gamepedia_en/c/c7/Music_Box_%28Viscount%29.png?version=9a10b48e99ba7b8c21d7a85ea3da4271) | Bat Ballad | 2.34 | [Viscount](https://thoriummod.gamepedia.com/Viscount) |
+| [Music Box](https://thoriummod.gamepedia.com/Music_Box) | Track | Beats per second | Plays: |
+| :-----------------------------------------------------: | ----: | :--------------: | :----- |
+| ![](https://gamepedia.cursecdn.com/thoriummod_gamepedia_en/e/ef/Music_Box_%28Aquatic_Depths%29.png?version=fec84975b570f31f6f7f070e04253e91) | Aqua | 80 | [Aquatic Depths](https://thoriummod.gamepedia.com/Aquatic_Depths) |
+| ![](https://gamepedia.cursecdn.com/thoriummod_gamepedia_en/e/e7/Music_Box_%28Grand_Thunder_Bird%29.png?version=34c77b71812cd2b9ef2ce7f8cbe2c2fb) | Grand Thunder Bird | 145 | [Grand Thunder Bird](https://thoriummod.gamepedia.com/The_Grand_Thunder_Bird) |
+| ![](https://gamepedia.cursecdn.com/thoriummod_gamepedia_en/4/4f/Music_Box_%28Borean_Strider%29.png?version=5a82b8c3b0d514c0ce39cf6191a60ec8) | Lost in the Blizzard | 98 | [Borean Strider](https://thoriummod.gamepedia.com/Borean_Strider) |
+| ![](https://gamepedia.cursecdn.com/thoriummod_gamepedia_en/0/01/Music_Box_%28Fallen_Beholder%29.png?version=090ff2b48403cafc0f9e178f100fa50f) | A Sight To Behold | 155 | [Coznix](https://thoriummod.gamepedia.com/Coznix,_The_Fallen_Beholder) |
+| ![](https://gamepedia.cursecdn.com/thoriummod_gamepedia_en/c/c7/Music_Box_%28Viscount%29.png?version=9a10b48e99ba7b8c21d7a85ea3da4271) | Bat Ballad | 140| [Viscount](https://thoriummod.gamepedia.com/Viscount) |
 </details>
 
 #### [SacredTools](https://sacredtools.gamepedia.com)
