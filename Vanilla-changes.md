@@ -93,10 +93,10 @@ Some rare fishing catches can be received as rewards from the Angler's fishing q
 | :---: | :--: | :----: |
 | ![](https://c-7npsfqifvt0x24hbnfqfejbx2edvstfdeox2edpn.g00.gamepedia.com/g00/3_c-7ufssbsjb.hbnfqfejb.dpn_/c-7NPSFQIFVT0x24iuuqtx3ax2fx2fhbnfqfejb.dvstfdeo.dpnx2fufssbsjb_hbnfqfejbx2f5x2f54x2fAfqizs_Gjti.qohx3fwfstjpox3d2g67618g07bf8d82gb2fg644c15c32dcx26j21d.nbslx3djnbhf_$/$/$/$/$) | **[Zephyr Fish](https://terraria.gamepedia.com/Zephyr_Fish)** | 0.2% |
 | ![](https://c-7npsfqifvt0x24hbnfqfejbx2edvstfdeox2edpn.g00.gamepedia.com/g00/3_c-7ufssbsjb.hbnfqfejb.dpn_/c-7NPSFQIFVT0x24iuuqtx3ax2fx2fhbnfqfejb.dvstfdeo.dpnx2fufssbsjb_hbnfqfejbx2f0x2f0gx2fGsph_Mfh.qohx3fwfstjpox3d7055e3fd83b4eb93309b5dg59c099922x26j21d.nbslx3djnbhf_$/$/$/$/$) | **[Frog Leg](https://terraria.gamepedia.com/Frog_Leg)** | 2% |
+| ![](https://gamepedia.cursecdn.com/terraria_gamepedia/f/f0/Fish_%28item%29.png?version=5309726f1103cbad048f31a487271f7e) | **[Fish](https://terraria.gamepedia.com/Fish_(item))** | 1% |
 | ![](https://c-7npsfqifvt0x24hbnfqfejbx2edvstfdeox2edpn.g00.gamepedia.com/g00/3_c-7ufssbsjb.hbnfqfejb.dpn_/c-7NPSFQIFVT0x24iuuqtx3ax2fx2fhbnfqfejb.dvstfdeo.dpnx2fufssbsjb_hbnfqfejbx2fdx2fd0x2fUpyjlbsq.qohx3fwfstjpox3d4g336ed379dfgdc4bb08724e7f3b544cx26j21d.nbslx3djnbhf_$/$/$/$/$) | **[Toxikarp](https://terraria.gamepedia.com/Toxikarp)** | 1% |
 | ![](https://c-7npsfqifvt0x24hbnfqfejbx2edvstfdeox2edpn.g00.gamepedia.com/g00/3_c-7ufssbsjb.hbnfqfejb.dpn_/c-7NPSFQIFVT0x24iuuqtx3ax2fx2fhbnfqfejb.dvstfdeo.dpnx2fufssbsjb_hbnfqfejbx2f0x2f09x2fCmbefupohvf.qohx3fwfstjpox3dg3g6bc6b01724915e5f41de16bcbgdb1x26j21d.nbslx3djnbhf_$/$/$/$/$) | **[Bladetongue](https://terraria.gamepedia.com/Bladetongue)** | 1% |
 | ![](https://c-7npsfqifvt0x24hbnfqfejbx2edvstfdeox2edpn.g00.gamepedia.com/g00/3_c-7ufssbsjb.hbnfqfejb.dpn_/c-7NPSFQIFVT0x24iuuqtx3ax2fx2fhbnfqfejb.dvstfdeo.dpnx2fufssbsjb_hbnfqfejbx2f1x2f16x2fDsztubm_Tfsqfou.qohx3fwfstjpox3d63ccfb7g40790df0d3bcgf1c5726f23cx26j21d.nbslx3djnbhf_$/$/$/$/$) | **[Crystal Serpent](https://terraria.gamepedia.com/Crystal_Serpent)** | 1% |
-| ![]() | **** | % |
 | ![]() | **** | % |
 | ![]() | **** | % |
 </details>
