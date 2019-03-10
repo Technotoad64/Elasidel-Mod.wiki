@@ -40,7 +40,7 @@ The following apply the Wet debuff:
 
 The Wet debuff has the following effects:
 * Being in a [Snow](https://terraria.gamepedia.com/Snow_biome) biome inflicts the [Chilled](https://terraria.gamepedia.com/Chilled) debuff
-* Immunity to [On Fire!](https://terraria.gamepedia.com/On_Fire!), [Frostburn](https://terraria.gamepedia.com/Frostburn), and [Shadowflame](https://terraria.gamepedia.com/Shadowflame), but not [Cursed Inferno](https://terraria.gamepedia.com/Cursed_Inferno) or [Burning](https://terraria.gamepedia.com/Burning)
+* Immunity to [On Fire!](https://terraria.gamepedia.com/On_Fire!)
 * Having the [Electrified](https://terraria.gamepedia.com/Electrified) debuff spreads it to others nearby (players cannot spread it to enemies or vice versa)
 * Activating the [Cute Fishron](https://terraria.gamepedia.com/Shrimpy_Truffle)'s boost (like normal)
 * Wearing [Neptune's Shell](https://terraria.gamepedia.com/Neptune%27s_Shell) (or one of its upgrades) provides the Merfolk buff
