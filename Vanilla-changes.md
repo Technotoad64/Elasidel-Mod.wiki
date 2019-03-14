@@ -159,6 +159,7 @@ Some rare fishing catches can be received as rewards from the Angler's fishing q
 | --- | ----- | --------- |
 | **Wizard** | Did you know that sixty years ago, I invented the Magic Power Potion? I should've patented it like the Greater Mana one. | The player is carrying a Magic Power Potion, during day |
 | **Guide** | Giant bulbous eye, it still can't find me somehow, what a loser, right? | Before defeating Eye of Cthulhu |
+| **Dryad** | Stop killing bunnies to make soap! |
 </details>
 </details>
 
