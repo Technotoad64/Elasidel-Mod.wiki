@@ -305,6 +305,7 @@ The **Folklorist** is an NPC that moves into any available housing after being r
 
 | Image  | Name | Cost | Availability |
 | :----: | :--: | :--: | ------------ |
+| ![](https://gamepedia.cursecdn.com/terraria_gamepedia/f/f9/Guide_to_Plant_Fiber_Cordage.png?version=4506df7c2667518a9d2ec3e1d3dc9ea8) | **[Guide to Plant Fiber Cordage](https://terraria.gamepedia.com/Guide_to_Plant_Fiber_Cordage)** | 5 ![Gold Coins](https://i.imgur.com/rIMFSGV.png) | All times |
 | ![]() | **Ancient Pillar** | TBA | Hardmode |
 | ![]() | **Blade of Edge** | TBA | Hardmode |
 | ![]() | **Wand Staff** | TBA | Hardmode |
