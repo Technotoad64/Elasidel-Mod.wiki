@@ -279,18 +279,24 @@ The **Folklorist** is an NPC that moves into any available housing after being r
 * \<Name of Tavernkeep\> knows some very interesting legends from Etheria. \<Name of Dryad\> has a story to tell, too; she found herself visiting, somehow!
 * \<Name of Angler\> told me that he 'has a story about the time he caught a fish *thiiiiis* big!' Children have such wonderful imaginations.
 * I've been trying to translate some ballads written by \<Name of Witch Doctor\>'s people. It's not easy keeping the rhyme and meter intact.
-* While you fought the Wall of Flesh, I fought the Wall of Text.
+* While you fought the Wall of Flesh, I fought the Wall of Text. (Hardmode, pre-Mech)
 * Wow, that's a lot of tchotchkes. There's a story behind every single one, I bet! (If the player has [Serendipity](https://github.com/Technotoad64/Elasidel-Mod/wiki/Other-Classes#hardmode))
 </details>
 
 #### "Story"
 <details>
 
-* The Dungeon near the ocean has its cold, dark halls decorated with a multitude of masterfully-done paintings. The fate of the painter is a secret King Slime took to his grave. What was he covering up, I wonder? (Pre-Hardmode, after King Slime has been defeated)
 * The guild of traveling merchants was founded in the days of yore by a band of forest-traipsing yeoman bowmen. While the merchants seldom use bows anymore, they still carry the ideals of their ancestors.
-* A long time ago, a wizard was trying to brew a potion that would magnify his magical power. After testing it on a rat, he found that it instead granted prowess with small firearms. Of course, he had to start over, but the rat is still out there somewhere.
-* Deep underground, there are deposits of mineral calcium where the fleshless reanimated congregate to chaw on the walls. The gathering of necromantic energy has brought life to piles of fallen stalactites, which crawl around like arachnids.
-* Ossification is a nightmarish affliction that gradually converts muscular tissue to bone, making people into skeletons. It only seems to fully progress in the elderly, and sufficient necromancy can overcome most of its harmful symptoms. (Hardmode)
+* A long time ago, a wizard tried to brew a potion that would strengthen his magical powers. After testing his first formula out on a rat, it turned out to make you better at shooting so, he had to start over. The weird part? That gunslinging rat is still out there somewhere!
+* Deep underground, there are deposits of mineral calcium where the fleshless undead congregate to chaw on the walls. So much necromantic energy in one place has has brought life to piles of fallen stalactites, which crawl around like arachnids.
+* Not all people are humans, and not all humans are people. Appearances can be deceiving.
+* Lifeforce courses through your soul like blood courses through your veins. If you've got any left at all, you're fine, but as soon as you run out, you're dead.
+* The difference between mana and imagination is that you can put mana in a can and shoot it out a nozzle, but imagination stays in the environment. They're technically both the same astral energy, though.
+* Did you know some people lack the ability to come back from a death? It must take a lot of courage to go into battle knowing any mistake you make might be your last. One might even call them "hardcore". (if the player is playing hardcore mode)
+* The Dungeon near the ocean has its cold, dark halls decorated with masterfully-done paintings. Sadly, the fate of the painter is a secret King Slime took to his grave. What was he covering up, I wonder? (Pre-Hardmode, after King Slime has been defeated)
+* "The power of creation" might seem like a very mundane thing, but certain worlds don't have it. Can you imagine how boring it must be to live in a world where you can't even build your own house, or dig a tunnel through a hill? (if any tier of Old One's Army has been defeated)
+* Souls have an anatomy almost as complicated and varied as bodies', but most people just label any part of them as "soul", since they never bothered learning about it. (Hardmode)
+* Ossification is a nightmarish disease that slowly turns muscle to bone, reducing people to skeletons. The young can fight it off before it gets too bad, but elders don't have much of a chance. (Hardmode)
 </details>
 </details>
 
