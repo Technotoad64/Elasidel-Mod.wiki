@@ -1,11 +1,11 @@
 ## Weapons
 <details>
 
-| Image  | Name | Obtaining | Projectile |
-| :----: | :--: | --------- | :--------: |
-| ![]() | **Fiery Embers** | [Unbound Spell Tome](https://github.com/Technotoad64/Elasidel-Mod/wiki/Crafting-Materials#pre-hardmode) and 15 [Pink Gel](https://terraria.gamepedia.com/Pink_Gel) at a [Work Bench](https://terraria.gamepedia.com/Work_Bench) |
-| ![]() | **Flying Gashes** | [Unbound Spell Tome](https://github.com/Technotoad64/Elasidel-Mod/wiki/Crafting-Materials#pre-hardmode) and 5 [Fallen Stars](https://terraria.gamepedia.com/Fallen_Star) at a [Work Bench](https://terraria.gamepedia.com/Work_Bench) |
-| ![]() | **Caustic Stream** | [Unbound Spell Tome](https://github.com/Technotoad64/Elasidel-Mod/wiki/Crafting-Materials#pre-hardmode) and 2 [Lye](https://github.com/Technotoad64/Elasidel-Mod/wiki/Crafting-Materials#pre-hardmode) at a [Work Bench](https://terraria.gamepedia.com/Work_Bench) |
+| Image  | Name | Obtaining | Projectile | Notes |
+| :----: | :--: | --------- | :--------: | ----- |
+| ![](https://i.imgur.com/vBRd5Zt.png) | **Fiery Embers** | [Unbound Spell Tome](https://github.com/Technotoad64/Elasidel-Mod/wiki/Crafting-Materials#pre-hardmode) and 15 [Pink Gel](https://terraria.gamepedia.com/Pink_Gel) at a [Work Bench](https://terraria.gamepedia.com/Work_Bench) |
+| ![](https://i.imgur.com/nEKtmz5.png) ![](https://i.imgur.com/Q7rScSM.png) | **Flying Gashes** | [Unbound Spell Tome](https://github.com/Technotoad64/Elasidel-Mod/wiki/Crafting-Materials#pre-hardmode) and 5 [Demonite](https://terraria.gamepedia.com/Demonite_Bar) or [Crimtane](https://terraria.gamepedia.com/Crimtane_Bar) Bars at a [Work Bench](https://terraria.gamepedia.com/Work_Bench) |  | Both versions functionally identical |
+| ![](https://i.imgur.com/6eDtYXS.png) | **Caustic Stream** | [Unbound Spell Tome](https://github.com/Technotoad64/Elasidel-Mod/wiki/Crafting-Materials#pre-hardmode) and 3 [Lye](https://github.com/Technotoad64/Elasidel-Mod/wiki/Crafting-Materials#pre-hardmode) at a [Work Bench](https://terraria.gamepedia.com/Work_Bench) |
 | ![]() | **White-Noise Washout** | Noise Box (White) at a [Pre-Hardmode Anvil](https://terraria.gamepedia.com/Pre-Hardmode_Anvils) |
 | ![]() | **L1 XM Pulse Burster** | Sold by Agent NPC | ![]() |
 | ![](https://i.imgur.com/Z3rnUrA.png) | **Ω-Corundum Blaster** | A Corundum Dual-Staff, an α-Corundum Dual-Staff, and 25 [Crystal Shard](https://terraria.gamepedia.com/Crystal_Shard) at a pre-hardmode anvil | ![]() |
