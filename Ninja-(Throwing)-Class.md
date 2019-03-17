@@ -50,7 +50,7 @@ Below is a list of all throwing-related content added in the Elasidel mod.
 | :----: | :--: | --------- | ----- |
 | ![](https://i.imgur.com/D27cVZh.png) | Stake Javelin | One from one [Stake](https://terraria.gamepedia.com/Stake) at a Work Bench |
 | ![]() | Osteodory | Two from one [Osteostalactite](https://github.com/Technotoad64/Elasidel-Mod/wiki/Crafting-Materials#early-hardmode) | Works like an upgraded [Bone Javelin](https://terraria.gamepedia.com/Bone_Javelin) |
-| ![](https://i.imgur.com/dPcRvCw.png) | Hemacite Javelin | 14 from one [Hemacite Shard](https://github.com/Technotoad64/Elasidel-Mod/wiki/Crafting-Materials#pre-plantera) at a Pre-Hardmode Anvil | 50% Lifesteal
+| ![](https://i.imgur.com/dPcRvCw.png) | Hemacite Javelin | 14 from one [Hemacite Bar](https://github.com/Technotoad64/Elasidel-Mod/wiki/Crafting-Materials#pre-plantera) at a Pre-Hardmode Anvil | 4% Lifesteal
 | ![]() | Arcing Thunderbolt | 75-100 dropped by [Zeus](https://github.com/Technotoad64/Elasidel-Mod/wiki/Olympian-Invasion) | Bounces between enemies like a Crystal Dart |
 | ![]() | Konjac Stalk | 75-100 dropped by [Plantera](https://terraria.gamepedia.com/Plantera) | Killing an enemy releases a Konjac Jack, which behaves as a caltrop |
 | ![](https://i.imgur.com/2ffUNwA.png) | Stynger Javelin | One from one [Stynger Bolt](https://terraria.gamepedia.com/Stynger_Bolt) at a Work Bench |
