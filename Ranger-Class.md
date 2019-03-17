@@ -9,7 +9,7 @@
 | ![]() | **Green Gatling** | Sold by Traveling Artist | Bullets | Very fast and inaccurate, 66% chance not to consume bullets |
 | ![](https://i.imgur.com/lSTZWzl.png) | **Weed Burner** | Dropped by [King Slime](https://terraria.gamepedia.com/King_Slime) (33% chance) | [Gel](https://terraria.gamepedia.com/Gel) | Inflicts On Fire! |
 | ![]() | **L1 XM Striker** | Sold by Agent NPC | XM Round | Fires a laser, similarly to the [Space Gun](https://terraria.gamepedia.com/Space_Gun), but deals ranged damage |
-| ![](https://i.imgur.com/Dwxmzvr.png) | **Hemacite Bow** | 12 [Hemacite Shards](https://github.com/Technotoad64/Elasidel-Mod/wiki/Crafting-Materials#pre-plantera) at a Hardmode Anvil | Converts all arrows to Hemacite Arrows |
+| ![](https://i.imgur.com/Dwxmzvr.png) | **Hemacite Bow** | 12 [Hemacite Bars](https://github.com/Technotoad64/Elasidel-Mod/wiki/Crafting-Materials#pre-plantera) at a Hardmode Anvil | Converts all arrows to Hemacite Arrows |
 | ![]() | **Duck Launcher** | [Illegal Gun Parts](https://terraria.gamepedia.com/Illegal_Gun_Parts), 25 [Feather](https://terraria.gamepedia.com/Feather)s, and 5 [Souls of Flight](https://terraria.gamepedia.com/Soul_of_Flight) at a [Hardmode Anvil](https://terraria.gamepedia.com/Hardmode_Anvils) | [Ducks](https://terraria.gamepedia.com/Duck) or [Mallard Ducks](https://terraria.gamepedia.com/Mallard_Duck) | Ducks bob up and down in flight and aren't slowed by liquid |
 | ![]() | **Moonlight Bow** | Dropped by [Artemis](https://github.com/Technotoad64/Elasidel-Mod/wiki/Olympian-Invasion) | Converts Wooden arrows to Moonlight Arrows (33% recovery chance) | 
 </details>
@@ -30,7 +30,7 @@
 | ![](https://i.imgur.com/E1eSBKK.png) | **L2 XM Round** | From opening an L2 XM Ammo Pack
 | ![](https://i.imgur.com/YhJBYrB.png) | **L3 XM Round** | From opening an L3 XM Ammo Pack
 | ![](https://i.imgur.com/XOnDLAo.png) | **L4 XM Round** | From opening an L4 XM Ammo Pack
-| ![](https://i.imgur.com/yL5oJyw.png) | **Hemacite Arrow** | Fired by Hemacite Bow | =¹ | = | = | = | 0% | 50% lifesteal |
+| ![](https://i.imgur.com/yL5oJyw.png) | **Hemacite Arrow** | Fired by Hemacite Bow | =¹ | = | = | = | 0% | 4% lifesteal |
 | ![]() | **Buckshot Round** | 50 from 50 [Empty Bullets](https://terraria.gamepedia.com/Empty_Bullet) and 250 [Musket Balls](https://terraria.gamepedia.com/Musket_Ball) at a [Work Bench](https://terraria.gamepedia.com/Work_Bench) | 7-35 | 4 | 2-10 | 1 | 0% | Fires a close spread of five [Musket Balls](https://terraria.gamepedia.com/Musket_Ball) |
 | ![](https://i.imgur.com/3MLSuOi.png) | **L5 XM Round** | From opening an L5 XM Ammo Pack
 | ![](https://i.imgur.com/CQpRRNm.png) | **L6 XM Round** | From opening an L6 XM Ammo Pack
