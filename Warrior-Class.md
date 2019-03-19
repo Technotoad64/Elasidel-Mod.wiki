@@ -53,9 +53,6 @@
 | ![](https://i.imgur.com/SvMP3Lm.png) | **Grey Phasesaber** | 50 [Crystal Shard](https://terraria.gamepedia.com/Crystal_Shard) and a Grey Phaseblade at a [Hardmode Anvil](https://terraria.gamepedia.com/Hardmode_Anvils) |
 | ![](https://i.imgur.com/yDZtdV5.png) | **Brown Phasesaber** | 50 [Crystal Shard](https://terraria.gamepedia.com/Crystal_Shard) and a Brown Phaseblade at a [Hardmode Anvil](https://terraria.gamepedia.com/Hardmode_Anvils) |
 | ![](https://i.imgur.com/yDOBYqE.gif) | **Spectrum Phasesaber** | 50 [Crystal Shard](https://terraria.gamepedia.com/Crystal_Shard) and a Spectrum Phaseblade at a [Hardmode Anvil](https://terraria.gamepedia.com/Hardmode_Anvils) |
-| ![](https://i.imgur.com/mOxeZyw.png) | **Black Phasesaber**¹ | 50 [Crystal Shard](https://terraria.gamepedia.com/Crystal_Shard) and a Black Phaseblade at a [Hardmode Anvil](https://terraria.gamepedia.com/Hardmode_Anvils) |
-| ![](https://i.imgur.com/mZyfgfm.png) | **Pink Phasesaber**¹ | 50 [Crystal Shard](https://terraria.gamepedia.com/Crystal_Shard) and a Pink Phaseblade at a [Hardmode Anvil](https://terraria.gamepedia.com/Hardmode_Anvils) |
-| ![](https://i.imgur.com/mGLeJYG.png) | **Silver Phasesaber**¹ | 50 [Crystal Shard](https://terraria.gamepedia.com/Crystal_Shard) and a Silver Phaseblade at a [Hardmode Anvil](https://terraria.gamepedia.com/Hardmode_Anvils) |
 | ![](https://i.imgur.com/fQaE8cC.gif) | **Neopolitan Phasesaber**¹ | 50 [Crystal Shard](https://terraria.gamepedia.com/Crystal_Shard) and a Neopolitan Phaseblade at a [Hardmode Anvil](https://terraria.gamepedia.com/Hardmode_Anvils) |
 
 ¹This item is dependant on [Thorium Mod](https://thoriummod.gamepedia.com)
