@@ -50,6 +50,8 @@ The Wet debuff has the following effects:
 ## ![](https://gamepedia.cursecdn.com/terraria_gamepedia/9/91/Work_Bench.png?version=1ea57c882bc0776094cb448b78f5b9fb) Crafting Recipes
 <details>
 
+These are recipes for vanilla items, which can be disabled in the config.
+
 | Image | Name | Obtaining |
 | :---: | :--: | --------- |
 | ![](https://d1u5p3l4wpay3k.cloudfront.net/terraria_gamepedia/f/f9/Crate_Potion.png?version=98ea9d9f61cd20c8902249e164d59c92) | **[Crate Potion](https://terraria.gamepedia.com/Crate_Potion)** | A [Bottled Water](https://terraria.gamepedia.com/Bottled_Water), Limestone, [Moonglow](https://terraria.gamepedia.com/Moonglow), and [Deathweed](https://terraria.gamepedia.com/Deathweed) at a [Placed Bottle](https://terraria.gamepedia.com/Placed_Bottle)/[Alchemy Table](https://terraria.gamepedia.com/Alchemy_Table)
