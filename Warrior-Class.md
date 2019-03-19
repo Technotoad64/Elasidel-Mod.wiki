@@ -92,6 +92,16 @@
 ## Flasks
 <details>
 
+### Main Progression
+<details>
+
+| Image  | Name | Effect | Obtaining | Buff Name |
+| :----: | :--: | ------ | --------- | :-------: |
+</details> 
+
+### Baneful Progression
+<details>
+
 | Image  | Name | Effect | Obtaining | Buff Name |
 | :----: | :--: | ------ | --------- | :-------: |
 | ![](https://i.imgur.com/XpzdBz2.png) | **Flask of Distilled Water** | Melee attacks inflict Bane of the Dry | A [Distilled Water](https://github.com/Technotoad64/Elasidel-Mod/wiki/Banes#bane-list) at an [Imbuing Station](https://terraria.gamepedia.com/Imbuing_Station) | [Weapon Imbue Distilled Water](https://github.com/Technotoad64/Elasidel-Mod/wiki/Buffs-and-Debuffs#buffs-from-potions) |
@@ -103,6 +113,7 @@
 | ![]() | **Flask of Liquid Air** | Melee attacks inflict Bane of Heat | A [Bottled Water](https://terraria.gamepedia.com/Bottled_Water) and a [Liquid Air](https://github.com/Technotoad64/Elasidel-Mod/wiki/Banes#bane-list) at an [Imbuing Station](https://terraria.gamepedia.com/Imbuing_Station) | [Weapon Imbue Liquid Air](https://github.com/Technotoad64/Elasidel-Mod/wiki/Buffs-and-Debuffs#buffs-from-potions) |
 | ![]() | **Flask of Hydrochloric Acid** | Melee attacks inflict Bane of s | A [Bottled Water](https://terraria.gamepedia.com/Bottled_Water) and a [Hydrochloric Acid](https://github.com/Technotoad64/Elasidel-Mod/wiki/Banes#bane-list) at an [Imbuing Station](https://terraria.gamepedia.com/Imbuing_Station) | [Weapon Imbue Hydrochloric Acid](https://github.com/Technotoad64/Elasidel-Mod/wiki/Buffs-and-Debuffs#buffs-from-potions) |
 | ![]() | **Flask of Himalayan Salt** | Melee attacks inflict Bane of the Otherworldly | A [Bottled Water](https://terraria.gamepedia.com/Bottled_Water) and a [Himalayan Salt](https://github.com/Technotoad64/Elasidel-Mod/wiki/Banes#bane-list) at an [Imbuing Station](https://terraria.gamepedia.com/Imbuing_Station) | [Weapon Imbue Himalayan Salt](https://github.com/Technotoad64/Elasidel-Mod/wiki/Buffs-and-Debuffs#buffs-from-potions) |
+</details>
 </details>
 
 ## Accessories
