@@ -94,6 +94,8 @@
 
 | Image  | Name | Effect | Obtaining | Buff Name |
 | :----: | :--: | ------ | --------- | :-------: |
+| ![]() | **Flask of Lye** | Melee attacks inflict | A [Bottled Water](https://terraria.gamepedia.com/Bottled_Water) and 1 [Lye](https://github.com/Technotoad64/Elasidel-Mod/wiki/Crafting-Materials#pre-boss-surface) at an [Imbuing Station](https://terraria.gamepedia.com/Imbuing_Station) | [Weapon Imbue Lye](https://github.com/Technotoad64/Elasidel-Mod/wiki/Buffs-and-Debuffs#buffs-from-potions) |
+| ![]() | **Flask of ** | Melee attacks inflict | A [Bottled Water](https://terraria.gamepedia.com/Bottled_Water) and a []() at an [Imbuing Station](https://terraria.gamepedia.com/Imbuing_Station) | [Weapon Imbue ](https://github.com/Technotoad64/Elasidel-Mod/wiki/Buffs-and-Debuffs#buffs-from-potions) |
 </details> 
 
 ### Baneful Progression
