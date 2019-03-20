@@ -135,10 +135,10 @@ Crafted from 15 [**Wood**](Terraria.gamepedia.com/Wood) (any), 15 [**Wire**](htt
 | ![](https://i.imgur.com/rLYJCb4.png) | ![](https://i.imgur.com/COXLEr7.png) | **Carnalstone** | Found in [Carnage](https://github.com/Technotoad64/Elasidel-Mod/wiki/Carnage#terrain) |
 | ![](https://i.imgur.com/4jfIFm8.png) | ![](https://i.imgur.com/qMprSaj.png) | **Penumbrawood** | Harvested from [Carnagetrees](https://github.com/Technotoad64/Elasidel-Mod/wiki/Carnage#vegetation) | [Material](https://github.com/Technotoad64/Elasidel-Mod/wiki/Crafting-Materials#pre-boss)
 | ![](https://i.imgur.com/SToWFIE.png) | [![](https://i.imgur.com/N5jgrry.png)](https://i.imgur.com/x5WeANE.png) | **Aquamarine Gemspark Block** | An [Aquamarine](https://github.com/Technotoad64/Elasidel-Mod/wiki/Crafting-Materials#pre-boss-underground) and 20 [Glass](https://terraria.gamepedia.com/Glass) at a [Work Bench](https://terraria.gamepedia.com/Work_Bench) |
-| ![]() | [![](https://i.imgur.com/Dyy9Bkw.png)](https://i.imgur.com/m7gFCp7.png) | **Offline Aquamarine Gemspark Block** | Aquamarine Gemspark Block when powered by wiring |
+| N/A | [![](https://i.imgur.com/Dyy9Bkw.png)](https://i.imgur.com/m7gFCp7.png) | **Offline Aquamarine Gemspark Block** | Aquamarine Gemspark Block when powered by wiring |
 | ![](https://i.imgur.com/Qtlxl1b.png) | ![](https://i.imgur.com/T1SMEk5.png) | **Xenocite Brick** | 5 from 3 stone blocks, 2 XM Cubes, and 1 MU |
 | ![](https://i.imgur.com/IXnR9u5.png) | ![](https://i.imgur.com/G8MQYJm.png) | **Resistant Xenocite Brick** | 5 from 3 stone blocks, 2 XM Cubes, and 1 Resistance MU |
-| ![](https://i.imgur.com/KuMlBYN.png) | ![](https://i.imgur.com/0fZV3a6.png) | **Enlightened Xenocite Brick** | 5 from 3 stone blocks, 2 XM Cubes, and 1 Enlightenment MU |
+| ![](https://i.imgur.com/mPbyKKE.png) | [![](https://i.imgur.com/FAlEjkJ.png)](https://i.imgur.com/C8Pi4nK.png) | **Enlightened Xenocite Brick** | 5 from 3 stone blocks, 2 XM Cubes, and 1 Enlightenment MU |
 </details>
 
 ## Banners
