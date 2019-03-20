@@ -50,10 +50,11 @@ The Wet debuff has the following effects:
 ## ![](https://gamepedia.cursecdn.com/terraria_gamepedia/9/91/Work_Bench.png?version=1ea57c882bc0776094cb448b78f5b9fb) Crafting Recipes
 <details>
 
-These are recipes for vanilla items, which can be disabled in the config.
+These are additional ways of obtaining vanilla items, which can be disabled in the config.
 
 | Image | Name | Obtaining |
 | :---: | :--: | --------- |
+| ![](https://gamepedia.cursecdn.com/terraria_gamepedia/3/3d/Leather.png?version=af3840d1a3f4ad08ccb004668e22ca66) | **[Leather](https://terraria.gamepedia.com/Leather)** | 2 from 1 [Bunny](https://terraria.gamepedia.com/Bunny), [Duck](https://terraria.gamepedia.com/Duck), [Mallard Duck](https://terraria.gamepedia.com/Mallard_Duck), [Mouse](https://terraria.gamepedia.com/Mouse), [Penguin](https://terraria.gamepedia.com/Penguin), [Squirrel](https://terraria.gamepedia.com/Squirrel) or [Red Squirrel](https://terraria.gamepedia.com/Red_Squirrel) at a Work Bench |
 | ![](https://d1u5p3l4wpay3k.cloudfront.net/terraria_gamepedia/f/f9/Crate_Potion.png?version=98ea9d9f61cd20c8902249e164d59c92) | **[Crate Potion](https://terraria.gamepedia.com/Crate_Potion)** | A [Bottled Water](https://terraria.gamepedia.com/Bottled_Water), Limestone, [Moonglow](https://terraria.gamepedia.com/Moonglow), and [Deathweed](https://terraria.gamepedia.com/Deathweed) at a [Placed Bottle](https://terraria.gamepedia.com/Placed_Bottle)/[Alchemy Table](https://terraria.gamepedia.com/Alchemy_Table)
 | ![](https://d1u5p3l4wpay3k.cloudfront.net/terraria_gamepedia/1/1c/Thorns_Potion.png?version=cf09fa70d1e4ed2459d0bcad18f95594) | **[Thorns Potion](https://terraria.gamepedia.com/Thorns_Potion)** | A [Bottled Water](https://terraria.gamepedia.com/Bottled_Water), [Deathweed](https://terraria.gamepedia.com/Deathweed), [Cactus](https://terraria.gamepedia.com/Cactus#Cactus_item), Crawler Fang, and [Stinger](https://terraria.gamepedia.com/Stinger) at a [Placed Bottle](https://terraria.gamepedia.com/Placed_Bottle)/[Alchemy Table](https://terraria.gamepedia.com/Alchemy_Table) |
 | ![](https://gamepedia.cursecdn.com/terraria_gamepedia/c/cf/Ice_Machine.png?version=9e81414d57b58da69a14060c4b26eb37) | **[Ice Machine](https://terraria.gamepedia.com/Ice_Machine)** | Sold by [Goblin Tinkerer](https://terraria.gamepedia.com/Goblin_Tinkerer) in [Snow biome](https://terraria.gamepedia.com/Snow_biome) for 10 ![Gold Coins](https://i.imgur.com/rIMFSGV.png) |
