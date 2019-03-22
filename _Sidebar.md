@@ -12,7 +12,7 @@
 * [**Ranger**](https://github.com/Technotoad64/Elasidel-Mod/wiki/Ranger-Class)
 * [**Sorcerer**](https://github.com/Technotoad64/Elasidel-Mod/wiki/Sorcerer-Class)
 * [**Summoner**](https://github.com/Technotoad64/Elasidel-Mod/wiki/Summoner-Class)
-* [**Ninja** (Throwing)](https://github.com/Technotoad64/Elasidel-Mod/wiki/Ninja-(Throwing)-Class)
+* [**Ninja (Throwing)**](https://github.com/Technotoad64/Elasidel-Mod/wiki/Ninja-(Throwing)-Class)
 
 [**Multi-Class**](https://github.com/Technotoad64/Elasidel-Mod/wiki/Multi-Class)
 
