@@ -148,6 +148,7 @@ Crafted from 15 [**Wood**](Terraria.gamepedia.com/Wood) (any), 15 [**Wire**](htt
 | ![](https://i.imgur.com/Qtlxl1b.png) | [![](https://i.imgur.com/T1SMEk5.png)](https://i.imgur.com/Lo10qJ9.png) | **Xenocite Brick** | 5 from 3 stone blocks, 2 XM Cubes, and 1 MU |
 | ![](https://i.imgur.com/IXnR9u5.png) | [![](https://i.imgur.com/G8MQYJm.png)](https://i.imgur.com/12QNhak.png) | **Resistant Xenocite Brick** | 5 from 3 stone blocks, 2 XM Cubes, and 1 Resistance MU |
 | ![](https://i.imgur.com/mPbyKKE.png) | [![](https://i.imgur.com/FAlEjkJ.png)](https://i.imgur.com/C8Pi4nK.png) | **Enlightened Xenocite Brick** | 5 from 3 stone blocks, 2 XM Cubes, and 1 Enlightenment MU |
+| ![](https://i.imgur.com/joaJRc5.png) | [![](https://i.imgur.com/8oMgn34.png)](https://i.imgur.com/qSdTEJm.png) | **Hemacite Brick** | 5 from 4 stone blocks and 1 [Hemacite Shards](https://github.com/Technotoad64/Elasidel-Mod/wiki/Crafting-Materials#pre-boss-surface) |
 </details>
 
 ## Banners
