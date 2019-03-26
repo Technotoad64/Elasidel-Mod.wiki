@@ -1,6 +1,10 @@
 **Hermeticism** is based on three main parts: alchemy, astrology, and theurgy. Alchemy already has a class (though Tremor's interpretation is closer to modern chemistry than Hermeticism's alchemy), so we can't really use it by name. Hermetic alchemy mostly revolves around the processes of distillation and fermentation, which are considered alchemical representations of creation and destruction, or birth and death. Astrology would be somewhat difficult to implement as a weapon, so it would likely work best as a theme for buffs. Hermetic astrology is the belief that, while they don't directly dictate people's actions, the stars and planets have influences on the Earth which can be predicted with relative reliability, like a weather forecast. Lastly, hermetic theurgy says that there are two types of magic: Theurgy, a divine magic that relies on an alliance with divine spirits, and Goëtia, a black magic that relies on an alliance with evil spirits. Mostly, the Hermetic class runs on a combination of ritual magic and sympathetic magic. "As above, so below."
 
-**How to use wands**: Click anywhere to perform a "ritual". A ritual is a long, continued attack that releases projectiles that move away from the player radially and gain speed over time, like [Demon Scythe](https://terraria.gamepedia.com/Demon_Scythe) projectiles. At the end of a ritual, the user receives **Divine Escalation**, ![](https://i.imgur.com/6soi6u0.png)![](https://i.imgur.com/riuTWAy.png)![](https://i.imgur.com/ns5b0b9.png)![](https://i.imgur.com/fSxDMRM.png)![](https://i.imgur.com/nKmiBta.png) a buff that increases hermetic damage by 5%, stacking up to 5 times. Right clicking spawns a Blessing at the cursor's location. Blessings are projectiles that home in on the nearest player (including the one that fired it), ignoring tiles, and provide a buff. Spawning a Blessing afflicts the player with **Divine Limitation**, ![](https://i.imgur.com/kzmCSSI.png) a debuff that prevents them from blessing any players until it runs out, effectively putting all blessings on cooldown.
+**How to use wands**: 
+
+* Ritual: click and hold anywhere to perform a long, continued attack that releases projectiles that move away from the player. At the end of the attack, the user receives **Divine Escalation**, ![](https://i.imgur.com/6soi6u0.png)![](https://i.imgur.com/riuTWAy.png)![](https://i.imgur.com/ns5b0b9.png)![](https://i.imgur.com/fSxDMRM.png)![](https://i.imgur.com/nKmiBta.png) a buff that increases hermetic damage by 5%, stacking up to 5 times. 
+
+* Blessing: right click to spawn a projectile at the cursor's location, which homes in on the nearest player (including the one that fired it), ignoring tiles, and applies a buff. This gives the user **Divine Limitation**, ![](https://i.imgur.com/kzmCSSI.png) a debuff that prevents them from blessing any players until it runs out, effectively putting all blessings on cooldown.
 
 **How to use rods**: Click somewhere not occupied by a block to place a pentacle on the ground where you clicked. After an enemy gets on or directly above it, it detonates, sending high-damage, debuff-applying projectiles in a fountain upwards (Like a Geyser trap). Right click to detonate the pentacle manually. Unlike sentries, pentacles use no mana but must be replaced after each detonation.
 
@@ -20,7 +24,38 @@ The bane that wands and rods apply depend on which payload the player is using. 
 ### Wands
 <details>
 
+#### Aspergillums
+
+Aspergillums' rituals' projectiles move downwards, accelerating over time, like [Demon Scythe](https://terraria.gamepedia.com/Demon_Scythe) projectiles. Blessings have an emphasis on mobility buffs.
+
+<details>
+
+| Image | Name | Obtaining | Buff | Notes | Ritual | Projectile | Potency | Impurity |
+| :---: | :--: | --------- | :--: | ----- | :----: | :--------: | :-----: | :------: |
+| ![](https://i.imgur.com/UDgZdzC.png) | **Heraldic Wand** | Obtained from [Dungeon Chests](https://terraria.gamepedia.com/Dungeon_Chest) | [Ammo Reservation](https://terraria.gamepedia.com/Ammo_Reservation_Potion)
+| ![]() | **Night's Calm** | An Evil-/Blood-Sealing Wand, Growing Wand, Heraldic Wand, and Agnian Wand at a Demon/Crimson Altar | [Yin Current](https://github.com/Technotoad64/Elasidel-Mod/wiki/Buffs-and-Debuffs#buffs-from-hermeticist-wands)
+| ![]() | **True Night's Calm** | A Night's Calm and a Broken Hero Sword at a [Mythril](https://terraria.gamepedia.com/Hardmode_Anvils)/[Orichalcum](https://terraria.gamepedia.com/Hardmode_Anvils) Anvil | [Yin Current](https://github.com/Technotoad64/Elasidel-Mod/wiki/Buffs-and-Debuffs#buffs-from-hermeticist-wands) | Projectiles home in on enemies
+| ![]() | **Tidal Wand** | Dropped by Duke Fishron | [Fishron Scales](https://github.com/Technotoad64/Elasidel-Mod/wiki/Buffs-and-Debuffs#buffs-from-hermeticist-wands)
+</details>
+
+#### Fans
+
+Fans' rituals' projectiles move in the opposite horizontal direction the user is moving, accelerating over time. Blessings have an emphasis on offensive buffs.
+
+<details>
+
+| Image | Name | Obtaining | Buff | Notes | Ritual | Projectile | Potency | Impurity |
+| :---: | :--: | --------- | :--: | ----- | :----: | :--------: | :-----: | :------: |
+| ![]() | **Gohei Wand** | Made with [Paper](https://github.com/Technotoad64/Elasidel-Mod/wiki/Crafting-Materials) at a [Work Bench](https://terraria.gamepedia.com/Work_Bench) | [Purity](https://github.com/Technotoad64/Elasidel-Mod/wiki/Buffs-and-Debuffs#buffs-from-potions) | Projectiles apply [Bleeding](https://terraria.gamepedia.com/Bleeding) |
+| ![]() | **Brown-Noise Baton** | Made with Noise Box (Brown) at an [Iron](https://terraria.gamepedia.com/Pre-Hardmode_Anvils)/[Lead](https://terraria.gamepedia.com/Pre-Hardmode_Anvils) [Anvil](https://terraria.gamepedia.com/Pre-Hardmode_Anvils) | Focus
+| ![](https://i.imgur.com/4UjYpiX.png) | **Starry Sky Wand** | Made with 20 [Meteorite Bars](https://terraria.gamepedia.com/Meteorite_Bar) and 5 [Fallen Star](https://terraria.gamepedia.com/Fallen_Star)s at an [Iron](https://terraria.gamepedia.com/Pre-Hardmode_Anvils)/[Lead](https://terraria.gamepedia.com/Pre-Hardmode_Anvils) [Anvil](https://terraria.gamepedia.com/Pre-Hardmode_Anvils) | [Gravitation](https://terraria.gamepedia.com/Gravitation_Potion) |  | ![](https://i.imgur.com/C3ZNeDM.gif)
+| ![]() | **L1 XM Refactor** | Sold by Agent NPC | 
+</details>
+
 #### Crystal Wands
+
+Crystal wands' rituals' projectiles move in the same horizontal direction the user is moving, decelerating over time. Blessings have an emphasis on defensive buffs.
+
 <details>
 
 | Image | Name | Obtaining | Buff | Notes | Ritual | Projectile | Potency | Impurity |
@@ -32,6 +67,9 @@ The bane that wands and rods apply depend on which payload the player is using. 
 </details>
 
 #### Candles
+
+Candles' rituals' projectiles move upwards, decelerating over time. Blessings have an emphasis on miscellaneous buffs, including curing and preventing debuffs.
+
 <details>
 
 | Image | Name | Obtaining | Buff | Notes | Ritual | Projectile | Potency | Impurity |
@@ -47,28 +85,6 @@ The bane that wands and rods apply depend on which payload the player is using. 
 | ![]() | **Hearthfire Wand** | Dropped by [Hestia](https://github.com/Technotoad64/Elasidel-Mod/wiki/Olympian-Invasion) | Cozy Hearth | Projectiles apply Hellenic Flames
 | ![]() | **True Day's Ferocity** | A Day's Ferocity and a Broken Hero Sword at a [Mythril](https://terraria.gamepedia.com/Hardmode_Anvils)/[Orichalcum](https://terraria.gamepedia.com/Hardmode_Anvils) Anvil | [Yang Current](https://github.com/Technotoad64/Elasidel-Mod/wiki/Buffs-and-Debuffs#buffs-from-hermeticist-wands) | Projectiles home in on enemies
 | ![]() | **Wind-Waking Wand** | [Forbidden Fragment](https://terraria.gamepedia.com/Forbidden_Fragment), and 8 [Amber](https://terraria.gamepedia.com/Amber)/[Limestone](https://github.com/Technotoad64/Elasidel-Mod/wiki/Crafting-Materials) at a [Mythril](https://terraria.gamepedia.com/Hardmode_Anvils)/[Orichalcum](https://terraria.gamepedia.com/Hardmode_Anvils) Anvil | [Prepare The Woosh!](https://github.com/Technotoad64/Elasidel-Mod/wiki/Buffs-and-Debuffs#buffs-from-other-sources) | | ![](https://i.imgur.com/cqypKjm.gif) |
-</details>
-
-#### Aspergillums
-<details>
-
-| Image | Name | Obtaining | Buff | Notes | Ritual | Projectile | Potency | Impurity |
-| :---: | :--: | --------- | :--: | ----- | :----: | :--------: | :-----: | :------: |
-| ![](https://i.imgur.com/UDgZdzC.png) | **Heraldic Wand** | Obtained from [Dungeon Chests](https://terraria.gamepedia.com/Dungeon_Chest) | [Ammo Reservation](https://terraria.gamepedia.com/Ammo_Reservation_Potion)
-| ![]() | **Night's Calm** | An Evil-/Blood-Sealing Wand, Growing Wand, Heraldic Wand, and Agnian Wand at a Demon/Crimson Altar | [Yin Current](https://github.com/Technotoad64/Elasidel-Mod/wiki/Buffs-and-Debuffs#buffs-from-hermeticist-wands)
-| ![]() | **True Night's Calm** | A Night's Calm and a Broken Hero Sword at a [Mythril](https://terraria.gamepedia.com/Hardmode_Anvils)/[Orichalcum](https://terraria.gamepedia.com/Hardmode_Anvils) Anvil | [Yin Current](https://github.com/Technotoad64/Elasidel-Mod/wiki/Buffs-and-Debuffs#buffs-from-hermeticist-wands) | Projectiles home in on enemies
-| ![]() | **Tidal Wand** | Dropped by Duke Fishron | [Fishron Scales](https://github.com/Technotoad64/Elasidel-Mod/wiki/Buffs-and-Debuffs#buffs-from-hermeticist-wands)
-</details>
-
-#### Fans
-<details>
-
-| Image | Name | Obtaining | Buff | Notes | Ritual | Projectile | Potency | Impurity |
-| :---: | :--: | --------- | :--: | ----- | :----: | :--------: | :-----: | :------: |
-| ![]() | **Gohei Wand** | Made with [Paper](https://github.com/Technotoad64/Elasidel-Mod/wiki/Crafting-Materials) at a [Work Bench](https://terraria.gamepedia.com/Work_Bench) | [Purity](https://github.com/Technotoad64/Elasidel-Mod/wiki/Buffs-and-Debuffs#buffs-from-potions) | Projectiles apply [Bleeding](https://terraria.gamepedia.com/Bleeding) |
-| ![]() | **Brown-Noise Baton** | Made with Noise Box (Brown) at an [Iron](https://terraria.gamepedia.com/Pre-Hardmode_Anvils)/[Lead](https://terraria.gamepedia.com/Pre-Hardmode_Anvils) [Anvil](https://terraria.gamepedia.com/Pre-Hardmode_Anvils) | Focus
-| ![](https://i.imgur.com/4UjYpiX.png) | **Starry Sky Wand** | Made with 20 [Meteorite Bars](https://terraria.gamepedia.com/Meteorite_Bar) and 5 [Fallen Star](https://terraria.gamepedia.com/Fallen_Star)s at an [Iron](https://terraria.gamepedia.com/Pre-Hardmode_Anvils)/[Lead](https://terraria.gamepedia.com/Pre-Hardmode_Anvils) [Anvil](https://terraria.gamepedia.com/Pre-Hardmode_Anvils) | [Gravitation](https://terraria.gamepedia.com/Gravitation_Potion) |  | ![](https://i.imgur.com/C3ZNeDM.gif)
-| ![]() | **L1 XM Refactor** | Sold by Agent NPC | 
 </details>
 </details>
 
