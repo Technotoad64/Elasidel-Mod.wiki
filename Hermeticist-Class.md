@@ -60,7 +60,7 @@ The bane that wands and rods apply depend on which payload the player is using. 
 | ![]() | **Tidal Wand** | Dropped by Duke Fishron | [Fishron Scales](https://github.com/Technotoad64/Elasidel-Mod/wiki/Buffs-and-Debuffs#buffs-from-hermeticist-wands)
 </details>
 
-#### Accelerating
+#### Fans
 <details>
 
 | Image | Name | Obtaining | Buff | Notes | Ritual | Projectile | Potency | Impurity |
