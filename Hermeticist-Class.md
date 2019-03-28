@@ -51,6 +51,7 @@ Fans' rituals' projectiles move in the opposite horizontal direction the user is
 | ![]() | **Gohei Wand** | Made with [Paper](https://github.com/Technotoad64/Elasidel-Mod/wiki/Crafting-Materials) at a [Work Bench](https://terraria.gamepedia.com/Work_Bench) | [Purity](https://github.com/Technotoad64/Elasidel-Mod/wiki/Buffs-and-Debuffs#buffs-from-potions) | Projectiles apply [Bleeding](https://terraria.gamepedia.com/Bleeding) |
 | ![]() | **Brown-Noise Baton** | Made with Noise Box (Brown) at an [Iron](https://terraria.gamepedia.com/Pre-Hardmode_Anvils)/[Lead](https://terraria.gamepedia.com/Pre-Hardmode_Anvils) [Anvil](https://terraria.gamepedia.com/Pre-Hardmode_Anvils) | Focus
 | ![]() | **L1 XM Refactor** | Sold by Agent NPC | 
+| ![]() | **Wind-Waking Wand** | [Forbidden Fragment](https://terraria.gamepedia.com/Forbidden_Fragment), and 8 [Amber](https://terraria.gamepedia.com/Amber)/[Limestone](https://github.com/Technotoad64/Elasidel-Mod/wiki/Crafting-Materials) at a [Mythril](https://terraria.gamepedia.com/Hardmode_Anvils)/[Orichalcum](https://terraria.gamepedia.com/Hardmode_Anvils) Anvil | [Prepare The Woosh!](https://github.com/Technotoad64/Elasidel-Mod/wiki/Buffs-and-Debuffs#buffs-from-other-sources) | | ![](https://i.imgur.com/cqypKjm.gif) |
 </details>
 
 #### Crystal Wands
@@ -84,7 +85,6 @@ Candles' rituals' projectiles move upwards, decelerating over time. Blessings ha
 | ![]() | **Day's Ferocity** | 11 [Hallowed Bars](https://terraria.gamepedia.com/Hallowed_Bar) at a [Mythril](https://terraria.gamepedia.com/Hardmode_Anvils)/[Orichalcum](https://terraria.gamepedia.com/Hardmode_Anvils) Anvil | [Yang Current](https://github.com/Technotoad64/Elasidel-Mod/wiki/Buffs-and-Debuffs#buffs-from-hermeticist-wands)
 | ![]() | **Hearthfire Wand** | Dropped by [Hestia](https://github.com/Technotoad64/Elasidel-Mod/wiki/Olympian-Invasion) | Cozy Hearth | Projectiles apply Hellenic Flames
 | ![]() | **True Day's Ferocity** | A Day's Ferocity and a Broken Hero Sword at a [Mythril](https://terraria.gamepedia.com/Hardmode_Anvils)/[Orichalcum](https://terraria.gamepedia.com/Hardmode_Anvils) Anvil | [Yang Current](https://github.com/Technotoad64/Elasidel-Mod/wiki/Buffs-and-Debuffs#buffs-from-hermeticist-wands) | Projectiles home in on enemies
-| ![]() | **Wind-Waking Wand** | [Forbidden Fragment](https://terraria.gamepedia.com/Forbidden_Fragment), and 8 [Amber](https://terraria.gamepedia.com/Amber)/[Limestone](https://github.com/Technotoad64/Elasidel-Mod/wiki/Crafting-Materials) at a [Mythril](https://terraria.gamepedia.com/Hardmode_Anvils)/[Orichalcum](https://terraria.gamepedia.com/Hardmode_Anvils) Anvil | [Prepare The Woosh!](https://github.com/Technotoad64/Elasidel-Mod/wiki/Buffs-and-Debuffs#buffs-from-other-sources) | | ![](https://i.imgur.com/cqypKjm.gif) |
 </details>
 </details>
 
