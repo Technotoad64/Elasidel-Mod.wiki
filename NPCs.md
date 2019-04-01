@@ -276,6 +276,7 @@ The **Folklorist** is an NPC that moves into any available housing after being r
 * "Just take a look, it's in a book, a reading rainbow." (in Hallow)
 * "The sun is mass of incandescent gas, a gigantic nuclear furnace, where hydrogen built into helium, at a temperature of millions of degrees." (during a Solar Flare)
 * "Not a sports page, not a magazine, but a book, \*\*\*\*\*! A \*\*\*\*in' book, \*\*\*\*\*!" (during a Blood Moon)
+* "Kosh kapleck Mog"? I think you mean "vay' blje'be'chugh vaj blHegh".
 * \<Name of Tavernkeep\> knows some very interesting legends from Etheria. \<Name of Dryad\> has a story to tell, too; she found herself visiting, somehow!
 * \<Name of Angler\> told me that he 'has a story about the time he caught a fish *thiiiiis* big!' Children have such wonderful imaginations.
 * I've been trying to translate some ballads written by \<Name of Witch Doctor\>'s people. It's not easy keeping the rhyme and meter intact.
