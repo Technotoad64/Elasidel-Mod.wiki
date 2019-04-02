@@ -274,7 +274,7 @@ The **Folklorist** is an NPC that moves into any available housing after being r
 * "You put your hands in the air, and grab a bird from the sky, and eat it whole so that you may absorb its power of flight."
 * "Well, sit right down, and you'll hear a tale, a tale of a fateful trip..." (when in, on, or at Ocean)
 * "Just take a look, it's in a book, a reading rainbow." (in Hallow)
-* "The sun is mass of incandescent gas, a gigantic nuclear furnace, where hydrogen built into helium, at a temperature of millions of degrees." (during a Solar Flare)
+* "The sun is mass of incandescent gas, a gigantic nuclear furnace, where hydrogen is built into helium, at a temperature of millions of degrees." (during a Solar Flare)
 * "Not a sports page, not a magazine, but a book, \*\*\*\*\*! A \*\*\*\*in' book, \*\*\*\*\*!" (during a Blood Moon)
 * "Kosh kapleck Mog"? I think you mean "vay' blje'be'chugh vaj blHegh".
 * \<Name of Tavernkeep\> knows some very interesting legends from Etheria. \<Name of Dryad\> has a story to tell, too; she found herself visiting, somehow!
