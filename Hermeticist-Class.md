@@ -54,9 +54,9 @@ Fans' rituals' projectiles move in the opposite horizontal direction the user is
 | ![]() | **Wind-Waking Wand** | [Forbidden Fragment](https://terraria.gamepedia.com/Forbidden_Fragment), and 8 [Amber](https://terraria.gamepedia.com/Amber)/[Limestone](https://github.com/Technotoad64/Elasidel-Mod/wiki/Crafting-Materials) at a [Mythril](https://terraria.gamepedia.com/Hardmode_Anvils)/[Orichalcum](https://terraria.gamepedia.com/Hardmode_Anvils) Anvil | [Prepare The Woosh!](https://github.com/Technotoad64/Elasidel-Mod/wiki/Buffs-and-Debuffs#buffs-from-other-sources) | | ![](https://i.imgur.com/cqypKjm.gif) |
 </details>
 
-#### Crystal Wands
+#### Crystals
 
-Crystal wands' rituals' projectiles move in the same horizontal direction the user is moving, decelerating over time. Blessings have an emphasis on defensive buffs.
+Crystals' rituals' projectiles move in the same horizontal direction the user is moving, decelerating over time. Blessings have an emphasis on defensive buffs.
 
 <details>
 
