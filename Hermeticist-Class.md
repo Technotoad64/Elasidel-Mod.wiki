@@ -49,9 +49,11 @@ Fans' rituals' projectiles move in the opposite horizontal direction the user is
 | Image | Name | Obtaining | Buff | Notes | Ritual | Projectile | Potency | Impurity |
 | :---: | :--: | --------- | :--: | ----- | :----: | :--------: | :-----: | :------: |
 | ![]() | **Gohei Wand** | Made with [Paper](https://github.com/Technotoad64/Elasidel-Mod/wiki/Crafting-Materials) at a [Work Bench](https://terraria.gamepedia.com/Work_Bench) | [Purity](https://github.com/Technotoad64/Elasidel-Mod/wiki/Buffs-and-Debuffs#buffs-from-potions) | Projectiles apply [Bleeding](https://terraria.gamepedia.com/Bleeding) |
-| ![]() | **Brown-Noise Baton** | Made with Noise Box (Brown) at an [Iron](https://terraria.gamepedia.com/Pre-Hardmode_Anvils)/[Lead](https://terraria.gamepedia.com/Pre-Hardmode_Anvils) [Anvil](https://terraria.gamepedia.com/Pre-Hardmode_Anvils) | Focus
-| ![]() | **L1 XM Refactor** | Sold by Agent NPC | 
+| ![]() | **Brown-Noise Baton** | Sold by Traveling Artist | Focus |
+| ![]() | **L1 XM Refactor** | XX L1 XM Cubes at an [Iron](https://terraria.gamepedia.com/Pre-Hardmode_Anvils)/[Lead](https://terraria.gamepedia.com/Pre-Hardmode_Anvils) [Anvil](https://terraria.gamepedia.com/Pre-Hardmode_Anvils) | 
 | ![]() | **Wind-Waking Wand** | [Forbidden Fragment](https://terraria.gamepedia.com/Forbidden_Fragment), and 8 [Amber](https://terraria.gamepedia.com/Amber)/[Limestone](https://github.com/Technotoad64/Elasidel-Mod/wiki/Crafting-Materials) at a [Mythril](https://terraria.gamepedia.com/Hardmode_Anvils)/[Orichalcum](https://terraria.gamepedia.com/Hardmode_Anvils) Anvil | [Prepare The Woosh!](https://github.com/Technotoad64/Elasidel-Mod/wiki/Buffs-and-Debuffs#buffs-from-other-sources) | | ![](https://i.imgur.com/cqypKjm.gif) |
+| ![](https://i.imgur.com/B2WzrKQ.png) | **Éven-tail** | XX [Runecarved Granite](https://github.com/Technotoad64/Elasidel-Mod/wiki/Crafting-Materials#post-plantera) at a [Hardmode Anvil](https://terraria.gamepedia.com/Hardmode_Anvils) |
+| ![]() | **Abanico Llameante** | XX [Scorching Memorium Bars](https://github.com/Technotoad64/Elasidel-Mod/wiki/Crafting-Materials#post-plantera) at a [Hardmode Anvil](https://terraria.gamepedia.com/Hardmode_Anvils) |
 </details>
 
 #### Crystals
