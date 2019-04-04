@@ -111,6 +111,50 @@ These are additional ways of purchasing vanilla items, and can be disabled in th
 | ![](https://gamepedia.cursecdn.com/terraria_gamepedia/5/58/Pharaoh%27s_Mask.png?version=ce9ded64dc5e0d1a0263acaad980ee12) ![](https://gamepedia.cursecdn.com/terraria_gamepedia/e/eb/Pharaoh%27s_Robe.png?version=daa1b8f2a55aabf17bca21b8f5328f5b) | **[Pharaoh's Set](https://terraria.gamepedia.com/Pharaoh%27s_set)** | Sold by [Clothier](https://terraria.gamepedia.com/Clothier) in [Desert](https://terraria.gamepedia.com/Desert) for 5 ![Gold Coins](https://i.imgur.com/rIMFSGV.png) apiece |
 </details>
 
+## ![](https://c-3sux78kvnkay76x24mgskvkjogx2eiax78ykijtx2eius.g00.gamepedia.com/g00/3_c-3zkx78x78gx78og.mgskvkjog.ius_/c-3SUXKVNKAY76x24nzzvyx3ax2fx2fmgskvkjog.iax78ykijt.iusx2fzkx78x78gx78og_mgskvkjogx2f9x2f92x2fKduzoi_Yiosozgx78.vtmx3fbkx78youtx3d63l5l86g4gl86786jllggh7409ji80klx26o76i.sgx78qx3dosgmk_$/$/$/$/$) NPC Self-Defense
+<details>
+
+NPCs normally defend themselves using either a single weapon unique to them or one of two weapons depending on whether or not the world is in Hardmode, always dealing 10 damage.
+
+| NPC | Pre-Boss | King Slime or Eye of Cthulhu | Eater of Worlds or Brain of Cthulhu | Skeletron  | Wall of Flesh | Mechanical or Rematch trio | Plantera | Golem or Van Ghost | Lunatic Cultist | Moon Lord |
+| :-: | :------: | :--------------------------: | :---------------------------------: | :--------: | :-----------: | :-----------------------------: | :------: | :----------------: | :-------------: | :-------: |
+| **Guide** |
+| **Merchant** |
+| **Nurse** |
+| **Demolitionist** |
+| **Dye Trader** |
+| **Dryad** |
+| **Tavernkeep** |
+| **Arms Dealer** |
+| **Stylist** |
+| **Painter** |
+| **Angler** |
+| **Goblin Tinkerer** |
+| **Witch Doctor** |
+| **Clothier** |
+| **Mechanic** |
+| **Party Girl** |
+| **Wizard** |
+| **Tax Collector** |
+| **Truffle** |
+| **Pirate** |
+| **Steampunker** |
+| **Cyborg** |
+| **Santa Claus** |
+| **Traveling Merchant** |
+| **Skeleton Merchant** |
+| **Agent** |
+| **Coffee Machine** |
+| **Folklorist** |
+| **Broker** |
+| **Traveling Chemist** |
+| **Traveling Artist** |
+| **Kishin** |
+| **Maniac** |
+| **Gypsy** |
+| **Inspector** |
+</details>
+
 ## ![](https://gamepedia.cursecdn.com/terraria_gamepedia/9/98/Map_Icon_Guide.png?version=32530f5fa37c747be60a75dbaa31473e) NPC Quotes
 <details>
 
