@@ -87,14 +87,14 @@ Spinners are deployed on click, traveling along the floor, whether solid tile or
 | ![]() | **Dreidel** | Opening a [Present](https://terraria.gamepedia.com/Presents) (0.65% chance) | _"Nes gadol haya sham!"_ | ![]() |
 | ![]() | **Dynasty Saucer** | 16 [Dynasty Wood](https://terraria.gamepedia.com/Dynasty_Wood) at a [Work Bench](https://terraria.gamepedia.com/Work_Benches) | Three tiles tall, shatters on hitting a wall, dealing damage in an area | ![]() |
 | ![](https://i.imgur.com/AqZLIFJ.png) | **Sky-Dinnerware** | 8 [Sunplate](https://terraria.gamepedia.com/Sunplate_Block) at a Pre-Hardmode Anvil | Three tiles tall | ![]() |
-| ![]() | **Copper Top** | Crafted from 10 [Copper Bars](https://terraria.gamepedia.com/Copper_Bar) at a Pre-Hardmode Anvil |
-| ![]() | **Tin Top** | Crafted from 10 [Tin Bars](https://terraria.gamepedia.com/Tin_Bar) at a Pre-Hardmode Anvil |
-| ![]() | **Iron Top** | Crafted from 10 [Iron Bars](https://terraria.gamepedia.com/Iron_Bar) at a Pre-Hardmode Anvil |
-| ![]() | **Lead Top** | Crafted from 10 [Lead Bars](https://terraria.gamepedia.com/Lead_Bar) at a Pre-Hardmode Anvil |
-| ![]() | **Silver Platter** | 10 [Silver Bars](https://terraria.gamepedia.com/Silver_Bar) at a [Pre-Hardmode Anvil](https://terraria.gamepedia.com/Pre-Hardmode_Anvils) | Three tiles tall | ![]() |
-| ![]() | **Tungsten Platter** | 10 [Tungsten Bars](https://terraria.gamepedia.com/Tungsten ) at a [Pre-Hardmode Anvil](https://terraria.gamepedia.com/Pre-Hardmode_Anvils) | Three tiles tall | ![]() |
-| ![]() | **Gold Top** | Crafted from 10 [Gold Bars](https://terraria.gamepedia.com/Gold_Bar) at a Pre-Hardmode Anvil |
-| ![]() | **Platinum Top** | Crafted from 10 [Platinum Bars](https://terraria.gamepedia.com/Platinum_Bar) at a Pre-Hardmode Anvil |
+| ![](https://i.imgur.com/m3o04qh.png) | **Copper Top** | Crafted from 10 [Copper Bars](https://terraria.gamepedia.com/Copper_Bar) at a Pre-Hardmode Anvil | | ![](https://i.imgur.com/CLoCWuJ.png) |
+| ![](https://i.imgur.com/Tjw2U4N.png) | **Tin Top** | Crafted from 10 [Tin Bars](https://terraria.gamepedia.com/Tin_Bar) at a Pre-Hardmode Anvil | | ![](https://i.imgur.com/1PDTj4w.png) |
+| ![](https://i.imgur.com/aMeWqou.png) | **Iron Top** | Crafted from 10 [Iron Bars](https://terraria.gamepedia.com/Iron_Bar) at a Pre-Hardmode Anvil | | ![](https://i.imgur.com/XDxljiP.png) |
+| ![](https://i.imgur.com/xxAU0z9.png) | **Lead Top** | Crafted from 10 [Lead Bars](https://terraria.gamepedia.com/Lead_Bar) at a Pre-Hardmode Anvil | | ![](https://i.imgur.com/0tj895I.png) |
+| ![](https://i.imgur.com/QvzSTUj.png) | **Silver Platter** | 10 [Silver Bars](https://terraria.gamepedia.com/Silver_Bar) at a [Pre-Hardmode Anvil](https://terraria.gamepedia.com/Pre-Hardmode_Anvils) | | ![](https://i.imgur.com/wPcZPpf.png) |
+| ![](https://i.imgur.com/ErHsvH5.png) | **Tungsten Platter** | 10 [Tungsten Bars](https://terraria.gamepedia.com/Tungsten ) at a [Pre-Hardmode Anvil](https://terraria.gamepedia.com/Pre-Hardmode_Anvils) | | ![](https://i.imgur.com/p5uegNY.png) |
+| ![](https://i.imgur.com/MSRslnU.png) | **Gold Top** | Crafted from 10 [Gold Bars](https://terraria.gamepedia.com/Gold_Bar) at a Pre-Hardmode Anvil | | ![](https://i.imgur.com/lUNJmWJ.png) |
+| ![](https://i.imgur.com/mHvNaAd.png) | **Platinum Top** | Crafted from 10 [Platinum Bars](https://terraria.gamepedia.com/Platinum_Bar) at a Pre-Hardmode Anvil | | ![](https://i.imgur.com/FeeGuQH.png) |
 | ![]() | **Chiseled Marble Plate** | 10 [Chiseled Marble Chunks](https://github.com/Technotoad64/Elasidel-Mod/wiki/Crafting-Materials#pre-boss) at a [Pre-Hardmode Anvil](https://terraria.gamepedia.com/Pre-Hardmode_Anvils) | Three tiles tall, shatters on hitting a wall, dealing damage in an area | ![]() |
 | ![]() | **Chiseled Granite Plate** | 10 [Chiseled Granite Chunks](https://github.com/Technotoad64/Elasidel-Mod/wiki/Crafting-Materials#pre-boss) at a [Pre-Hardmode Anvil](https://terraria.gamepedia.com/Pre-Hardmode_Anvils) | Three tiles tall, shatters on hitting a wall, dealing damage in an area | ![]() |
 | ![]() | **L1 XM Spinner** | Sold by Agent NPC | Hovers one tile above the ground | ![]() |
