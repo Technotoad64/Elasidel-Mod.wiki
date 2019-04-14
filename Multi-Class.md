@@ -147,9 +147,9 @@ The following is a list of Terraria's [music tracks](https://terraria.gamepedia.
 #### [Spirit](http://spiritmod.gamepedia.com)
 <details>
 
-| [Music Box](http://spiritmod.gamepedia.com) | Track | Beats per second | Plays: | Beats per minute |
-| :-----------------------------------------: | ----: | :--------------: | :----- | :--------------: |
-| ![]() | Blue Moon |  | [Blue Moon](https://spiritmod.gamepedia.com/Blue_Moon)
+| [Music Box](http://spiritmod.gamepedia.com) | Track | Beats per minute | Plays: |
+| :-----------------------------------------: | ----: | :--------------: | :----- |
+| ![]() | Blue Moon | 127 | [Blue Moon](https://spiritmod.gamepedia.com/Blue_Moon)
 | ![]() | Ethereal Umbra |  | [Ethereal Umbra](https://spiritmod.gamepedia.com/Ethereal_Umbra)
 | ![]() | Illuminant Master |  | [Illuminant Master](https://spiritmod.gamepedia.com/Illuminant_Master)
 | ![]() | Infernon! |  | [Infernon](https://spiritmod.gamepedia.com/Infernon)
