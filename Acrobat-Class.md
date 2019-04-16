@@ -109,7 +109,7 @@ Spinners are deployed on click, traveling along the floor, whether solid tile or
 | ![]() | **Adamantite Top** | Crafted from 12 [Adamantite Bars](https://terraria.gamepedia.com/Adamantite_Bar) at a Hardmode Anvil |
 | ![]() | **Titanium Top** | Crafted from 13 [Titanium Bars](https://terraria.gamepedia.com/Titanium_Bar) at a Hardmode Anvil |
 | ![](https://i.imgur.com/xOzY0lZ.png) | **Brass Platter** | 26 [Cogs](https://terraria.gamepedia.com/Cog) at a [Hardmode Anvil](https://terraria.gamepedia.com/Hardmode_Anvils) | Three tiles tall | ![]() |
-| ![](https://i.imgur.com/XBqnvdw.png) | **L'abeille** | Dropped by [Plantera](https://terraria.gamepedia.com/Plantera) (20% chance) | Inflicts [Venom](https://terraria.gamepedia.com/Venom), shoots stingers in random directions while deployed | ![](https://i.imgur.com/lLPPByP.gif) |
+| ![](https://i.imgur.com/ewd8G6M.png) | **L'abeille** | Dropped by [Plantera](https://terraria.gamepedia.com/Plantera) (20% chance) | Inflicts [Venom](https://terraria.gamepedia.com/Venom), shoots stingers in random directions while deployed | ![](https://i.imgur.com/lLPPByP.gif) |
 | ![]() | **Plutonic Platter** | 20 Charoite Shards at a [Hardmode Anvil](https://terraria.gamepedia.com/Hardmode_Anvils) | Three tiles tall, shatters on hitting a wall, dealing damage in an area | ![]() |
 | ![]() | **Pião Ardente** | Crafted from 10 [Scorching Memorium Bars](https://github.com/Technotoad64/Elasidel-Mod/wiki/Crafting-Materials#pre-plantera) at a Hardmode Anvil |
 | ![]() | **Lihzahrd Earthenware** | Dropped by [Golem](https://terraria.gamepedia.com/Golem) | Three tiles tall, shatters on hitting a wall, dealing damage in an area | ![]() |
