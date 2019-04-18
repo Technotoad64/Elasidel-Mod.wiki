@@ -86,7 +86,7 @@ Spinners are deployed on click, traveling along the floor, whether solid tile or
 | :---: | :--: | --------- | ----- | :--------: |
 | ![]() | **Dreidel** | Opening a [Present](https://terraria.gamepedia.com/Presents) (0.65% chance) | _"Nes gadol haya sham!"_ | ![]() |
 | ![]() | **Dynasty Saucer** | 16 [Dynasty Wood](https://terraria.gamepedia.com/Dynasty_Wood) at a [Work Bench](https://terraria.gamepedia.com/Work_Benches) | Three tiles tall, shatters on hitting a wall, dealing damage in an area | ![]() |
-| ![](https://i.imgur.com/AqZLIFJ.png) | **Sky-Dinnerware** | 8 [Sunplate](https://terraria.gamepedia.com/Sunplate_Block) at a Pre-Hardmode Anvil | Three tiles tall | ![]() |
+| ![](https://i.imgur.com/F1m6MMP.png) | **Sky-Dinnerware** | 8 [Sunplate](https://terraria.gamepedia.com/Sunplate_Block) at a Pre-Hardmode Anvil | Three tiles tall | ![]() |
 | ![](https://i.imgur.com/m3o04qh.png) | **Copper Top** | Crafted from 10 [Copper Bars](https://terraria.gamepedia.com/Copper_Bar) at a Pre-Hardmode Anvil | | ![](https://i.imgur.com/CLoCWuJ.png) |
 | ![](https://i.imgur.com/Tjw2U4N.png) | **Tin Top** | Crafted from 10 [Tin Bars](https://terraria.gamepedia.com/Tin_Bar) at a Pre-Hardmode Anvil | | ![](https://i.imgur.com/1PDTj4w.png) |
 | ![](https://i.imgur.com/aMeWqou.png) | **Iron Top** | Crafted from 10 [Iron Bars](https://terraria.gamepedia.com/Iron_Bar) at a Pre-Hardmode Anvil | | ![](https://i.imgur.com/XDxljiP.png) |
@@ -99,8 +99,8 @@ Spinners are deployed on click, traveling along the floor, whether solid tile or
 | ![]() | **Chiseled Granite Plate** | 10 [Chiseled Granite Chunks](https://github.com/Technotoad64/Elasidel-Mod/wiki/Crafting-Materials#pre-boss) at a [Pre-Hardmode Anvil](https://terraria.gamepedia.com/Pre-Hardmode_Anvils) | Three tiles tall, shatters on hitting a wall, dealing damage in an area | ![]() |
 | ![]() | **L1 XM Spinner** | Sold by Agent NPC | Hovers one tile above the ground | ![]() |
 | ![]() | **Rattleback** | 18 [Sturdy Fossil](https://terraria.gamepedia.com/Sturdy_Fossil) at a Pre-Hardmode Anvil | Reverses direction every second, as if hitting a wall | ![]() |
-| ![](https://i.imgur.com/KUCCGt3.png) | **Plastic Plate** | 12 [Plastic](https://github.com/Technotoad64/Elasidel-Mod/wiki/Crafting-Materials#post-boss) at a [Pre-Hardmode Anvil](https://terraria.gamepedia.com/Pre-Hardmode_Anvils) | Three tiles tall | ![]() |
-| ![](https://i.imgur.com/lylhyop.png) | **Icy Saucer** | 10 [Ancient Titanium Bars](https://github.com/Technotoad64/Elasidel-Mod/wiki/Crafting-Materials#post-boss) at a [Pre-Hardmode Anvil](https://terraria.gamepedia.com/Pre-Hardmode_Anvils) | Three tiles tall, shatters on hitting a wall, dealing damage in an area | ![]() |
+| ![](https://i.imgur.com/DyZbSeR.png) | **Plastic Plate** | 12 [Plastic](https://github.com/Technotoad64/Elasidel-Mod/wiki/Crafting-Materials#post-boss) at a [Pre-Hardmode Anvil](https://terraria.gamepedia.com/Pre-Hardmode_Anvils) | Three tiles tall | ![]() |
+| ![](https://i.imgur.com/hWEjHZO.png) | **Icy Saucer** | 10 [Ancient Titanium Bars](https://github.com/Technotoad64/Elasidel-Mod/wiki/Crafting-Materials#post-boss) at a [Pre-Hardmode Anvil](https://terraria.gamepedia.com/Pre-Hardmode_Anvils) | Three tiles tall, shatters on hitting a wall, dealing damage in an area | ![]() |
 | ![]() | **Ivory Plate** | 20 [Eldritch Ivory](https://github.com/Technotoad64/Elasidel-Mod/wiki/Crafting-Materials#pre-plantera) at a [Pre-Hardmode Anvil](https://terraria.gamepedia.com/Pre-Hardmode_Anvils) | Three tiles tall, shatters on hitting a wall, dealing damage in an area | ![]() |
 | ![]() | **Cobalt Top** | Crafted from 10 [Cobalt Bars](https://terraria.gamepedia.com/Cobalt_Bar) at a Pre-Hardmode Anvil |
 | ![]() | **Palladium Top** | Crafted from 12 [Palladium Bars](https://terraria.gamepedia.com/Palladium_Bar) at a Pre-Hardmode Anvil |
@@ -108,7 +108,7 @@ Spinners are deployed on click, traveling along the floor, whether solid tile or
 | ![]() | **Orichalcum Top** | Crafted from 12 [Orichalcum Bars](https://terraria.gamepedia.com/Orichalcum_Bar) at a Hardmode Anvil |
 | ![]() | **Adamantite Top** | Crafted from 12 [Adamantite Bars](https://terraria.gamepedia.com/Adamantite_Bar) at a Hardmode Anvil |
 | ![]() | **Titanium Top** | Crafted from 13 [Titanium Bars](https://terraria.gamepedia.com/Titanium_Bar) at a Hardmode Anvil |
-| ![](https://i.imgur.com/xOzY0lZ.png) | **Brass Platter** | 26 [Cogs](https://terraria.gamepedia.com/Cog) at a [Hardmode Anvil](https://terraria.gamepedia.com/Hardmode_Anvils) | Three tiles tall | ![]() |
+| ![](https://i.imgur.com/ZArPtDX.png) | **Brass Platter** | 26 [Cogs](https://terraria.gamepedia.com/Cog) at a [Hardmode Anvil](https://terraria.gamepedia.com/Hardmode_Anvils) | Three tiles tall | ![]() |
 | ![](https://i.imgur.com/ewd8G6M.png) | **L'abeille** | Dropped by [Plantera](https://terraria.gamepedia.com/Plantera) (20% chance) | Inflicts [Venom](https://terraria.gamepedia.com/Venom), shoots stingers in random directions while deployed | [![](https://i.imgur.com/5ss7DMY.gif)](https://i.imgur.com/flZ3qjl.png) |
 | ![]() | **Plutonic Platter** | 20 Charoite Shards at a [Hardmode Anvil](https://terraria.gamepedia.com/Hardmode_Anvils) | Three tiles tall, shatters on hitting a wall, dealing damage in an area | ![]() |
 | ![]() | **Pião Ardente** | Crafted from 10 [Scorching Memorium Bars](https://github.com/Technotoad64/Elasidel-Mod/wiki/Crafting-Materials#pre-plantera) at a Hardmode Anvil |
@@ -157,18 +157,18 @@ Off-strings are thrown and cannot be used again until they return, like boomeran
 
 ### Slings
 
-Slings act as loopers on left-click and off-strings on right-click. For slings with multiple projectiles, the limit is a total of projectiles both looping and thrown. (If a sling has three projectiles, and the player holds left click, three projectiles will be orbiting the player. If the player then right-clicks twice, there will be only one projectile orbiting until the thrown projectiles return.)
+Slings act as loopers on left-click and are thrown on right-click. When a sling is thrown, the thrown projectile travels forward
 
 <details>
 
 | Image | Name | Obtaining | Other | Projectile |
 | :---: | :--: | --------- | ----- | :--------: |
-| ![]() | **Blue-Noise Bola**  | Crafted from a [Noise Box (Blue)]() at a [Pre-Hardmode anvil]() |  | ![]() |
+| ![]() | **Blue Bola**  | Sold by Traveling Artist |  | ![]() |
 | ![]() | **Olympic Meteor-Hammer**  | Dropped by [Hermes](https://github.com/Technotoad64/Elasidel-Mod/wiki/Olympian-Invasion) |  |
 | ![]() | **Spider Bola**  | Dropped by [Black Recluse](https://terraria.gamepedia.com/Black_Recluse) (2.5% chance) | Thrown projectile inflicts [Webbed](https://terraria.gamepedia.com/Webbed) for 1 second | ![]() |
 | ![]() | **Kusari-Fundo**  | Sold by Traveling Merchant in Hardmode (1.5% chance) |  | ![]() |
 | ![]() | **Alaskan** | Crafted from 10 [Frigid Memorium Bars](https://github.com/Technotoad64/Elasidel-Mod/wiki/Crafting-Materials#pre-plantera) at a Hardmode Anvil | Projectiles orbit in opposite directions | 2 ![]() |
-| ![]() | **Quicksilver Sling**  | Crafted from 18 [Mercurial Fragments](https://github.com/Technotoad64/Elasidel-Mod/wiki/Crafting-Materials#post-lunatic-cultist) at an [Ancient Manipulator](https://terraria.gamepedia.com/Ancient_Manipulator) | Inflicts [Mercury Sickness](https://github.com/Technotoad64/Elasidel-Mod/wiki/Buffs-and-Debuffs) every 5 hits | ![]() |
+| ![]() | **Quicksilver**  | Crafted from 18 [Mercurial Fragments](https://github.com/Technotoad64/Elasidel-Mod/wiki/Crafting-Materials#post-lunatic-cultist) at an [Ancient Manipulator](https://terraria.gamepedia.com/Ancient_Manipulator) | Inflicts [Mercury Sickness](https://github.com/Technotoad64/Elasidel-Mod/wiki/Buffs-and-Debuffs) every 5 hits | ![]() |
 </details>
 </details>
 
