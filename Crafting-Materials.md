@@ -53,8 +53,12 @@ A crafting material is an item used to make one or more other items. Only items 
 
 | Image  | Name | Obtaining | Used to Craft | Other |
 | :----: | :--: | --------- | :-----------: | :---: |
-| ![]() | **Mind Control Unit** | Bought from [Agent](https://github.com/Technotoad64/Elasidel-Mod/wiki/NPCs#-agent) | [Fielding Potion](https://github.com/Technotoad64/Elasidel-Mod/wiki/Illusionist-Class) | _"Maybe this will change your mind?"_
-| ![](https://i.imgur.com/0I73WJw.png) | **Ancient Cobalt Bar** | Crafted from any [Dungeon](https://terraria.gamepedia.com/Dungeon) Chest item at a [Hellforge](https://terraria.gamepedia.com/Hellforge) | Any Dungeon Chest item, including [Paradise Brush](https://github.com/Technotoad64/Elasidel-Mod/wiki/Artist-Class#painters), [Lion Staff](https://github.com/Technotoad64/Elasidel-Mod/wiki/Others), and [Heraldic Wand](https://github.com/Technotoad64/Elasidel-Mod/wiki/Hermeticist-class#wands) |  |
+| ![](https://i.imgur.com/lsas6lH.png) | **L1 XM Cube** |
+| ![]() | **Mind Control Unit** | Bought from [Agent](https://github.com/Technotoad64/Elasidel-Mod/wiki/NPCs#-agent) | [Fielding Potion](https://github.com/Technotoad64/Elasidel-Mod/wiki/Illusionist-Class) | _"Maybe this will change your mind?"_ |
+| ![](https://i.imgur.com/vfAoVax.png) | **L2 XM Cube** |
+| ![](https://i.imgur.com/hGiJ9Zy.png) | **L3 XM Cube** |
+| ![](https://i.imgur.com/0I73WJw.png) | **Ancient Cobalt Bar** | Crafted from any [Dungeon](https://terraria.gamepedia.com/Dungeon) Chest item at a [Hellforge](https://terraria.gamepedia.com/Hellforge) | [Lion Staff](https://github.com/Technotoad64/Elasidel-Mod/wiki/Summoner-Class#weapons), [Delfino](https://github.com/Technotoad64/Elasidel-Mod/wiki/Artist-Class#weapons), and [Heraldic Wand](https://github.com/Technotoad64/Elasidel-Mod/wiki/Hermeticist-class#weapons) |  |
+| ![](https://i.imgur.com/kJr5z3d.png) | **L4 XM Cube** |
 | ![]() | **Ancient Titanium Scrap** | Dropped by [Ice Cubist](https://github.com/Technotoad64/Elasidel-Mod/wiki/Bosses) (45-75, 100% chance) | Ancient Titanium Bar |  |
 | ![]() | **Ancient Titanium Bar** | 3 Ancient Titanium Scraps at a [Hellforge](https://terraria.gamepedia.com/Hellforge) | [Cryo Armor](https://github.com/Technotoad64/Elasidel-Mod/wiki/Artist-Class#armor) |  |
 | ![]() | **Fungal Chitin** | Dropped by [Lord Chitin](https://github.com/Technotoad64/Elasidel-Mod/wiki/Bosses#lord-chitin) (15-25, 100% chance) | [Chitinous Armor](https://github.com/Technotoad64/Elasidel-Mod/wiki/Illusionist-Class#armor), [Fungal Gauntlet](https://github.com/Technotoad64/Elasidel-Mod/wiki/Illusionist-Class#tactile-barriers) |  |
