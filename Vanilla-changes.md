@@ -211,5 +211,5 @@ NPCs normally defend themselves using either a single weapon unique to them or o
 
 * [King Slime](https://terraria.gamepedia.com/King_Slime) spawns a [Pinky](https://terraria.gamepedia.com/Pinky) on death, and also a [Rainbow Slime](https://terraria.gamepedia.com/Rainbow_Slime) if defeated in the [Hallow](https://terraria.gamepedia.com/The_Hallow)
 * King Slime can drop a [Slime Staff](https://terraria.gamepedia.com/Slime_Staff) (5% chance)
-* [Mothron](https://terraria.gamepedia.com/Mothron) can drop [Butterfly Dust](https://terraria.gamepedia.com/Butterfly_Dust) Pre-Plantera (10% chance)
+* [Mothron](https://terraria.gamepedia.com/Mothron) can drop [Butterfly Dust](https://terraria.gamepedia.com/Butterfly_Dust) (10% chance) (Plantera kill not required)
 </details>
