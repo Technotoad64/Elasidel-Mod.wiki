@@ -157,18 +157,18 @@ Off-strings are thrown and cannot be used again until they return, like boomeran
 
 ### Slings
 
-Slings act as loopers on left-click and are thrown on right-click. When a sling is thrown, the thrown projectile travels forward
+Slings act as loopers on right-click and are thrown on left-click. When a sling is thrown, the thrown projectile travels forward until it reaches its string length or meets an enemy. When the projectile hits an enemy, it will cling to that enemy, dealing damage repeatedly until its spin time has elapsed or the enemy dies, at which point it will return to the user. In order to use a sling with right-click, at least one projectile has to remain unthrown.
 
 <details>
 
 | Image | Name | Obtaining | Other | Projectile |
 | :---: | :--: | --------- | ----- | :--------: |
-| ![]() | **Blue Bola**  | Sold by Traveling Artist |  | ![]() |
-| ![]() | **Olympic Meteor-Hammer**  | Dropped by [Hermes](https://github.com/Technotoad64/Elasidel-Mod/wiki/Olympian-Invasion) |  |
-| ![]() | **Spider Bola**  | Dropped by [Black Recluse](https://terraria.gamepedia.com/Black_Recluse) (2.5% chance) | Thrown projectile inflicts [Webbed](https://terraria.gamepedia.com/Webbed) for 1 second | ![]() |
-| ![]() | **Kusari-Fundo**  | Sold by Traveling Merchant in Hardmode (1.5% chance) |  | ![]() |
+| ![]() | **Blue Bola**  | Sold by Traveling Artist |  | 2 ![]() |
+| ![]() | **Olympic Meteor**  | Dropped by [Hermes](https://github.com/Technotoad64/Elasidel-Mod/wiki/Olympian-Invasion) |  | 1 ![]() |
+| ![]() | **Spider Bola**  | Dropped by [Black Recluse](https://terraria.gamepedia.com/Black_Recluse) (3% chance) | Thrown projectile inflicts [Webbed](https://terraria.gamepedia.com/Webbed) for 1 second | | 2 ![]() |
+| ![]() | **Kusari-Fundo**  | Sold by Traveling Merchant post-Skeletron (2% chance) |  | 3 ![]() |
 | ![]() | **Alaskan** | Crafted from 10 [Frigid Memorium Bars](https://github.com/Technotoad64/Elasidel-Mod/wiki/Crafting-Materials#pre-plantera) at a Hardmode Anvil | Projectiles orbit in opposite directions | 2 ![]() |
-| ![]() | **Quicksilver**  | Crafted from 18 [Mercurial Fragments](https://github.com/Technotoad64/Elasidel-Mod/wiki/Crafting-Materials#post-lunatic-cultist) at an [Ancient Manipulator](https://terraria.gamepedia.com/Ancient_Manipulator) | Inflicts [Mercury Sickness](https://github.com/Technotoad64/Elasidel-Mod/wiki/Buffs-and-Debuffs) every 5 hits | ![]() |
+| ![]() | **Quicksilver**  | Crafted from 18 [Mercurial Fragments](https://github.com/Technotoad64/Elasidel-Mod/wiki/Crafting-Materials#post-lunatic-cultist) at an [Ancient Manipulator](https://terraria.gamepedia.com/Ancient_Manipulator) | Inflicts [Mercury Sickness](https://github.com/Technotoad64/Elasidel-Mod/wiki/Buffs-and-Debuffs) every 5 hits | 4 ![]() |
 </details>
 </details>
 
