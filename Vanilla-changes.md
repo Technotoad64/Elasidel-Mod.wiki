@@ -116,15 +116,15 @@ These are additional ways of purchasing vanilla items, and can be disabled in th
 
 NPCs normally defend themselves using either a single weapon unique to them or one of two weapons depending on whether or not the world is in Hardmode, always dealing 10 damage.
 
-| NPC | Pre-Boss | King Slime or Eye of Cthulhu | Eater of Worlds or Brain of Cthulhu | Skeletron  | Wall of Flesh | Mechanical or Rematch trio | Plantera | Golem or Van Ghost | Lunatic Cultist | Moon Lord |
+| NPC | Pre-Boss | Eye of Cthulhu | Eater of Worlds or Brain of Cthulhu | Skeletron | Wall of Flesh | Mechanical or Rematch trio | Plantera | Golem or Van Ghost | Lunatic Cultist | Moon Lord |
 | :-: | :------: | :--------------------------: | :---------------------------------: | :--------: | :-----------: | :-----------------------------: | :------: | :----------------: | :-------------: | :-------: |
-| **Guide** |
-| **Merchant** |
-| **Nurse** |
-| **Demolitionist** |
-| **Dye Trader** |
-| **Dryad** |
-| **Tavernkeep** |
+| **Guide** | [Wooden Bow](https://terraria.gamepedia.com/Wooden_Bow) | [Demon Bow](https://terraria.gamepedia.com/Demon_Bow) | [Molten Fury](https://terraria.gamepedia.com/Molten_Fury) | Molten Fury | [Ice Bow](https://terraria.gamepedia.com/Ice_Bow) | [Chlorophyte Shotbow](https://terraria.gamepedia.com/Chlorophyte_Shotbow) | [Pulse Bow](https://terraria.gamepedia.com/Pulse_Bow) | [Aerial Bane](https://terraria.gamepedia.com/Aerial_Bane) | [Tsunami](https://terraria.gamepedia.com/Tsunami) | [Phantasm](https://terraria.gamepedia.com/Phantasm) |
+| **Merchant** | [Throwing Knives](https://terraria.gamepedia.com/Throwing_Knife) | [Poisoned Knives](https://terraria.gamepedia.com/Poisoned_Knife) | [Bone Throwing Knives](https://terraria.gamepedia.com/Bone_Throwing_Knife) | [Molotov Cocktails](https://terraria.gamepedia.com/Molotov_Cocktail) | [Magic Dagger](https://terraria.gamepedia.com/Magic_Dagger) | [Unicorn Throwing Dart](https://github.com/Technotoad64/Elasidel-Mod/wiki/Ninja-(Throwing)-Class#weapons) | [Konjac Stalk](https://github.com/Technotoad64/Elasidel-Mod/wiki/Ninja-(Throwing)-Class#weapons) | [Stynger Javelin](https://github.com/Technotoad64/Elasidel-Mod/wiki/Ninja-(Throwing)-Class#weapons) | TBA | TBA |
+| **Nurse** | Healing Syringe |
+| **Demolitionist** | Grenades | Grenades | Grenades | Beenades | TBA | TBA | TBA | TBA |
+| **Dye Trader** | Exotic Scimitar |
+| **Dryad** | [Dryad's Blessing/Bane](https://terraria.gamepedia.com/Dryad%27s_Blessing) |
+| **Tavernkeep** | Ale Tosser |
 | **Arms Dealer** |
 | **Stylist** |
 | **Painter** |
@@ -133,7 +133,7 @@ NPCs normally defend themselves using either a single weapon unique to them or o
 | **Witch Doctor** |
 | **Clothier** |
 | **Mechanic** |
-| **Party Girl** |
+| **Party Girl** | Happy Grenades
 | **Wizard** |
 | **Tax Collector** |
 | **Truffle** |
@@ -151,6 +151,7 @@ NPCs normally defend themselves using either a single weapon unique to them or o
 | **Traveling Artist** |
 | **Kishin** |
 | **Maniac** |
+| **Researcher** |
 | **Gypsy** |
 | **Inspector** |
 </details>
