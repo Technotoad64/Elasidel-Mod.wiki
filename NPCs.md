@@ -280,6 +280,8 @@ The **Folklorist** is an NPC that moves into any available housing after being r
 * \<Name of Tavernkeep\> knows some very interesting legends from Etheria. \<Name of Dryad\> has a story to tell, too; she found herself visiting, somehow!
 * \<Name of Angler\> told me that he 'has a story about the time he caught a fish *thiiiiis* big!' Children have such wonderful imaginations.
 * I've been trying to translate some ballads written by \<Name of Witch Doctor\>'s people. It's not easy keeping the rhyme and meter intact.
+* Are you sure <\Name of Maniac\> is trustworthy? I'm sure he's not like the other Face Monsters, but he's still a creature of the Crimson...
+* Are you sure <\Name of Kishin\> is trustworthy? I'm sure he's not like the other Eaters of Souls, but he's still a creature of the Corruption...
 * While you fought the Wall of Flesh, I fought the Wall of Text. (Hardmode, pre-Mech)
 * Wow, that's a lot of tchotchkes. There's a story behind every single one, I bet! (If the player has [Serendipity](https://github.com/Technotoad64/Elasidel-Mod/wiki/Other-Classes#hardmode))
 </details>
@@ -287,15 +289,16 @@ The **Folklorist** is an NPC that moves into any available housing after being r
 #### "Story"
 <details>
 
+* 
 * The guild of traveling merchants was founded in the days of yore by a band of forest-traipsing yeoman bowmen. While the merchants seldom use bows anymore, they still carry the ideals of their ancestors.
-* A long time ago, a wizard tried to brew a potion that would strengthen his magical powers. After testing his first formula out on a rat, it turned out to make you better at shooting so, he had to start over. The weird part? That gunslinging rat is still out there somewhere!
-* Deep underground, there are deposits of mineral calcium where the fleshless undead congregate to chaw on the walls. So much necromantic energy in one place has has brought life to piles of fallen stalactites, which crawl around like arachnids.
+* A long time ago, a wizard tried to brew a potion that would strengthen his magical powers. After testing his first formula out on a rat, it turned out to make you better at shooting instead, so he had to start over. The weird part? That gunslinging rat is still out there somewhere!
+* Deep underground, there are deposits of mineral calcium where the fleshless undead gather to chaw on the walls. So much necromantic energy in one place has has brought life to piles of fallen stalactites, which crawl around like arachnids.
 * Not all people are humans, and not all humans are people. Appearances can be deceiving.
-* Lifeforce courses through your soul like blood courses through your veins. If you've got any left at all, you're fine, but as soon as you run out, you're dead.
-* The difference between mana and imagination is that you can put mana in a can and shoot it out a nozzle, but imagination stays in the environment. They're technically both the same astral energy, though.
-* Did you know some people lack the ability to come back from a death? It must take a lot of courage to go into battle knowing any mistake you make might be your last. One might even call them "hardcore". (if the player is playing hardcore mode)
+* Lifeforce courses through your soul like blood courses through your veins. If you've got any left at all, you're fine, but as soon as you run out, that's curtains for you.
+* The difference between mana and imagination is that you can put mana in a can and shoot it out a nozzle, but imagination stays in the environment. They're both the same astral energy, though.
+* Did you know some people lack the ability to come back from a death? It must take a lot of courage to go into battle knowing any mistake you make could be your last. One might even call it "hardcore". 
 * The Dungeon near the ocean has its cold, dark halls decorated with masterfully-done paintings. Sadly, the fate of the painter is a secret King Slime took to his grave. What was he covering up, I wonder? (Pre-Hardmode, after King Slime has been defeated)
-* "The power of creation" might seem like a very mundane thing, but certain worlds don't have it. Can you imagine how boring it must be to live in a world where you can't even build your own house, or dig a tunnel through a hill? (if any tier of Old One's Army has been defeated)
+* "The power of creation" might seem like a very mundane thing, but certain worlds don't have it. Can you imagine how boring it must be to live in a world where you can't even build your own house, or dig a tunnel through a hill? (if Tavernkeep is present)
 * Souls have an anatomy almost as complicated and varied as bodies', but most people just label any part of them as "soul", since they never bothered learning about it. (Hardmode)
 * Ossification is a nightmarish disease that slowly turns muscle to bone, reducing people to skeletons. The young can fight it off before it gets too bad, but elders don't have much of a chance. (Hardmode)
 </details>
@@ -314,7 +317,7 @@ The **Folklorist** is an NPC that moves into any available housing after being r
 | ![]() | **Repeating Repetitive Repeater** | TBA | Hardmode |
 | ![]() | **Shurikenspear Lance** | TBA | Hardmode |
 | ![]() | **Mysterious Mystery of Mystery** | TBA | Hardmode |
-| ![]() | **Hydrogen Monoxide** | TBA | Hardmode |
+| ![]() | **Dihydrogen Monoxide** | TBA | Hardmode |
 | ![]() | **Paint Paintbrush** | TBA | Hardmode |
 | ![]() | **Lorem Ipsum** | TBA | Hardmode |
 | ![]() | **Sentry Turret Sentry** | TBA | Hardmode |
@@ -351,23 +354,26 @@ The **Broker** is an NPC that moves into any available housing if the player has
 #### Normal
 <details>
 
-* I don't make any plugged nickels.
-* I'm not a gambler, I'm an entrepreneur. One's a job and the other's a mental sickness.
-* Put that coffee down, it's for closers onl-- oh, it's you! Yeah, you can have some.
+* Why did I pursue this career, you ask? Hello, I like money!
+* I don't take any plug nickels.
+* Everything is worth what its purchaser will pay for it.
+* Hold on, I gotta take this call... (Dad, I told you, I'm not a gambler, I'm an entrepreneur... Well, one's a job and the other's a mental sickness!)
+* Put that coffee down, it's for closers only-- oh, it's you! Yeah, you can have some.
 * It's not *what* you know, but *who* you know.
 * "One of a kind"? No such thing.
 * Greed, for lack of a better word, is good. Greed is right. Greed works.
-* "The rich get richer, that's the law of the land." Maybe I should try selling land.
+* "The rich get richer, that's the law of the land." Hmm, maybe I should try selling land.
 * Money doesn't buy happiness, but it does a lot to prevent misery.
-* The price is right, so let's make a deal! Well? Deal or no deal?
+* The price is right, so let's make a deal! ...Well? Deal or no deal?
 * I hear there's a pyramid with ten thousand coins of treasure in it.
-* Uh-oh, I think we might be in jeopardy... (During a Blood Moon)
+* I think we might be in jeopardy... (During a Blood Moon)
 * Who wants to be a millionaire? (During a Solar Flare)
 * The best art is the art of the deal. Well, that and interior decorating. (if Painter is present)
 * Our taxes are weird. Is living here some kind of subscription service? (if Tax Collector is present)
 * I tried to buy stock from \<Name of Arms Dealer\>, but I wound up the butt of his jokes.
 * Odd that, in this day and age, people still barter. (if Angler or Dye Trader is present)
 * \<Name of Cyborg\> tried to show me how he does markup; his version seems to involve a lot of brackets, slashes, and parentheses.
+* Anything can be bought and sold for the right oooooil! Uh, I mean currency. (if Himzern has been defeated)
 * That's quite the collection of antiques. As a buyer and seller of the rare and unusual, I respect that. (if the player has [Serendipity](https://github.com/Technotoad64/Elasidel-Mod/wiki/Other-Classes#hardmode))
 </details>
 
@@ -378,6 +384,7 @@ The **Broker** is an NPC that moves into any available housing if the player has
 * Sorry I can't get you more than this, but the exchange rate is nuts!
 * I had to pull a lot of strings to get you this, and I don't mean the drawstrings on the sack.
 * Ladies and gentlemen, we got it.
+* Why are you biting it? That only works in cartoons.
 * I had to pull a lot of strings to get you this.
 * Sorry, it's gonna be awhile before the next one. (when on cooldown)
 * Yeah, yeah, I'm working on it! (when on cooldown)
@@ -581,7 +588,7 @@ The **Traveling Artist** is an NPC that randomly spawns on the Overworld. The Tr
 ## ![](https://cdn.discordapp.com/attachments/414226376674115595/458841486767816707/Kishin_v2.png) Kishin
 <details>
 
-The **Kishin** is an NPC that moves into a vacant house built in the Ebony biome. The Kishin will attack nearby enemies with [Poisoned Knives](https://terraria.gamepedia.com/Poisoned_Knife) to defend himself. In Hardmode, he will upgrade to a Vajra.
+The **Kishin** is an NPC that results from using Stable Powder on an Eater of Souls for the first time in a world, then moves into any vacant house built in the Ebony biome. The Kishin will attack nearby enemies with [Poisoned Knives](https://terraria.gamepedia.com/Poisoned_Knife) to defend himself. In Hardmode, he will upgrade to Cursed Throwing Darts.
 
 ### Possible Names
 <details>
@@ -601,10 +608,12 @@ The **Kishin** is an NPC that moves into a vacant house built in the Ebony biome
 ### Quotes
 <details>
 
-* "Why are you suddenly wearing clothes?" Because nakedness is so wrong. I prefer the macho look. (when homeless)
+* Alright, you have me convinced. From now on, I'll only eat the souls of the wicked. (when homeless)
+* Why am I suddenly wearing clothes, you ask? Because nakedness is so wrong. I prefer the macho look. (when homeless)
 * I don't use the Purple Ooze Pen because Artistic weapons terrify me. After all, the root of all fear is imagination.
 * Hey. My blood is black, you know. Just felt like mentioning it.
 * My eyes are up here. (Yes, I have more than one.)
+* Don't eat it, it's for the customers... Don't eat it, it's for the customers... Don't eat it, it's for the customers... (at night, at or below Cavern depth)
 * \<name of Santa Claus or any traveling NPC present\> isn't going to put me in that sack, right?
 * \<name of Maniac\> and I go way back. 
 * Ever been to Nevada? It's lovely this time of year.
