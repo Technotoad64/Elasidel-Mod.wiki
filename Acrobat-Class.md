@@ -182,14 +182,17 @@ Slings act as loopers on right-click and are thrown on left-click. When a sling 
 
 ## Accessories
 <details>
-| Image | Worn | Name | Effect | Obtaining | Other |
+
+| Image | Worn | Name | Effect | Obtaining | Notes |
 | :---: | :--: | :--: | ------ | --------- | ----- |
-| ![]() | ![]() | **Spinner Spout** | Allows the holder to double jump, increases jump height; during second jump, a counterweight orbits the holder | A Blue [Counterweight](https://terraria.gamepedia.com/Counterweight) and a [Cloud in a Balloon](https://terraria.gamepedia.com/Cloud_in_a_Balloon) at a [Tinkerer's Workshop](https://terraria.gamepedia.com/Tinkerer%27s_Workshop) | |
+| ![]() | ![]() | **Spinner Spout** | Spinners constantly release a jet of water upwards while deployed |  | Jet is as tall in tiles as reach bonus +2, and deals 50% of spinner's base damage |
+| ![]() | ![]() | **Spinner Scorch** | Spinners constantly release a jet of fire upwards while deployed |  | Jet is as tall in tiles as reach bonus +2, and deals 75% of spinner's base damage |
+| ![]() | ![]() | **Spinner Spark** | Spinners constantly release a bolt of lightning upwards and downwards while deployed |  | Jet is as tall in tiles as reach bonus +2, and deals 100% of spinner's base damage |
 
 ### Balloons
 <details>
 
-| Image | Worn | Name | Effect | Obtaining | Other |
+| Image | Worn | Name | Effect | Obtaining | Notes |
 | :---: | :--: | :--: | ------ | --------- | ----- |
 | ![]() | ![]() | **Blue Counterweight Balloon** | Allows the holder to double jump, increases jump height; during second jump, a counterweight orbits the holder | A Blue [Counterweight](https://terraria.gamepedia.com/Counterweight) and a [Cloud in a Balloon](https://terraria.gamepedia.com/Cloud_in_a_Balloon) at a [Tinkerer's Workshop](https://terraria.gamepedia.com/Tinkerer%27s_Workshop) | |
 | ![]() | ![]() | **Red Counterweight Balloon** | Allows the holder to double jump, increases jump height; during second jump, a counterweight orbits the holder | A Red [Counterweight](https://terraria.gamepedia.com/Counterweight) and a [Blizzard in a Balloon](https://terraria.gamepedia.com/Blizzard_in_a_Balloon) at a [Tinkerer's Workshop](https://terraria.gamepedia.com/Tinkerer%27s_Workshop) | |
