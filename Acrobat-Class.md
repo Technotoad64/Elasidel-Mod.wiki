@@ -124,10 +124,10 @@ Loopers constantly orbit the player while in use, with the radius of the orbit d
 
 | Image | Name | Obtaining | Other | Projectiles |
 | :---: | :--: | --------- | ----- | :---------: |
-| ![](https://i.imgur.com/aSQmxnL.png) | **Shadow Orbit**  | Dropped by [Shadow Orbs](https://terraria.gamepedia.com/Shadow_Orb) |  | 1 ![](https://i.imgur.com/An0rVUZ.png) |
-| ![](https://i.imgur.com/FxAoQyk.png) | **Die Schnitzel**  | Crafted from a 10 [Crimtane Bars](https://terraria.gamepedia.com/Crimtane_Bar) and 5 [Tissue Samples](https://terraria.gamepedia.com/Tissue_Sample) |  | 1 ![](https://i.imgur.com/mpGC76x.png)
+| ![](https://i.imgur.com/CS5ysbE.png) | **Shadow Orbit**  | Dropped by [Shadow Orbs](https://terraria.gamepedia.com/Shadow_Orb) |  | 1 ![](https://i.imgur.com/An0rVUZ.png) |
+| ![](https://i.imgur.com/qYcNDZt.png) | **Die Schnitzel**  | Crafted from a 10 [Crimtane Bars](https://terraria.gamepedia.com/Crimtane_Bar) and 5 [Tissue Samples](https://terraria.gamepedia.com/Tissue_Sample) |  | 1 ![](https://i.imgur.com/mpGC76x.png)
 | ![](https://i.imgur.com/SGlOnzd.png) | **Altitude** | Crafted from 10 [Feathers](https://terraria.gamepedia.com/Feather) and 5 [Fallen Stars](https://terraria.gamepedia.com/Fallen_Star) at an [Iron](https://terraria.gamepedia.com/Pre-Hardmode_Anvils)/[Lead](https://terraria.gamepedia.com/Pre-Hardmode_Anvils) [Anvil](https://terraria.gamepedia.com/Pre-Hardmode_Anvils) |  | 1 ![](https://i.imgur.com/eXsHxWy.png)
-| ![](https://i.imgur.com/6gkGXh5.png) | **Duolunic**  | Found in [Dungeon Chests](https://terraria.gamepedia.com/Gold_Chest#Dungeon) or crafted from an [Ancient Cobalt Bar](https://github.com/Technotoad64/Elasidel-Mod/wiki/Crafting-Materials#post-boss) | Emits Light | 2 ![](https://i.imgur.com/MtO4nYX.png) |
+| ![](https://i.imgur.com/dX5Dz8W.png) | **Duolunic**  | Found in [Dungeon Chests](https://terraria.gamepedia.com/Gold_Chest#Dungeon) or crafted from an [Ancient Cobalt Bar](https://github.com/Technotoad64/Elasidel-Mod/wiki/Crafting-Materials#post-boss) | Emits Light | 2 ![](https://i.imgur.com/MtO4nYX.png) |
 | ![](https://i.imgur.com/Kx565i0.png) | **Heliorage**  | Found in [Shadow Chests](https://terraria.gamepedia.com/Shadow_Chest) | Emits light and inflicts [On Fire!](https://terraria.gamepedia.com/On_Fire!) | 3 ![](https://i.imgur.com/Xro5ytL.png)
 | ![](https://cdn.discordapp.com/attachments/415678470417416202/423593145499123713/De_Wae.png) | **Sebonzakura**  | Crafted from a [Dark Shard](https://terraria.gamepedia.com/Dark_Shard), a [Light Shard](https://terraria.gamepedia.com/Light_Shard), 7 [Souls of Night](https://terraria.gamepedia.com/Soul_of_Night), and 7 [Souls of Light](https://terraria.gamepedia.com/Soul_of_Light) at a [Hardmode Anvil](https://terraria.gamepedia.com/Hardmode_Anvils) | 20% chance to inflict [Confused](https://terraria.gamepedia.com/Confused) on hit | 2 ![](https://i.imgur.com/IHXlZUP.png) |
 | ![](https://i.imgur.com/5Lx66ZG.png) | **Floral**  | Dropped by [Plantera](https://terraria.gamepedia.com/Plantera) (15% chance) | Can shoot damaging petals at the enemy every 4 seconds (Creates a spread of 3 petals after [Golem](https://terraria.gamepedia.com/Golem) has been defeated) | 3 ![](https://i.imgur.com/8Vz9Sxx.png) |
@@ -163,7 +163,7 @@ Slings act as loopers on right-click and are thrown on left-click. When a sling 
 
 | Image | Name | Obtaining | Other | Projectile |
 | :---: | :--: | --------- | ----- | :--------: |
-| ![]() | **Blue Bola**  | Sold by Traveling Artist |  | 2 ![]() |
+| ![](https://i.imgur.com/dkKccBy.png) | **Blue Bola**  | Sold by Traveling Artist |  | 2 ![]() |
 | ![]() | **Olympic Meteor**  | Dropped by [Hermes](https://github.com/Technotoad64/Elasidel-Mod/wiki/Olympian-Invasion) |  | 1 ![]() |
 | ![]() | **Spider Bola**  | Dropped by [Black Recluse](https://terraria.gamepedia.com/Black_Recluse) (3% chance) | Thrown projectile inflicts [Webbed](https://terraria.gamepedia.com/Webbed) for 1 second | | 2 ![]() |
 | ![]() | **Kusari-Fundo**  | Sold by Traveling Merchant post-Skeletron (2% chance) |  | 3 ![]() |
