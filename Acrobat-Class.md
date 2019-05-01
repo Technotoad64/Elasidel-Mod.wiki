@@ -22,7 +22,7 @@ Sleepers function identically to vanilla yoyos.
 
 | Image | Name | Obtaining | Other | Projectile |
 | :---: | :--: | --------- | ----- | :--------: |
-| ![]() | **Whirligig Buzzer** | 20 [Paper](https://github.com/Technotoad64/Elasidel-Mod/wiki/Crafting-Materials#pre-hardmode) at a Work Bench | Inflicts [Bleeding](https://terraria.gamepedia.com/Bleeding) | ![]() |
+| ![](https://i.imgur.com/L7BropX.png) | **Whirligig Buzzer** | 20 [Paper](https://github.com/Technotoad64/Elasidel-Mod/wiki/Crafting-Materials#pre-hardmode) at a Work Bench | Inflicts [Bleeding](https://terraria.gamepedia.com/Bleeding) | ![]() |
 | ![](https://i.imgur.com/2T2JrnQ.png) | **Yomega Brain of Cthulhu** | Dropped by [Crimson Hearts](https://terraria.gamepedia.com/Crimson_Heart) | Inflicts [Sickly](https://github.com/Technotoad64/Elasidel-Mod/wiki/Buffs-and-Debuffs#debuffs) | ![](https://i.imgur.com/zCYKknS.png)
 | ![](https://i.imgur.com/4edYVIu.png) | **Colour Out of Space** | 10 [Demonite Bars](https://terraria.gamepedia.com/Demonite_Bar) and 5 [Shadow Scales](https://terraria.gamepedia.com/Shadow_Scale) | Inflicts [Poisoned](https://terraria.gamepedia.com/Poisoned) | ![](https://i.imgur.com/iXrbmCO.png)
 | ![](https://i.imgur.com/dc9SWf8.png) | **Natalicium**  | Sold by [Party Girl](https://terraria.gamepedia.com/Party_Girl) | Releases confetti projectiles while used | ![](https://i.imgur.com/si9kIcD.png)
