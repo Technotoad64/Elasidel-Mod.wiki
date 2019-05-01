@@ -86,7 +86,6 @@ Spinners are deployed on click, traveling along the floor, whether solid tile or
 | Image | Name | Obtaining | Other | Projectile |
 | :---: | :--: | --------- | ----- | :--------: |
 | ![]() | **Dreidel** | Opening a [Present](https://terraria.gamepedia.com/Presents) (0.65% chance) | _"Nes gadol haya sham!"_ | ![]() |
-| ![]() | **Dynasty Saucer** | 16 [Dynasty Wood](https://terraria.gamepedia.com/Dynasty_Wood) at a [Work Bench](https://terraria.gamepedia.com/Work_Benches) | Three tiles tall, shatters on hitting a wall, dealing damage in an area | ![]() |
 | ![](https://i.imgur.com/F1m6MMP.png) | **Sky-Dinnerware** | 8 [Sunplate](https://terraria.gamepedia.com/Sunplate_Block) at a Pre-Hardmode Anvil | Three tiles tall | ![]() |
 | ![](https://i.imgur.com/m3o04qh.png) | **Copper Top** | Crafted from 10 [Copper Bars](https://terraria.gamepedia.com/Copper_Bar) at a Pre-Hardmode Anvil | | ![](https://i.imgur.com/CLoCWuJ.png) |
 | ![](https://i.imgur.com/Tjw2U4N.png) | **Tin Top** | Crafted from 10 [Tin Bars](https://terraria.gamepedia.com/Tin_Bar) at a Pre-Hardmode Anvil | | ![](https://i.imgur.com/1PDTj4w.png) |
