@@ -85,7 +85,7 @@ Spinners are deployed on click, traveling along the floor, whether solid tile or
 
 | Image | Name | Obtaining | Other | Projectile |
 | :---: | :--: | --------- | ----- | :--------: |
-| ![](https://i.imgur.com/bergHVQ.png) | **Dreidel** | Opening a [Present](https://terraria.gamepedia.com/Presents) (0.65% chance) | _"Nes gadol haya sham!"_ | ![](https://i.imgur.com/TstS0GL.gifv) |
+| ![](https://i.imgur.com/bergHVQ.png) | **Dreidel** | Opening a [Present](https://terraria.gamepedia.com/Presents) (0.65% chance) | _"Nes gadol haya sham!"_ | ![](https://i.imgur.com/TstS0GL.gif) |
 | ![](https://i.imgur.com/F1m6MMP.png) | **Sky-Dinnerware** | 8 [Sunplate](https://terraria.gamepedia.com/Sunplate_Block) at a Pre-Hardmode Anvil | Three tiles tall | ![]() |
 | ![](https://i.imgur.com/m3o04qh.png) | **Copper Top** | Crafted from 10 [Copper Bars](https://terraria.gamepedia.com/Copper_Bar) at a Pre-Hardmode Anvil | | ![](https://i.imgur.com/CLoCWuJ.png) |
 | ![](https://i.imgur.com/Tjw2U4N.png) | **Tin Top** | Crafted from 10 [Tin Bars](https://terraria.gamepedia.com/Tin_Bar) at a Pre-Hardmode Anvil | | ![](https://i.imgur.com/1PDTj4w.png) |
