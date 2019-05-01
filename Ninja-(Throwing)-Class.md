@@ -38,9 +38,9 @@ Below is a list of all throwing-related content added in the Elasidel mod.
 
 | Image  | Name | Obtaining | Notes |
 | :----: | :--: | --------- | ----- |
-| ![](https://i.imgur.com/soryKFj.png) | Unchained Knife | One from one [Chain Knife](https://terraria.gamepedia.com/Chain_Knife) at a Work Bench | Not consumed on use
-| ![]() | Sewing Needle | 10-15 dropped by [Despereaux](https://github.com/Technotoad64/Elasidel-Mod/wiki/Cavern-Expansion#drapery) | Throws a volley of eight in a 60-degree cone
-| ![](https://i.imgur.com/nPtqlac.png) | Vajra | 5 Black Blood and 500 [Throwing Knives](https://terraria.gamepedia.com/Throwing_Knife) at a [Hardmode Anvil](https://terraria.gamepedia.com/Hardmode_Anvils) | Not consumed on use
+| ![](https://i.imgur.com/soryKFj.png) | Unchained Knife | One from one [Chain Knife](https://terraria.gamepedia.com/Chain_Knife) at a Work Bench | 100% drop rate
+| ![]() | Sewing Needle | 20-30 dropped by [Despereaux](https://github.com/Technotoad64/Elasidel-Mod/wiki/Cavern-Expansion#drapery) | Throws a volley of eight in a 60-degree cone, consuming one
+| ![](https://i.imgur.com/nPtqlac.png) | Vajra Splinter | 100 from 1 Black Blood and 100 [Throwing Knives](https://terraria.gamepedia.com/Throwing_Knife) at a [Hardmode Anvil](https://terraria.gamepedia.com/Hardmode_Anvils) | 
 </details>
 
 ### Javelins
