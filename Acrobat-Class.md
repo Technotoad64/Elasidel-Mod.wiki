@@ -4,7 +4,7 @@
 
 **Spin Time**: the time that a yoyo can be deployed before being used again. Some yoyos have infinite spin time.
 
-**Dexterity**: the speed at which yoyos move through the air. 
+**Dexterity**: a bonus to the speed at which yoyos move through the air. 
 
 The acrobat class takes the yoyos out of melee and  on them, similarly to Expanded Sentries taking the sentries out of summoning. The acrobat class's yoyos include yoyos that are used to do techniques (other than "sleeping", which is when the yoyo is kept spinning at the end of its uncoiled string and is how Terraria yoyos are used normally) such as looping (where the yoyo is kept in constant revolution around the hand), off-string (where the yoyo is not tied directly to the string, allowing the yoyo to be thrown from the string and then caught on the string again) or freehand (where the yoyo's string ends in a counterweight instead of being tied to the user's hand, allowing the counterweight to be thrown from hand to hand). The acrobat class also features some things that are similar to yoyos, such as diabolos (which is like a combination of yoyo and juggling, and involves the manipulation of two sticks).
 
@@ -20,14 +20,15 @@ Sleepers function identically to vanilla yoyos.
 #### Main Progression
 <details>
 
-| Image | Name | Obtaining | Other | Projectile |
-| :---: | :--: | --------- | ----- | :--------: |
+| Image | Name | Obtaining | Notes | Projectile | Damage | Knockback | String | Spin |
+| :---: | :--: | --------- | ----- | :--------: | :----: | :-------: | :----: | :--: |
 | ![](https://i.imgur.com/L7BropX.png) | **Whirligig Buzzer** | 20 [Paper](https://github.com/Technotoad64/Elasidel-Mod/wiki/Crafting-Materials#pre-hardmode) at a Work Bench | Inflicts [Bleeding](https://terraria.gamepedia.com/Bleeding) | ![]() |
 | ![](https://i.imgur.com/2T2JrnQ.png) | **Yomega Brain of Cthulhu** | Dropped by [Crimson Hearts](https://terraria.gamepedia.com/Crimson_Heart) | Inflicts [Sickly](https://github.com/Technotoad64/Elasidel-Mod/wiki/Buffs-and-Debuffs#debuffs) | ![](https://i.imgur.com/zCYKknS.png)
 | ![](https://i.imgur.com/4edYVIu.png) | **Colour Out of Space** | 10 [Demonite Bars](https://terraria.gamepedia.com/Demonite_Bar) and 5 [Shadow Scales](https://terraria.gamepedia.com/Shadow_Scale) | Inflicts [Poisoned](https://terraria.gamepedia.com/Poisoned) | ![](https://i.imgur.com/iXrbmCO.png)
 | ![](https://i.imgur.com/dc9SWf8.png) | **Natalicium**  | Sold by [Party Girl](https://terraria.gamepedia.com/Party_Girl) | Releases confetti projectiles while used | ![](https://i.imgur.com/si9kIcD.png)
-| ![](https://i.imgur.com/209mHsL.png) | **Mayday**  | Crafted from [Meteorite Bars](https://terraria.gamepedia.com/Meteorite_Bar) at a Pre-Hardmode Anvil | Inflicts [On Fire](https://terraria.gamepedia.com/On_Fire!) |![](https://i.imgur.com/4ask7iT.png)
-| ![](https://i.imgur.com/p3GXbrs.png) | **Chasm** | Crafted from a [Malaise](https://terraria.gamepedia.com/Malaise)/[Artery](https://terraria.gamepedia.com/Artery), [Amazon](https://terraria.gamepedia.com/Amazon), [Valor](https://terraria.gamepedia.com/Valor), and [Cascade](https://terraria.gamepedia.com/Cascade) at a [Demon](https://terraria.gamepedia.com/Altar)/[Crimson](https://terraria.gamepedia.com/Altar) Altar |  | ![](https://i.imgur.com/y3SL9x3.png)
+| ![](https://i.imgur.com/209mHsL.png) | **Mayday**  | Crafted from [Meteorite Bars](https://terraria.gamepedia.com/Meteorite_Bar) at a Pre-Hardmode Anvil | Inflicts [On Fire](https://terraria.gamepedia.com/On_Fire!) | ![](https://i.imgur.com/4ask7iT.png)
+| ![](https://i.imgur.com/vRYyEHW.png) | **Magma** | 16 Hellstone Bars at a Pre-Hardmode Anvil | Identical to [Cascade](https://terraria.gamepedia.com/Cascade), inflicts [On Fire](https://terraria.gamepedia.com/On_Fire!) | ![](https://i.imgur.com/CRBRFPr.png) | 27 | 4.3 | 15.5 | 16
+| ![](https://i.imgur.com/p3GXbrs.png) | **Chasm** | Crafted from a [Malaise](https://terraria.gamepedia.com/Malaise)/[Artery](https://terraria.gamepedia.com/Artery), [Amazon](https://terraria.gamepedia.com/Amazon), [Valor](https://terraria.gamepedia.com/Valor), and [Cascade](https://terraria.gamepedia.com/Cascade)/Magma at a [Demon](https://terraria.gamepedia.com/Altar)/[Crimson](https://terraria.gamepedia.com/Altar) Altar |  | ![](https://i.imgur.com/y3SL9x3.png)
 | ![](https://i.imgur.com/UTcj3tQ.png) | **Detonation**  | Crafted from [Explosive Powder](https://terraria.gamepedia.com/Explosive_Powder) at a Pre-Hardmode Anvil | Explodes on every fifth hit | ![](https://i.imgur.com/UV8uVWK.png)
 | ![](https://i.imgur.com/sSbUB2Y.png) | **Pearlwood Yoyo** | Crafted from 10 [Pearlwood](https://terraria.gamepedia.com/Pearlwood) and 20 [Cobwebs](https://terraria.gamepedia.com/Cobweb) at a [Work Bench](https://terraria.gamepedia.com/Work_Bench) |  | ![](https://i.imgur.com/2um4BY5.png) |
 | ![](https://i.imgur.com/tOzsfNp.png) | **Aurum**  | Crafted from [Gold Dust](https://terraria.gamepedia.com/Gold_Dust) at a Pre-Hardmode Anvil | Inflicts [Midas](https://terraria.gamepedia.com/Midas) | ![](https://i.imgur.com/UZA2Kus.png)
