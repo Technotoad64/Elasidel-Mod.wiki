@@ -100,6 +100,7 @@ Below is the list of all buffs and debuffs added in the Elasidel mod.
 
 | Icon | Name | Description | Tooltip | Sources |
 | :--: | :--: | ----------- | :-----: | ------- |
+| ![](https://i.imgur.com/6soi6u0.png)![](https://i.imgur.com/riuTWAy.png)![](https://i.imgur.com/ns5b0b9.png)![](https://i.imgur.com/fSxDMRM.png)![](https://i.imgur.com/nKmiBta.png) | **Divine Escalation** | Increases hermetic damage by 5%, stacking up to 5 times | _Building up divine power_ | From using a Hermetic Wand to attack |
 | ![]() | **Prepare The Woosh!** | Right-clicking grants the player The Woosh!; [Wind](https://terraria.gamepedia.com/Wind) speed increases rapidly and stays at the player's back | _Right-click to release The Woosh!_ | TBA |
 | ![]() | **The Woosh!** | Null-damage sand projectiles stream from the player in the direction the [Wind](https://terraria.gamepedia.com/Wind) blows; [Wind](https://terraria.gamepedia.com/Wind) speed increases rapidly and stays at the player's back | _Woosh!_ | Right-clicking with Prepare The Woosh! active |
 | ![](https://i.imgur.com/ydlLdYl.png) | **Cozy Hearth** | Increases health regeneration | _Life regen is significantly increased_ | Olympian Hearth, Hearthfire Wand |
@@ -112,15 +113,15 @@ Below is the list of all buffs and debuffs added in the Elasidel mod.
 ### Damaging
 <details>
 
-| Icon | Name | Description | Tooltip | Sources | Affects bosses |
-| :--: | :--: | ----------- | :-----: | ------- | :------------: |
-| ![](https://i.imgur.com/DEiXYpW.png) | **Sickly** | Lose 1HP per second, cannot regen HP | _Slowly losing life_ | Dark Daeva Rod, Red Daeva Rod | Yes
-| ![]() | **Caustic Burn** | -2 hp per second, cannot regen hp; -8 additional hp per second if also afflicted with [Bleeding](https://terraria.gamepedia.com/Bleeding) | _Slowly losing life_ | [Snottite](https://github.com/Technotoad64/Elasidel-Mod/wiki/Cavern-Expansion#drapery) | Yes
-| ![]()  | **Cosmic Rays**  | -20 hp per second, defense reduced by 30 | _Consumed by solar rays_ | Nuclear Rod, going into  during a Solar Flare | Yes
-| ![]()  | **Ossifying** | Combination of [Venom](https://terraria.gamepedia.com/Venom) and [Weak](https://terraria.gamepedia.com/Weak) | _Flesh is turning to bone_ | Osteoarachnid (stab attack) | Yes
-| ![](https://i.imgur.com/fvnkBGA.png)  | **Hellenic Flames**  | Defense reduced by 15 and -5 hp per second | _Reduced defence and losing life_ | Hades Pen (and upgrades) | Yes
-| ![](https://i.imgur.com/dEhSNVH.png) | **Mercury Sickness** | Inflicts 4 damage per second and can stack up to 5 times per enemy (only stacks on player in expert mode) | _Mercury spreads through your veins_ | (Mecurial Pillar enemy, TBA) | Yes
-| ![]() | **Bane of Terrarians** | Combination of [Cursed Inferno](https://terraria.gamepedia.com/Cursed_Inferno) and [Cursed](https://terraria.gamepedia.com/Cursed) | _You're coming apart_ | (Fusion Pillar enemy, TBA) | No
+| Icon | Name | Description | Tooltip | Sources | Affects bosses as if |
+| :--: | :--: | ----------- | :-----: | ------- | :------------------: |
+| ![](https://i.imgur.com/DEiXYpW.png) | **Sickly** | Lose 1HP per second, cannot regen HP | _Slowly losing life_ | Dark Daeva Rod, Red Daeva Rod | Sickly
+| ![]() | **Caustic Burn** | -2 hp per second, cannot regen hp; -8 additional hp per second if also afflicted with [Bleeding](https://terraria.gamepedia.com/Bleeding) | _Slowly losing life_ | [Snottite](https://github.com/Technotoad64/Elasidel-Mod/wiki/Cavern-Expansion#drapery) | Caustic Burn
+| ![]()  | **Cosmic Rays**  | -20 hp per second, defense reduced by 30 | _Consumed by solar rays_ | Nuclear Rod, going into  during a Solar Flare | Cosmic Rays
+| ![]()  | **Ossifying** | Combination of [Venom](https://terraria.gamepedia.com/Venom) and [Weak](https://terraria.gamepedia.com/Weak) | _Flesh is turning to bone_ | Osteoarachnid (stab attack) | Venom
+| ![](https://i.imgur.com/fvnkBGA.png)  | **Hellenic Flames**  | Defense reduced by 15 and -5 hp per second | _Reduced defence and losing life_ | Hades Pen (and upgrades) | Hellenic Flames
+| ![](https://i.imgur.com/dEhSNVH.png) | **Mercury Sickness** | Inflicts 4 damage per second and can stack up to 5 times per enemy (only stacks on player in expert mode) | _Mercury spreads through your veins_ | (Mercurial Pillar enemy, TBA) | Mercury Sickness
+| ![]() | **Bane of Terrarians** | Combination of [Cursed Inferno](https://terraria.gamepedia.com/Cursed_Inferno) and [Cursed](https://terraria.gamepedia.com/Cursed) | _You're coming apart_ | (Fusion Pillar enemy, TBA) | Cursed Inferno
 </details>
 
 ### Movement
@@ -139,7 +140,7 @@ Below is the list of all buffs and debuffs added in the Elasidel mod.
 
 | Icon | Name | Description | Tooltip | Sources | Affects bosses |
 | :--: | :--: | ----------- | :-----: | ------- | :------------: |
-| ![](https://i.imgur.com/e2jAcsA.png) | **Divine Limitation** | Cannot use hermetic wands to buff players | _Your buffing capabilities are on cooldown_ | Using a Hermeticist wand to buff a player | No
+| ![](hhttps://i.imgur.com/kzmCSSI.png) | **Divine Limitation** | Cannot use hermetic wands to buff players | _Blessings are on cooldown_ | Using a Hermeticist wand to buff a player | No
 | ![](https://i.imgur.com/YZPk3v5.png) | **Smoky** | Emit cosmetic smoke particles | _You feel like sneezing_ | Charred Rod | Yes
 | ![](https://i.imgur.com/JXlXKDL.png) | **Bees!** | Any enemy or player that dies with this debuff active will release Bee projectiles | _Infested with Bees!_ | Saccharine Rod, Queen Bee (expert mode) | Yes
 | ![](https://i.imgur.com/WIlvjNl.png)  | **Primer**  | Enemies affected take 15% increased damage from Artist weapons | _Vulnerable to Artistic damage_ | Skeletron Primer | Yes
