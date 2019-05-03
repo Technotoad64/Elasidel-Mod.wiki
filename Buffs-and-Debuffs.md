@@ -32,7 +32,7 @@ Below is the list of all buffs and debuffs added in the Elasidel mod.
 | ![](https://i.imgur.com/CzuIcFM.png)  | **Weapon Imbue Ferrous Sulfate** | Bane of Blood | _Melee attacks apply Bane of Blood_ | Flask of Ferrous Sulfate |
 | ![](https://i.imgur.com/Srca70A.png)  | **Weapon Imbue Diatoms** | Bane of Arthropods | _Melee attacks apply Bane of Arthropods_ | Flask of Diatoms |
 | ![](https://i.imgur.com/2QVb4LM.png)  | **Weapon Imbue Liquid Air** | Bane of Heat | _Melee attacks apply Bane of Heat_ | Flask of Liquid Air |
-| ![](https://i.imgur.com/1wltdYf.png)  | **Weapon Imbue Hydrochloric Acid** | Bane of s | _Melee attacks apply Bane of Ancients_ | Flask of Hydrochloric Acid |
+| ![](https://i.imgur.com/1wltdYf.png)  | **Weapon Imbue Hydrochloric Acid** | Bane of Ancients | _Melee attacks apply Bane of Ancients_ | Flask of Hydrochloric Acid |
 | ![](https://i.imgur.com/9JTIYx3.png)  | **Weapon Imbue Himalayan Salt** | Bane of the Otherworldly | _Melee attacks apply Bane of the Otherworldly_| Flask of Himalayan Salt |
 </details>
 
