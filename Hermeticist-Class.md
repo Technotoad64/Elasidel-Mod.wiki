@@ -2,9 +2,9 @@
 
 **How to use wands**: 
 
-* Ritual: click and hold anywhere to perform a long, continued attack that releases projectiles that move away from the player. At the end of the attack, the user receives **Divine Escalation**, ![](https://i.imgur.com/6soi6u0.png)![](https://i.imgur.com/riuTWAy.png)![](https://i.imgur.com/ns5b0b9.png)![](https://i.imgur.com/fSxDMRM.png)![](https://i.imgur.com/nKmiBta.png) a buff that increases hermetic damage by 5%, stacking up to 5 times. 
+* Ritual: click and hold anywhere to perform a long, continued attack that releases projectiles that move away from the player. At the end of the attack, the user receives [Divine Escalation](https://github.com/Technotoad64/Elasidel-Mod/wiki/Buffs-and-Debuffs#buffs) a buff that increases hermetic damage by 5%, stacking up to 5 times. 
 
-* Blessing: right click to spawn a projectile at the cursor's location, which homes in on the nearest player (including the one that fired it), ignoring tiles, and applies a buff. This gives the user **Divine Limitation**, ![](https://i.imgur.com/kzmCSSI.png) a debuff that prevents them from blessing any players until it runs out, effectively putting all blessings on cooldown.
+* Blessing: right click to spawn a projectile at the cursor's location, which homes in on the nearest player (including the one that fired it), ignoring tiles, and applies a buff. This gives the user [Divine Limitation](https://github.com/Technotoad64/Elasidel-Mod/wiki/Buffs-and-Debuffs#debuffs), a debuff that prevents them from blessing any players until it runs out, effectively putting all blessings on cooldown.
 
 **How to use rods**: Click somewhere not occupied by a block to place a pentacle on the ground where you clicked. After an enemy gets on or directly above it, it detonates, sending high-damage, debuff-applying projectiles in a fountain upwards (Like a Geyser trap). Right click to detonate the pentacle manually. Unlike sentries, pentacles use no mana but must be replaced after each detonation.
 
