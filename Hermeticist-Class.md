@@ -8,7 +8,7 @@
 
 **How to use rods**: Click somewhere not occupied by a block to place a pentacle on the ground where you clicked. After an enemy gets on or directly above it, it detonates, sending high-damage, debuff-applying projectiles in a fountain upwards (Like a Geyser trap). Right click to detonate the pentacle manually. Unlike sentries, pentacles use no mana but must be replaced after each detonation.
 
-The bane that wands and rods apply depend on which payload the player is using. To determine which one will be prioritized, check how [ammunition](https://terraria.gamepedia.com/Ammunition) works. Payloads aren't consumed and hermetic weapons don't work without at least one of them in the player's inventory.
+The bane that wands and rods apply depend on which payload the player is using. To determine which one will be prioritized, check how [ammunition](https://terraria.gamepedia.com/Ammunition) works. Payloads aren't consumed, but hermetic weapons don't work without at least one of them in the player's inventory.
 
 ### Stats
 
@@ -26,7 +26,7 @@ The bane that wands and rods apply depend on which payload the player is using. 
 
 #### Aspergillums
 
-Aspergillums' rituals' projectiles move downwards, accelerating over time, like [Demon Scythe](https://terraria.gamepedia.com/Demon_Scythe) projectiles. Blessings have an emphasis on mobility buffs.
+Aspergillums' rituals' projectiles move downwards, accelerating over time, like [Demon Scythe](https://terraria.gamepedia.com/Demon_Scythe) projectiles. Aspergillums' Blessings are usually mobility-based buffs.
 
 <details>
 
@@ -49,7 +49,7 @@ Fans' rituals' projectiles move in the opposite horizontal direction the user is
 | Image | Name | Obtaining | Buff | Notes | Ritual | Projectile | Potency | Impurity |
 | :---: | :--: | --------- | :--: | ----- | :----: | :--------: | :-----: | :------: |
 | ![]() | **Gohei Wand** | Made with [Paper](https://github.com/Technotoad64/Elasidel-Mod/wiki/Crafting-Materials) at a [Work Bench](https://terraria.gamepedia.com/Work_Bench) | [Purity](https://github.com/Technotoad64/Elasidel-Mod/wiki/Buffs-and-Debuffs#buffs-from-potions) | Projectiles apply [Bleeding](https://terraria.gamepedia.com/Bleeding) |
-| ![]() | **Brown-Noise Baton** | Sold by Traveling Artist | Focus |
+| ![]() | **Brown Baton** | Sold by Traveling Artist | Focus |
 | ![]() | **L1 XM Refactor** | XX L1 XM Cubes at an [Iron](https://terraria.gamepedia.com/Pre-Hardmode_Anvils)/[Lead](https://terraria.gamepedia.com/Pre-Hardmode_Anvils) [Anvil](https://terraria.gamepedia.com/Pre-Hardmode_Anvils) | 
 | ![]() | **Wind-Waking Wand** | [Forbidden Fragment](https://terraria.gamepedia.com/Forbidden_Fragment), and 8 [Amber](https://terraria.gamepedia.com/Amber)/[Limestone](https://github.com/Technotoad64/Elasidel-Mod/wiki/Crafting-Materials) at a [Mythril](https://terraria.gamepedia.com/Hardmode_Anvils)/[Orichalcum](https://terraria.gamepedia.com/Hardmode_Anvils) Anvil | [Prepare The Woosh!](https://github.com/Technotoad64/Elasidel-Mod/wiki/Buffs-and-Debuffs#buffs-from-other-sources) | | ![](https://i.imgur.com/cqypKjm.gif) |
 | ![](https://i.imgur.com/B2WzrKQ.png) | **Éven-tail** | XX [Runecarved Granite](https://github.com/Technotoad64/Elasidel-Mod/wiki/Crafting-Materials#post-plantera) at a [Hardmode Anvil](https://terraria.gamepedia.com/Hardmode_Anvils) |
