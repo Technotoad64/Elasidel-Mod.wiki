@@ -1,12 +1,14 @@
 ## Stats
 
-**String Length**: the maximum distance that a yoyo can travel away from the player.
+**String Length**: the maximum distance that an acrobatic weapon's main projectile can travel away from the player.
 
-**Spin Time**: the time that a yoyo can be deployed before being used again. Some yoyos have infinite spin time.
+**Spin Time**: the maximum time that an acrobatic weapon can be in use before having to be deployed again. Some have infinite spin time.
 
-**Dexterity**: a bonus to the speed at which yoyos move through the air. 
+**Spin Speed**: how often an acrobatic weapon's secondary effect activates.
 
-The acrobat class takes the yoyos out of melee and  on them, similarly to Expanded Sentries taking the sentries out of summoning. The acrobat class's yoyos include yoyos that are used to do techniques (other than "sleeping", which is when the yoyo is kept spinning at the end of its uncoiled string and is how Terraria yoyos are used normally) such as looping (where the yoyo is kept in constant revolution around the hand), off-string (where the yoyo is not tied directly to the string, allowing the yoyo to be thrown from the string and then caught on the string again) or freehand (where the yoyo's string ends in a counterweight instead of being tied to the user's hand, allowing the counterweight to be thrown from hand to hand). The acrobat class also features some things that are similar to yoyos, such as diabolos (which is like a combination of yoyo and juggling, and involves the manipulation of two sticks).
+**Dexterity**: a player bonus to acrobatic weapons' projectile speed.
+
+The acrobat class takes the yoyos out of melee and  on them, similarly to Expanded Sentries taking the sentries out of summoning. The acrobat class's yoyos include yoyos that are used to do techniques (other than "sleeping", which is when the yoyo is kept spinning at the end of its uncoiled string, and is how Terraria yoyos are used normally) such as looping (where the yoyo is kept in constant revolution around the hand), off-string (where the yoyo is not tied directly to the string, allowing the yoyo to be thrown from the string and then caught on the string again) or freehand (where the yoyo's string ends in a counterweight instead of being tied to the user's hand, allowing the counterweight to be thrown from hand to hand). The acrobat class also features some things that are similar to yoyos, such as diabolos (which is like a combination of yoyo and juggling, and involves the manipulation of two sticks).
 
 ## Weapons
 <details>
@@ -20,14 +22,14 @@ Sleepers function identically to vanilla yoyos.
 #### Main Progression
 <details>
 
-| Image | Name | Obtaining | Notes | Projectile | Damage | Knockback | String | Spin |
-| :---: | :--: | --------- | ----- | :--------: | :----: | :-------: | :----: | :--: |
+| Image | Name | Obtaining | Notes | Projectile | Damage | Knockback | String | Spin Time | Spin Speed |
+| :---: | :--: | --------- | ----- | :--------: | :----: | :-------: | :----: | :-------: | :--------: | 
 | ![](https://i.imgur.com/L7BropX.png) | **Whirligig Buzzer** | 20 [Paper](https://github.com/Technotoad64/Elasidel-Mod/wiki/Crafting-Materials#pre-hardmode) at a Work Bench | Inflicts [Bleeding](https://terraria.gamepedia.com/Bleeding) | ![](https://i.imgur.com/JTeSDCz.png) |
 | ![](https://i.imgur.com/2T2JrnQ.png) | **Yomega Brain of Cthulhu** | Dropped by [Crimson Hearts](https://terraria.gamepedia.com/Crimson_Heart) | Inflicts [Sickly](https://github.com/Technotoad64/Elasidel-Mod/wiki/Buffs-and-Debuffs#debuffs) | ![](https://i.imgur.com/zCYKknS.png)
 | ![](https://i.imgur.com/4edYVIu.png) | **Colour Out of Space** | 10 [Demonite Bars](https://terraria.gamepedia.com/Demonite_Bar) and 5 [Shadow Scales](https://terraria.gamepedia.com/Shadow_Scale) | Inflicts [Poisoned](https://terraria.gamepedia.com/Poisoned) | ![](https://i.imgur.com/iXrbmCO.png)
-| ![](https://i.imgur.com/dc9SWf8.png) | **Natalicium**  | Sold by [Party Girl](https://terraria.gamepedia.com/Party_Girl) | Releases confetti projectiles while used | ![](https://i.imgur.com/si9kIcD.png)
-| ![](https://i.imgur.com/209mHsL.png) | **Mayday**  | Crafted from [Meteorite Bars](https://terraria.gamepedia.com/Meteorite_Bar) at a Pre-Hardmode Anvil | Inflicts [On Fire](https://terraria.gamepedia.com/On_Fire!) | ![](https://i.imgur.com/nZbBiKo.png)
-| ![](https://i.imgur.com/aPdMC71.png) | **Magma** | 16 Hellstone Bars at a Pre-Hardmode Anvil | Identical to [Cascade](https://terraria.gamepedia.com/Cascade), inflicts [On Fire](https://terraria.gamepedia.com/On_Fire!) | ![](https://i.imgur.com/CRBRFPr.png) | 27 | 4.3 | 15.5 | 16
+| ![](https://i.imgur.com/dc9SWf8.png) | **Natalicium**  | Sold by [Party Girl](https://terraria.gamepedia.com/Party_Girl) | Releases visual confetti projectiles | ![](https://i.imgur.com/si9kIcD.png)
+| ![](https://i.imgur.com/209mHsL.png) | **Mayday**  | Crafted from [Meteorite Bars](https://terraria.gamepedia.com/Meteorite_Bar) at a Pre-Hardmode Anvil | | ![](https://i.imgur.com/nZbBiKo.png)
+| ![](https://i.imgur.com/aPdMC71.png) | **Magma** | 16 Hellstone Bars at a Pre-Hardmode Anvil | Identical to [Cascade](https://terraria.gamepedia.com/Cascade), inflicts [On Fire](https://terraria.gamepedia.com/On_Fire!) on hit | ![](https://i.imgur.com/CRBRFPr.png) | 27 | 4.3 | 15.5 | 16 |
 | ![](https://i.imgur.com/p3GXbrs.png) | **Chasm** | Crafted from a [Malaise](https://terraria.gamepedia.com/Malaise)/[Artery](https://terraria.gamepedia.com/Artery), [Amazon](https://terraria.gamepedia.com/Amazon), [Valor](https://terraria.gamepedia.com/Valor), and [Cascade](https://terraria.gamepedia.com/Cascade)/Magma at a [Demon](https://terraria.gamepedia.com/Altar)/[Crimson](https://terraria.gamepedia.com/Altar) Altar |  | ![](https://i.imgur.com/y3SL9x3.png)
 | ![](https://i.imgur.com/X6ZprNe.png) | **Victorian**  | Dropped by [Wall of Flesh](https://terraria.gamepedia.com/Wall_of_Flesh) | Spreads damaging cogs on the ground on hit | ![](https://i.imgur.com/6NYZyv1.png)
 | ![](https://i.imgur.com/UTcj3tQ.png) | **Detonation**  | Crafted from [Explosive Powder](https://terraria.gamepedia.com/Explosive_Powder) at a Pre-Hardmode Anvil | Explodes on every fifth hit | ![](https://i.imgur.com/UV8uVWK.png)
@@ -44,8 +46,8 @@ Sleepers function identically to vanilla yoyos.
 
 The yoyos on the table below are all crafted with a [bane](https://github.com/Technotoad64/Elasidel-Mod/wiki/Banes).
 
-| Image | Name | Obtaining | Inflicts | Projectile |
-| :---: | :--: | --------- | -------- | :--------: |
+| Image | Name | Obtaining | Notes | Projectile | Damage | Knockback | String | Spin Time | Spin Speed |
+| :---: | :--: | --------- | ----- | :--------: | :----: | :-------: | :----: | :-------: | :--------: | 
 | ![](https://i.imgur.com/GoSEPXH.png) | **Hybrid °0** | Crafted from a [Wooden Yoyo](https://terraria.gamepedia.com/Wooden_Yoyo) and [Iron](https://terraria.gamepedia.com/Iron_Bar)/[Lead](https://terraria.gamepedia.com/Lead_Bar) Bars at an Electroplater |  | ![](https://i.imgur.com/6wQCyCL.png) |
 | ![](https://i.imgur.com/qj7YizK.png) | **Hybrid °0Ds** | Crafted from Fast-acting Desiccant and a Hybrid °0 at an Electroplater | Bane of Moisture | ![](https://i.imgur.com/beyS6wp.png)
 | ![](https://i.imgur.com/j8jROUM.png) | **Hybrid °0Th** | Crafted from Thermite and a Hybrid °0 at an Electroplater | Bane of Cold | ![](https://i.imgur.com/cJ0jPtX.png)
@@ -65,14 +67,14 @@ Freehands function like sleepers, except the cursor-controlled projectile has th
 
 <details>
 
-| Image | Name | Obtaining | Other | Projectiles |
-| :---: | :--: | --------- | ----- | :---------: |
+| Image | Name | Obtaining | Notes | Projectile | Damage | Knockback | String | Spin Time | Spin Speed |
+| :---: | :--: | --------- | ----- | :--------: | :----: | :-------: | :----: | :-------: | :--------: | 
 | ![](https://i.imgur.com/Hj4WrLt.png) | **Amnesia**  | TBA | | ![](https://i.imgur.com/ZBUYuN3.png) ![](https://i.imgur.com/CpdEWuq.png)
-| ![](https://i.imgur.com/TqrIsFD.png) | **True Chasm**  | Crafted from a [Broken Hero Sword](https://terraria.gamepedia.com/Broken_Hero_Sword) and a Chasm at a [Mythril](https://terraria.gamepedia.com/Hardmode_Anvils)/[Orichalcum](https://terraria.gamepedia.com/Hardmode_Anvils) Anvil | Creates a [True Night's Edge](https://terraria.gamepedia.com/True_Night%27s_Edge) sword beam every 5 seconds towards the cursor | ![](https://i.imgur.com/2UPia1A.png) ![](https://i.imgur.com/8RrAsbI.png)
-| ![](https://i.imgur.com/SnPeLpO.png) | **True Apostolic**  | Crafted from a [Broken Hero Sword](https://terraria.gamepedia.com/Broken_Hero_Sword) and an Apostolic at a [Mythril](https://terraria.gamepedia.com/Hardmode_Anvils)/[Orichalcum](https://terraria.gamepedia.com/Hardmode_Anvils) Anvil | Creates a [True Excalibur](https://terraria.gamepedia.com/True_Excalibur) sword beam every 4 seconds towards the cursor | ![](https://i.imgur.com/qFF6wYR.png) ![](https://i.imgur.com/E2sQ8nb.png)
-| ![](https://i.imgur.com/ISUDEaC.png) | **Cirque du Monde**  | Crafted from a True Chasm and a True Apostolic at a [Mythril](https://terraria.gamepedia.com/Hardmode_Anvils)/[Orichalcum](https://terraria.gamepedia.com/Hardmode_Anvils) Anvil | Creates a [Terra Blade](https://terraria.gamepedia.com/Terra_Blade) sword beam every 2 seconds towards the cursor | ![](https://i.imgur.com/QkZbLxX.png) ![](https://i.imgur.com/ZqNegZw.png)
+| ![](https://i.imgur.com/TqrIsFD.png) | **True Chasm**  | Crafted from a [Broken Hero Sword](https://terraria.gamepedia.com/Broken_Hero_Sword) and a Chasm at a [Mythril](https://terraria.gamepedia.com/Hardmode_Anvils)/[Orichalcum](https://terraria.gamepedia.com/Hardmode_Anvils) Anvil | Fires a [True Night's Edge](https://terraria.gamepedia.com/True_Night%27s_Edge) sword beam towards the cursor | ![](https://i.imgur.com/2UPia1A.png) ![](https://i.imgur.com/8RrAsbI.png) | | | | 0.20 Hz |
+| ![](https://i.imgur.com/SnPeLpO.png) | **True Apostolic**  | Crafted from a [Broken Hero Sword](https://terraria.gamepedia.com/Broken_Hero_Sword) and an Apostolic at a [Mythril](https://terraria.gamepedia.com/Hardmode_Anvils)/[Orichalcum](https://terraria.gamepedia.com/Hardmode_Anvils) Anvil | Fires a [True Excalibur](https://terraria.gamepedia.com/True_Excalibur) sword beam towards the cursor | ![](https://i.imgur.com/qFF6wYR.png) ![](https://i.imgur.com/E2sQ8nb.png) | | | | 0.25 Hz |
+| ![](https://i.imgur.com/ISUDEaC.png) | **Cirque du Monde**  | Crafted from a True Chasm and a True Apostolic at a [Mythril](https://terraria.gamepedia.com/Hardmode_Anvils)/[Orichalcum](https://terraria.gamepedia.com/Hardmode_Anvils) Anvil | Fires a [Terra Blade](https://terraria.gamepedia.com/Terra_Blade) sword beam towards the cursor | ![](https://i.imgur.com/QkZbLxX.png) ![](https://i.imgur.com/ZqNegZw.png) | | | | 0.50 Hz |
 | ![]() | **Sage Sage**  | Found in Forest biome chest in the Dungeon | TBA |
-| ![](https://i.imgur.com/yTYYwnI.png) | **Hydrargyrum**  | Crafted from 18 [Mercurial Fragments](https://github.com/Technotoad64/Elasidel-Mod/wiki/Crafting-Materials#post-lunatic-cultist) at an [Ancient Manipulator](https://terraria.gamepedia.com/Ancient_Manipulator) | Inflicts [Mercury Sickness](https://github.com/Technotoad64/Elasidel-Mod/wiki/Buffs-and-Debuffs) every 5 hits | ![](https://i.imgur.com/qRF4onW.png) ![](https://i.imgur.com/dTyiSGQ.png) |
+| ![](https://i.imgur.com/yTYYwnI.png) | **Hydrargyrum**  | Crafted from 18 [Mercurial Fragments](https://github.com/Technotoad64/Elasidel-Mod/wiki/Crafting-Materials#post-lunatic-cultist) at an [Ancient Manipulator](https://terraria.gamepedia.com/Ancient_Manipulator) | Inflicts [Mercury Sickness](https://github.com/Technotoad64/Elasidel-Mod/wiki/Buffs-and-Debuffs) to enemies within 5 tiles | ![](https://i.imgur.com/qRF4onW.png) ![](https://i.imgur.com/dTyiSGQ.png) | | | | 1.50 Hz |
 | ![]() | **Humorous** | TBA | TBA | ![]() |
 | ![]() | **Temperamental** | TBA | TBA | ![]() |
 </details>
@@ -177,7 +179,7 @@ Slings act as loopers on right-click and are thrown on left-click. When a sling 
 
 | Image  | Name | Effect | Obtaining | Buff Name |
 | :----: | :--: | ------ | --------- | :-------: |
-| ![](https://i.imgur.com/LH9vf6F.png) | **Prestidigitation Potion** | Increased Acrobatic damage and Dexterity | A [Bottled Water](https://terraria.gamepedia.com/Bottled_Water), a [Daybloom](https://terraria.gamepedia.com/Daybloom), and a [Pyrope](https://github.com/Technotoad64/Elasidel-Mod/wiki/Crafting-Materials#pre-boss) at a [Placed Bottle](https://terraria.gamepedia.com/Bottle_(crafting_station)) or [Alchemy Table](https://terraria.gamepedia.com/Alchemy_Table) | Prestidigitation |
+| ![](https://i.imgur.com/LH9vf6F.png) | **Prestidigitation Potion** | Increased Spin Speed and Dexterity | A [Bottled Water](https://terraria.gamepedia.com/Bottled_Water), a [Daybloom](https://terraria.gamepedia.com/Daybloom), and a [Pyrope](https://github.com/Technotoad64/Elasidel-Mod/wiki/Crafting-Materials#pre-boss) at a [Placed Bottle](https://terraria.gamepedia.com/Bottle_(crafting_station)) or [Alchemy Table](https://terraria.gamepedia.com/Alchemy_Table) | Prestidigitation |
 </details>
 
 ## Accessories
