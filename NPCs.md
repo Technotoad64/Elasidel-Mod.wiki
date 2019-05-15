@@ -27,12 +27,11 @@ The **Agent** is an NPC that moves into any available housing after any boss is 
 * Man, you sure picked a great place to build a base.
 * No, I'm not "THE" Agent \<name of Agent\>. That would be pretty cool, though.
 * I don't need to tell you about the wonders of Exotic Mana. I'm sure you already know.
-* You don't know how to craft things with XM? Me neither; Hulong won't tell me.
 * \<Name of Party Girl\> really knows how to paint the town green!
 * You'll be happy to know I set up a control field around this whole base. It's a frog colony now.
 * That's not the intended use for Resonators, but as long as it gets the job done, keep doing it.
 * Let's get in shape with our friends, the Shapers! Or rather, let's get our minds in shape.
-* \<Name of Folklorist\>\/\<name of Dye Trader\>\/\<name of Stylist\>\/\<name of Painter\>\/\<name of Clothier> has a Scanner very similar to yours, but it's an older version. (one name of one of the above NPCs that are currently alive is chosen at random)
+* \<Name of Folklorist, Dye Trader, Stylist, Painter, or Clothier\> has a Scanner very similar to yours, but it's an older version. (one name of one of the above NPCs that are currently alive is chosen at random)
 * You have the Obsidian Shield?! Oh, nevermind, wrong one. (if the player has an [Obsidian Shield](https://terraria.gamepedia.com/Obsidian_Shield))
 </details>
 
@@ -42,13 +41,12 @@ The **Agent** is an NPC that moves into any available housing after any boss is 
 * Man, you sure picked a great place to build a base.
 * No, I'm not "THE" Agent \<name of Agent\>. Why did you even ask that?
 * I don't need to tell you about the dangers of Exotic Mana. I'm sure you already know.
-* You don't know how to craft things with XM? Me neither; Visur won't tell me.
 * \<Name of Party Girl\> really knows how to paint the town blue!
 * You'll be happy to know I set up a control field around this whole base. Welcome to Smurf village.
 * That's not the intended use for Resonators, but as long as it doesn't mess anything up, keep doing it.
 * Have no fear, the N'zeer are here! Not in person, but you get the idea.
 * Yeah, Mr. \<name of player\>! Yeah, science!
-* \<Name of Guide\>\/\<name of Nurse\>\/\<name of Goblin Tinkerer\>\/\<name of Mechanic\>\/\<name of Steampunker\> has a Scanner very similar to yours, but it's an older version. (one name of one of the above NPCs that are currently alive is chosen at random)
+* \<Name of Guide, Nurse, Goblin Tinkerer, Mechanic, or Steampunker\> has a Scanner very similar to yours, but it's an older version. (one name of one of the above NPCs that are currently alive is chosen at random)
 * You have the Obsidian Shield?! Oh, nevermind, wrong one. (if the player has an [Obsidian Shield](https://terraria.gamepedia.com/Obsidian_Shield))
 </details>
 </details>
@@ -315,7 +313,7 @@ The **Folklorist** is an NPC that moves into any available housing after being r
 | ![]() | **Wand Staff** | TBA | Hardmode |
 | ![]() | **Tome of Scepters** | TBA | Hardmode |
 | ![]() | **Repeating Repetitive Repeater** | TBA | Hardmode |
-| ![]() | **Shurikenspear Lance** | TBA | Hardmode |
+| ![]() | **Definitely Not a Ranged Weapon** | TBA | Hardmode |
 | ![]() | **Mysterious Mystery of Mystery** | TBA | Hardmode |
 | ![]() | **Dihydrogen Monoxide** | TBA | Hardmode |
 | ![]() | **Paint Paintbrush** | TBA | Hardmode |
@@ -450,14 +448,14 @@ The **Traveling Chemist** is an NPC that randomly spawns on the Overworld. The T
 <details>
 
 * To obtain, something of equal value must be lost, so don't complain about my prices.
-* My mentor always told me, "people always need arrows, yoyos, and torches."
-* Technically, the "Ultraviolet Light" component is a sort of prism or lens that filters out non-ultraviolet light so that you can shine very bright light and not make yourself blind.
+* My mentor always told me, "people always need arrows, yoyos, and torches." I dunno about the yoyos, but I try not to question his teachings.
+* Technically, the "Ultraviolet Light" component is a sort of lens that filters out non-ultraviolet light so that you can shine very bright light and not go blind.
 * How does Purification Powder turn Tungsten into Purified Silver? I dunno, ask \<name of Dryad\>.
 * Electrum doesn't actually do any harm to the thing it's a "bane" to, it's just so appealing that those affected get distracted from fighting.
 * Can I bother you for a drink? All I've had is distilled water, and this stuff tastes *awful.* (in Desert)
 * Thermite burns at around two-and-a-half thousand degrees, so if that doesn't warm you up, I don't know what will. (in Snow)
-* Oh right, the poison. The poison for the Eater. The poison chosen specially to kill the Eater. The Eater's poison. That poison? Gotcha covered. (in Corruption, if Eater of Worlds is defeated)
-* Oh right, the poison. The poison for the Brain. The poison chosen specially to kill the Brain. The Brain's poison. That poison? Gotcha covered. (in Crimson, if Brain of Cthulhu is defeated)
+* Oh right, the poison. The poison for the Eater. The poison chosen 'specially to kill the Eater. The Eater's poison. That poison? Gotcha covered. (in Corruption, if Eater of Worlds is defeated)
+* Oh right, the poison. The poison for the Brain. The poison chosen 'specially to kill the Brain. The Brain's poison. That poison? Gotcha covered. (in Crimson, if Brain of Cthulhu is defeated)
 * Technically, the "Infrared Radiation" component is something that *produces* the actual radiation. (during Hardmode)
 * "If any living creature eat or drink, a mouthful ere he has the time to think, though he took less than makes a grain of wheat, you’ll see him fall down dying at your feet." (in Hallow)
 </details>
@@ -532,18 +530,16 @@ The **Traveling Artist** is an NPC that randomly spawns on the Overworld. The Tr
 <details>
 
 * We don't make mistakes, only happy accidents. Oh hey, I finally said it right.
-* We don't make steaks. No really, there's no cows anywhere. Where's the beef?
+* We don't make steaks. There's no cows anywhere. Where's the beef?
 * We don't make steaks, unless you count \<name of Angler\>'s tuna steak. It's pretty good.
 * We don't make stakes. You'll have to ask \<name of Arms Dealer\> about that.
-* We don't raise stakes, only call. No use in betting more than you need to.
-* We don't make bad takes, only funny bloopers. Wait, that's a *performing* art...
+* We don't make bad takes, only funny bloopers.
 * If you don't watch it, I'm gonna turn you into an unhappy accident. (during Blood Moon)
 * Look at all these happy little trees! (in Purity)
 * Look at all these happy not-so-little trees! (in Jungle)
 * These trees seem a little *too* happy... (in Hallow)
 * These trees don't seem happy... (in Corruption, Crimson, or Lavender)
 * It's a shame \<name of Dye Trader\>'s dyes are so runny; I would've liked to try painting with them.
-* \<Name of Painter\> is more of a craftsman than an artist, if you ask me. The paintings he sells are reproductions. He *is* good at mixing and applying paints, though.
 * How am I supposed to paint now? I can't see anything! (during Eclipse or XM Anomaly)
 </details>
 
@@ -659,7 +655,7 @@ The **Kishin** is an NPC that results from using Stable Powder on an Eater of So
 ## ![](https://i.imgur.com/ifxDdtq.png) Maniac
 <details>
 
-The **Maniac** is an NPC that moves into a vacant house built in the Carnage biome. The Maniac will attack nearby enemies with Crawler Throwing Darts to defend himself. In Hardmode, he will upgrade to Ichor Throwing Darts.
+The **Maniac** is an NPC that results from using Stable Powder on a Face Monster for the first time in a world, then moves into any vacant house built in the Carnage biome. The Maniac will attack nearby enemies with Crawler Throwing Darts to defend himself. In Hardmode, he will upgrade to Ichor Throwing Darts.
 
 ### Possible Names
 <details>
@@ -677,14 +673,15 @@ The **Maniac** is an NPC that moves into a vacant house built in the Carnage bio
 ### Quotes
 <details>
 
-* Du bist was du isst! Ich eat only pflanzen, but mein pflanzen are made of fleisch.
+* Wenn ich behave, kann ich get ein haus, bitte? (when homeless)
+* Du willst dass ich close meinen mouth? Jawohl, bürgermeister. (when homeless)
+* Du bist was du isst! Ich eat only pflanzen, but die pflanzen are made of fleisch.
 * Radda. Radda radda radda, radda radda-radda. Just kidding.
-* Guten tag, herr bürgermeister! (day, if player is male)
-* Guten tag, frau bürgermeister! (day, if player is female)
-* Guten nacht, herr bürgermeister! (night, if player is male)
-* Guten nacht, frau bürgermeister! (night, if player is female)
+* Guten tag, bürgermeister! (day)
+* Guten nacht, bürgermeister! (night)
 * Guten nacht, herr weaponmeister! Wait, you are not \<name of Kishin\>... (night)
 * Es ist eine *beautiful* nacht! (during a blood moon)
+* Es ist eine *beautiful* nacht! (during a solar flare)
 * Mein kopf aches... (if the player has Ferrous Sulfate or Ferrous Payload)
 * With all due respekt, you are ein hamsterer! (if the player has [Serendipity](https://github.com/Technotoad64/Elasidel-Mod/wiki/Other-Classes#hardmode))
 </details>
