@@ -39,7 +39,7 @@ Below is a list of all throwing-related content added in the Elasidel mod.
 | Image  | Name | Obtaining | Notes |
 | :----: | :--: | --------- | ----- |
 | ![](https://i.imgur.com/soryKFj.png) | Unchained Knife | One from one [Chain Knife](https://terraria.gamepedia.com/Chain_Knife) at a Work Bench | 100% drop rate
-| ![]() | Sewing Needle | 20-30 dropped by [Despereaux](https://github.com/Technotoad64/Elasidel-Mod/wiki/Cavern-Expansion#drapery) | Throws a volley of eight in a 60-degree cone, consuming one
+| ![]() | Sewing Needle | 20-30 dropped by [Despereaux](https://github.com/Technotoad64/Elasidel-Mod/wiki/Cavern-Expansion#drapery) | Throws a volley of eight in a 60-degree cone, consuming one; having any in the inventory makes Despereaux spawn more often | 
 | ![](https://i.imgur.com/nPtqlac.png) | Vajra Splinter | 100 from 1 Black Blood and 100 [Throwing Knives](https://terraria.gamepedia.com/Throwing_Knife) at a [Hardmode Anvil](https://terraria.gamepedia.com/Hardmode_Anvils) | 
 </details>
 
@@ -52,9 +52,9 @@ Below is a list of all throwing-related content added in the Elasidel mod.
 | ![]() | Osteodory | Two from one [Osteostalactite](https://github.com/Technotoad64/Elasidel-Mod/wiki/Crafting-Materials#early-hardmode) | Works like an upgraded [Bone Javelin](https://terraria.gamepedia.com/Bone_Javelin) |
 | ![](https://i.imgur.com/dPcRvCw.png) | Hemacite Javelin | 14 from one [Hemacite Bar](https://github.com/Technotoad64/Elasidel-Mod/wiki/Crafting-Materials#pre-plantera) at a Pre-Hardmode Anvil | 4% Lifesteal
 | ![]() | Arcing Thunderbolt | 75-100 dropped by [Zeus](https://github.com/Technotoad64/Elasidel-Mod/wiki/Olympian-Invasion) | Bounces between enemies like a Crystal Dart |
-| ![]() | Konjac Stalk | 75-100 dropped by [Plantera](https://terraria.gamepedia.com/Plantera) | Killing an enemy releases a Konjac Jack, which behaves as a caltrop |
+| ![]() | Konjac Stalk | 150-250 dropped by [Plantera](https://terraria.gamepedia.com/Plantera) | Impact with tile or enemy releases one or two Konjac Jacks, which behave as caltrops |
 | ![](https://i.imgur.com/2ffUNwA.png) | Stynger Javelin | One from one [Stynger Bolt](https://terraria.gamepedia.com/Stynger_Bolt) at a Work Bench |
-| ![](https://i.imgur.com/nn0potA.png) | South Pole | Dropped by [Ice Queen](https://terraria.gamepedia.com/Ice_Queen) | Not consumed on use
+| ![](https://i.imgur.com/nn0potA.png) | South Pole | 100-150 dropped by [Ice Queen](https://terraria.gamepedia.com/Ice_Queen) |
 </details>
 
 ### Grenades
@@ -73,7 +73,7 @@ Below is a list of all throwing-related content added in the Elasidel mod.
 
 | Image  | Name | Effect | Obtaining | Buff Name |
 | :----: | :--: | ------ | --------- | :-------: |
-| ![]() | **Strongarm Potion** | 20% increased throwing velocity and damage for consumable throwing weapons | A [Coelacanth](https://github.com/Technotoad64/Elasidel-Mod/wiki/Cavern-Expansion#pre-hardmode-1), a [Waterleaf](https://terraria.gamepedia.com/Waterleaf), and a [Bottled Water](https://terraria.gamepedia.com/Bottled_Water) | [Strongarm](https://github.com/Technotoad64/Elasidel-Mod/wiki/Buffs-and-Debuffs#buffs-from-potions) |
+| ![]() | **Strongarm Potion** | 20% increased throwing velocity and throwing damage | A [Coelacanth](https://github.com/Technotoad64/Elasidel-Mod/wiki/Cavern-Expansion#pre-hardmode-1), a [Waterleaf](https://terraria.gamepedia.com/Waterleaf), and a [Bottled Water](https://terraria.gamepedia.com/Bottled_Water) | [Strongarm](https://github.com/Technotoad64/Elasidel-Mod/wiki/Buffs-and-Debuffs#buffs-from-potions) |
 </details>
 
 ## Accessories
