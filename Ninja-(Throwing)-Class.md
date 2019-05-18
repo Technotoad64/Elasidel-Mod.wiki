@@ -40,7 +40,7 @@ Below is a list of all throwing-related content added in the Elasidel mod.
 | :----: | :--: | --------- | ----- |
 | ![](https://i.imgur.com/soryKFj.png) | Unchained Knife | One from one [Chain Knife](https://terraria.gamepedia.com/Chain_Knife) at a Work Bench | 100% drop rate
 | ![]() | Sewing Needle | 20-30 dropped by [Despereaux](https://github.com/Technotoad64/Elasidel-Mod/wiki/Cavern-Expansion#drapery) | Throws a volley of eight in a 60-degree cone, consuming one; having any in the inventory makes Despereaux spawn more often | 
-| ![](https://i.imgur.com/VI9EPt9.png) | Vajra Splinter | 100 from 1 Black Blood and 100 [Throwing Knives](https://terraria.gamepedia.com/Throwing_Knife) at a [Hardmode Anvil](https://terraria.gamepedia.com/Hardmode_Anvils) | 
+| ![](https://i.imgur.com/VI9EPt9.png) | Vajra Splinter | 100 from 1 Black Blood at a [Hardmode Anvil](https://terraria.gamepedia.com/Hardmode_Anvils) | 
 </details>
 
 ### Javelins
