@@ -103,7 +103,9 @@ Below is a list of all summoner-related content added in the Elasidel mod.
 
 | Image  | Worn | Name | Effect | Obtaining | Notes |
 | :----: | :--: | :--: | ------ | --------- | ----- |
-| ![]() | ![]() | **Agitation Star** | Minions gain a 5% critical strike chance and benefit from critical strike chance bonuses, but only last 7 seconds | Crafted from 7 [Astracite](https://github.com/Technotoad64/Elasidel-Mod/wiki/Crafting-Materials) and 7 [Bee Wax](https://terraria.gamepedia.com/Bee_Wax) at an [Altar](https://terraria.gamepedia.com/Altar) |  |
+| ![]() | ![]() | **Agitation Star** | Standard minions gain a 5% critical strike chance and benefit from critical strike chance bonuses, but only last 7 seconds | Crafted from 7 [Astracite](https://github.com/Technotoad64/Elasidel-Mod/wiki/Crafting-Materials) and 5 [Stingers](https://terraria.gamepedia.com/Stinger) at an [Altar](https://terraria.gamepedia.com/Altar) |  |
+| ![]() | ![]() | **Turmoil Star** | Close-range minions gain a 15% critical strike chance, benefit from critical strike chance bonuses, and cost 60% less mana, but only last 2 seconds | 7 [Astracite](https://github.com/Technotoad64/Elasidel-Mod/wiki/Crafting-Materials) andTBA at an [Altar](https://terraria.gamepedia.com/Altar) |  |
+| ![]() | ![]() | **Rebellion Star** | All minions gain a 15% critical strike chance, benefit from critical strike chance bonuses, cost 50% less mana, move 90% faster, and deal 90% more knockback on critical hits, but only last 2 seconds | TBA at an [Altar](https://terraria.gamepedia.com/Altar) |  |
 </details>
 </details>
 
