@@ -1,8 +1,10 @@
 ## Stats
 
-* Decay: how quickly Fields shrink. All Illusory Field weapons have a base decay speed, which can be increased or reduced by a percentage. Multiple reductions in decay speed are combined additively, preventing diminishing returns, with a default cap of -35%.
+* Decay: how quickly Fields shrink. All Illusory Field weapons have a base decay speed, which can be increased or reduced by a percentage. Multiple reductions in decay speed are combined additively, preventing diminishing returns, with a default cap of -35%. Decay reduction means longer-lasting Fields.
 
-* Dissipation: how quickly Barriers disappear. All Illusory Barrier weapons have a base dissipation speed, which can be increased or reduced by a percentage. Multiple reductions in decay are combined additively, preventing diminishing returns, with a default cap of -35%.
+* Dissipation: how quickly Barriers disappear. All Illusory Barrier weapons have a base dissipation speed, which can be increased or reduced by a percentage. Multiple reductions in decay are combined additively, preventing diminishing returns, with a default cap of -35%. Dissipation reduction means longer-lasting 
+
+* Fade: how quickly Blurs' particles vanish. All Illusory Blur weapons have a base fade speed, which can be increased or reduced by a percentage. Multiple reductions in fade speed are combined additively, preventing diminishing returns, with a default cap of -35%. Dissipation reduction means longer blurs.
 
 * Barrier speed: how quickly Barriers can be placed. This does not benefit from tile or wall placement speed. No hard cap.
 
@@ -132,6 +134,18 @@ Illusionists have two main types of weapons: Fields and Barriers. The fields and
 | ![]() | **Fungal Gauntlet** | 20 [Fungal Chitin](https://github.com/Technotoad64/Elasidel-Mod/wiki/Crafting-Materials#pre-hardmode) at a Pre-Hardmode Anvil | Barrier constantly releases Fungal Spores |  |
 </details>
 </details>
+
+### Blurs
+
+**Blurs**, while in use, leave a projectile at the player's current position, resulting in a trail behind the player as the player moves. The faster the player moves, the more damage is dealt by the projectiles made at that time.
+
+| Type | Knockback | Width | Fade Speed |
+| :--: | :-------: | ----- | :--------: |
+| **Optical** | Low | 3 tiles | Slow |
+| **Auditory** | Medium | 9 tiles | Medium |
+| **Tactile** | High | 3 tiles | Fast |
+<details>
+
 </details>
 
 ## Potions
