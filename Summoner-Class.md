@@ -56,13 +56,12 @@ Below is a list of all summoner-related content added in the Elasidel mod.
 | :----: | :--: | --------- | ------- | --------- | :----------: | ----- | :-----: | :------: | :----: |
 | ![]() | **True Light's Steed** | A Light's Steed and a [Broken Hero Sword](https://terraria.gamepedia.com/Broken_Hero_Sword) at a [Hardmode Anvil](https://terraria.gamepedia.com/Hardmode_Anvils) | Winged Unicorn | Unicorn AI if target is within 15 tiles, Hovering AI (ID 22) otherwise | ![](https://i.imgur.com/lY8K1Fp.png) |
 | ![]() | **Enthrallment Staff** | Found in Forgotten biome chest in the Dungeon | Slime Thrall, Fighter Thrall, Flying Thrall, Worm Thrall, Caster Thrall, Bat Thrall, Swimming Thrall, Hovering Thrall, Unicorn Thrall, or Tortoise Thrall¹² | Herpling AI (41), Fighter AI (3), Flying AI (5) with a projectile attack, Worm AI (6), Caster AI (8), Bat AI (14), Swimming AI (16), Hovering AI (22) (slower than Fighter Thrall), Unicorn AI (26), and Tortoise AI (39), respectively |  | Thralls are summoned by killing enemies with minions summoned by this staff.³ Using the staff summons a single Slime Thrall if the player currently has no minions from this staff summoned |
-| ![]() | **Reflection Staff** | XX Macabre Memorium Bars and XX Frigid Memorium Bars | Madeline or Badeline | Only one Madeline is summoned, using the weapon more summons Badelines that follow behind her; Madeline repeatedly dashes into enemies, while Badelines fire quick, solid laser beams and seeking orbs |
 
 ¹Each type of thrall uses a separate minion buff, letting the player easily dismiss unwanted ones
 
-²The Slime Thrall, Fighter Thrall, Flying Thrall, Worm Thrall, Caster Thrall, Bat Thrall, Swimming Thrall, Hovering Thrall, Unicorn Thrall, and Tortoise Thrall [Buffs](https://github.com/Technotoad64/Elasidel-Mod/wiki/Buffs-and-Debuffs#buffs-from-summoner-staves) act as debuffs that prevent the use of the Enthrallment Staff to summon minions
+²The Thrall [Buffs](https://github.com/Technotoad64/Elasidel-Mod/wiki/Buffs-and-Debuffs#buffs-from-summoner-staves) prevent the use of the Enthrallment Staff to summon minions directly
 
-³Killing an enemy with AIs 1 or 41 yields a Slime Thrall, AIs 3, 25, 38, 40, 42, and 107 yield a Fighter Thrall, AIs 2, 5, 10, 17, 49, 62, and 96 yield a Flying Thrall, AIs 6, 13, 19, and 103 yield a Worm Thrall, AIs 8 and 97 yield a Caster Thrall, AIs 14, 44, 56, 63, 74, 85, and 108 yield a Bat Thrall, AIs 16 and 18 yield a Swimming Thrall, AIs 22, 91, and 111 yield a Hovering Thrall, AIs 26 and 75 yield a Unicorn Thrall, and AIs 23 and 39 yield a Tortoise Thrall; enemies spawned from statues can still yield Thralls
+³Killing an enemy with AIs 1 or 41 yields a Slime Thrall, AIs 3, 25, 38, 40, 42, and 107 yield a Fighter Thrall, AIs 2, 5, 10, 17, 49, 62, and 96 yield a Flying Thrall, AIs 6, 13, 19, and 103 yield a Worm Thrall, AIs 8 and 97 yield a Caster Thrall, AIs 14, 44, 56, 63, 74, 85, and 108 yield a Bat Thrall, AIs 16 and 18 yield a Swimming Thrall, AIs 22, 91, and 111 yield a Hovering Thrall, AIs 26 and 75 yield a Unicorn Thrall, and AIs 23 and 39 yield a Tortoise Thrall; enemies spawned from statues can yield Thralls
 </details>
 </details>
 
@@ -74,10 +73,10 @@ Below is a list of all summoner-related content added in the Elasidel mod.
 
 | Image | Name | Obtaining | Summons | Behaviour | Minion | Base | Head | Tail |
 | :---: | :--: | --------- | ------- | --------- | :----: | :--: | :--: | :--: |
-| ![]() | **Devoured Staff** | From breaking [Shadow Orbs](https://terraria.gamepedia.com/Shadow_Orb) (20% chance) | Devourer | Tunnels through ground, chasing enemies within 5 vertical tiles of it |
-| ![]() | **Fed-Upon Staff** | Dropped by [Corrupt Mimic](https://terraria.gamepedia.com/Mimics#Special_variants) (20% chance) | World Feeder | Tunnels through ground, chasing enemies within 5 vertical tiles of it |
-| ![]() | **Bone-Snake Staff** | Found in [Shadow Chests](https://terraria.gamepedia.com/Shadow_Chest) | Bone Serpent | Tunnels through ground or lava, chasing enemies within 5 vertical tiles of it |  |
-| ![]() | **Mythical Staff** | Dropped by [Hallowed Mimic](https://terraria.gamepedia.com/Mimics#Special_variants) (20% chance) | Wyvern |  | 
+| ![]() | **Devoured Staff** | From breaking [Shadow Orbs](https://terraria.gamepedia.com/Shadow_Orb) (20% chance) | Devourer | Tunnels through ground, chasing enemies within 5 tiles from ground  |
+| ![]() | **Fed-Upon Staff** | Dropped by [Corrupt Mimic](https://terraria.gamepedia.com/Mimics#Special_variants) (20% chance) | World Feeder | Tunnels through ground, chasing enemies within 5 tiles from ground  |
+| ![]() | **Bone-Snake Staff** | Found in [Shadow Chests](https://terraria.gamepedia.com/Shadow_Chest) | Bone Serpent | Tunnels through ground or lava, chasing enemies within 5 tiles from ground |  |
+| ![]() | **Mythical Staff** | Dropped by [Hallowed Mimic](https://terraria.gamepedia.com/Mimics#Special_variants) (20% chance) | Wyvern | Tunnels through air, chasing enemies | 
 | ![](https://i.imgur.com/viFyU0I.png) | **Mater Terra Vult** | A True Light's Steed and a True Night's Beast at a [Hardmode Anvil](https://terraria.gamepedia.com/Hardmode_Anvils) | Draconequus | Tunnels through ground, air, or water, chasing enemies; head segment breathes a stream of Hellenic Flames when in range of enemies |
 </details>
 
@@ -86,8 +85,11 @@ Below is a list of all summoner-related content added in the Elasidel mod.
 
 | Image  | Name | Obtaining | Summons | Behaviour | Minion Image | Notes | Walking | Charging | Flying |
 | :----: | :--: | --------- | ------- | --------- | :----------: | ----- | :-----: | :------: | :----: |
-| ![](https://i.imgur.com/RrFOZsZ.png) | **Night's Beast** | A Bloody/Unholy Goat Staff, a Serpent Staff, a Lion Staff, and an [Imp Staff](https://terraria.gamepedia.com/Imp_Staff) at a [Crimson/Demon Altar](https://terraria.gamepedia.com/Altar) | Chimera | Goat, Serpent, and Lion heads attack independently, targeting enemies within reach of the body; body moves with Unicorn AI; Goat and Lion deal contact damage, while Serpent head spits fire like an Imp minion |
+| ![]() | **Locust Staff** |
+| ![]() | **Wolfpack Staff** | 
+| ![](https://i.imgur.com/RrFOZsZ.png) | **Night's Beast** | A Bloody/Unholy Goat Staff, a Serpent Staff, a Lion Staff, and an [Imp Staff](https://terraria.gamepedia.com/Imp_Staff) at a [Crimson/Demon Altar](https://terraria.gamepedia.com/Altar) | Chimera | Goat, Serpent, and Lion heads attack independently, targeting enemies within reach of the body; body moves with Unicorn AI; Goat and Lion deal contact damage, while Serpent head spits fire like an Imp minion; using weapon adds a random head |
 | ![](https://i.imgur.com/crfjv1b.png) | **True Night's Beast** | A Night's Beast and a [Broken Hero Sword](https://terraria.gamepedia.com/Broken_Hero_Sword) at a [Hardmode Anvil](https://terraria.gamepedia.com/Hardmode_Anvils) | Winged Chimera | Same as Night's Beast, but body now follows Flying Fish AI |
+| ![]() | **Reflection Staff** | XX Macabre Memorium Bars and XX Frigid Memorium Bars | Madeline or Badeline | Only one Madeline is summoned, using the weapon more summons Badelines that follow behind her; Madeline repeatedly dashes into enemies, while Badelines fire quick, solid laser beams and seeking orbs |
 </details>
 </details>
 </details>
