@@ -65,7 +65,8 @@
 | ![](https://i.imgur.com/X7eBsRG.png) | **L2 XM Cutter** | Sold by Agent NPC |
 | ![](https://i.imgur.com/diW3EUg.png) | **L3 XM Cutter** | Sold by Agent NPC |
 | ![](https://i.imgur.com/JE5bXHU.png) | **L4 XM Cutter** | Sold by Agent NPC |
-| ![](https://i.imgur.com/1mh020O.png) | **Uncanny Sword** | 5 Black Blood and a [Muramasa](https://terraria.gamepedia.com/Muramasa) at a [Hardmode Anvil](https://terraria.gamepedia.com/Hardmode_Anvils) | ![](https://i.imgur.com/PYFiAwo.gif) 
+| ![](https://i.imgur.com/1mh020O.png) | **Uncanny Sword** | 10 Black Blood at a [Hardmode Anvil](https://terraria.gamepedia.com/Hardmode_Anvils) | ![](https://i.imgur.com/PYFiAwo.gif) 
+| ![](https://i.imgur.com/dQcTYgt.png) | **Evanscythe** | 10 Black Blood at a [Hardmode Anvil](https://terraria.gamepedia.com/Hardmode_Anvils) | 
 | ![]() | **Earthen Claymore** | Found in Caverns biome chest in the Dungeon |
 | ![](https://i.imgur.com/GzGGNhb.png) | **L5 XM Cutter** | Sold by Agent NPC |
 | ![](https://i.imgur.com/E540UKZ.png) | **L6 XM Cutter** | Sold by Agent NPC |
