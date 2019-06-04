@@ -84,7 +84,7 @@ Below is a list of all summoner-related content added in the Elasidel mod.
 
 | Image | Name | Obtaining | Summons | Behaviour | Minion | Notes | Walking | Charging | Flying |
 | :---: | :--: | --------- | ------- | --------- | :----: | ----- | :-----: | :------: | :----: |
-| ![]() | **Smoke Spirit's Lamp** |
+| ![](https://i.imgur.com/jmiggai.png) | **Smoke Spirit's Lamp** |
 </details>
 
 #### Grouped minions
