@@ -54,7 +54,7 @@ Below is a list of all summoner-related content added in the Elasidel mod.
 | Image  | Name | Obtaining | Summons | Behaviour | Minion Image | Notes | Walking | Charging | Flying |
 | :----: | :--: | --------- | ------- | --------- | :----------: | ----- | :-----: | :------: | :----: |
 | ![]() | **True Light's Steed** | A Light's Steed and a [Broken Hero Sword](https://terraria.gamepedia.com/Broken_Hero_Sword) at a [Hardmode Anvil](https://terraria.gamepedia.com/Hardmode_Anvils) | Winged Unicorn | Unicorn AI if target is within 15 tiles, Hovering AI (ID 22) otherwise | ![](https://i.imgur.com/lY8K1Fp.png) |
-| ![]() | **Enthrallment Staff** | Found in Forgotten biome chest in the Dungeon | Slime Thrall, Fighter Thrall, Flying Thrall, Worm Thrall, Caster Thrall, Bat Thrall, Swimming Thrall, Hovering Thrall, Unicorn Thrall, or Tortoise Thrall¹² | Herpling AI (41), Fighter AI (3), Flying AI (5) with a projectile attack, Worm AI (6), Caster AI (8), Bat AI (14), Swimming AI (16), Hovering AI (22) (slower than Fighter Thrall), Unicorn AI (26), and Tortoise AI (39), respectively |  | Thralls are summoned by killing enemies with minions summoned by this staff.³ Using the staff summons a single Slime Thrall if the player currently has no minions from this staff summoned |
+| ![]() | **Enthrallment Staff** | Found in Forgotten biome chest in the Dungeon | Slime Thrall, Fighter Thrall, Flying Thrall, Worm Thrall, Caster Thrall, Bat Thrall, Swimming Thrall, Hovering Thrall, Unicorn Thrall, or Tortoise Thrall¹² | Herpling AI (41), Fighter AI (3), Flying AI (5) with a projectile attack, Worm AI (6), Caster AI (8), Bat AI (14), Swimming AI (16), Hovering AI (22) (slower than Fighter), Unicorn AI (26), and Tortoise AI (39), respectively |  | Thralls are summoned by killing enemies with minions summoned by this staff.³ Using the staff summons a single Slime Thrall if the player currently has no minions from this staff summoned |
 
 ¹Each type of thrall uses a separate minion buff, letting the player easily dismiss unwanted ones
 
@@ -79,11 +79,19 @@ Below is a list of all summoner-related content added in the Elasidel mod.
 | ![](https://i.imgur.com/viFyU0I.png) | **Mater Terra Vult** | A True Light's Steed and a True Night's Beast at a [Hardmode Anvil](https://terraria.gamepedia.com/Hardmode_Anvils) | Draconequus | Tunnels through ground, air, or water, chasing enemies; head segment breathes a stream of Hellenic Flames when in range of enemies |
 </details>
 
+#### Upgradable minions
+<details>
+
+| Image | Name | Obtaining | Summons | Behaviour | Minion | Notes | Walking | Charging | Flying |
+| :---: | :--: | --------- | ------- | --------- | :----: | ----- | :-----: | :------: | :----: |
+| ![]() | **Smoke Spirit's Lamp** |
+</details>
+
 #### Grouped minions
 <details>
 
-| Image  | Name | Obtaining | Summons | Behaviour | Minion Image | Notes | Walking | Charging | Flying |
-| :----: | :--: | --------- | ------- | --------- | :----------: | ----- | :-----: | :------: | :----: |
+| Image | Name | Obtaining | Summons | Behaviour | Minion | Notes | Walking | Charging | Flying |
+| :---: | :--: | --------- | ------- | --------- | :----: | ----- | :-----: | :------: | :----: |
 | ![]() | **Locust Staff** |
 | ![]() | **Wolfpack Staff** | 
 | ![](https://i.imgur.com/8a6x74q.png) | **Lion Staff** | 10 [Ancient Cobalt Bar](https://github.com/Technotoad64/Elasidel-Mod/wiki/Crafting-Materials)s at an [Anvil](https://terraria.gamepedia.com/Pre-Hardmode_Anvils) or found in a [Dungeon](https://terraria.gamepedia.com/Dungeon) chest | Ancient Lion |  | ![](https://i.imgur.com/AQhvNOE.png) |  | ![](https://i.imgur.com/KsjHbtZ.gif) | ![](https://i.imgur.com/73fkucB.gif) |
