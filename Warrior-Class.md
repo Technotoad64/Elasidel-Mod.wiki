@@ -8,10 +8,6 @@
 | :----: | :--: | --------- | ----- |
 | ![](https://i.imgur.com/NQrUGYS.png) | **Ninjato** | Dropped by [King Slime](https://terraria.gamepedia.com/King_Slime) (33% chance) | |
 | ![](https://i.imgur.com/HacoeAU.png) | **Ligninium Dagger** | 7 [Ligninium Bars](https://github.com/Technotoad64/Elasidel-Mod/wiki/Crafting-Materials#pre-boss) at a Pre-Hardmode Anvil | |
-| ![](https://i.imgur.com/W2IjvYV.png) | **L1 XM Cutter** | Sold by Agent NPC |
-| ![](https://i.imgur.com/X7eBsRG.png) | **L2 XM Cutter** | Sold by Agent NPC |
-| ![](https://i.imgur.com/diW3EUg.png) | **L3 XM Cutter** | Sold by Agent NPC |
-| ![](https://i.imgur.com/JE5bXHU.png) | **L4 XM Cutter** | Sold by Agent NPC |
 | ![](https://i.imgur.com/hqNcV6X.png) | **Neutro Knife** | XX Cytocrescus at a Hardmode Anvil | |
 </details>
 
@@ -65,6 +61,10 @@
 | Image  | Name | Obtaining | Projectile | Notes |
 | :----: | :--: | --------- | :--------: | ----- |
 | ![]() | **Wrap Assassin** | 20 [Paper](https://github.com/Technotoad64/Elasidel-Mod/wiki/Crafting-Materials#pre-hardmode) and 6 [Glass](https://terraria.gamepedia.com/Glass) at a Work Bench | ![]() | Projectile inflicts [Bleeding](https://terraria.gamepedia.com/Bleeding) |
+| ![](https://i.imgur.com/W2IjvYV.png) | **L1 XM Cutter** | Sold by Agent NPC |
+| ![](https://i.imgur.com/X7eBsRG.png) | **L2 XM Cutter** | Sold by Agent NPC |
+| ![](https://i.imgur.com/diW3EUg.png) | **L3 XM Cutter** | Sold by Agent NPC |
+| ![](https://i.imgur.com/JE5bXHU.png) | **L4 XM Cutter** | Sold by Agent NPC |
 | ![](https://i.imgur.com/1mh020O.png) | **Uncanny Sword** | 5 Black Blood and a [Muramasa](https://terraria.gamepedia.com/Muramasa) at a [Hardmode Anvil](https://terraria.gamepedia.com/Hardmode_Anvils) | ![](https://i.imgur.com/PYFiAwo.gif) 
 | ![]() | **Earthen Claymore** | Found in Caverns biome chest in the Dungeon |
 | ![](https://i.imgur.com/GzGGNhb.png) | **L5 XM Cutter** | Sold by Agent NPC |
