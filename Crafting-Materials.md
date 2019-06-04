@@ -87,7 +87,7 @@ A crafting material is an item used to make one or more other items. Only items 
 
 | Image  | Name | Obtaining | Used to Craft | Other |
 | :----: | :--: | --------- | :-----------: | :---: |
-| ![](https://i.imgur.com/LovJt4u.png) | **Black Blood** | Bought from Kishin or Maniac post-Plantera | [Vajra](https://github.com/Technotoad64/Elasidel-Mod/wiki/Throwing-Class-Expanded), [Uncanny Sword](https://github.com/Technotoad64/Elasidel-Mod/wiki/Others), [Rose Thorn Storm](https://github.com/Technotoad64/Elasidel-Mod/wiki/Others), and [Arachne Head](https://github.com/Technotoad64/Elasidel-Mod/wiki/Others) |  |
+| ![](https://i.imgur.com/sn9wg5n.png) | **Black Blood** | Bought from Kishin or Maniac post-Plantera | [Vajra](https://github.com/Technotoad64/Elasidel-Mod/wiki/Throwing-Class-Expanded), [Uncanny Sword](https://github.com/Technotoad64/Elasidel-Mod/wiki/Others), [Rose Thorn Storm](https://github.com/Technotoad64/Elasidel-Mod/wiki/Others), and [Arachne Head](https://github.com/Technotoad64/Elasidel-Mod/wiki/Others) |  |
 | ![](https://i.imgur.com/skbgIKT.png) | **Runecarved Marble** | Dropped by [Marble Kings and Queens](https://github.com/Technotoad64/Elasidel-Mod/wiki/Cavern-Expansion#hardmode) |  |  |
 | ![](https://i.imgur.com/LLzVQnu.png) | **Runecarved Granite** | Dropped by [Granite Kings and Queens](https://github.com/Technotoad64/Elasidel-Mod/wiki/Cavern-Expansion#hardmode) |  |  |
 | ![](https://i.imgur.com/t3wAIwW.png) | **Scorching Memorium Bar** | TBA | [Memorium Kaleidoscope](https://github.com/Technotoad64/Elasidel-Mod/wiki/Artist-Class#accessories), [Choleric](https://github.com/Technotoad64/Elasidel-Mod/wiki/Acrobat-Class#spinners) |  |
