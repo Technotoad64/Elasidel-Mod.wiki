@@ -13,7 +13,6 @@
 | ![](https://i.imgur.com/4ImHe9a.png) | **Cyclosil Blaster** | A Beryl Dual-Staff, a Carbon Dual-Staff, and 25 [Crystal Shard](https://terraria.gamepedia.com/Crystal_Shard) at a pre-hardmode anvil | ![]() |
 | ![]() | **Tome of the Unknown Soldier** | TBA | ![]() |
 | ![]() | **Book of Omichles** | Dropped by [Hecate](https://github.com/Technotoad64/Elasidel-Mod/wiki/Olympian-Invasion) |
-| ![](https://i.imgur.com/KmwnPxR.png) | **Rose Thorn Storm** | 5 Black Blood and a [Nettle Burst](https://terraria.gamepedia.com/Nettle_Burst) at a [Hardmode Anvil](https://terraria.gamepedia.com/Hardmode_Anvils) | 
 | ![](https://i.imgur.com/89Lr2Q4.png) | **Vajra** | 15 Black Blood at a [Hardmode Anvil](https://terraria.gamepedia.com/Hardmode_Anvils) |
 | ![]() | **Solar Beam** | [TBA, materials dropped from Plantera and Golem] |
 
