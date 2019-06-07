@@ -6,7 +6,7 @@
 | ![](https://i.imgur.com/Zp7B0ih.png) | **Taupewood Bow** | 10 [Taupewood](https://github.com/Technotoad64/Elasidel-Mod/wiki/Crafting-Materials#pre-boss) at a Work Bench | Arrows |
 | ![](https://i.imgur.com/CoeOmmL.png) | **Penumbrawood Bow** | 10 [Penumbrawood](https://github.com/Technotoad64/Elasidel-Mod/wiki/Crafting-Materials#pre-boss) at a Work Bench | Arrows |
 | ![](https://i.imgur.com/2nn4HDA.png) | **Ligninium Bow** | Ligninium Bars at a Pre-Hardmode Anvil | Arrows |
-| ![]() | **Green Gatling** | Sold by Traveling Artist | Bullets | Very fast and inaccurate, 66% chance not to consume bullets; converts [Musket Balls](https://terraria.gamepedia.com/Musket_Ball) to Green Streaks |
+| ![](https://i.imgur.com/XDZXHYg.png) | **Green Gatling** | Sold by Traveling Artist | Bullets | Very fast and inaccurate, 66% chance not to consume bullets; converts [Musket Balls](https://terraria.gamepedia.com/Musket_Ball) to Green Streaks |
 | ![](https://i.imgur.com/lSTZWzl.png) | **Weed Burner** | Dropped by [King Slime](https://terraria.gamepedia.com/King_Slime) (33% chance) | [Gel](https://terraria.gamepedia.com/Gel) | Inflicts On Fire! |
 | ![]() | **L1 XM Striker** | Sold by Agent NPC | XM Round | Fires a laser, similarly to the [Space Gun](https://terraria.gamepedia.com/Space_Gun), but deals ranged damage |
 | ![](https://i.imgur.com/Dwxmzvr.png) | **Hemacite Bow** | 12 [Hemacite Bars](https://github.com/Technotoad64/Elasidel-Mod/wiki/Crafting-Materials#pre-plantera) at a Hardmode Anvil | Converts all arrows to Hemacite Arrows |
