@@ -119,7 +119,7 @@ Illusionists have two main types of weapons: Fields and Barriers. The fields and
 
 | Image | Name | Obtaining | Other |
 | :---: | :--: | --------- | :---: |
-| ![]() | **Yellow Yell** | Sold by Traveling Artist |  |  |
+| ![](https://i.imgur.com/KUsBRPX.png) | **Yellow Yell** | Sold by Traveling Artist |  |  |
 | ![]() | **Vulpine Flute** | Dropped by [Plantera](https://terraria.gamepedia.com/Plantera) (15% chance) |  |  |
 </details>
 
