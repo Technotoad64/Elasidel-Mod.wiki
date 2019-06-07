@@ -22,7 +22,7 @@ Below is a list of all summoner-related content added in the Elasidel mod.
 
 | Image  | Name | Obtaining | Summons | Minion Image | Notes | Walking | Attacking | Returning |
 | :----: | :--: | --------- | ------- | :----------: | ----- | :-----: | :-------: | :-------: |
-| ![]() | **Purple Populace** | Sold by Traveling Artist | Purple People | ![](https://i.imgur.com/NrRHBxR.png) | Each minion takes up 1/3 of a minion slot | ![](https://i.imgur.com/zAE2rFg.gif) | ![](https://i.imgur.com/Ushkrrf.gif) | ![](https://i.imgur.com/9lx53Lx.gif)
+| ![](https://i.imgur.com/3aKkYiQ.png) | **Purple Populace** | Sold by Traveling Artist | Purple People | ![](https://i.imgur.com/NrRHBxR.png) | Each minion takes up 1/3 of a minion slot | ![](https://i.imgur.com/zAE2rFg.gif) | ![](https://i.imgur.com/Ushkrrf.gif) | ![](https://i.imgur.com/9lx53Lx.gif)
 | ![]() | **Origami Staff** | 20 [Paper](https://github.com/Technotoad64/Elasidel-Mod/wiki/Crafting-Materials#pre-hardmode) at a [Work Bench](https://terraria.gamepedia.com/Work_Bench) | Little Hanzo | ![]() | Attacks inflict Bleeding
 | ![](https://i.imgur.com/qNnyiIH.png) | **Unholy Goat Staff** | 9 [Demonite Bar](https://terraria.gamepedia.com/Demonite_Bar)s at an [Anvil](https://terraria.gamepedia.com/Pre-Hardmode_Anvils) | Demonite Goat | 
 | ![](https://i.imgur.com/teg78GF.png) | **Bloody Goat Staff** | 9 [Crimtane Bar](https://terraria.gamepedia.com/Crimtane_Bar)s at an [Anvil](https://terraria.gamepedia.com/Pre-Hardmode_Anvils) | Crimtane Goat | ![](https://i.imgur.com/f1UTl0F.png) |  | ![](https://cdn.discordapp.com/attachments/414226376674115595/482740928063471627/Blood_Goat_Walk.gif) | ![](https://cdn.discordapp.com/attachments/414226376674115595/482772954200145922/Blood_Goat_Ram_clone.gif)
