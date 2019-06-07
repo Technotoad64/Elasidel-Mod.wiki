@@ -62,7 +62,7 @@ Below is a list of all throwing-related content added in the Elasidel mod.
 
 | Image  | Name | Obtaining | Notes |
 | :----: | :--: | --------- | ----- |
-| ![]() | Orange Orb | Sold by Traveling Artist | Explosion releases tiny secondary bombs |
+| ![](https://i.imgur.com/HCRkBzL.png) | Orange Orb | Sold by Traveling Artist | Explosion releases smaller secondary bombs ![](https://i.imgur.com/9HGaya7.png) ![](https://i.imgur.com/WE2XWE6.png) |
 | ![](https://i.imgur.com/ixY2mxL.png) | Jack 'O 'Nade | One from one [Explosive Jack 'O Lantern](https://terraria.gamepedia.com/Explosive_Jack_%27O_Lantern) By Hand |
 | ![]() | Pomegrenade | 75-100 dropped by [Hades](https://github.com/Technotoad64/Elasidel-Mod/wiki/Olympian-Invasion) | Explodes, releasing explosive pomegranate seeds |
 </details>
