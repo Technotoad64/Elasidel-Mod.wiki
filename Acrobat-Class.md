@@ -176,7 +176,7 @@ Slings act as loopers on right-click and are thrown on left-click. When a sling 
 
 | Image | Name | Obtaining | Other | Projectile |
 | :---: | :--: | --------- | ----- | :--------: |
-| ![](https://i.imgur.com/sIZowMR.png) | **Blue Bola**  | Sold by Traveling Artist |  | 2 ![https://i.imgur.com/y2eNbEJ.gif](https://i.imgur.com/MHUJF1z.png) |
+| ![](https://i.imgur.com/sIZowMR.png) | **Blue Bola**  | Sold by Traveling Artist |  | 2 ![](https://i.imgur.com/y2eNbEJ.gif) |
 | ![]() | **Olympic Meteor**  | Dropped by [Hermes](https://github.com/Technotoad64/Elasidel-Mod/wiki/Olympian-Invasion) |  | 1 ![]() |
 | ![]() | **Spider Bola**  | Dropped by [Black Recluse](https://terraria.gamepedia.com/Black_Recluse) (3% chance) | Thrown projectile inflicts [Webbed](https://terraria.gamepedia.com/Webbed) for 1 second | | 2 ![]() |
 | ![]() | **Kusari-Fundo**  | Sold by Traveling Merchant post-Skeletron (2% chance) |  | 3 ![]() |
