@@ -8,7 +8,7 @@
 | :----: | :--: | --------- | ----- |
 | ![](https://i.imgur.com/NQrUGYS.png) | **Ninjato** | Dropped by [King Slime](https://terraria.gamepedia.com/King_Slime) (33% chance) | |
 | ![](https://i.imgur.com/HacoeAU.png) | **Ligninium Dagger** | 7 [Ligninium Bars](https://github.com/Technotoad64/Elasidel-Mod/wiki/Crafting-Materials#pre-boss) at a Pre-Hardmode Anvil | |
-| ![](https://i.imgur.com/hqNcV6X.png) | **Neutro Knife** | XX Cytocrescus at a Hardmode Anvil | |
+| ![](https://i.imgur.com/XFQONMN.png) | **Neutro Knife** | XX Cytocrescus at a Hardmode Anvil | |
 </details>
 
 ### Non-Beam Broadswords
@@ -19,8 +19,9 @@
 | ![](https://i.imgur.com/jvpLJmL.png) | **Taupewood Sword** | 7 [Taupewood](https://github.com/Technotoad64/Elasidel-Mod/wiki/Crafting-Materials#pre-boss) at a Work Bench |
 | ![](https://i.imgur.com/YrcVqyt.png) | **Penumbrawood Sword** | 7 [Penumbrawood](https://github.com/Technotoad64/Elasidel-Mod/wiki/Crafting-Materials#pre-boss) at a Work Bench |
 | ![](https://i.imgur.com/WxVAj5O.png) | **Ligninium Sword** | 8 [Ligninium Bars](https://github.com/Technotoad64/Elasidel-Mod/wiki/Crafting-Materials#pre-boss) at a Pre-Hardmode Anvil |
-| ![](https://i.imgur.com/w7WcwV2.png) | **Hywelbane** | 12 [Lavendrite Bars](https://github.com/Technotoad64/Elasidel-Mod/wiki/Crafting-Materials#pre-plantera) at a [Hardmode Anvil](https://terraria.gamepedia.com/Hardmode_Anvils) | Killing an enemy releases a homing projectile |
 | ![](https://i.imgur.com/OY5Ulrv.png) | **Hemacite Sword** | 12 [Hemacite Bars](https://github.com/Technotoad64/Elasidel-Mod/wiki/Crafting-Materials#pre-plantera) at a Hardmode Anvil | 4% lifesteal |
+| ![](https://i.imgur.com/G3NVecU.png) | **Hywelbane** | 12 [Lavendrite Bars](https://github.com/Technotoad64/Elasidel-Mod/wiki/Crafting-Materials#pre-plantera) at a [Hardmode Anvil](https://terraria.gamepedia.com/Hardmode_Anvils) | Hitting an enemy releases a piercing homing projectile |
+| ![](https://i.imgur.com/1mh020O.png) | **Uncanny Sword** | 10 Black Blood at a [Hardmode Anvil](https://terraria.gamepedia.com/Hardmode_Anvils) | ![]() 
 
 #### Phaseblades
 <details>
@@ -65,7 +66,6 @@
 | ![](https://i.imgur.com/X7eBsRG.png) | **L2 XM Cutter** | Sold by Agent NPC |
 | ![](https://i.imgur.com/diW3EUg.png) | **L3 XM Cutter** | Sold by Agent NPC |
 | ![](https://i.imgur.com/JE5bXHU.png) | **L4 XM Cutter** | Sold by Agent NPC |
-| ![](https://i.imgur.com/1mh020O.png) | **Uncanny Sword** | 10 Black Blood at a [Hardmode Anvil](https://terraria.gamepedia.com/Hardmode_Anvils) | ![](https://i.imgur.com/PYFiAwo.gif) 
 | ![](https://i.imgur.com/dQcTYgt.png) | **Evanscythe** | 10 Black Blood at a [Hardmode Anvil](https://terraria.gamepedia.com/Hardmode_Anvils) | 
 | ![]() | **Earthen Claymore** | Found in Caverns biome chest in the Dungeon |
 | ![](https://i.imgur.com/GzGGNhb.png) | **L5 XM Cutter** | Sold by Agent NPC |
@@ -82,6 +82,7 @@
 | ![](https://i.imgur.com/F2vMUr7.png) | **Red Razor** | Sold by Traveling Artist | ![]() | [Arkhalis](https://terraria.gamepedia.com/Arkhalis) |
 | ![]() | **Osteoacutid** | Dropped by [Osteoarachnids](https://github.com/Technotoad64/Elasidel-Mod/wiki/Cavern-Expansion#boneyard) |  | Spear | Inflicts [Ossifying](https://github.com/Technotoad64/Elasidel-Mod/wiki/Buffs-and-Debuffs#damaging) |
 | ![]() | **Grayscale Tonfa** | TBA |  | Tonfa | Left-click attacks like spear; holding right-click reduces incoming damage by 10%, but prevents movement; tapping right-click just before being hit by a projectile will deflect it towards the cursor, making it damage enemies instead of players |
+| ![](https://i.imgur.com/kFptoUj.png) | **Eosinosasumata** | XX Cytocrescus at a Hardmode Anvil | | Spear
 | ![]() | **Chain Spear** | Dropped by [Ares](https://github.com/Technotoad64/Elasidel-Mod/wiki/Olympian-Invasion) | | [Anchor](https://terraria.gamepedia.com/Anchor) |
 | ![](https://i.imgur.com/VqKK7Mp.png) | **Phosphor** | 5 [Light Bulbs](https://github.com/Technotoad64/Elasidel-Mod/wiki/Crafting-Materials#pre-hardmode) and 10 [Macabre Memorium Bars](https://github.com/Technotoad64/Elasidel-Mod/wiki/Crafting-Materials) at a Hardmode Anvil | ![](https://i.imgur.com/wZakus0.png) | Thrown Flail |
 </details>
