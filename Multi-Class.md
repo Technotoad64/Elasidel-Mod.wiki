@@ -45,7 +45,7 @@
 | Image  | Worn | Name | Effect | Obtaining | Notes |
 | :----: | :--: | :--: | ------ | --------- | ----- |
 | ![](https://i.imgur.com/nkiQ0Tf.png) | ![]() | **Rabbit's Foot** | +5% Critical Strike Chance | Dropped by [Skin Zombie](https://github.com/Technotoad64/Elasidel-Mod/wiki/Solar-Flare#pre-hardmode) and [Skin Crawler](https://github.com/Technotoad64/Elasidel-Mod/wiki/Solar-Flare#pre-hardmode) | *"Lucky for you, but not the rabbit"*
-| ![]() | ![]() | **Four-Leaf Clover** | 5% chance to dodge damage | Sold by [Dryad](https://terraria.gamepedia.com/Dryad) |
+| ![](https://i.imgur.com/1CV1lyq.png) | ![]() | **Four-Leaf Clover** | 5% chance to dodge damage | Sold by [Dryad](https://terraria.gamepedia.com/Dryad) |
 | ![](https://i.imgur.com/WG24aSk.png) | ![]() | **Preserved Paws** | +5% Critical Strike Chance, increased jump speed, and autojump | Rabbit's Foot and [Frog Leg](https://terraria.gamepedia.com/Frog_Leg) at a Tinkerer's Workshop |
 | ![](https://i.imgur.com/jaJEKpw.png) | ![]() | **String of Knick-Knacks** | +5% Critical Strike Chance, increased jump speed, provides autojump, and +10% fishing power | Preserved Paws and [Angler Earring](https://terraria.gamepedia.com/Angler_Earring) at a Tinkerer's Workshop |
 | ![]() | ![]() | **Coin of Myths** | Chance of enemies dropping extra coins and hearts, increased life regen, and reduced potion cooldown | [Lucky Coin](https://terraria.gamepedia.com/Lucky_Coin), [Charm of Myths](https://terraria.gamepedia.com/Charm_of_Myths), and 5 [Hemacite Bars](https://github.com/Technotoad64/Elasidel-Mod/wiki/Crafting-Materials#pre-plantera) at a Tinkerer's Workshop |
