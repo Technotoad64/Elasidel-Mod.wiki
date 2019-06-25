@@ -52,7 +52,7 @@ A Forgotten biome is a very large round cavern that generates underground when a
 | ![](https://i.imgur.com/jG9BuKC.png) | **Gray Grass** | Dirt | Forest | None |
 | ![](https://i.imgur.com/RcwQyCR.png) | **Gray Vine** | Gray Grass (bottom) | Forest | [Vine Rope](https://terraria.gamepedia.com/Rope) (if [Guide to Plant Fiber Cordage](https://terraria.gamepedia.com/Guide_to_Plant_Fiber_Cordage) is equipped) |
 | ![](https://i.imgur.com/5rI1Ouk.png) | **Gray Sapling** | Gray Grass (top) | Forest | None | An [Acorn](https://terraria.gamepedia.com/Acorn) must be planted |
-| ![](https://i.imgur.com/NqThbaw.png) | **Graytree** | Gray Grass (top) | Forest | Heartwood | Starts as Gray Sapling |
+| ![](https://i.imgur.com/hyxQIOv.png) | **Graytree** | Gray Grass (top) | Forest | Heartwood | Starts as Gray Sapling |
 | ![]() | **Graycho** | Gray Grass (top) | Forest | [Graycho](https://github.com/Technotoad64/Elasidel-Mod/wiki/Crafting-Materials#pre-hardmode)
 | ![](https://i.imgur.com/yAtQEz7.png) | **Bleached Cactus** | Bleached Sand | Desert | [Cactus](https://terraria.gamepedia.com/Cactus#Cactus_item) |
 | ![]() | **Bleached Moss** | Bleached Stone | Underground | None |
