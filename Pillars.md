@@ -110,7 +110,7 @@ A pulsar is a white dwarf or neutron star that emits beams of radiation from its
 
 ***
 
-#### ![](https://forums.terraria.org/index.php?attachments/quasar_fragment-png.193425/) **_Quasar_ / Quasaric pillar**
+#### ![](https://gamepedia.cursecdn.com/sacredtools_gamepedia_en/b/be/Quasar_Fragment.png?version=427bd01ad19f9fce9845aebe12e0f445) **_Quasar_ / Quasaric pillar**
 * Sacred Tools
 * Ninja
 * Throwing
