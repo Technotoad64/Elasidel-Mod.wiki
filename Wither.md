@@ -1,6 +1,6 @@
 The Wither biome is a "weaker" version of the Corruption, serving as a warning that an area is in danger of being corrupted.
 
-Elasidel Mod drastically changes the method by which Corruption spreads. Corruption no longer naturally spreads to any biome except Wither, but Corruption will instead convert non-Wither tiles to Wither at a faster rate than Corruption normally spreads itself. Wither also spreads itself, at a rate slightly faster than Corruption spreads to Wither. 
+Elasidel Mod drastically changes the method by which Corruption spreads. Corruption no longer naturally spreads to any biome except Wither, but Corruption will instead convert non-Wither tiles to Wither at a faster rate than Corruption normally spreads itself. Wither, itself, does not spread. 
 
 All Wither enemy spawns are identical to the Corruption's, but the spawn rates are lower, and [Corruption Keys](https://terraria.gamepedia.com/Biome_Key) and [Souls of Night](https://terraria.gamepedia.com/Soul_of_Night) will not drop. 
 NPCs can live in Wither, as Withered tiles do not contribute to a house's "[Corruption/Crimson rating](https://terraria.gamepedia.com/House#Location)", and will sell any items that they would sell in a Corruption biome (in terms of vanilla content, this amounts to only the "[Lightless Chasms](https://terraria.gamepedia.com/Lightless_Chasms)" painting). If there is a vacant house built in the Wither biome, the [Kishin](https://github.com/Technotoad64/Elasidel-Mod/wiki/NPCs#-kishin) [NPC](https://github.com/Technotoad64/Elasidel-Mod/wiki/NPCs) can move in.
