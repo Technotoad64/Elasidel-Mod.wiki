@@ -1,6 +1,6 @@
 The Carnage biome is a "weaker" version of the Crimson, serving as a warning that an area is in danger of being corrupted.
 
-Elasidel Mod drastically changes the method by which Crimson spreads. Crimson no longer naturally spreads to any biome except Carnage, but Crimson will instead convert non-Carnage tiles to Carnage at a faster rate than Crimson normally spreads itself. Carnage also spreads itself, at a rate slightly faster than Crimson spreads to Carnage. 
+Crimson converts non-Carnage tiles to Carnage at a faster rate and further range than Crimson normally spreads itself. 
 
 All Carnage enemy spawns are identical to the Crimson's, but the spawn rates are lower, and [Crimson Keys](https://terraria.gamepedia.com/Biome_Key) and [Souls of Night](https://terraria.gamepedia.com/Soul_of_Night) will not drop. 
 NPCs can live in Carnage, as Carnage tiles do not contribute to a house's "[Corruption/Crimson rating](https://terraria.gamepedia.com/House#Location)", and will sell any items that they would sell in a Crimson biome (in terms of vanilla content, this amounts to only the "[Deadland Comes Alive](https://terraria.gamepedia.com/Deadland_Comes_Alive)" painting). If there is a vacant house built in the Carnage biome, the [Maniac](https://github.com/Technotoad64/Elasidel-Mod/wiki/NPCs#-maniac) [NPC](https://github.com/Technotoad64/Elasidel-Mod/wiki/NPCs) can move in.
