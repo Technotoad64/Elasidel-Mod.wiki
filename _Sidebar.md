@@ -15,7 +15,7 @@
 **Biomes:**
 * [**Border Biomes**](https://github.com/Technotoad64/Elasidel-Mod/wiki/Border-Biomes)
 * [**Lunar Colony**](https://github.com/Technotoad64/Elasidel-Mod/wiki/Lunar-Colony)
-* [**Ozone**](https://github.com/Technotoad64/Elasidel-Mod/wiki/Ozone)
+* [**Cascade**](https://github.com/Technotoad64/Elasidel-Mod/wiki/Cascade)
 * [**Remembered**](https://github.com/Technotoad64/Elasidel-Mod/wiki/Remembered)
 
 **Events:**
