@@ -13,14 +13,10 @@
 [**Multi-Class**](https://github.com/Technotoad64/Elasidel-Mod/wiki/Multi-Class)
 
 **Biomes:**
-* [**Wither**](https://github.com/Technotoad64/Elasidel-Mod/wiki/Wither)
-* [**Carnage**](https://github.com/Technotoad64/Elasidel-Mod/wiki/Carnage)
-* [**Forgotten**](https://github.com/Technotoad64/Elasidel-Mod/wiki/Forgotten)
-* [**Lavender**](https://github.com/Technotoad64/Elasidel-Mod/wiki/Lavender)
+* [**Border Biomes**](https://github.com/Technotoad64/Elasidel-Mod/wiki/Border-Biomes)
 * [**Lunar Colony**](https://github.com/Technotoad64/Elasidel-Mod/wiki/Lunar-Colony)
 * [**Ozone**](https://github.com/Technotoad64/Elasidel-Mod/wiki/Ozone)
 * [**Remembered**](https://github.com/Technotoad64/Elasidel-Mod/wiki/Remembered)
-* [**Cavern Expansion**](https://github.com/Technotoad64/Elasidel-Mod/wiki/Cavern-Expansion)
 
 **Events:**
 * **[Anomaly](https://github.com/Technotoad64/Elasidel-Mod/wiki/Anomaly)**
