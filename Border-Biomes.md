@@ -56,39 +56,13 @@ NPCs can live in Wither, as Withered tiles do not contribute to a house's "[Corr
 </details>
 </details>
 
-## Vegetation
-<details>
-
-### Pre-Hardmode
-<details>
-
-| Image | Name | Block | Location | Drops | Notes |
-| :---: | :--: | :---: | :------: | :---: | ----- |
-| ![](https://i.imgur.com/508tePY.png) | **Wither Grass** | Dirt | Forest | None |
-| ![](https://i.imgur.com/RcwQyCR.png) | **Wither Vine** | Wither Grass (bottom) | Forest | [Vine Rope](https://terraria.gamepedia.com/Rope) (if [Guide to Plant Fiber Cordage](https://terraria.gamepedia.com/Guide_to_Plant_Fiber_Cordage) is equipped) |
-| ![](https://i.imgur.com/5rI1Ouk.png) | **Wither Sapling** | Wither Grass (top) | Forest | None | An [Acorn](https://terraria.gamepedia.com/Acorn) must be planted |
-| ![](https://i.imgur.com/NqThbaw.png) | **Withertree** | Wither Grass (top) | Forest | Taupewood | Starts as Wither Sapling |
-| ![](https://i.imgur.com/PkMLYi6.png) | **Withered Mushroom** | Wither Grass (top) | Forest | [Withered Mushroom](https://github.com/Technotoad64/Elasidel-Mod/wiki/Crafting-Materials#pre-hardmode)
-| ![](https://i.imgur.com/SdlUSSF.png) | **Duskweed** | Wither Grass (top) | Forest | [Duskweed](https://github.com/Technotoad64/Elasidel-Mod/wiki/Crafting-Materials#pre-hardmode)
-| ![](https://i.imgur.com/ifIXwGj.png) | **Withered Cactus** | Taupesand (top) | Desert | [Cactus](https://terraria.gamepedia.com/Cactus#Cactus_item) |
-| ![]() | **Withered Moss** | Taupestone | Underground | None |
-</details>
-
-### Hardmode
-<details>
-
-| Image | Name | Block | Location | Drops | Notes |
-| :---: | :--: | :---: | :------: | :---: | ----- |
-| ![]() | **Withered Light Flower** | Withered Moss | Underground | [Cursed Flame](https://terraria.gamepedia.com/Cursed_Flame) (15% chance), Light Bulb (50% chance) | Glows bright green
-</details>
-</details>
-
 ## Terrain
 <details>
 
 | Dropped | Placed | Name | Replaces |
 | :-----: | :----: | :--: | -------- |
-| ![](https://i.imgur.com/ofFrXDr.png) | ![](https://i.imgur.com/CE0rmNo.png) | **Taupestone** | Stone or Ebonstone
+| ![](https://i.imgur.com/WBJ8rxM.png) | ![](https://i.imgur.com/1LWmjZG.png) | **Night Grass** | Grass or Corrupt Grass
+| ![](https://i.imgur.com/9WIsZi8.png) | ![](https://i.imgur.com/jLHUOlg.png) | **Witherstone** | Stone or Ebonstone
 | ![](https://i.imgur.com/oKK9rIa.png) | ![](https://i.imgur.com/B4k3Rf7.png) | **Taupesand** | Sand or Ebonsand
 | ![](https://i.imgur.com/HkHjMdM.png) | ![](https://i.imgur.com/oQqMzCO.png) | **Hardened Taupesand** | Hardened Sand or Hardened Ebonsand
 | ![](https://i.imgur.com/uaSGlQw.png) | ![](https://i.imgur.com/LNZlrGb.png) | **Taupesandstone** | Sandstone or Ebonsandstone
@@ -155,39 +129,13 @@ NPCs can live in Carnage, as Carnage tiles do not contribute to a house's "[Corr
 </details>
 </details>
 
-## Vegetation
-<details>
-
-### Pre-Hardmode
-<details>
-
-| Image | Name | Block | Location | Drops | Notes |
-| :---: | :--: | :---: | :------: | :---: | ----- |
-| ![](https://i.imgur.com/G89P26r.png) | **Carnage Grass** | Dirt | Forest | None |
-| ![]() | **Carnage Vine** | Carnage Grass (bottom) | Forest | [Vine Rope](https://terraria.gamepedia.com/Rope) (if [Guide to Plant Fiber Cordage](https://terraria.gamepedia.com/Guide_to_Plant_Fiber_Cordage) is equipped) |
-| ![]() | **Carnage Sapling** | Carnage Grass (top) | Forest | None | An [Acorn](https://terraria.gamepedia.com/Acorn) must be planted |
-| ![](https://i.imgur.com/a2S0vZi.png) | **Carnagetree** | Carnage Grass (top) | Forest | Penumbrawood | Starts as Carnage Sapling |
-| ![]() | **Carnal Mushroom** | Carnage Grass (top) | Forest | [Carnal Mushroom](https://github.com/Technotoad64/Elasidel-Mod/wiki/Crafting-Materials#pre-hardmode)
-| ![](https://i.imgur.com/SdlUSSF.png) | **Duskweed** | Carnage Grass (top) | Forest | [Duskweed](https://github.com/Technotoad64/Elasidel-Mod/wiki/Crafting-Materials#pre-hardmode)
-| ![](https://i.imgur.com/SMtV8LK.png) | **Carnal Cactus** | Carnalsand | Desert | [Cactus](https://terraria.gamepedia.com/Cactus#Cactus_item) |
-| ![]() | **Carnal Moss** | Carnalstone | Underground | None |
-</details>
-
-### Hardmode
-<details>
-
-| Image | Name | Block | Location | Drops | Notes |
-| :---: | :--: | :---: | :------: | :---: | ----- |
-| ![]() | **Carnal Light Flower** | Carnal Moss | Underground | [Ichor](https://terraria.gamepedia.com/Ichor) (15% chance), Light Bulb (50% chance) | Glows bright orange
-</details>
-</details>
-
 ## Terrain
 <details>
 
 | Dropped | Placed | Name | Replaces |
 | :-----: | :----: | :--: | -------- |
-| ![](https://i.imgur.com/rLYJCb4.png) | ![](https://i.imgur.com/COXLEr7.png) | **Carnalstone** | Stone or Crimstone
+| ![](https://i.imgur.com/ybNDifs.png) | ![](https://i.imgur.com/Fn6tdvk.png) | **Carnal Grass** | Grass or Crimson Grass
+| ![](https://i.imgur.com/s03aFUD.png) | ![](https://i.imgur.com/XRtxxaz.png) | **Carnalstone** | Stone or Crimstone
 | ![](https://i.imgur.com/ciqb2rb.png) | ![](https://i.imgur.com/gnssncx.png) | **Carnalsand** | Sand or Crimsand
 | ![]() | ![]() | **Hardened Carnalsand** | Hardened Sand or Hardened Crimsand
 | ![]() | ![]() | **Carnalsandstone** | Sandstone or Crimsandstone
