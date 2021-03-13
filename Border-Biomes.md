@@ -66,7 +66,7 @@ NPCs can live in Wither, as Withered tiles do not contribute to a house's "[Corr
 | ![](https://i.imgur.com/oKK9rIa.png) | ![](https://i.imgur.com/B4k3Rf7.png) | **Taupesand** | Sand or Ebonsand
 | ![](https://i.imgur.com/HkHjMdM.png) | ![](https://i.imgur.com/oQqMzCO.png) | **Hardened Taupesand** | Hardened Sand or Hardened Ebonsand
 | ![](https://i.imgur.com/uaSGlQw.png) | ![](https://i.imgur.com/LNZlrGb.png) | **Taupesandstone** | Sandstone or Ebonsandstone
-| ![](https://i.imgur.com/9nSgSyi.png) | ![](https://i.imgur.com/ESR7Fgk.png) | **Purplish Ice** | Ice or Purple Ice
+| ![](https://i.imgur.com/d7SCEqi.png) | ![](https://i.imgur.com/EckYuM3.png) | **Purplish Ice** | Ice or Purple Ice
 </details>
 
 # Carnage
@@ -139,7 +139,7 @@ NPCs can live in Carnage, as Carnage tiles do not contribute to a house's "[Corr
 | ![](https://i.imgur.com/ciqb2rb.png) | ![](https://i.imgur.com/gnssncx.png) | **Carnalsand** | Sand or Crimsand
 | ![]() | ![]() | **Hardened Carnalsand** | Hardened Sand or Hardened Crimsand
 | ![]() | ![]() | **Carnalsandstone** | Sandstone or Crimsandstone
-| ![](https://i.imgur.com/DUwHcu7.png) | ![](https://i.imgur.com/3KTnUHy.png) | **Reddish Ice** | Ice or Red Ice
+| ![](https://i.imgur.com/uImQhQn.png) | ![](https://i.imgur.com/X6zxJMl.png) | **Reddish Ice** | Ice or Red Ice
 </details>
 
 # Lavender
