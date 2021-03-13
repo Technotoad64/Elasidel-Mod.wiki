@@ -201,48 +201,9 @@ What is the purpose of the Terrarian? The Terrarian preserves the purity. The Te
 </details>
 </details>
 
-## Vegetation
-<details>
-
-### Pre-Hardmode
-<details>
-
-| Image | Name | Block | Location | Drops | Notes |
-| :---: | :--: | :---: | :------: | :---: | ----- |
-| ![](https://i.imgur.com/508tePY.png) | **Wither Grass** | Dirt | Forest | None |
-| ![](https://i.imgur.com/RcwQyCR.png) | **Wither Vine** | Wither Grass (bottom) | Forest | [Vine Rope](https://terraria.gamepedia.com/Rope) (if [Guide to Plant Fiber Cordage](https://terraria.gamepedia.com/Guide_to_Plant_Fiber_Cordage) is equipped) |
-| ![](https://i.imgur.com/5rI1Ouk.png) | **Wither Sapling** | Wither Grass (top) | Forest | None | An [Acorn](https://terraria.gamepedia.com/Acorn) must be planted |
-| ![](https://i.imgur.com/NqThbaw.png) | **Withertree** | Wither Grass (top) | Forest | Taupewood | Starts as Wither Sapling |
-| ![](https://i.imgur.com/PkMLYi6.png) | **Withered Mushroom** | Wither Grass (top) | Forest | [Withered Mushroom](https://github.com/Technotoad64/Elasidel-Mod/wiki/Crafting-Materials#pre-hardmode)
-| ![](https://i.imgur.com/SdlUSSF.png) | **Duskweed** | Wither Grass (top) | Forest | [Duskweed](https://github.com/Technotoad64/Elasidel-Mod/wiki/Crafting-Materials#pre-hardmode)
-| ![](https://i.imgur.com/ifIXwGj.png) | **Withered Cactus** | Taupesand (top) | Desert | [Cactus](https://terraria.gamepedia.com/Cactus#Cactus_item) |
-| ![]() | **Withered Moss** | Taupestone | Underground | None |
-</details>
-
-### Hardmode
-<details>
-
-| Image | Name | Block | Location | Drops | Notes |
-| :---: | :--: | :---: | :------: | :---: | ----- |
-| ![]() | **Withered Light Flower** | Withered Moss | Underground | [Cursed Flame](https://terraria.gamepedia.com/Cursed_Flame) (15% chance), Light Bulb (50% chance) | Glows bright green
-</details>
-</details>
-
 ## Terrain
 <details>
 
-| Dropped | Placed | Name | Replaces |
-| :-----: | :----: | :--: | -------- |
-| ![](https://i.imgur.com/ofFrXDr.png) | ![](https://i.imgur.com/CE0rmNo.png) | **Taupestone** | Stone or Ebonstone
-| ![](https://i.imgur.com/oKK9rIa.png) | ![](https://i.imgur.com/B4k3Rf7.png) | **Taupesand** | Sand or Ebonsand
-| ![](https://i.imgur.com/HkHjMdM.png) | ![](https://i.imgur.com/oQqMzCO.png) | **Hardened Taupesand** | Hardened Sand or Hardened Ebonsand
-| ![](https://i.imgur.com/uaSGlQw.png) | ![](https://i.imgur.com/LNZlrGb.png) | **Taupesandstone** | Sandstone or Ebonsandstone
-| ![](https://i.imgur.com/9nSgSyi.png) | ![](https://i.imgur.com/ESR7Fgk.png) | **Purplish Ice** | Ice or Purple Ice
-</details>
-
-Herb:
-![]()   **Lavender**
-## Terrain
 | Dropped | Placed | Name  | Replaces |
 | :-----: | :----: | :---: | -------- |
 | N/A | ![](https://i.imgur.com/ZJ3k7N3.png) | **Lavender Grass** | Hallowed Grass
@@ -256,4 +217,4 @@ Herb:
 | ![]() | ![]() | **Charosandstone** | Pearlsandstone
 | ![]() | ![]() | **Lavender Ice** | Pink Ice
 | ![]() | ![]() | **Charoite Shard** | Crystal Shard
-
+</details>
