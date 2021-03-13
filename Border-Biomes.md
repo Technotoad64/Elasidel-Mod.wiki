@@ -62,6 +62,7 @@ NPCs can live in Wither, as Withered tiles do not contribute to a house's "[Corr
 | Dropped | Placed | Name | Replaces |
 | :-----: | :----: | :--: | -------- |
 | ![](https://i.imgur.com/WBJ8rxM.png) | ![](https://i.imgur.com/1LWmjZG.png) | **Night Grass** | Grass or Corrupt Grass
+| ![]() | ![]() | **Mowed Night Grass** | Mowed Grass
 | ![](https://i.imgur.com/9WIsZi8.png) | ![](https://i.imgur.com/jLHUOlg.png) | **Witherstone** | Stone or Ebonstone
 | ![](https://i.imgur.com/oKK9rIa.png) | ![](https://i.imgur.com/B4k3Rf7.png) | **Taupesand** | Sand or Ebonsand
 | ![](https://i.imgur.com/HkHjMdM.png) | ![](https://i.imgur.com/oQqMzCO.png) | **Hardened Taupesand** | Hardened Sand or Hardened Ebonsand
@@ -135,6 +136,7 @@ NPCs can live in Carnage, as Carnage tiles do not contribute to a house's "[Corr
 | Dropped | Placed | Name | Replaces |
 | :-----: | :----: | :--: | -------- |
 | ![](https://i.imgur.com/ybNDifs.png) | ![](https://i.imgur.com/Fn6tdvk.png) | **Carnal Grass** | Grass or Crimson Grass
+| ![]() | ![]() | **Mowed Carnal Grass** | Mowed Grass
 | ![](https://i.imgur.com/s03aFUD.png) | ![](https://i.imgur.com/XRtxxaz.png) | **Carnalstone** | Stone or Crimstone
 | ![](https://i.imgur.com/ciqb2rb.png) | ![](https://i.imgur.com/gnssncx.png) | **Carnalsand** | Sand or Crimsand
 | ![]() | ![]() | **Hardened Carnalsand** | Hardened Sand or Hardened Crimsand
