@@ -1,18 +1,14 @@
 After defeating Moon Lord, the moon is left without a supreme leader, plunging it into civil war.
-A faction led by the Solar minions wants to raze Terraria to the ground as revenge, a faction led by the Nebula minions want to surrender to the player, and the Vortex minions want to colonize the planet and live as refugees.
-The factions start out drawn along clear lines, but some can change sides if they're given enough reason to.
-The Lunar Colony spreads as the Vortexians "lunaform" the area to be more like home, most quickly in deserts, because sand converts easily to moon dust, and the low humidity makes it easier to thin the atmosphere.
-Luminite grows in it similarly to how Chlorophyte grows in the underground jungle.
-Located within the underground Lunar Colony are be minibiomes called Lunar Slums, similar to the post-plantera dungeon. The Slums are divided into factions marked by banners, indicating what pillar's enemies spawn there. This means that pillar enemies can spawn outside of the actual event, but only in their specific Slums.
+A faction led by the Solar minions wants to raze Terraria to the ground as revenge, a faction led by the Nebula minions want to negotiate a treaty to stop the conflict, the Vortex minions want to colonize the planet and live there, and the Stardust minions want to mine the planet for resources.
 
-Building a house in the surface Lunar Colony allows an NPC to move in, which sells you things like their faction's banners, pillar fragments, etc., but not Luminite.
-Refined Luminite is a status symbol, which only the rich and powerful can afford in substantial quantities.
-What you're digging up is "raw" Luminite.
-What the Moon Lord carries around is already refined.
-This is why it doesn't show up under Spelunker potion, why it's mineable with a copper pickaxe, and why it doesn't take a furnace to make into bars.
+The factions start out drawn along clear lines, but some individuals change sides if they're given enough reason to.
+
+The extraterrestrial denizens set up their base of operations in the Dungeon, a fortified location that is difficult to invade, where the moon's magical influence is strong. From there, the colony spreads as the Vortexians "lunaform" the area to be more like home.
+
+The former dungeon is divided into regions marked by background walls, indicating what enemies spawn there. [Natural Dungeon Brick Walls](https://terraria.gamepedia.com/Dungeon_Brick_Walls) present in the Dungeon after the Moon Lord is defeated are converted to different "natural walls" depending on their type. Brick walls are converted to Natural Solar Brick walls, Slab walls are converted to Natural Nebula Brick walls, and Tile walls are converted to Natural Stardust Brick walls. These walls cannot be crafted (nor converted into [Fragment Bricks](https://terraria.gamepedia.com/Fragment_Bricks)), but can be freed and collected with a 100% Hammer Power hammer (such as one of the [Luminite Hamaxes](https://terraria.gamepedia.com/Luminite_Hamaxes) or [The Axe](https://terraria.gamepedia.com/The_Axe)). As with other naturally-placed walls, these natural Fragment Brick Walls can only be mined from one of their edges (meaning that the wall tiles to be mined must be adjacent to empty tiles). As usual for natural walls, once they have been collected and placed by players, natural Fragment Brick Walls will no longer count as natural; they will then prevent enemy spawns, and can be used for valid NPC Housing. 
 
 Herb:
-![](https://i.imgur.com/IxwGkAH.png)   **Igoav Poppy**
+![](https://i.imgur.com/IxwGkAH.png) **Igoav Poppy**
 
 ## Terrain - Surface
 
