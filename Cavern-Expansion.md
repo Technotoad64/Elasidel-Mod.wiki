@@ -140,9 +140,9 @@ A Drapery is a rather small cave, around twice the size of a Gem Cave, with a sp
 | :---: | :--: | :---: | :------: | :---: | ----- |
 | ![](https://i.imgur.com/QIfKwdD.png) | **Anthodite** | [Stone](https://terraria.gamepedia.com/Stone_Block) (underside) | Underground Purity (uncommon) | [Earth's Gift](https://github.com/Technotoad64/Elasidel-Mod/wiki/Artist-Class#accessories) (5% chance) | Glows dim white
 | ![]() | **Cave Coral** | [Stone](https://terraria.gamepedia.com/Stone_Block) (underwater) | Underground Purity | [Coral](https://terraria.gamepedia.com/Coral) (always) |
-| ![]() | **Light Flower** | [Mossy Stone](https://terraria.gamepedia.com/Moss) | Underground Purity | [Light Bulb](https://github.com/Technotoad64/Elasidel-Mod/wiki/Crafting-Materials#pre-hardmode) (always) | Glows bright white
-| ![]() | **Shadow Moss** | [Ebonstone](https://terraria.gamepedia.com/Ebonstone_Block) | Underground Corruption | None |
-| ![]() | **Blood Moss** | [Crimstone](https://terraria.gamepedia.com/Crimstone_Block) | Underground Crimson | None |
+| ![]() | **Light Bulb** | [Moss](https://terraria.gamepedia.com/Moss) | Underground Purity | [Light Bulb](https://github.com/Technotoad64/Elasidel-Mod/wiki/Crafting-Materials#pre-hardmode) (always) | Glows bright white
+| ![](https://i.imgur.com/KO9qwmq.png) | **Mildew** | [Ebonstone](https://terraria.gamepedia.com/Ebonstone_Block) | Underground Corruption | None |
+| ![](https://i.imgur.com/0xycht6.png) | **Liverwort** | [Crimstone](https://terraria.gamepedia.com/Crimstone_Block) | Underground Crimson | None |
 </details>
 
 ### Hardmode
@@ -151,9 +151,10 @@ A Drapery is a rather small cave, around twice the size of a Gem Cave, with a sp
 | Image | Name | Block | Location | Drops | Notes |
 | :---: | :--: | :---: | :------: | :---: | ----- |
 | ![]() | **Holy Moss** | [Pearlstone](https://terraria.gamepedia.com/Pearlstone_Block) | Underground Hallow | None |
+| ![](https://i.imgur.com/KdLSwiG.png) | **Illdew** | [Ebonstone](https://terraria.gamepedia.com/Ebonstone_Block) | Underground Corruption | None |
+| ![](https://i.imgur.com/8pbclqb.png) | **Ichorwort** | [Crimstone](https://terraria.gamepedia.com/Crimstone_Block) | Underground Crimson | None |
 | ![]() | **Crystal Light Flower** | Holy Moss | Underground Corruption | [Crystal Shard](https://terraria.gamepedia.com/Crystal_Shard) (always) | Glows bright pink
 | ![]() | **Vile Light Flower** | Shadow Moss | Underground Corruption | [Cursed Flame](https://terraria.gamepedia.com/Cursed_Flame) (30% chance) | Glows bright green
 | ![]() | **Vicious Light Flower** | Blood Moss | Underground Crimson | [Ichor](https://terraria.gamepedia.com/Ichor) (30% chance) | Glows bright orange
-
 </details>
 </details>
