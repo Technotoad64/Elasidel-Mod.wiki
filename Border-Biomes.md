@@ -1,3 +1,54 @@
+# Savanna 
+
+The Savanna biome is a border area between a forest and a desert.
+
+## Enemies
+<details>
+
+### Pre-Hardmode
+<details>
+
+| Image | Name | Drops | Bane |
+| :---: | :--: | ----- | ---- |
+</details>
+
+### Hardmode
+<details>
+
+| Image | Name | Drops | Bane | Notes |
+| :---: | :--: | ----- | ---- | ----- |
+</details>
+</details>
+
+## Fishing Catches
+<details>
+
+### Pre-Hardmode
+<details>
+
+| Image | Name | Value | Chance | Notes |
+| :---: | :--: | :---: | :----: | ----- |
+
+</details>
+
+### Hardmode
+<details>
+
+| Image | Name | Value | Chance | Notes |
+| :---: | :--: | :---: | :----: | ----- |
+</details>
+</details>
+
+## Terrain
+<details>
+
+| Dropped | Placed | Name | Replaces |
+| :-----: | :----: | :--: | -------- |
+| ![](https://i.imgur.com/HFkrXwy.png) | ![](https://i.imgur.com/5jPEw1Z.png) | **Esparto Grass** | Grass or Sand
+| ![]() | ![]() | **Mowed Esparto Grass** | Mowed Grass
+| ![](https://static.wikia.nocookie.net/terraria_gamepedia/images/c/cd/Acorn.png) | ![](https://i.imgur.com/4LOkVkC.png) | **Baobab Tree** | Tree
+</details>
+
 # Wither
 
 The Wither biome is a "weaker" version of the Corruption, serving as a warning that an area is in danger of being corrupted.
