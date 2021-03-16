@@ -197,26 +197,11 @@ NPCs can live in Carnage, as Carnage tiles do not contribute to a house's "[Corr
 
 # Lavender
 
+The Lavender Biome is a more difficult version of the Hallow, which forms at the intersection of Hallow with Corruption or Crimson. The biome has a pale violet color scheme, with a theme of poison and curses.
 
-The Lavender Biome is a more difficult version of the Hallow, which generates within the Hallow after the defeat of Van Ghost, with the message *"The Hallow grows impatient."* The biome has a pale violet color scheme, with a theme of "poison, death, and curses".
+When Hallow and 
 
-Although the Hallow still spreads as normal, the Elasidel Mod's changes to the Corruption's spread still apply to the Lavender. Lavender does not spread to any biome except Hallow, but Lavender will convert non-Hallow tiles to Hallow at a much faster rate than Hallow normally spreads itself. The Lavender's spread through the Hallow is not as fast as the Hallow's spread through purity.
-
-Lavender enemies are stronger than, but similar to, the Hallow's, but the spawn rates are higher, and [Hallowed Keys](https://terraria.gamepedia.com/Biome_Key) and [Souls of Light](https://terraria.gamepedia.com/Soul_of_Light) will drop at higher rates. 
-NPCs cannot live in Lavender, as Lavender tiles *do* contribute to a house's "[Corruption/Crimson rating](https://terraria.gamepedia.com/House#Location)", but they will still sell any items that they would sell in a Hallow biome if they present in it (such as through use of a King/Queen statue). 
-
-
-## Lore
-
-<details>
-The Hallow is holy. The Hallow is good. The Hallow was created with one purpose, and one purpose only: to cleanse the world of the corruption. This is a righteous cause. But what is the purpose of the purity? The purity does not fight back. The purity does not cleanse. The purity, itself, becomes corrupted. This is against the cause. To destroy the corruption once and for all, the Hallow must destroy the purity. This is a righteous sacrifice. 
-
-Time passes. The purity remains. The corruption remains.
-
-*The Hallow grows impatient.*
-
-What is the purpose of the Terrarian? The Terrarian preserves the purity. The Terrarian tolerates the corruption. The Terrarian keeps the Hallow from its righteous crusade. To destroy the corruption once and for all, the Hallow must destroy the Terrarian. This is a righteous sacrifice. To destroy the Terrarian, the Hallow must end its frivolous play. This is a time for war.
-</details>
+Lavender enemies are stronger than, but similar to, the Hallow's, but the spawn rates are higher, and [Hallowed Keys](https://terraria.gamepedia.com/Biome_Key) and [Souls of Light](https://terraria.gamepedia.com/Soul_of_Light) will drop at higher rates.
 
 ## Enemies
 <details>
@@ -260,10 +245,8 @@ What is the purpose of the Terrarian? The Terrarian preserves the purity. The Te
 | Dropped | Placed | Name  | Replaces |
 | :-----: | :----: | :---: | -------- |
 | N/A | ![](https://i.imgur.com/ZJ3k7N3.png) | **Lavender Grass** | Hallowed Grass
-| N/A | ![]() | **Lavender Vine** | Hallowed Vine
 | N/A | ![]() | **Lavender Tree** | Hallowed Tree
 | N/A | ![]() | **Lavender Sapling** | Hallowed Sapling
-| ![]() | ![]() | **Charowood** | Pearlwood
 | ![]() | ![]() | **Charostone** | Pearlstone
 | ![](https://i.imgur.com/9dAfxVS.png) | ![](https://i.imgur.com/UegiIpM.png) | **Charosand** | Pearlsand 
 | ![]() | ![]() | **Hardened Charosand** | Hardened Pearlsand
