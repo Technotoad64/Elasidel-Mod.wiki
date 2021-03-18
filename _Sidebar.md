@@ -1,25 +1,22 @@
 [**Home**](https://github.com/Technotoad64/Elasidel-Mod/wiki/)
 
-**Elasidel Classes:**
 * [**Artist**](https://github.com/Technotoad64/Elasidel-Mod/wiki/Artist-Class)
 * [**Hermeticist**](https://github.com/Technotoad64/Elasidel-Mod/wiki/Hermeticist-class)
-
-**Vanilla Classes:**
 * [**Warrior**](https://github.com/Technotoad64/Elasidel-Mod/wiki/Warrior-Class)
 * [**Ranger**](https://github.com/Technotoad64/Elasidel-Mod/wiki/Ranger-Class)
 * [**Sorcerer**](https://github.com/Technotoad64/Elasidel-Mod/wiki/Sorcerer-Class)
 * [**Summoner**](https://github.com/Technotoad64/Elasidel-Mod/wiki/Summoner-Class)
-
-[**Multi-Class**](https://github.com/Technotoad64/Elasidel-Mod/wiki/Multi-Class)
+* [**Multi-Class**](https://github.com/Technotoad64/Elasidel-Mod/wiki/Multi-Class)
 
 **Biomes:**
 * [**Border Biomes**](https://github.com/Technotoad64/Elasidel-Mod/wiki/Border-Biomes)
+* [**Limestone Cave**](https://github.com/Technotoad64/Elasidel-Mod/wiki/Limestone-Cave)
 * [**Lunar Colony**](https://github.com/Technotoad64/Elasidel-Mod/wiki/Lunar-Colony)
 * [**Cascade**](https://github.com/Technotoad64/Elasidel-Mod/wiki/Cascade)
 * [**Remembered**](https://github.com/Technotoad64/Elasidel-Mod/wiki/Remembered)
 
 **Events:**
-* **[Anomaly](https://github.com/Technotoad64/Elasidel-Mod/wiki/Anomaly)**
+* [**Anomaly**](https://github.com/Technotoad64/Elasidel-Mod/wiki/Anomaly)
 * [**Olympian Invasion**](https://github.com/Technotoad64/Elasidel-Mod/wiki/Olympian-Invasion)
 * [**Solar Flare**](https://github.com/Technotoad64/Elasidel-Mod/wiki/Solar-Flare)
 * [**Celestial Pillars**](https://github.com/Technotoad64/Elasidel-Mod/wiki/Pillars)
