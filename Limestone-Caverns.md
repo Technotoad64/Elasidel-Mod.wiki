@@ -40,4 +40,4 @@ A Boneyard is a cave similar in size and shape to a Spider Cave rotated 90 degre
 
 | Dropped | Placed | Name |
 | :-----: | :----: | :--: |
-| ![]() | ![]() | **Limestone**
+| ![](https://i.imgur.com/pWQhITW.png) | ![](https://i.imgur.com/dqt0JkT.png) | **Limestone**
