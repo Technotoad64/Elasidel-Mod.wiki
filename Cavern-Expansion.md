@@ -148,13 +148,13 @@ A Drapery is a rather small cave, around twice the size of a Gem Cave, with a sp
 ### Hardmode
 <details>
 
-| Image | Name | Block | Location | Drops | Notes |
-| :---: | :--: | :---: | :------: | :---: | ----- |
-| ![]() | **Holy Moss** | [Pearlstone](https://terraria.gamepedia.com/Pearlstone_Block) | Underground Hallow | None |
-| ![](https://i.imgur.com/KdLSwiG.png) | **Illdew** | [Ebonstone](https://terraria.gamepedia.com/Ebonstone_Block) | Underground Corruption | None |
-| ![](https://i.imgur.com/8pbclqb.png) | **Ichorwort** | [Crimstone](https://terraria.gamepedia.com/Crimstone_Block) | Underground Crimson | None |
-| ![]() | **Crystal Light Flower** | Holy Moss | Underground Corruption | [Crystal Shard](https://terraria.gamepedia.com/Crystal_Shard) (always) | Glows bright pink
-| ![]() | **Vile Light Flower** | Shadow Moss | Underground Corruption | [Cursed Flame](https://terraria.gamepedia.com/Cursed_Flame) (30% chance) | Glows bright green
-| ![]() | **Vicious Light Flower** | Blood Moss | Underground Crimson | [Ichor](https://terraria.gamepedia.com/Ichor) (30% chance) | Glows bright orange
+| Dropped | Placed | Name | Location | Drops | Notes |
+| :-----: | :----: | :--: | :------: | :---: | ----- |
+| ![](https://i.imgur.com/wKQGfqC.png) | ![](https://i.imgur.com/64i5grd.png) | **Crystal Frostwork** | Underground Hallow | Grows on [Pearlstone](https://terraria.gamepedia.com/Pearlstone_Block) |
+| ![](https://i.imgur.com/F0p3wjQ.png) | ![](https://i.imgur.com/KdLSwiG.png) | **Illdew** | Underground Corruption | Grows on [Ebonstone](https://terraria.gamepedia.com/Ebonstone_Block) |
+| ![](https://i.imgur.com/nNLItGN.png) | ![](https://i.imgur.com/8pbclqb.png) | **Ichorwort** | Underground Crimson | Grows on [Crimstone](https://terraria.gamepedia.com/Crimstone_Block) |
+| ![]() | ![]() | **Crystal Light Flower** | Holy Moss | Underground Corruption | [Crystal Shard](https://terraria.gamepedia.com/Crystal_Shard) (always) | Glows bright pink
+| ![]() | ![]() | **Vile Light Flower** | Shadow Moss | Underground Corruption | [Cursed Flame](https://terraria.gamepedia.com/Cursed_Flame) (30% chance) | Glows bright green
+| ![]() | ![]() | **Vicious Light Flower** | Blood Moss | Underground Crimson | [Ichor](https://terraria.gamepedia.com/Ichor) (30% chance) | Glows bright orange
 </details>
 </details>
