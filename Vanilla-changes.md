@@ -215,13 +215,13 @@ NPCs normally defend themselves using either a single weapon unique to them or o
 * [Mothron](https://terraria.gamepedia.com/Mothron) can drop [Butterfly Dust](https://terraria.gamepedia.com/Butterfly_Dust) (10% chance) (Plantera kill not required)
 </details>
 
-# Marble
+## Marble
 <details>
 
-## Enemies
+### Enemies
 <details>
 
-### Pre-Hardmode
+#### Pre-Hardmode
 <details>
 
 | Image | Name | Behaviour | Location | Drops | Bane |
@@ -229,7 +229,7 @@ NPCs normally defend themselves using either a single weapon unique to them or o
 | ![]() | **Marble Pawn** | [Slime AI](https://terraria.gamepedia.com/Slime_AI) | [Marble Cave](https://terraria.gamepedia.com/Marble_Cave) | [Chiseled Marble Chunk](https://github.com/Technotoad64/Elasidel-Mod/wiki/Crafting-Materials#pre-hardmode), [Marble Blocks](https://terraria.gamepedia.com/Marble_Block), piece of [Gladiator Set](https://terraria.gamepedia.com/Gladiator_armor) (1.67% chance), [Boot Statue](https://terraria.gamepedia.com/Statues#Decorative_statues) (5% chance) | Ultraviolet Light, Hydrochloric Acid
 </details>
 
-### Hardmode
+#### Hardmode
 <details>
 
 | Image | Name | Behaviour | Location | Drops | Bane |
@@ -243,13 +243,13 @@ NPCs normally defend themselves using either a single weapon unique to them or o
 </details>
 </details>
 
-# Granite
+## Granite
 <details>
 
-## Enemies
+### Enemies
 <details>
 
-### Pre-Hardmode
+#### Pre-Hardmode
 <details>
 
 | Image | Name | Behaviour | Location | Drops | Bane |
@@ -257,7 +257,7 @@ NPCs normally defend themselves using either a single weapon unique to them or o
 | ![]() | **Granite Pawn** | [Slime AI](https://terraria.gamepedia.com/Slime_AI) | [Granite Cave](https://terraria.gamepedia.com/Granite_Cave) | [Chiseled Granite Chunk](https://github.com/Technotoad64/Elasidel-Mod/wiki/Crafting-Materials#pre-hardmode), [Granite Blocks](https://terraria.gamepedia.com/Granite_Block), [Night Vision Helmet](https://terraria.gamepedia.com/Night_Vision_Helmet) (3.3% chance), [Boot Statue](https://terraria.gamepedia.com/Statues#Decorative_statues) (5% chance) | Ultraviolet Light, Hydrochloric Acid
 </details>
 
-### Hardmode
+#### Hardmode
 <details>
 
 | Image | Name | Behaviour | Location | Drops | Bane |
@@ -271,13 +271,13 @@ NPCs normally defend themselves using either a single weapon unique to them or o
 </details>
 </details>
 
-# Underground Desert
+## Underground Desert
 <details>
 
-## Fishing Catches
+### Fishing Catches
 <details>
 
-### Pre-Hardmode
+#### Pre-Hardmode
 <details>
 
 | Image | Name | Value | Location | Chance | Notes |
@@ -287,10 +287,10 @@ NPCs normally defend themselves using either a single weapon unique to them or o
 </details>
 </details>
 
-# Underground Corruption
+## Underground Corruption
 <details>
 
-## Terrain
+### Terrain
 <details>
 
 | Dropped | Placed | Name | Notes |
@@ -298,7 +298,7 @@ NPCs normally defend themselves using either a single weapon unique to them or o
 | ![](https://i.imgur.com/KO9qwmq.png) | **Mildew** | [Ebonstone](https://terraria.gamepedia.com/Ebonstone_Block) | Underground Corruption | None |
 </details>
 
-### Hardmode
+#### Hardmode
 <details>
 
 | Dropped | Placed | Name | Notes |
@@ -308,10 +308,10 @@ NPCs normally defend themselves using either a single weapon unique to them or o
 </details>
 </details>
 
-# Underground Crimson
+## Underground Crimson
 <details>
 
-## Terrain
+### Terrain
 <details>
 
 | Dropped | Placed | Name | Notes |
@@ -319,7 +319,7 @@ NPCs normally defend themselves using either a single weapon unique to them or o
 | ![](https://i.imgur.com/0xycht6.png) | **Liverwort** | [Crimstone](https://terraria.gamepedia.com/Crimstone_Block) | Underground Crimson | None |
 </details>
 
-### Hardmode
+#### Hardmode
 <details>
 
 | Dropped | Placed | Name | Notes |
@@ -329,10 +329,10 @@ NPCs normally defend themselves using either a single weapon unique to them or o
 </details>
 </details>
 
-# Underground Hallow
+## Underground Hallow
 <details>
 
-## Terrain
+### Terrain
 <details>
 
 | Dropped | Placed | Name | Notes |
@@ -342,10 +342,10 @@ NPCs normally defend themselves using either a single weapon unique to them or o
 </details>
 </details>
 
-# Underground Purity
+## Underground Purity
 <details>
 
-## Terrain
+### Terrain
 <details>
 
 | Dropped | Placed | Name | Notes |
