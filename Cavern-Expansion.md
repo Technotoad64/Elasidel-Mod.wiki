@@ -1,14 +1,14 @@
 Below is a list of content added to Cavern-level environments by the Elasidel mod.
 
-## Boneyard
+# Boneyard
 <details>
 
 A Boneyard is a cave similar in size and shape to a Spider Cave rotated 90 degrees, lined with Bone Blocks, with a special background wall. [Skeleton Archers](https://terraria.gamepedia.com/Skeleton_Archer), [Armored Skeletons](https://terraria.gamepedia.com/Armored_Skeleton), [Tim](https://terraria.gamepedia.com/Tim), [Rune Wizards](https://terraria.gamepedia.com/Rune_Wizard), [Undead Vikings](https://terraria.gamepedia.com/Undead_Viking), [Armored Vikings](https://terraria.gamepedia.com/Armored_Viking)
 
-### Enemies
+## Enemies
 <details>
 
-#### Pre-Hardmode
+### Pre-Hardmode
 <details>
 
 | Image | Name | Behaviour | Drops | Bane |
@@ -19,7 +19,7 @@ A Boneyard is a cave similar in size and shape to a Spider Cave rotated 90 degre
 | ![]() | **Eightbones** | Spider AI on wall, Fighter AI otherwise | none | Cadmium, Diatomaceous Earth, Ultraviolet Light |
 </details>
 
-#### Hardmode
+### Hardmode
 <details>
 
 | Image | Name | Behaviour | Drops | Bane |
@@ -32,15 +32,15 @@ A Boneyard is a cave similar in size and shape to a Spider Cave rotated 90 degre
 </details>
 </details>
 
-## Drapery
+# Drapery
 <details>
 
 A Drapery is a rather small cave, around twice the size of a Gem Cave, with a special background wall. [Mice](https://terraria.gamepedia.com/Mouse) are more common in draperies.
 
-### Enemies
+## Enemies
 <details>
 
-#### Pre-Hardmode
+### Pre-Hardmode
 <details>
 
 | Image | Name | Behaviour | Drops | Bane |
@@ -52,7 +52,7 @@ A Drapery is a rather small cave, around twice the size of a Gem Cave, with a sp
 | ![]() | **Nicodemus** | Fighter AI, attacks with a [Revolver](https://terraria.gamepedia.com/Revolver) | Revolver (5% chance), Marksmanship Potion (25% chance) | Ultraviolet Light
 </details>
 
-#### Hardmode
+### Hardmode
 <details>
 
 | Image | Name | Behaviour | Drops | Bane |
@@ -62,13 +62,13 @@ A Drapery is a rather small cave, around twice the size of a Gem Cave, with a sp
 </details>
 </details>
 
-## Marble
+# Marble
 <details>
 
-### Enemies
+## Enemies
 <details>
 
-#### Pre-Hardmode
+### Pre-Hardmode
 <details>
 
 | Image | Name | Behaviour | Location | Drops | Bane |
@@ -76,7 +76,7 @@ A Drapery is a rather small cave, around twice the size of a Gem Cave, with a sp
 | ![]() | **Marble Pawn** | [Slime AI](https://terraria.gamepedia.com/Slime_AI) | [Marble Cave](https://terraria.gamepedia.com/Marble_Cave) | [Chiseled Marble Chunk](https://github.com/Technotoad64/Elasidel-Mod/wiki/Crafting-Materials#pre-hardmode), [Marble Blocks](https://terraria.gamepedia.com/Marble_Block), piece of [Gladiator Set](https://terraria.gamepedia.com/Gladiator_armor) (1.67% chance), [Boot Statue](https://terraria.gamepedia.com/Statues#Decorative_statues) (5% chance) | Ultraviolet Light, Hydrochloric Acid
 </details>
 
-#### Hardmode
+### Hardmode
 <details>
 
 | Image | Name | Behaviour | Location | Drops | Bane |
@@ -90,13 +90,13 @@ A Drapery is a rather small cave, around twice the size of a Gem Cave, with a sp
 </details>
 </details>
 
-## Granite
+# Granite
 <details>
 
-### Enemies
+## Enemies
 <details>
 
-#### Pre-Hardmode
+### Pre-Hardmode
 <details>
 
 | Image | Name | Behaviour | Location | Drops | Bane |
@@ -104,7 +104,7 @@ A Drapery is a rather small cave, around twice the size of a Gem Cave, with a sp
 | ![]() | **Granite Pawn** | [Slime AI](https://terraria.gamepedia.com/Slime_AI) | [Granite Cave](https://terraria.gamepedia.com/Granite_Cave) | [Chiseled Granite Chunk](https://github.com/Technotoad64/Elasidel-Mod/wiki/Crafting-Materials#pre-hardmode), [Granite Blocks](https://terraria.gamepedia.com/Granite_Block), [Night Vision Helmet](https://terraria.gamepedia.com/Night_Vision_Helmet) (3.3% chance), [Boot Statue](https://terraria.gamepedia.com/Statues#Decorative_statues) (5% chance) | Ultraviolet Light, Hydrochloric Acid
 </details>
 
-#### Hardmode
+### Hardmode
 <details>
 
 | Image | Name | Behaviour | Location | Drops | Bane |
@@ -118,6 +118,9 @@ A Drapery is a rather small cave, around twice the size of a Gem Cave, with a sp
 </details>
 </details>
 
+# Underground Desert
+<details>
+
 ## Fishing Catches
 <details>
 
@@ -129,32 +132,73 @@ A Drapery is a rather small cave, around twice the size of a Gem Cave, with a sp
 | ![](https://i.imgur.com/hiWqoIZ.png) | **Coelacanth** | 15 ![](https://d1u5p3l4wpay3k.cloudfront.net/terraria_gamepedia/4/4e/Silver_Coin.png?version=ef6f4e800d43064edf4b37feb40e8fe7) | Underground Desert | 1:7 | Used in [Strongarm Potion](https://github.com/Technotoad64/Elasidel-Mod/wiki/Throwing-Class-Expanded#potions)
 </details>
 </details>
+</details>
 
-## Vegetation
+# Underground Corruption
 <details>
 
-### Pre-Hardmode
+## Terrain
 <details>
 
-| Image | Name | Block | Location | Drops | Notes |
-| :---: | :--: | :---: | :------: | :---: | ----- |
-| ![](https://i.imgur.com/QIfKwdD.png) | **Anthodite** | [Stone](https://terraria.gamepedia.com/Stone_Block) (underside) | Underground Purity (uncommon) | [Earth's Gift](https://github.com/Technotoad64/Elasidel-Mod/wiki/Artist-Class#accessories) (5% chance) | Glows dim white
-| ![]() | **Cave Coral** | [Stone](https://terraria.gamepedia.com/Stone_Block) (underwater) | Underground Purity | [Coral](https://terraria.gamepedia.com/Coral) (always) |
-| ![]() | **Light Bulb** | [Moss](https://terraria.gamepedia.com/Moss) | Underground Purity | [Light Bulb](https://github.com/Technotoad64/Elasidel-Mod/wiki/Crafting-Materials#pre-hardmode) (always) | Glows bright white
+| Dropped | Placed | Name | Notes |
+| :-----: | :----: | :--: | :---: |
 | ![](https://i.imgur.com/KO9qwmq.png) | **Mildew** | [Ebonstone](https://terraria.gamepedia.com/Ebonstone_Block) | Underground Corruption | None |
+</details>
+
+### Hardmode
+<details>
+
+| Dropped | Placed | Name | Notes |
+| :-----: | :----: | :--: | :---: |
+| ![](https://i.imgur.com/F0p3wjQ.png) | ![](https://i.imgur.com/KdLSwiG.png) | **Illdew** | Grows on [Ebonstone](https://terraria.gamepedia.com/Ebonstone_Block) |
+| ![]() | ![]() | **Vile Light Flower** | Drops [Cursed Flame](https://terraria.gamepedia.com/Cursed_Flame) (30% chance), glows bright green
+</details>
+</details>
+
+# Underground Crimson
+<details>
+
+## Terrain
+<details>
+
+| Dropped | Placed | Name | Notes |
+| :-----: | :----: | :--: | :---: |
 | ![](https://i.imgur.com/0xycht6.png) | **Liverwort** | [Crimstone](https://terraria.gamepedia.com/Crimstone_Block) | Underground Crimson | None |
 </details>
 
 ### Hardmode
 <details>
 
-| Dropped | Placed | Name | Location | Drops | Notes |
-| :-----: | :----: | :--: | :------: | :---: | ----- |
-| ![](https://i.imgur.com/wKQGfqC.png) | ![](https://i.imgur.com/64i5grd.png) | **Crystal Frostwork** | Underground Hallow | Grows on [Pearlstone](https://terraria.gamepedia.com/Pearlstone_Block) |
-| ![](https://i.imgur.com/F0p3wjQ.png) | ![](https://i.imgur.com/KdLSwiG.png) | **Illdew** | Underground Corruption | Grows on [Ebonstone](https://terraria.gamepedia.com/Ebonstone_Block) |
-| ![](https://i.imgur.com/nNLItGN.png) | ![](https://i.imgur.com/8pbclqb.png) | **Ichorwort** | Underground Crimson | Grows on [Crimstone](https://terraria.gamepedia.com/Crimstone_Block) |
-| ![]() | ![]() | **Crystal Light Flower** | Holy Moss | Underground Corruption | [Crystal Shard](https://terraria.gamepedia.com/Crystal_Shard) (always) | Glows bright pink
-| ![]() | ![]() | **Vile Light Flower** | Shadow Moss | Underground Corruption | [Cursed Flame](https://terraria.gamepedia.com/Cursed_Flame) (30% chance) | Glows bright green
-| ![]() | ![]() | **Vicious Light Flower** | Blood Moss | Underground Crimson | [Ichor](https://terraria.gamepedia.com/Ichor) (30% chance) | Glows bright orange
+| Dropped | Placed | Name | Notes |
+| :-----: | :----: | :--: | :---: |
+| ![](https://i.imgur.com/nNLItGN.png) | ![](https://i.imgur.com/8pbclqb.png) | **Ichorwort** | Grows on [Crimstone](https://terraria.gamepedia.com/Crimstone_Block) |
+| ![]() | ![]() | **Vicious Light Flower** | Blood Moss | Drops [Ichor](https://terraria.gamepedia.com/Ichor) (30% chance), glows bright orange
+</details>
+</details>
+
+# Underground Hallow
+<details>
+
+## Terrain
+<details>
+
+| Dropped | Placed | Name | Notes |
+| :-----: | :----: | :--: | :---: |
+| ![](https://i.imgur.com/wKQGfqC.png) | ![](https://i.imgur.com/64i5grd.png) | **Crystal Frostwork** | Grows on [Pearlstone](https://terraria.gamepedia.com/Pearlstone_Block) |
+| ![]() | ![]() | **Crystal Light Flower** | Holy Moss | Drops [Crystal Shard](https://terraria.gamepedia.com/Crystal_Shard) (always), glows bright pink
+</details>
+</details>
+
+# Underground Purity
+<details>
+
+## Terrain
+<details>
+
+| Dropped | Placed | Name | Notes |
+| :-----: | :----: | :--: | :---: |
+| ![](https://i.imgur.com/QIfKwdD.png) | **Anthodite** | [Stone](https://terraria.gamepedia.com/Stone_Block) (underside) | Underground Purity (uncommon) | [Earth's Gift](https://github.com/Technotoad64/Elasidel-Mod/wiki/Artist-Class#accessories) (5% chance) | Glows dim white
+| ![]() | **Cave Coral** | [Stone](https://terraria.gamepedia.com/Stone_Block) (underwater) | Underground Purity | [Coral](https://terraria.gamepedia.com/Coral) (always) |
+| ![]() | **Light Bulb** | [Moss](https://terraria.gamepedia.com/Moss) | Underground Purity | [Light Bulb](https://github.com/Technotoad64/Elasidel-Mod/wiki/Crafting-Materials#pre-hardmode) (always) | Glows bright white
 </details>
 </details>
