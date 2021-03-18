@@ -251,6 +251,6 @@ Lavender enemies are stronger than, but similar to, the Hallow's, but the spawn 
 | ![](https://i.imgur.com/9dAfxVS.png) | ![](https://i.imgur.com/UegiIpM.png) | **Charosand** | Pearlsand 
 | ![]() | ![]() | **Hardened Charosand** | Hardened Pearlsand
 | ![]() | ![]() | **Charosandstone** | Pearlsandstone
-| ![]() | ![]() | **Lavender Ice** | Pink Ice
+| ![](https://i.imgur.com/6oCJEti.png) | ![](https://i.imgur.com/J0Zcomn.png) | **Lavender Ice** | Pink Ice
 | ![]() | ![]() | **Charoite Shard** | Crystal Shard
 </details>
