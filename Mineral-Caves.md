@@ -51,7 +51,7 @@ Unlike most other Mineral Caves, lingering in a Brimstone Cave can be deadly aft
 
 | Dropped | Placed | Name |
 | :-----: | :----: | :--: |
-| ![](https://i.imgur.com/pWQhITW.png) | ![](https://i.imgur.com/dqt0JkT.png) | **Limestone**
+| ![](https://i.imgur.com/enZUwGk.png) | ![](https://i.imgur.com/wXCtnrA.png) | **Limestone**
 </details>
 
 ## Salt Cave
