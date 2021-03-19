@@ -61,6 +61,7 @@ Unlike most other Mineral Caves, lingering in a Brimstone Cave can be deadly aft
 
 | Dropped | Placed | Name |
 | :-----: | :----: | :--: |
-| ![](https://i.imgur.com/v2WC6cW.png) | ![](https://i.imgur.com/bNHHCDv.png) | **Sylvinite**
-| ![](https://i.imgur.com/U1MNXvQ.png) | ![](https://i.imgur.com/8ict2uX.png) | **Halite**
-| ![](https://i.imgur.com/EuEp1pF.png) | ![](https://i.imgur.com/UZJQqnM.png) | **Sylvite**
+| ![](https://i.imgur.com/Cz0d6QO.png) | ![](https://i.imgur.com/N2nNIxV.png) | **Rock Salt**
+| ![](https://i.imgur.com/Lg1rS0I.png) | ![](https://i.imgur.com/9uvARkx.png) | **Halite**
+| ![](https://i.imgur.com/YCMzqGM.png) | ![](https://i.imgur.com/GHSRdjL.png) | **Sylvinite**
+| ![](https://i.imgur.com/1QjzocS.png) | ![](https://i.imgur.com/x1DshGn.png) | **Sylvite**
