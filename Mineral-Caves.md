@@ -54,7 +54,7 @@ Unlike most other Mineral Caves, lingering in a Brimstone Cave can be deadly aft
 | ![](https://i.imgur.com/pWQhITW.png) | ![](https://i.imgur.com/dqt0JkT.png) | **Limestone**
 </details>
 
-## Rock Salt Cave
+## Salt Cave
 
 ### Terrain
 <details>
@@ -62,3 +62,5 @@ Unlike most other Mineral Caves, lingering in a Brimstone Cave can be deadly aft
 | Dropped | Placed | Name |
 | :-----: | :----: | :--: |
 | ![](https://i.imgur.com/v2WC6cW.png) | ![](https://i.imgur.com/bNHHCDv.png) | **Sylvinite**
+| ![](https://i.imgur.com/U1MNXvQ.png) | ![](https://i.imgur.com/8ict2uX.png) | **Halite**
+| ![](https://i.imgur.com/EuEp1pF.png) | ![](https://i.imgur.com/UZJQqnM.png) | **Sylvite**
