@@ -295,15 +295,8 @@ NPCs normally defend themselves using either a single weapon unique to them or o
 
 | Dropped | Placed | Name | Notes |
 | :-----: | :----: | :--: | :---: |
-| ![](https://i.imgur.com/KO9qwmq.png) | **Mildew** | [Ebonstone](https://terraria.gamepedia.com/Ebonstone_Block) | Underground Corruption | None |
-</details>
-
-#### Hardmode
-<details>
-
-| Dropped | Placed | Name | Notes |
-| :-----: | :----: | :--: | :---: |
-| ![](https://i.imgur.com/F0p3wjQ.png) | ![](https://i.imgur.com/KdLSwiG.png) | **Illdew** | Grows on [Ebonstone](https://terraria.gamepedia.com/Ebonstone_Block) |
+| ![](https://i.imgur.com/KO9qwmq.png) | **Mildew** | [Ebonstone](https://terraria.gamepedia.com/Ebonstone_Block) | Grows on [Ebonstone](https://terraria.gamepedia.com/Ebonstone_Block) near water in the cavern layer during Hardmode |
+| ![](https://i.imgur.com/F0p3wjQ.png) | ![](https://i.imgur.com/KdLSwiG.png) | **Illdew** | Grows on [Ebonstone](https://terraria.gamepedia.com/Ebonstone_Block) near water in the cavern layer during Hardmode |
 | ![]() | ![]() | **Vile Light Flower** | Drops [Cursed Flame](https://terraria.gamepedia.com/Cursed_Flame) (30% chance), glows bright green
 </details>
 </details>
@@ -316,17 +309,9 @@ NPCs normally defend themselves using either a single weapon unique to them or o
 
 | Dropped | Placed | Name | Notes |
 | :-----: | :----: | :--: | :---: |
-| ![](https://i.imgur.com/0xycht6.png) | **Liverwort** | [Crimstone](https://terraria.gamepedia.com/Crimstone_Block) | Underground Crimson | None |
-</details>
-
-#### Hardmode
-<details>
-
-| Dropped | Placed | Name | Notes |
-| :-----: | :----: | :--: | :---: |
-| ![](https://i.imgur.com/nNLItGN.png) | ![](https://i.imgur.com/8pbclqb.png) | **Ichorwort** | Grows on [Crimstone](https://terraria.gamepedia.com/Crimstone_Block) |
+| ![](https://i.imgur.com/sCyJtAl.png) | ![](https://i.imgur.com/0xycht6.png) | **Liverwort** | Underground Crimson | Grows on [Crimstone](https://terraria.gamepedia.com/Crimstone_Block) near water |
+| ![](https://i.imgur.com/nNLItGN.png) | ![](https://i.imgur.com/8pbclqb.png) | **Ichorwort** | Grows on [Crimstone](https://terraria.gamepedia.com/Crimstone_Block) near water in the cavern layer during Hardmode |
 | ![]() | ![]() | **Vicious Light Flower** | Blood Moss | Drops [Ichor](https://terraria.gamepedia.com/Ichor) (30% chance), glows bright orange
-</details>
 </details>
 
 ## Underground Hallow
