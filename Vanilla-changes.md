@@ -295,7 +295,7 @@ NPCs normally defend themselves using either a single weapon unique to them or o
 
 | Dropped | Placed | Name | Notes |
 | :-----: | :----: | :--: | :---: |
-| ![](https://i.imgur.com/KO9qwmq.png) | **Mildew** | [Ebonstone](https://terraria.gamepedia.com/Ebonstone_Block) | Grows on [Ebonstone](https://terraria.gamepedia.com/Ebonstone_Block) near water in the cavern layer during Hardmode |
+| ![](https://i.imgur.com/KO9qwmq.png) | **Mildew** | Grows on [Ebonstone](https://terraria.gamepedia.com/Ebonstone_Block) near water in the cavern layer during Hardmode |
 | ![](https://i.imgur.com/F0p3wjQ.png) | ![](https://i.imgur.com/KdLSwiG.png) | **Illdew** | Grows on [Ebonstone](https://terraria.gamepedia.com/Ebonstone_Block) near water in the cavern layer during Hardmode |
 | ![]() | ![]() | **Vile Light Flower** | Drops [Cursed Flame](https://terraria.gamepedia.com/Cursed_Flame) (30% chance), glows bright green
 </details>
