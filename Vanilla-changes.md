@@ -313,6 +313,7 @@ NPCs normally defend themselves using either a single weapon unique to them or o
 | ![](https://i.imgur.com/nNLItGN.png) | ![](https://i.imgur.com/8pbclqb.png) | **Ichorwort** | Grows on [Crimstone](https://terraria.gamepedia.com/Crimstone_Block) near water in the cavern layer during Hardmode |
 | ![]() | ![]() | **Vicious Light Flower** | Blood Moss | Drops [Ichor](https://terraria.gamepedia.com/Ichor) (30% chance), glows bright orange
 </details>
+</details>
 
 ## Underground Hallow
 <details>
