@@ -111,51 +111,6 @@ These are additional ways of purchasing vanilla items, and can be disabled in th
 | ![](https://gamepedia.cursecdn.com/terraria_gamepedia/5/58/Pharaoh%27s_Mask.png?version=ce9ded64dc5e0d1a0263acaad980ee12) ![](https://gamepedia.cursecdn.com/terraria_gamepedia/e/eb/Pharaoh%27s_Robe.png?version=daa1b8f2a55aabf17bca21b8f5328f5b) | **[Pharaoh's Set](https://terraria.gamepedia.com/Pharaoh%27s_set)** | Sold by [Clothier](https://terraria.gamepedia.com/Clothier) in [Desert](https://terraria.gamepedia.com/Desert) for 5 ![Gold Coins](https://i.imgur.com/rIMFSGV.png) apiece |
 </details>
 
-## ![](https://c-3sux78kvnkay76x24mgskvkjogx2eiax78ykijtx2eius.g00.gamepedia.com/g00/3_c-3zkx78x78gx78og.mgskvkjog.ius_/c-3SUXKVNKAY76x24nzzvyx3ax2fx2fmgskvkjog.iax78ykijt.iusx2fzkx78x78gx78og_mgskvkjogx2f9x2f92x2fKduzoi_Yiosozgx78.vtmx3fbkx78youtx3d63l5l86g4gl86786jllggh7409ji80klx26o76i.sgx78qx3dosgmk_$/$/$/$/$) NPC Self-Defense
-<details>
-
-NPCs normally defend themselves using either a single weapon unique to them or one of two weapons depending on whether or not the world is in Hardmode, always dealing 10 damage.
-
-| NPC | Pre-Boss | Eye of Cthulhu | Eater of Worlds or Brain of Cthulhu | Skeletron | Wall of Flesh | Mechanical or Rematch trio | Plantera | Golem or Van Ghost | Lunatic Cultist | Moon Lord |
-| :-: | :------: | :--------------------------: | :---------------------------------: | :--------: | :-----------: | :-----------------------------: | :------: | :----------------: | :-------------: | :-------: |
-| **Guide** | [Wooden Bow](https://terraria.gamepedia.com/Wooden_Bow) | [Demon Bow](https://terraria.gamepedia.com/Demon_Bow) | [Molten Fury](https://terraria.gamepedia.com/Molten_Fury) | Molten Fury | [Ice Bow](https://terraria.gamepedia.com/Ice_Bow) | [Chlorophyte Shotbow](https://terraria.gamepedia.com/Chlorophyte_Shotbow) | [Pulse Bow](https://terraria.gamepedia.com/Pulse_Bow) | [Aerial Bane](https://terraria.gamepedia.com/Aerial_Bane) | [Tsunami](https://terraria.gamepedia.com/Tsunami) | [Phantasm](https://terraria.gamepedia.com/Phantasm) |
-| **Merchant** | [Throwing Knives](https://terraria.gamepedia.com/Throwing_Knife) | [Poisoned Knives](https://terraria.gamepedia.com/Poisoned_Knife) | [Bone Throwing Knives](https://terraria.gamepedia.com/Bone_Throwing_Knife) | [Molotov Cocktails](https://terraria.gamepedia.com/Molotov_Cocktail) | [Magic Dagger](https://terraria.gamepedia.com/Magic_Dagger) | [Unicorn Throwing Dart](https://github.com/Technotoad64/Elasidel-Mod/wiki/Ninja-(Throwing)-Class#weapons) | [Konjac Stalk](https://github.com/Technotoad64/Elasidel-Mod/wiki/Ninja-(Throwing)-Class#weapons) | [Stynger Javelin](https://github.com/Technotoad64/Elasidel-Mod/wiki/Ninja-(Throwing)-Class#weapons) | TBA | TBA |
-| **Nurse** | Healing Syringe |
-| **Demolitionist** | Grenades | Grenades | Grenades | Beenades | TBA | TBA | TBA | TBA |
-| **Dye Trader** | Exotic Scimitar |
-| **Dryad** | [Dryad's Blessing/Bane](https://terraria.gamepedia.com/Dryad%27s_Blessing) |
-| **Tavernkeep** | Ale Tosser |
-| **Arms Dealer** |
-| **Stylist** |
-| **Painter** |
-| **Angler** |
-| **Goblin Tinkerer** |
-| **Witch Doctor** |
-| **Clothier** |
-| **Mechanic** |
-| **Party Girl** | Happy Grenades
-| **Wizard** |
-| **Tax Collector** |
-| **Truffle** |
-| **Pirate** |
-| **Steampunker** |
-| **Cyborg** |
-| **Santa Claus** |
-| **Traveling Merchant** |
-| **Skeleton Merchant** |
-| **Agent** |
-| **Coffee Machine** |
-| **Folklorist** |
-| **Broker** |
-| **Traveling Chemist** |
-| **Traveling Artist** |
-| **Kishin** |
-| **Maniac** |
-| **Researcher** |
-| **Gypsy** |
-| **Inspector** |
-</details>
-
 ## ![](https://gamepedia.cursecdn.com/terraria_gamepedia/9/98/Map_Icon_Guide.png?version=32530f5fa37c747be60a75dbaa31473e) NPC Quotes
 <details>
 
