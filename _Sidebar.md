@@ -17,6 +17,7 @@
 
 **Events:**
 * [**Anomaly**](https://github.com/Technotoad64/Elasidel-Mod/wiki/Anomaly)
+* [**Mossglow**](https://github.com/Technotoad64/Elasidel-Mod/wiki/Mossglow)
 * [**Olympian Invasion**](https://github.com/Technotoad64/Elasidel-Mod/wiki/Olympian-Invasion)
 * [**Solar Flare**](https://github.com/Technotoad64/Elasidel-Mod/wiki/Solar-Flare)
 * [**Celestial Pillars**](https://github.com/Technotoad64/Elasidel-Mod/wiki/Pillars)
