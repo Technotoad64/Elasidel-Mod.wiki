@@ -19,7 +19,7 @@
 * [**Ancient Clash**](https://github.com/Technotoad64/Elasidel-Mod/wiki/Ancient-Clash)
 * [**Mossglow**](https://github.com/Technotoad64/Elasidel-Mod/wiki/Mossglow)
 * [**Olympian Invasion**](https://github.com/Technotoad64/Elasidel-Mod/wiki/Olympian-Invasion)
-* [**Solar Flare**](https://github.com/Technotoad64/Elasidel-Mod/wiki/Solar-Flare)
+* [**Solar Storm**](https://github.com/Technotoad64/Elasidel-Mod/wiki/Solar-Storm)
 * [**Celestial Pillars**](https://github.com/Technotoad64/Elasidel-Mod/wiki/Pillars)
 
 [**Bosses**](https://github.com/Technotoad64/Elasidel-Mod/wiki/Bosses)
