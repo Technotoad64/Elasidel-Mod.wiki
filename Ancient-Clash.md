@@ -8,12 +8,9 @@ When an Ancient Clash starts, two ghostly towers spawn at opposite ends of the w
 ## Enemies
 | Image | Name | Behaviour | Drops | Wave | Point Value |
 | :---: | :--: | --------- | ----- | :--: | :---------: |
-| ![]() | **Hellenic Gladiator** | Fighter AI |  | 1-5 | 1 |
-| ![]() | **Hellenic Hoplite** | Same as [Hoplite](https://terraria.gamepedia.com/Hoplite) | Piece of [Gladiator Set](https://terraria.gamepedia.com/Gladiator_armor) (rarely) | 1-10 | 2 |
-| ![]() | **Hellenic Archer** | Same as [Skeleton Archer](https://terraria.gamepedia.com/Skeleton_Archer), but uses [Ichor Arrows](https://terraria.gamepedia.com/Ichor_Arrow) instead of Fire Arrows | [Ichor](https://terraria.gamepedia.com/Ichor) (rarely) | 2-10 | 2 |
-| ![]() | **Hellenic Priestess** | Same as [Dark Caster](https://terraria.gamepedia.com/Dark_Caster), but inflicts [Ichor](https://terraria.gamepedia.com/Ichor_(debuff)) on contact | [Ichor](https://terraria.gamepedia.com/Ichor) (rarely) | 3-10 | 4 |
+| ![]() | **Gladiator** | Fighter AI |  | 1-5 | 1 |
+| ![]() | **[Hoplite](https://terraria.gamepedia.com/Hoplite)** |  | Piece of [Gladiator Set](https://terraria.gamepedia.com/Gladiator_armor) (rarely) | 1-10 | 2 |
+| ![]() | **[Skeleton Archer](https://terraria.gamepedia.com/Skeleton_Archer)** |  | [Ichor](https://terraria.gamepedia.com/Ichor) (rarely) | 2-10 | 2 |
+| ![]() | **[Dark Caster](https://terraria.gamepedia.com/Dark_Caster)** |  | 3-10 | 4 |
 | ![]() | **Minotaur** | Fighter AI, moves slowly |  | 3-15 | 1 |
-| ![]() | **Orthrus** | Unicorn AI, inflicts [Cursed Inferno](https://terraria.gamepedia.com/Cursed_Inferno) on contact | [Cursed Flames](https://terraria.gamepedia.com/Cursed_Flames) (rarely) | 4-15 | 2 |
 | ![]() | **Centaur** | Same as [Skeleton Archer](https://terraria.gamepedia.com/Skeleton_Archer), but moves using Unicorn AI |  | 4-15 | 2 |
-| ![]() | **Cyclops** | Fighter AI, occasionally uses the [Ogre](https://terraria.gamepedia.com/Ogre)'s jump-and-shockwave attack |  | 3-15 | 1 |
-| ![]() | **Gorgon** | Same as [Medusa](https://terraria.gamepedia.com/Medusa), but inflicts [Cursed Inferno](https://terraria.gamepedia.com/Cursed_Inferno) on contact | [Cursed Flames](https://terraria.gamepedia.com/Cursed_Flames) (rarely) | 3-15 | 1 |
