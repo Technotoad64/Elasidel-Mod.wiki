@@ -11,15 +11,15 @@ When an Ancient Clash starts, two ghostly towers spawn on opposite sides of the 
 
 #### Pre-Hardmode
 
-|    |    |    |    |    |    |    |    |
-| -: | :- | -: | :- | -: | :- | -: | :- |
-| ![](https://static.wikia.nocookie.net/terraria_gamepedia/images/1/11/Antlion_Swarmer.png/revision/latest) | **[Antlion Swarmer](https://terraria.fandom.com/wiki/Antlion_Swarmer)** | ![](https://static.wikia.nocookie.net/terraria_gamepedia/images/6/6c/Antlion_Charger.png/revision/latest) | **[Antlion Charger](https://terraria.fandom.com/wiki/Antlion_Charger)** | ![](https://static.wikia.nocookie.net/terraria_gamepedia/images/f/f2/Sand_Slime.png/revision/latest) | **[Sand Slime](https://terraria.fandom.com/wiki/Sand_Slime)** | ![](https://static.wikia.nocookie.net/terraria_gamepedia/images/8/8f/Tomb_Crawler_%28Head%29.png/revision/latest) ![](https://static.wikia.nocookie.net/terraria_gamepedia/images/0/0f/Tomb_Crawler_%28Body%29.png/revision/latest) ![](https://static.wikia.nocookie.net/terraria_gamepedia/images/7/70/Tomb_Crawler_%28Tail%29.png/revision/latest) | **[Tomb Crawler](https://terraria.fandom.com/wiki/Tomb_Crawler)** |
+|    |    |    |    |    |    |     |    |
+| -: | :- | -: | :- | -: | :- | :-: | :- |
+| ![](https://static.wikia.nocookie.net/terraria_gamepedia/images/1/11/Antlion_Swarmer.png/revision/latest) | **[Antlion Swarmer](https://terraria.fandom.com/wiki/Antlion_Swarmer)** | ![](https://static.wikia.nocookie.net/terraria_gamepedia/images/6/6c/Antlion_Charger.png/revision/latest) | **[Antlion Charger](https://terraria.fandom.com/wiki/Antlion_Charger)** | ![](https://static.wikia.nocookie.net/terraria_gamepedia/images/f/f2/Sand_Slime.png/revision/latest) | **[Sand Slime](https://terraria.fandom.com/wiki/Sand_Slime)** | ![](https://static.wikia.nocookie.net/terraria_gamepedia/images/8/8f/Tomb_Crawler_%28Head%29.png/revision/latest) <br/> ![](https://static.wikia.nocookie.net/terraria_gamepedia/images/0/0f/Tomb_Crawler_%28Body%29.png/revision/latest) <br/> ![](https://static.wikia.nocookie.net/terraria_gamepedia/images/7/70/Tomb_Crawler_%28Tail%29.png/revision/latest) | **[Tomb Crawler](https://terraria.fandom.com/wiki/Tomb_Crawler)** |
 
 #### Hardmode
 
-|    |    |    |    |    |    |    |    |
-| -: | :- | -: | :- | -: | :- | -: | :- |
-| ![](https://static.wikia.nocookie.net/terraria_gamepedia/images/1/1e/Sand_Poacher.png/revision/latest) | **[Sand Poacher](https://terraria.fandom.com/wiki/Sand_Poacher)** | ![](https://static.wikia.nocookie.net/terraria_gamepedia/images/9/95/Sand_Shark.png/revision/latest) | **[Sand Shark](https://terraria.fandom.com/wiki/Sand_Sharks)** | ![](https://static.wikia.nocookie.net/terraria_gamepedia/images/d/da/Dune_Splicer_%28Head%29.png/revision/latest) ![](https://static.wikia.nocookie.net/terraria_gamepedia/images/e/ef/Dune_Splicer_%28Body%29.png/revision/latest) ![](https://static.wikia.nocookie.net/terraria_gamepedia/images/b/b6/Dune_Splicer_%28Tail%29.png/revision/latest) | **[Dune Splicer](https://terraria.fandom.com/wiki/Dune_Splicer)** | ![](https://static.wikia.nocookie.net/terraria_gamepedia/images/a/aa/Sand_Elemental.png/revision/latest) | **[Sand Elemental](https://terraria.fandom.com/wiki/Sand_Elemental)** |
+|    |    |    |    |     |    |    |    |
+| -: | :- | -: | :- | :-: | :- | -: | :- |
+| ![](https://static.wikia.nocookie.net/terraria_gamepedia/images/1/1e/Sand_Poacher.png/revision/latest) | **[Sand Poacher](https://terraria.fandom.com/wiki/Sand_Poacher)** | ![](https://static.wikia.nocookie.net/terraria_gamepedia/images/9/95/Sand_Shark.png/revision/latest) | **[Sand Shark](https://terraria.fandom.com/wiki/Sand_Sharks)** | ![](https://static.wikia.nocookie.net/terraria_gamepedia/images/d/da/Dune_Splicer_%28Head%29.png/revision/latest) <br/> ![](https://static.wikia.nocookie.net/terraria_gamepedia/images/e/ef/Dune_Splicer_%28Body%29.png/revision/latest) <br/> ![](https://static.wikia.nocookie.net/terraria_gamepedia/images/b/b6/Dune_Splicer_%28Tail%29.png/revision/latest) | **[Dune Splicer](https://terraria.fandom.com/wiki/Dune_Splicer)** | ![](https://static.wikia.nocookie.net/terraria_gamepedia/images/a/aa/Sand_Elemental.png/revision/latest) | **[Sand Elemental](https://terraria.fandom.com/wiki/Sand_Elemental)** |
 
 ### Freeze Tower
 
