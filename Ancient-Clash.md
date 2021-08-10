@@ -7,39 +7,14 @@ When an Ancient Clash starts, two ghostly towers spawn on opposite sides of the 
 
 ## Enemies
 
-### All towers except Frost Tower
+### Dune Tower
 
 #### Pre-Hardmode, Pre-Skeletron 
 
 |     |     |     |     |     |     |     |     |
 | :-: | :-: | :-: | :-: | :-: | :-: | :-: | :-: |
-| ![](https://static.wikia.nocookie.net/terraria_gamepedia/images/2/23/Skeleton.png/revision/latest) | **[Skeleton](https://terraria.fandom.com/wiki/Skeleton)** | ![](https://static.wikia.nocookie.net/terraria_gamepedia/images/e/ea/Tim.png/revision/latest) | **[Tim](https://terraria.fandom.com/wiki/Tim)** | ![](https://static.wikia.nocookie.net/terraria_gamepedia/images/7/73/Undead_Miner.png/revision/latest) | **[Undead Miner](https://terraria.fandom.com/wiki/Undead_Miner)** | ![](https://static.wikia.nocookie.net/terraria_gamepedia/images/6/6b/Hoplite.png/revision/latest) | **[Hoplite](https://terraria.fandom.com/wiki/Hoplite)** |
-
-#### Pre-Hardmode, Post-Skeletron 
-
-|     |     |     |     |     |     |     |     |
-| :-: | :-: | :-: | :-: | :-: | :-: | :-: | :-: |
-| ![]() | **[]()** | ![]() | **[]()** | ![]() | **[]()** | ![]() | **[]()** |
-
-#### Hardmode, Pre-Plantera
-
-|     |     |     |     |     |     |     |     |
-| :-: | :-: | :-: | :-: | :-: | :-: | :-: | :-: |
-| ![]() | **[]()** | ![]() | **[]()** | ![]() | **[]()** | ![]() | **[]()** |
-
-#### Hardmode, Post-Plantera
-
-|     |     |     |     |     |     |     |     |
-| :-: | :-: | :-: | :-: | :-: | :-: | :-: | :-: |
-| ![]() | **[]()** | ![]() | **[]()** | ![]() | **[]()** | ![]() | **[]()** |
-
-### Dune Tower
-
-#### Pre-Hardmode
-
-|     |     |     |     |     |     |     |     |
-| :-: | :-: | :-: | :-: | :-: | :-: | :-: | :-: |
 | ![](https://static.wikia.nocookie.net/terraria_gamepedia/images/1/11/Antlion_Swarmer.png/revision/latest)<br/>![](https://static.wikia.nocookie.net/terraria_gamepedia/images/9/9c/Giant_Antlion_Swarmer.png/revision/latest) | **[Antlion Swarmer](https://terraria.fandom.com/wiki/Antlion_Swarmer)**<br/>(both types) | ![](https://static.wikia.nocookie.net/terraria_gamepedia/images/6/6c/Antlion_Charger.png/revision/latest)<br/>![](https://static.wikia.nocookie.net/terraria_gamepedia/images/0/01/Giant_Antlion_Charger.png/revision/latest) | **[Antlion Charger](https://terraria.fandom.com/wiki/Antlion_Charger)**<br/>(both types) | ![](https://static.wikia.nocookie.net/terraria_gamepedia/images/f/f2/Sand_Slime.png/revision/latest) | **[Sand Slime](https://terraria.fandom.com/wiki/Sand_Slime)** | ![](https://static.wikia.nocookie.net/terraria_gamepedia/images/8/8f/Tomb_Crawler_%28Head%29.png/revision/latest)<br/>![](https://static.wikia.nocookie.net/terraria_gamepedia/images/0/0f/Tomb_Crawler_%28Body%29.png/revision/latest)<br/>![](https://static.wikia.nocookie.net/terraria_gamepedia/images/7/70/Tomb_Crawler_%28Tail%29.png/revision/latest) | **[Tomb Crawler](https://terraria.fandom.com/wiki/Tomb_Crawler)** |
+| ![](https://static.wikia.nocookie.net/terraria_gamepedia/images/2/23/Skeleton.png/revision/latest) | **[Skeleton](https://terraria.fandom.com/wiki/Skeleton)** | ![](https://static.wikia.nocookie.net/terraria_gamepedia/images/e/ea/Tim.png/revision/latest) | **[Tim](https://terraria.fandom.com/wiki/Tim)** | ![](https://static.wikia.nocookie.net/terraria_gamepedia/images/7/73/Undead_Miner.png/revision/latest) | **[Undead Miner](https://terraria.fandom.com/wiki/Undead_Miner)** | ![](https://static.wikia.nocookie.net/terraria_gamepedia/images/6/6b/Hoplite.png/revision/latest) | **[Hoplite](https://terraria.fandom.com/wiki/Hoplite)** |
 
 #### Hardmode
 
