@@ -7,6 +7,32 @@ When an Ancient Clash starts, two ghostly towers spawn on opposite sides of the 
 
 ## Enemies
 
+### All towers except Frost Tower
+
+#### Pre-Hardmode, Pre-Skeletron 
+
+|     |     |     |     |     |     |     |     |
+| :-: | :-: | :-: | :-: | :-: | :-: | :-: | :-: |
+| ![](https://static.wikia.nocookie.net/terraria_gamepedia/images/2/23/Skeleton.png/revision/latest) | **[Skeleton](https://terraria.fandom.com/wiki/Skeleton)** | ![](https://static.wikia.nocookie.net/terraria_gamepedia/images/e/ea/Tim.png/revision/latest) | **[Tim](https://terraria.fandom.com/wiki/Tim)** | ![](https://static.wikia.nocookie.net/terraria_gamepedia/images/7/73/Undead_Miner.png/revision/latest) | **[Undead Miner](https://terraria.fandom.com/wiki/Undead_Miner)** | ![](https://static.wikia.nocookie.net/terraria_gamepedia/images/6/6b/Hoplite.png/revision/latest) | **[Hoplite](https://terraria.fandom.com/wiki/Hoplite)** |
+
+#### Pre-Hardmode, Post-Skeletron 
+
+|     |     |     |     |     |     |     |     |
+| :-: | :-: | :-: | :-: | :-: | :-: | :-: | :-: |
+| ![]() | **[]()** | ![]() | **[]()** | ![]() | **[]()** | ![]() | **[]()** |
+
+#### Hardmode, Pre-Plantera
+
+|     |     |     |     |     |     |     |     |
+| :-: | :-: | :-: | :-: | :-: | :-: | :-: | :-: |
+| ![]() | **[]()** | ![]() | **[]()** | ![]() | **[]()** | ![]() | **[]()** |
+
+#### Hardmode, Post-Plantera
+
+|     |     |     |     |     |     |     |     |
+| :-: | :-: | :-: | :-: | :-: | :-: | :-: | :-: |
+| ![]() | **[]()** | ![]() | **[]()** | ![]() | **[]()** | ![]() | **[]()** |
+
 ### Dune Tower
 
 #### Pre-Hardmode
