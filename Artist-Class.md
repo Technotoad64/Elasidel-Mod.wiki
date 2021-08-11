@@ -79,32 +79,9 @@ Pigment is consumed differently by each weapon type. While the pigment meter is 
 **Brushes** are artistic weapons based on tools used to draw thick, bold lines or fill in small areas. While held, brushes spawn a nondamaging projectile that follows the cursor at high speed. When used with left-click, this projectile leaves behind a damaging trail, consuming pigment in the process. When used with right-click, the projectile treats lines drawn by pencils as if they were solid blocks. 
 
 <details>
+<summary>List of brushes</summary> 
 
 | Image  | Name | Obtaining | Notes | Tooltip | Projectile | Fluidity | Permanence | Setting Time |
-| :----: | :--: | --------- | :---: | ------- | :--------: | -------- | ---------- | ------------ |
-| ![]() | **India Ink Brush**  | TBA | | | | High | High | High |
-| ![]() | **Fude Pen** | Sold by Traveling Merchant | | _A strange hybrid of pen and brush_ | | High | High | High |
-| ![]() | **SCP-067** | TBA | Independently seeks out furthest enemy within 100 tiles, returns to player, and repeats the process until Setting Time or Imagination runs out | _Just needs to borrow your arm for a bit..._ | | High | High | High |
-| ![]() | **L1 XM Painter** | Sold by Agent NPC |
-| ![]() | **Harpy Quill**  | A [Giant Harpy Feather](https://terraria.gamepedia.com/Giant_Harpy_Feather) and a [Silver or Tungsten Nib](https://github.com/Technotoad64/Elasidel-Mod/wiki/Crafting-Materials#pre-hardmode) | | | | High | Medium | High |
-| ![]() | **Flaming Quill**  | A [Fire Feather](https://terraria.gamepedia.com/Fire_Feather) and a [Silver or Tungsten Nib](https://github.com/Technotoad64/Elasidel-Mod/wiki/Crafting-Materials#pre-hardmode) | | | | High | Medium | High |
-| ![]() | **Bony Quill**  | A [Bone Feather](https://terraria.gamepedia.com/Bone_Feather) and a [Silver or Tungsten Nib](https://github.com/Technotoad64/Elasidel-Mod/wiki/Crafting-Materials#pre-hardmode) | | | | High | Medium | High |
-| ![]() | **Frozen Quill**  | An [Ice Feather](https://terraria.gamepedia.com/Ice_Feather) and a [Silver or Tungsten Nib](https://github.com/Technotoad64/Elasidel-Mod/wiki/Crafting-Materials#pre-hardmode) | | | | High | Medium | High |
-| ![]() | **Bee-Wing Quill**  | A [Tattered Bee Wing](https://terraria.gamepedia.com/Tattered_Bee_Wing) and a [Silver or Tungsten Nib](https://github.com/Technotoad64/Elasidel-Mod/wiki/Crafting-Materials#pre-hardmode) | | | | High | Medium | High |
-| ![]() | **Black Fairy Quill**  | [Black Fairy Dust](https://terraria.gamepedia.com/Black_Fairy_Dust) and a [Silver or Tungsten Nib](https://github.com/Technotoad64/Elasidel-Mod/wiki/Crafting-Materials#pre-hardmode) | | | | High | Medium | High |
-| ![]() | **Vampiric Quill**  | A [Broken Bat Wing](https://terraria.gamepedia.com/Broken_Bat_Wing) and a [Silver or Tungsten Nib](https://github.com/Technotoad64/Elasidel-Mod/wiki/Crafting-Materials#pre-hardmode) | | | | High | Medium | High |
-| ![]() | **Butterfly Quill**  | [Butterfly Dust](https://terraria.gamepedia.com/Butterfly_Dust) and a [Silver or Tungsten Nib](https://github.com/Technotoad64/Elasidel-Mod/wiki/Crafting-Materials#pre-hardmode) | | | | High | Medium | High |
-| ![]() | **Spooky Quill**  | A [Spooky Twig](https://terraria.gamepedia.com/Spooky_Twig) and a [Silver or Tungsten Nib](https://github.com/Technotoad64/Elasidel-Mod/wiki/Crafting-Materials#pre-hardmode) | | | | High | Medium | High |
-| ![]() | **Cursed Highlighter**  | A Porous Nib, 20 [Cursed Flame](https://terraria.gamepedia.com/Cursed_Flame), and 15 [Souls of Night](https://terraria.gamepedia.com/Soul_of_Night) | | | | Medium | Medium | Low |
-| ![]() | **Ichor Highlighter**  | A Porous Nib, 20 [Ichor](https://terraria.gamepedia.com/Ichor), and 15 [Souls of Night](https://terraria.gamepedia.com/Soul_of_Night) | | | | Medium | Medium | Low |
-| ![]() | **Permanent Marker**  | TBA | | | | Medium | High | Low |
-| ![]() | **Alizarin Pen**  | TBA |  | _Alizarin adds attractive crimson coloration_ | | High | Medium | High |
-| ![]() | **Stark's Pen**  | TBA |  | _Sufficient sulfate of indigo is iridescent_ | | High | Medium | High |
-| ![]() | **Allicin Highlighter**  | A Porous Nib and 15 [Concentrated Allicin](https://github.com/Technotoad64/Elasidel-Mod/wiki/Banes#bane-list) | | | | Medium | Medium | Low |
-| ![]() | **Ferrous Highlighter**  | A Porous Nib and 15 [Ferrous Sulfate](https://github.com/Technotoad64/Elasidel-Mod/wiki/Banes#bane-list) | | | | Medium | Medium | Low |
-| ![]() | **Subzero Highlighter**  | A Porous Nib and 15 [Liquid Air](https://github.com/Technotoad64/Elasidel-Mod/wiki/Banes#bane-list) | | | | Medium | Medium | Low |
-| ![]() | **Hydrochloric Highlighter**  | A Porous Nib and 15 [Hydrochloric Acid](https://github.com/Technotoad64/Elasidel-Mod/wiki/Banes#bane-list) | | | | Medium | Medium | Low |
-| Image  | Name | Obtaining | Other | Tooltip | Projectile | Fluidity | Permanence | Setting Time |
 | :----: | :--: | --------- | :---: | ------- | :--------: | -------- | ---------- | ------------ |
 | ![]() | **Ochre Flat**  | Crafted with [Topaz](https://terraria.gamepedia.com/Topaz), [Amber](https://terraria.gamepedia.com/Amber), Citrine, and [Copper Bars](https://terraria.gamepedia.com/Copper_Bar) | | | ![](https://i.imgur.com/UIKDfCR.png) | Medium | Medium | Medium
 | ![]() | **Ochre Angle**  | Crafted with [Topaz](https://terraria.gamepedia.com/Topaz), [Amber](https://terraria.gamepedia.com/Amber), Citrine, and [Tin Bars](https://terraria.gamepedia.com/Tin_Bar) | | | ![](https://i.imgur.com/UIKDfCR.png) | Medium | Medium | Medium
@@ -130,6 +107,36 @@ Pigment is consumed differently by each weapon type. While the pigment meter is 
 | ![](https://i.imgur.com/hMWAKEO.png) | **True Excalibrush** | Crafted from an Excalibrush and a [Broken Hero Sword](https://terraria.gamepedia.com/Broken_Hero_Sword) | | | ![]() | High | Low | High
 | ![](https://i.imgur.com/oPQfI5q.png) | **Fonte Gaia** | Crafted with a True Excalibrush and a True Night's Shade | | | ![]() | High | High | High
 | ![](https://i.imgur.com/ADkaHL6.png) | **Van Ghost's Round** | Dropped by [Van Ghost](https://github.com/Technotoad64/Jon-gedel-Nu-telkoltak-Mod/wiki/Bosses#van-ghost) | Projectile passes through solid blocks | | ![]() | High | Low | Medium
+</details>
+
+### Pens
+
+**Pens** are artistic weapons based on tools used to draw either thick, bold lines or thin preliminary ones. While held, pens spawn a projectile that follows the cursor at high speed, dealing damage to enemies on contact. When used with left-click, this projectile leaves behind a damaging trail, consuming pigment in the process. When used with right-click, the projectile treats lines drawn by pencils as if they were solid blocks.  
+
+<details>
+<summary>List of pens</summary> 
+
+| ![]() | **India Ink Brush**  | TBA | | | | High | High | High |
+| ![]() | **Fude Pen** | Sold by Traveling Merchant | | _A strange hybrid of pen and brush_ | | High | High | High |
+| ![]() | **Possessed Pen** | TBA | Independently seeks out furthest enemy within 100 tiles, returns to player, and repeats the process | _Just needs to borrow your arm for a bit..._ | | High | High | High |
+| ![]() | **Harpy Quill**  | A [Giant Harpy Feather](https://terraria.gamepedia.com/Giant_Harpy_Feather) and a [Silver or Tungsten Nib](https://github.com/Technotoad64/Elasidel-Mod/wiki/Crafting-Materials#pre-hardmode) | | | | High | Medium | High |
+| ![]() | **Flaming Quill**  | A [Fire Feather](https://terraria.gamepedia.com/Fire_Feather) and a [Silver or Tungsten Nib](https://github.com/Technotoad64/Elasidel-Mod/wiki/Crafting-Materials#pre-hardmode) | | | | High | Medium | High |
+| ![]() | **Bony Quill**  | A [Bone Feather](https://terraria.gamepedia.com/Bone_Feather) and a [Silver or Tungsten Nib](https://github.com/Technotoad64/Elasidel-Mod/wiki/Crafting-Materials#pre-hardmode) | | | | High | Medium | High |
+| ![]() | **Frozen Quill**  | An [Ice Feather](https://terraria.gamepedia.com/Ice_Feather) and a [Silver or Tungsten Nib](https://github.com/Technotoad64/Elasidel-Mod/wiki/Crafting-Materials#pre-hardmode) | | | | High | Medium | High |
+| ![]() | **Bee-Wing Quill**  | A [Tattered Bee Wing](https://terraria.gamepedia.com/Tattered_Bee_Wing) and a [Silver or Tungsten Nib](https://github.com/Technotoad64/Elasidel-Mod/wiki/Crafting-Materials#pre-hardmode) | | | | High | Medium | High |
+| ![]() | **Black Fairy Quill**  | [Black Fairy Dust](https://terraria.gamepedia.com/Black_Fairy_Dust) and a [Silver or Tungsten Nib](https://github.com/Technotoad64/Elasidel-Mod/wiki/Crafting-Materials#pre-hardmode) | | | | High | Medium | High |
+| ![]() | **Vampiric Quill**  | A [Broken Bat Wing](https://terraria.gamepedia.com/Broken_Bat_Wing) and a [Silver or Tungsten Nib](https://github.com/Technotoad64/Elasidel-Mod/wiki/Crafting-Materials#pre-hardmode) | | | | High | Medium | High |
+| ![]() | **Butterfly Quill**  | [Butterfly Dust](https://terraria.gamepedia.com/Butterfly_Dust) and a [Silver or Tungsten Nib](https://github.com/Technotoad64/Elasidel-Mod/wiki/Crafting-Materials#pre-hardmode) | | | | High | Medium | High |
+| ![]() | **Spooky Quill**  | A [Spooky Twig](https://terraria.gamepedia.com/Spooky_Twig) and a [Silver or Tungsten Nib](https://github.com/Technotoad64/Elasidel-Mod/wiki/Crafting-Materials#pre-hardmode) | | | | High | Medium | High |
+| ![]() | **Cursed Highlighter**  | A Porous Nib, 20 [Cursed Flame](https://terraria.gamepedia.com/Cursed_Flame), and 15 [Souls of Night](https://terraria.gamepedia.com/Soul_of_Night) | | | | Medium | Medium | Low |
+| ![]() | **Ichor Highlighter**  | A Porous Nib, 20 [Ichor](https://terraria.gamepedia.com/Ichor), and 15 [Souls of Night](https://terraria.gamepedia.com/Soul_of_Night) | | | | Medium | Medium | Low |
+| ![]() | **Permanent Marker**  | TBA | | | | Medium | High | Low |
+| ![]() | **Alizarin Pen**  | TBA |  | _Alizarin adds attractive crimson coloration_ | | High | Medium | High |
+| ![]() | **Stark's Pen**  | TBA |  | _Sufficient sulfate of indigo is iridescent_ | | High | Medium | High |
+| ![]() | **Allicin Highlighter**  | A Porous Nib and 15 [Concentrated Allicin](https://github.com/Technotoad64/Elasidel-Mod/wiki/Banes#bane-list) | | | | Medium | Medium | Low |
+| ![]() | **Ferrous Highlighter**  | A Porous Nib and 15 [Ferrous Sulfate](https://github.com/Technotoad64/Elasidel-Mod/wiki/Banes#bane-list) | | | | Medium | Medium | Low |
+| ![]() | **Subzero Highlighter**  | A Porous Nib and 15 [Liquid Air](https://github.com/Technotoad64/Elasidel-Mod/wiki/Banes#bane-list) | | | | Medium | Medium | Low |
+| ![]() | **Hydrochloric Highlighter**  | A Porous Nib and 15 [Hydrochloric Acid](https://github.com/Technotoad64/Elasidel-Mod/wiki/Banes#bane-list) | | | | Medium | Medium | Low |
 </details>
 </details>
 </details>
