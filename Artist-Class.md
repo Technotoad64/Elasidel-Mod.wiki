@@ -116,9 +116,12 @@ Pigment is consumed differently by each weapon type. While the pigment meter is 
 <details>
 <summary>List of pens</summary> 
 
+
+| Image  | Name | Obtaining | Notes | Tooltip | Projectile | Fluidity | Permanence | Setting Time |
+| :----: | :--: | --------- | :---: | ------- | :--------: | -------- | ---------- | ------------ |
 | ![]() | **India Ink Brush**  | TBA | | | | High | High | High |
 | ![]() | **Fude Pen** | Sold by Traveling Merchant | | _A strange hybrid of pen and brush_ | | High | High | High |
-| ![]() | **Possessed Pen** | TBA | Independently seeks out furthest enemy within 100 tiles, returns to player, and repeats the process | _Just needs to borrow your arm for a bit..._ | | High | High | High |
+| ![]() | **Possessed Pen** | TBA | While held, automatically seeks out highest-health enemy within 100 tiles, returns to player, and repeats the process | _Has a mind of its own_ | | High | High | High |
 | ![]() | **Harpy Quill**  | A [Giant Harpy Feather](https://terraria.gamepedia.com/Giant_Harpy_Feather) and a [Silver or Tungsten Nib](https://github.com/Technotoad64/Elasidel-Mod/wiki/Crafting-Materials#pre-hardmode) | | | | High | Medium | High |
 | ![]() | **Flaming Quill**  | A [Fire Feather](https://terraria.gamepedia.com/Fire_Feather) and a [Silver or Tungsten Nib](https://github.com/Technotoad64/Elasidel-Mod/wiki/Crafting-Materials#pre-hardmode) | | | | High | Medium | High |
 | ![]() | **Bony Quill**  | A [Bone Feather](https://terraria.gamepedia.com/Bone_Feather) and a [Silver or Tungsten Nib](https://github.com/Technotoad64/Elasidel-Mod/wiki/Crafting-Materials#pre-hardmode) | | | | High | Medium | High |
