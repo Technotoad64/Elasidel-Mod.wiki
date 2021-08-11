@@ -17,8 +17,7 @@ Pigment is consumed differently by each weapon type. While the pigment meter is 
 
 <details>
 
-#### Wood Pencils
-<details>
+<summary>List of pencils</summary> 
 
 | Image  | Name | Obtaining | Notes | Projectile |
 | :----: | :--: | --------- | ----- | :--------: |
@@ -57,20 +56,6 @@ Pigment is consumed differently by each weapon type. While the pigment meter is 
 | ![]() | **Elderbark Pencil²**  | Crafted with 12 [Elderbark](https://spiritmod.gamepedia.com/Elderbark) and 5 [Enchanted Leaves](https://spiritmod.gamepedia.com/Enchanted_Leaf) | _For natural language_ | ![]()
 | ![]() | **Duskwood Pencil²**  | Crafted with 12 [Duskwood](https://spiritmod.gamepedia.com/Duskwood) and 5 [Spirit Bars](https://spiritmod.gamepedia.com/Spirit_Bar) | _For spirited language_ | ![]()
 | ![]() | **Flame Wood Pencil³**  | Crafted with 12 [Flame Wood](https://sacredtools.gamepedia.com/Flame_Wood) and 5 [Flarium Crystals](https://sacredtools.gamepedia.com/Flarium_Crystal) | _For fiery language_ | ![]()
-
-¹This item is dependent on [Thorium](http://thoriummod.gamepedia.com) Mod
-
-²This item is dependent on [Spirit](http://spiritmod.gamepedia.com) Mod
-
-³This item is dependent on [SacredTools](http://sacredtools.gamepedia.com) Mod
-
-</details>
-
-#### Other Pencils
-<details>
-
-| Image  | Name | Obtaining | Tooltip | Projectile |
-| :----: | :--: | --------- | ------- | :--------: |
 | ![]() | **Feather Pencil**  | Crafted with 10 [Wood](https://terraria.gamepedia.com/Wood), 5 [Iron](https://terraria.gamepedia.com/Iron_Bar)/[Lead](https://terraria.gamepedia.com/Lead_Bar) Bars, and 5 [Feathers](https://terraria.gamepedia.com/Feathers) | _"Yes, the feather IS necessary"_ | ![]() ![]() |
 | ![]() | **Faber-Castell Pencil**  | Dropped by [Van Ghost](https://github.com/Technotoad64/Jon-gedel-Nu-telkoltak-Mod/wiki/Bosses#van-ghost) | Projectile passes through solid blocks | _"A capital black and most agreeable"_ |
 | ![]() | **Blackwing 602**  | TBA |  | _"Half the Pressure, Twice the Speed"_ |
@@ -80,51 +65,56 @@ Pigment is consumed differently by each weapon type. While the pigment meter is 
 | ![]() | **Charcoal Pencil**  | TBA | |
 | ![]() | **Lamp-Black Pencil**  | TBA | |
 | ![]() | **Watercolour Pencil**  | TBA | |
+
+¹This item is dependent on [Thorium](http://thoriummod.gamepedia.com) Mod
+
+²This item is dependent on [Spirit](http://spiritmod.gamepedia.com) Mod
+
+³This item is dependent on [SacredTools](http://sacredtools.gamepedia.com) Mod
+
 </details>
 
-#### Ballpoint Pens
+#### Liquid Pigments
 <details>
 
 | Image  | Name | Obtaining | Tooltip | Notes | Projectile |
 | :----: | :--: | --------- | ------- | ----- | :--------: |
-| ![](https://i.imgur.com/vqZ8PFX.png) | **Basic Black Ballpoint**  | A [Black Ink](https://terraria.gamepedia.com/Black_Ink) and a [Ballpoint Nib](https://github.com/Technotoad64/Elasidel-Mod/wiki/Crafting-Materials#pre-hardmode) | _A good start, but it could use improvements..._ |
-| ![](https://i.imgur.com/OCk27F4.png) | **Reflective Pen**  | A Basic Black Ballpoint and 8 [Diamonds](https://terraria.gamepedia.com/Diamond) | _Not as dark, but has a nice sheen_ |
-| ![](https://i.imgur.com/WHgZq9J.png) | **Shadow Pen**  | A Basic Black Ballpoint and 8 [Graphite](https://github.com/Technotoad64/Elasidel-Mod/wiki/Crafting-Materials#pre-boss) | _Much darker than a normal pen_ |  | ![](https://i.imgur.com/kWgNHKG.png)
-| ![](https://i.imgur.com/drtutrj.png) | **Negative Pen**  | A Reflective Pen and a Shadow Pen | _Reading may be difficult_ | 33% chance to inflict [Inverted](https://github.com/Technotoad64/Elasidel-Mod/wiki/Buffs-and-Debuffs#debuffs) for 1 second
-| ![](https://i.imgur.com/fBkljvn.png) | **Reflective Copper Pen**  | A Reflective Pen and 10 [Copper](https://terraria.gamepedia.com/Copper_Bar)/[Tin](https://terraria.gamepedia.com/Tin_Bar) Bars | _"Strut my stuff, my stuff is so shiny!"_ | 2% Chance to inflict [Stoned](https://terraria.gamepedia.com/Stoned) for 1 second on hit | ![](https://i.imgur.com/J0Q5qKC.png)
-| ![](https://i.imgur.com/PGTwHnv.png) | **Reflective Metal Pen**  | A Reflective Copper Pen and 10 [Iron](https://terraria.gamepedia.com/Iron_Bar)/[Lead](https://terraria.gamepedia.com/Lead_Bar) Bars | _"Strut my stuff, my stuff is so shiny!"_ | 3% Chance to inflict [Stoned](https://terraria.gamepedia.com/Stoned) for 1 second on hit | ![](https://i.imgur.com/rYxBuG6.png)
-| ![](https://i.imgur.com/YYvL9jt.png) | **Reflective Silver Pen**  | A Reflective Metal Pen and 10 [Silver](https://terraria.gamepedia.com/Silver_Bar)/[Tungsten](https://terraria.gamepedia.com/Tungsten_Bar) Bars | _"Strut my stuff, my stuff is so shiny!"_ | 4% Chance to inflict [Stoned](https://terraria.gamepedia.com/Stoned) for 1 second on hit | ![](https://i.imgur.com/AnJM28R.png)
-| ![](https://i.imgur.com/95os3m0.png) | **Reflective Gold Pen**  | A Reflective Silver Pen and 10 [Gold](https://terraria.gamepedia.com/Gold_Bar)/[Platinum](https://terraria.gamepedia.com/Platinum_Bar) Bars | _"YES, gold is stronger than iron."_ | 5% Chance to inflict [Stoned](https://terraria.gamepedia.com/Stoned) for 1 second on hit | ![](https://i.imgur.com/ZA0TkJt.png)
-| ![](https://i.imgur.com/fNgkf0u.png) | **Reflective Obsidian Pen**  | A Reflective Gold Pen and 16 Obsidian | _Can you melt obsidian and cast a pen?_ | 10% Chance to inflict [Obsidified](https://github.com/Technotoad64/Elasidel-Mod/wiki/Buffs-and-Debuffs) for 1 second on hit | ![](https://i.imgur.com/pYr9vW3.png)
-| ![](https://i.imgur.com/SIfHi2a.png) | **Mirage Pen**  | A Reflective Pen and 16 [Sturdy Fossil](https://terraria.gamepedia.com/Sturdy_Fossil) | _Reading may be difficult_ | Critical hits have a 25% chance to inflict [Confused](https://terraria.gamepedia.com/Confused) | ![](https://i.imgur.com/kggwQxS.png)
-| ![](https://i.imgur.com/ERJQj2f.png) | **Acid Pen**  | 2 [Lye](https://github.com/Technotoad64/Elasidel-Mod/wiki/Crafting-Materials#pre-boss) and a [Ballpoint Nib](https://github.com/Technotoad64/Elasidel-Mod/wiki/Crafting-Materials#pre-hardmode) | _Warning: not photo-safe_ | Critical hits release an acid projectile, which inflicts [Caustic Burn](https://github.com/Technotoad64/Elasidel-Mod/wiki/Buffs-and-Debuffs#debuffs)
-| ![](https://i.imgur.com/y12xCr7.png) | **Blue Acid Pen**  | An Acid Pen and 7 [Demonite Bars](https://terraria.gamepedia.com/Demonite_Bar) | _Warning: not photo-safe_ | Critical hits release two acid projectiles
-| ![](https://i.imgur.com/CtMiFZx.png) | **Red Acid Pen**  | An Acid Pen and 7 [Crimtane bars](https://terraria.gamepedia.com/Crimtane_Bar) | _Warning: not photo-safe_ | Critical hits release two acid projectiles
-| ![](https://i.imgur.com/nr0ssFw.png) | **Gel Pen**  | A Slime Gun and a Ballpoint Nib | _May be sticky before drying_ | Inflicts [Slime](https://terraria.gamepedia.com/Slime_Gun), critical hits release [Slime Spike](https://terraria.gamepedia.com/Spiked_Slime) projectiles
-| ![](https://i.imgur.com/DbrwBNa.png) | **Pink Gel Pen** | A Gel Pen and 10 [Pink Gel](https://terraria.gamepedia.com/Pink_Gel) | _May be bouncy before-- wait, "bouncy"?_ | Inflicts [Slime](https://terraria.gamepedia.com/Slime_Gun), critical hits release Slime Spike projectiles and Pink Slime Spike projectiles, which bounce |
-| ![]() | **Purple Ooze Pen**  | Sold by the Kishin or Maniac for 3 ![](https://d1u5p3l4wpay3k.cloudfront.net/terraria_gamepedia/1/1f/Gold_Coin.png?version=1d8ff35fcbace590318c748278310663) 75 ![](https://d1u5p3l4wpay3k.cloudfront.net/terraria_gamepedia/4/4e/Silver_Coin.png?version=ef6f4e800d43064edf4b37feb40e8fe7) | _Gooey ooze!_ | Critical hits inflict [Oozed](https://terraria.gamepedia.com/Oozed) for 1 second
-| ![]() | **Skiphs's-Blood Pen**  | A Purple Ooze Pen and Petroleum | _Not really for impersonating devs_ | Critical hits inflict [Oozed](https://terraria.gamepedia.com/Oozed) for 2 seconds; killing an enemy releases Bear Blood projectiles, which inflict Oozed for 1 second
+| ![](https://i.imgur.com/OCk27F4.png) | **Reflective Ink**  | A Basic Black Ballpoint and 8 [Diamonds](https://terraria.gamepedia.com/Diamond) | _Not as dark, but has a nice sheen_ |
+| ![](https://i.imgur.com/WHgZq9J.png) | **Shadow Ink**  | A Basic Black Ballpoint and 8 [Graphite](https://github.com/Technotoad64/Elasidel-Mod/wiki/Crafting-Materials#pre-boss) | _Much darker than a normal pen_ |  | ![](https://i.imgur.com/kWgNHKG.png)
+| ![](https://i.imgur.com/drtutrj.png) | **Negative Ink**  | A Reflective Pen and a Shadow Pen | _Reading may be difficult_ | 33% chance to inflict [Inverted](https://github.com/Technotoad64/Elasidel-Mod/wiki/Buffs-and-Debuffs#debuffs) for 1 second
+| ![](https://i.imgur.com/fBkljvn.png) | **Reflective Copper Ink**  | A Reflective Pen and 10 [Copper](https://terraria.gamepedia.com/Copper_Bar)/[Tin](https://terraria.gamepedia.com/Tin_Bar) Bars | _"Strut my stuff, my stuff is so shiny!"_ | 2% Chance to inflict [Stoned](https://terraria.gamepedia.com/Stoned) for 1 second on hit | ![](https://i.imgur.com/J0Q5qKC.png)
+| ![](https://i.imgur.com/PGTwHnv.png) | **Reflective Metal Ink**  | A Reflective Copper Pen and 10 [Iron](https://terraria.gamepedia.com/Iron_Bar)/[Lead](https://terraria.gamepedia.com/Lead_Bar) Bars | _"Strut my stuff, my stuff is so shiny!"_ | 3% Chance to inflict [Stoned](https://terraria.gamepedia.com/Stoned) for 1 second on hit | ![](https://i.imgur.com/rYxBuG6.png)
+| ![](https://i.imgur.com/YYvL9jt.png) | **Reflective Silver Ink**  | A Reflective Metal Pen and 10 [Silver](https://terraria.gamepedia.com/Silver_Bar)/[Tungsten](https://terraria.gamepedia.com/Tungsten_Bar) Bars | _"Strut my stuff, my stuff is so shiny!"_ | 4% Chance to inflict [Stoned](https://terraria.gamepedia.com/Stoned) for 1 second on hit | ![](https://i.imgur.com/AnJM28R.png)
+| ![](https://i.imgur.com/95os3m0.png) | **Reflective Gold Ink**  | A Reflective Silver Pen and 10 [Gold](https://terraria.gamepedia.com/Gold_Bar)/[Platinum](https://terraria.gamepedia.com/Platinum_Bar) Bars | _"YES, gold is stronger than iron."_ | 5% Chance to inflict [Stoned](https://terraria.gamepedia.com/Stoned) for 1 second on hit | ![](https://i.imgur.com/ZA0TkJt.png)
+| ![](https://i.imgur.com/fNgkf0u.png) | **Reflective Obsidian Ink**  | A Reflective Gold Pen and 16 Obsidian | _Can you melt obsidian and cast a pen?_ | 10% Chance to inflict [Obsidified](https://github.com/Technotoad64/Elasidel-Mod/wiki/Buffs-and-Debuffs) for 1 second on hit | ![](https://i.imgur.com/pYr9vW3.png)
+| ![](https://i.imgur.com/SIfHi2a.png) | **Mirage Ink**  | A Reflective Pen and 16 [Sturdy Fossil](https://terraria.gamepedia.com/Sturdy_Fossil) | _Reading may be difficult_ | Critical hits have a 25% chance to inflict [Confused](https://terraria.gamepedia.com/Confused) | ![](https://i.imgur.com/kggwQxS.png)
+| ![](https://i.imgur.com/ERJQj2f.png) | **Acid Ink**  | 2 [Lye](https://github.com/Technotoad64/Elasidel-Mod/wiki/Crafting-Materials#pre-boss) and a [Ballpoint Nib](https://github.com/Technotoad64/Elasidel-Mod/wiki/Crafting-Materials#pre-hardmode) | _Warning: not photo-safe_ | Critical hits release an acid projectile, which inflicts [Caustic Burn](https://github.com/Technotoad64/Elasidel-Mod/wiki/Buffs-and-Debuffs#debuffs)
+| ![](https://i.imgur.com/y12xCr7.png) | **Blue Acid Ink**  | An Acid Pen and 7 [Demonite Bars](https://terraria.gamepedia.com/Demonite_Bar) | _Warning: not photo-safe_ | Critical hits release two acid projectiles
+| ![](https://i.imgur.com/CtMiFZx.png) | **Red Acid Ink**  | An Acid Pen and 7 [Crimtane bars](https://terraria.gamepedia.com/Crimtane_Bar) | _Warning: not photo-safe_ | Critical hits release two acid projectiles
+| ![](https://i.imgur.com/nr0ssFw.png) | **Gel Ink**  | A Slime Gun and a Ballpoint Nib | _May be sticky before drying_ | Inflicts [Slime](https://terraria.gamepedia.com/Slime_Gun), critical hits release [Slime Spike](https://terraria.gamepedia.com/Spiked_Slime) projectiles
+| ![](https://i.imgur.com/DbrwBNa.png) | **Pink Gel Ink** | A Gel Pen and 10 [Pink Gel](https://terraria.gamepedia.com/Pink_Gel) | _May be bouncy before-- wait, "bouncy"?_ | Inflicts [Slime](https://terraria.gamepedia.com/Slime_Gun), critical hits release Slime Spike projectiles and Pink Slime Spike projectiles, which bounce |
+| ![]() | **Purple Ooze Ink**  | Sold by the Kishin or Maniac for 3 ![](https://d1u5p3l4wpay3k.cloudfront.net/terraria_gamepedia/1/1f/Gold_Coin.png?version=1d8ff35fcbace590318c748278310663) 75 ![](https://d1u5p3l4wpay3k.cloudfront.net/terraria_gamepedia/4/4e/Silver_Coin.png?version=ef6f4e800d43064edf4b37feb40e8fe7) | _Gooey ooze!_ | Critical hits inflict [Oozed](https://terraria.gamepedia.com/Oozed) for 1 second
+| ![]() | **Skiphs's-Blood Ink**  | A Purple Ooze Pen and Petroleum | _Not really for impersonating devs_ | Critical hits inflict [Oozed](https://terraria.gamepedia.com/Oozed) for 2 seconds; killing an enemy releases Bear Blood projectiles, which inflict Oozed for 1 second
 | ![](https://i.imgur.com/2lHjh2g.png) | **Grim Pen**  | 14 [Hemacite Bars](https://github.com/Technotoad64/Elasidel-Mod/wiki/Crafting-Materials#pre-plantera) at a Hardmode Anvil | _Write your own "Grim Adventure"_ | 4% lifesteal
-| ![]() | **Shifting Sands Pen**  | A Mirage Pen and a [Forbidden Fragment](https://terraria.gamepedia.com/Forbidden_Fragment) | _"The sands of time are flowing"_ | Critical hits have a 25% chance to inflict [Confused](https://terraria.gamepedia.com/Confused), killing 10 enemies grants [Prepare The Woosh!](https://github.com/Technotoad64/Elasidel-Mod/wiki/Buffs-and-Debuffs#buffs-from-other-sources)
-| ![]() | **Shifting Pearlsands Pen** | A Shifting Sands Pen and 20 [Crystal Shards](https://terraria.gamepedia.com/Crystal_Shard) | _"Always..."_ | Critical hits have a 25% chance to inflict [Confused](https://terraria.gamepedia.com/Confused), killing 10 enemies grants [Prepare The Woosh!](https://github.com/Technotoad64/Elasidel-Mod/wiki/Buffs-and-Debuffs#buffs-from-other-sources), killing an enemy releases [Crystal Shard](https://terraria.gamepedia.com/Crystal_Storm) projectiles
-| ![]() | **Hades Pen**  | Dropped by [Hades](https://github.com/Technotoad64/Elasidel-Mod/wiki/Olympian-Invasion) | _"Okay, fine, fine. I'm cool. I'm fine."_ | Critical hits inflict Hellenic Flames
-| ![]() | **Shadowflame Hades Pen**  | A Hades Pen and a Shadow Pen | _"A little dark, a little gloomy. And, as always, hey, full of dead people."_ | Critical hits inflict Hellenic Flames and [Shadowflame](https://terraria.gamepedia.com/Shadowflame)
+| ![]() | **Shifting Sands Ink**  | A Mirage Pen and a [Forbidden Fragment](https://terraria.gamepedia.com/Forbidden_Fragment) | _"The sands of time are flowing"_ | Critical hits have a 25% chance to inflict [Confused](https://terraria.gamepedia.com/Confused), killing 10 enemies grants [Prepare The Woosh!](https://github.com/Technotoad64/Elasidel-Mod/wiki/Buffs-and-Debuffs#buffs-from-other-sources)
+| ![]() | **Shifting Pearlsands Ink** | A Shifting Sands Pen and 20 [Crystal Shards](https://terraria.gamepedia.com/Crystal_Shard) | _"Always..."_ | Critical hits have a 25% chance to inflict [Confused](https://terraria.gamepedia.com/Confused), killing 10 enemies grants [Prepare The Woosh!](https://github.com/Technotoad64/Elasidel-Mod/wiki/Buffs-and-Debuffs#buffs-from-other-sources), killing an enemy releases [Crystal Shard](https://terraria.gamepedia.com/Crystal_Storm) projectiles
+| ![]() | **Hades Ink**  | Dropped by [Hades](https://github.com/Technotoad64/Elasidel-Mod/wiki/Olympian-Invasion) | _"Okay, fine, fine. I'm cool. I'm fine."_ | Critical hits inflict Hellenic Flames
+| ![]() | **Shadowflame Hades Ink**  | A Hades Pen and a Shadow Pen | _"A little dark, a little gloomy. And, as always, hey, full of dead people."_ | Critical hits inflict Hellenic Flames and [Shadowflame](https://terraria.gamepedia.com/Shadowflame)
 | ![]() | **Loki's Pen**  | A Grim Pen and a Shadowflame Hades Pen | _"If fighting is sure to result in victory, then you must fight!"_ | Critical hits inflict Hellenic Flames and Shadowflame; killing an enemy grants the player [Rapid Healing](https://terraria.gamepedia.com/Palladium_armor) for 3 seconds and puts the player in stealth, increasing artistic critical chance and damage (taking damage cancels stealth)
-| ![]() | **Living Flame Pen**  | A Living Ocean Pen, 20 [Living Fire Block](https://terraria.gamepedia.com/Living_Fire_Block), and 15 [Hellstone Bars](https://terraria.gamepedia.com/Hellstone_Bar) | _"It's like a heat wave!"_ | Inflicts [On Fire!](https://terraria.gamepedia.com/On_Fire!); critical hits have a 50% chance to release bouncing fireballs
-| ![]() | **Burning Hades Pen**  | A Hades Pen and a Living Flame Pen | _"...And you are wearing his MERCHANDISE?!"_ | Inflicts [Hellenic Flames!](https://github.com/Technotoad64/Elasidel-Mod/wiki/Buffs-and-Debuffs#damaging); critical hits have a 50% chance to release bouncing hellenic fireballs
-| ![]() | **Chlorophyte Pen**  | 12 [Chlorophyte Bars](https://terraria.gamepedia.com/Chlorophyte_Bar) and a [Ballpoint Nib](https://github.com/Technotoad64/Elasidel-Mod/wiki/Crafting-Materials#pre-hardmode) at a Hardmode anvil | _"Reacts to the light"_ | Critical hits release a [Spore Cloud](https://terraria.gamepedia.com/Chlorophyte_Partisan) projectile
-| ![]() | **Glowing Mushroom Pen**  | A Chlorophyte Pen and 20 [Glowing Mushroom](https://terraria.gamepedia.com/Glowing_Mushroom)s at a Pre-Hardmode anvil | _Perfect for low-light conditions_ | Critical hits release a Spore Cloud projectile, having the weapon selected and standing still puts the player in stealth, increasing artistic critical chance and damage (moving cancels stealth); projectile glows dimly
-| ![]() | **Wisp Pen**  | A Chlorophyte Pen and 9 Ectoplasm | _Grim grinning (glowing) ghosts_ | Glows brightly, critical hits release [Spectre Homing Orb](https://terraria.gamepedia.com/Spectre_Mask) projectiles
-| ![]() | **Twilight Pen**  | A Wisp Pen and 10 [Spectoplasm](https://github.com/Technotoad64/Elasidel-Mod/wiki/Crafting-Materials#post-plantera) | _"You've just crossed over into... the Twilight Zone."_ | Critical hits release Twilight Orb projectiles, which persist briefly, dealing damage, and release two Spectre Orb projectiles upon dissipating
-| ![]() | **Infernal Wisp Pen**  | A Wisp Pen and a Living Flame Pen | _"Look into my eyes... Feel the pain of your sins..."_ | Critical hits release bouncing fireballs and Spectre Homing Orbs; player constantly releases homing [Flaming Skulls](https://terraria.gamepedia.com/Book_of_Skulls) while projectile is active
-| ![]() | **Unicorn Wisp Pen**  | A Wisp Pen and a Shifting Pearlsands Pen | _"I wanna be with you..."_ | Glows brightly, critical hits have a 25% chance to inflict [Confused](https://terraria.gamepedia.com/Confused), killing 10 enemies grants [Prepare The Woosh!](https://github.com/Technotoad64/Elasidel-Mod/wiki/Buffs-and-Debuffs#buffs-from-other-sources), killing an enemy releases Crystal Shard projectiles and Spectre Orb projectiles
-| ![]() | **Pixie Pen**  | A Unicorn Wisp Pen and 10 [Pixie Dust](https://terraria.gamepedia.com/Pixie_Dust) | _Clap your hands!_ | Glows brightly, critical hits have a 25% chance to inflict [Confused](https://terraria.gamepedia.com/Confused), killing 10 enemies grants [Prepare The Woosh!](https://github.com/Technotoad64/Elasidel-Mod/wiki/Buffs-and-Debuffs#buffs-from-other-sources), killing an enemy releases Crystal Shard projectiles and Hallowed Orb projectiles, which have a 33% chance to release a [Spectre Life Steal Orb](https://terraria.gamepedia.com/Spectre_Hood) projectile on hit
-| ![]() | **Martian Pen**  | Dropped by [Martian Saucers](https://terraria.gamepedia.com/Martian_Saucer) | _Write your own "Holobook"_ | Critical hits have a 33% chance to release an [Electrosphere](https://terraria.gamepedia.com/Electrosphere_Launcher)
-| ![]() | **Phase Pen**  | A Martian Pen, a Shadow Pen, and 20 [Meteorite Bars](https://terraria.gamepedia.com/Meteorite_Bar) | _Beam me up, Scotty_ | Critical hits have a 33% chance to release a Meteosphere, which act like Electrospheres, but summon a [Meteor](https://terraria.gamepedia.com/Meteor_Staff) on dissipation
-| ![]() | **Living Ocean Pen**  | Dropped by [Duke Fishron](https://terraria.gamepedia.com/Duke_Fishron) | _Watch those ripples..._ | Critical hits release homing [Bubbles](https://terraria.gamepedia.com/Flairon)
-| ![](https://i.imgur.com/M2D46C2.png) | **Living Rainbow Pen**  | A Living Ocean Pen and a Unicorn Wisp Pen | _"And make believe with you..."_ | Critical hits release homing [Bubbles](https://terraria.gamepedia.com/Flairon) and have a 50% chance to release a falling [Star](https://terraria.gamepedia.com/Holy_Arrow); killing an enemy releases Crystal Shard projectiles and Spectre Orb projectiles
-| ![](https://i.imgur.com/1UIVnYV.png) | **Midnight Rainbow Pen**  | A Living Rainbow Pen and 10 [Luminite](https://terraria.gamepedia.com/Luminite_Bar) | _"...and live in harmony, harmony, oh love!"_ | Critical hits release homing [Bubbles](https://terraria.gamepedia.com/Flairon) and have a 50% chance to release a falling [Star](https://terraria.gamepedia.com/Holy_Arrow); killing an enemy releases Crystal Shard, Spectre Orb, and [Rainbow Rod](https://terraria.gamepedia.com/Rainbow_Rod) projectiles |
-</details>
+| ![]() | **Living Flame Ink**  | A Living Ocean Pen, 20 [Living Fire Block](https://terraria.gamepedia.com/Living_Fire_Block), and 15 [Hellstone Bars](https://terraria.gamepedia.com/Hellstone_Bar) | _"It's like a heat wave!"_ | Inflicts [On Fire!](https://terraria.gamepedia.com/On_Fire!); critical hits have a 50% chance to release bouncing fireballs
+| ![]() | **Burning Hades Ink**  | A Hades Pen and a Living Flame Pen | _"...And you are wearing his MERCHANDISE?!"_ | Inflicts [Hellenic Flames!](https://github.com/Technotoad64/Elasidel-Mod/wiki/Buffs-and-Debuffs#damaging); critical hits have a 50% chance to release bouncing hellenic fireballs
+| ![]() | **Chlorophyte Ink**  | 12 [Chlorophyte Bars](https://terraria.gamepedia.com/Chlorophyte_Bar) and a [Ballpoint Nib](https://github.com/Technotoad64/Elasidel-Mod/wiki/Crafting-Materials#pre-hardmode) at a Hardmode anvil | _"Reacts to the light"_ | Critical hits release a [Spore Cloud](https://terraria.gamepedia.com/Chlorophyte_Partisan) projectile
+| ![]() | **Glowing Mushroom Ink**  | A Chlorophyte Pen and 20 [Glowing Mushroom](https://terraria.gamepedia.com/Glowing_Mushroom)s at a Pre-Hardmode anvil | _Perfect for low-light conditions_ | Critical hits release a Spore Cloud projectile, having the weapon selected and standing still puts the player in stealth, increasing artistic critical chance and damage (moving cancels stealth); projectile glows dimly
+| ![]() | **Wisp Ink**  | A Chlorophyte Pen and 9 Ectoplasm | _Grim grinning (glowing) ghosts_ | Glows brightly, critical hits release [Spectre Homing Orb](https://terraria.gamepedia.com/Spectre_Mask) projectiles
+| ![]() | **Twilight Ink**  | A Wisp Pen and 10 [Spectoplasm](https://github.com/Technotoad64/Elasidel-Mod/wiki/Crafting-Materials#post-plantera) | _"You've just crossed over into... the Twilight Zone."_ | Critical hits release Twilight Orb projectiles, which persist briefly, dealing damage, and release two Spectre Orb projectiles upon dissipating
+| ![]() | **Infernal Wisp Ink**  | A Wisp Pen and a Living Flame Pen | _"Look into my eyes... Feel the pain of your sins..."_ | Critical hits release bouncing fireballs and Spectre Homing Orbs; player constantly releases homing [Flaming Skulls](https://terraria.gamepedia.com/Book_of_Skulls) while projectile is active
+| ![]() | **Unicorn Wisp Ink**  | A Wisp Pen and a Shifting Pearlsands Pen | _"I wanna be with you..."_ | Glows brightly, critical hits have a 25% chance to inflict [Confused](https://terraria.gamepedia.com/Confused), killing 10 enemies grants [Prepare The Woosh!](https://github.com/Technotoad64/Elasidel-Mod/wiki/Buffs-and-Debuffs#buffs-from-other-sources), killing an enemy releases Crystal Shard projectiles and Spectre Orb projectiles
+| ![]() | **Pixie Ink**  | A Unicorn Wisp Pen and 10 [Pixie Dust](https://terraria.gamepedia.com/Pixie_Dust) | _Clap your hands!_ | Glows brightly, critical hits have a 25% chance to inflict [Confused](https://terraria.gamepedia.com/Confused), killing 10 enemies grants [Prepare The Woosh!](https://github.com/Technotoad64/Elasidel-Mod/wiki/Buffs-and-Debuffs#buffs-from-other-sources), killing an enemy releases Crystal Shard projectiles and Hallowed Orb projectiles, which have a 33% chance to release a [Spectre Life Steal Orb](https://terraria.gamepedia.com/Spectre_Hood) projectile on hit
+| ![]() | **Martian Ink**  | Dropped by [Martian Saucers](https://terraria.gamepedia.com/Martian_Saucer) | _Write your own "Holobook"_ | Critical hits have a 33% chance to release an [Electrosphere](https://terraria.gamepedia.com/Electrosphere_Launcher)
+| ![]() | **Phase Ink**  | A Martian Pen, a Shadow Pen, and 20 [Meteorite Bars](https://terraria.gamepedia.com/Meteorite_Bar) | _Beam me up, Scotty_ | Critical hits have a 33% chance to release a Meteosphere, which act like Electrospheres, but summon a [Meteor](https://terraria.gamepedia.com/Meteor_Staff) on dissipation
+| ![]() | **Living Ocean Ink**  | Dropped by [Duke Fishron](https://terraria.gamepedia.com/Duke_Fishron) | _Watch those ripples..._ | Critical hits release homing [Bubbles](https://terraria.gamepedia.com/Flairon)
+| ![](https://i.imgur.com/M2D46C2.png) | **Living Rainbow Ink**  | A Living Ocean Pen and a Unicorn Wisp Pen | _"And make believe with you..."_ | Critical hits release homing [Bubbles](https://terraria.gamepedia.com/Flairon) and have a 50% chance to release a falling [Star](https://terraria.gamepedia.com/Holy_Arrow); killing an enemy releases Crystal Shard projectiles and Spectre Orb projectiles
+| ![](https://i.imgur.com/1UIVnYV.png) | **Midnight Rainbow Ink**  | A Living Rainbow Pen and 10 [Luminite](https://terraria.gamepedia.com/Luminite_Bar) | _"...and live in harmony, harmony, oh love!"_ | Critical hits release homing [Bubbles](https://terraria.gamepedia.com/Flairon) and have a 50% chance to release a falling [Star](https://terraria.gamepedia.com/Holy_Arrow); killing an enemy releases Crystal Shard, Spectre Orb, and [Rainbow Rod](https://terraria.gamepedia.com/Rainbow_Rod) projectiles |
 </details>
 
 ### Brushes
@@ -132,9 +122,6 @@ Pigment is consumed differently by each weapon type. While the pigment meter is 
 **Brushes** are artistic weapons based on tools used to draw thick, bold lines or fill in small areas. While held, brushes spawn a nondamaging projectile that follows the cursor at high speed. When used with left-click, this projectile leaves behind a damaging trail, consuming pigment in the process. When used with right-click, the projectile treats lines drawn by pencils as if they were solid blocks. 
 
 <details>
-
-<details>
-<summary>Ink-Based</summary> 
 
 | Image  | Name | Obtaining | Notes | Tooltip | Projectile | Fluidity | Permanence | Setting Time |
 | :----: | :--: | --------- | :---: | ------- | :--------: | -------- | ---------- | ------------ |
@@ -160,11 +147,6 @@ Pigment is consumed differently by each weapon type. While the pigment meter is 
 | ![]() | **Ferrous Highlighter**  | A Porous Nib and 15 [Ferrous Sulfate](https://github.com/Technotoad64/Elasidel-Mod/wiki/Banes#bane-list) | | | | Medium | Medium | Low |
 | ![]() | **Subzero Highlighter**  | A Porous Nib and 15 [Liquid Air](https://github.com/Technotoad64/Elasidel-Mod/wiki/Banes#bane-list) | | | | Medium | Medium | Low |
 | ![]() | **Hydrochloric Highlighter**  | A Porous Nib and 15 [Hydrochloric Acid](https://github.com/Technotoad64/Elasidel-Mod/wiki/Banes#bane-list) | | | | Medium | Medium | Low |
-</details>
-
-#### Paint-Based
-<details>
-
 | Image  | Name | Obtaining | Other | Tooltip | Projectile | Fluidity | Permanence | Setting Time |
 | :----: | :--: | --------- | :---: | ------- | :--------: | -------- | ---------- | ------------ |
 | ![]() | **Ochre Flat**  | Crafted with [Topaz](https://terraria.gamepedia.com/Topaz), [Amber](https://terraria.gamepedia.com/Amber), Citrine, and [Copper Bars](https://terraria.gamepedia.com/Copper_Bar) | | | ![](https://i.imgur.com/UIKDfCR.png) | Medium | Medium | Medium
@@ -192,44 +174,6 @@ Pigment is consumed differently by each weapon type. While the pigment meter is 
 | ![](https://i.imgur.com/oPQfI5q.png) | **Fonte Gaia** | Crafted with a True Excalibrush and a True Night's Shade | | | ![]() | High | High | High
 | ![](https://i.imgur.com/ADkaHL6.png) | **Van Ghost's Round** | Dropped by [Van Ghost](https://github.com/Technotoad64/Jon-gedel-Nu-telkoltak-Mod/wiki/Bosses#van-ghost) | Projectile passes through solid blocks | | ![]() | High | Low | Medium
 </details>
-
-#### Pastel-Based
-<details>
-
-| Image  | Name | Obtaining | Other | Tooltip | Projectile | Fluidity | Permanence | Setting Time |
-| :----: | :--: | --------- | :---: | ------- | :--------: | -------- | ---------- | ------------ |
-| ![]() | **Carnauba Crayon**  | 12 [Carnauba Wax](https://github.com/Technotoad64/Elasidel-Mod/wiki/Crafting-Materials#pre-boss) | | | | Low | Medium | Medium |
-| ![]() | **Red Shellac Crayon**  | [Red Husk](https://terraria.gamepedia.com/Red_Husk) | | | | Low | Medium | Medium |
-| ![]() | **Cyan Shellac Crayon**  | [Cyan Husk](https://terraria.gamepedia.com/Cyan_Husk) | | | | Low | Medium | Medium |
-| ![]() | **Violet Shellac Crayon**  | [Violet Husk](https://terraria.gamepedia.com/Violet_Husk) | | | | Low | Medium | Medium |
-| ![]() | **Beeswax Crayon**  | 14 [Bee Wax](https://terraria.gamepedia.com/Bee_Wax) | Trail steadily releases Bees | | | Low | Medium |
-| ![]() | **Paraffin Crayon**  | [Paraffin](https://github.com/Technotoad64/Elasidel-Mod/wiki/Crafting-Materials#post-boss) | | | | Low | Medium | Medium |Medium |
-</details>
-</details>
-
-### Rollers
-
-**Rollers** coat the ground with a layer of pigment that deals damage to enemies that stand in it. A roller's primary projectile behaves like a sleeper yoyo, with the secondary projectiles falling to the ground and persisting. (Primary projectiles go through platforms, while the secondary projectiles do not.)
-
-<details>
-
-| Image  | Name | Obtaining | Other | Tooltip | Projectile | Fluidity | Permanence | Setting Time |
-| :----: | :--: | --------- | :---: | ------- | :--------: | -------- | ---------- | ------------ |
-| ![]() | **Carbon Roller** | Petroleum and a [Paint Roller](https://terraria.gamepedia.com/Paint_Roller) | | _"Woomy!"_ | | Medium | Low | High |
-</details>
-
-### Sprayers
-
-**Sprayers** create a lingering cloud of spray that coats enemies to do damage and inflict debuffs. The cloud of spray starts at the player's location, extending towards the cursor. The individual projectiles in the cloud dissipate after a certain number of enemies are hit, instead of over time.
-
-<details>
-
-| Image  | Name | Obtaining | Applies | Projectile |
-| :----: | :--: | --------- | :-----: | :--------: |
-| ![]() | **Silver-Noise Spray**  | Noise Box (Gray) at a Pre-Hardmode anvil | [Slow](https://terraria.gamepedia.com/Slow) |
-| ![]() | **Electrostatic**  | TBA | [TBA](https://github.com/Technotoad64/Jon-gedel-Nu-telkoltak-Mod/wiki/Buffs-and-Debuffs#debuffs) |
-| ![](https://i.imgur.com/AhmWZ7o.png) | **Whiteout**  | Has a 23.75% chance of being dropped by [Ice Mimics](https://terraria.gamepedia.com/Mimic) | [Blinding Blizzard](https://github.com/Technotoad64/Jon-gedel-Nu-telkoltak-Mod/wiki/Buffs-and-Debuffs#debuffs) |
-| ![](https://i.imgur.com/PiTz7oK.png) | **Skeletron Primer**  | 20 [Souls of Fright](https://terraria.gamepedia.com/Soul_of_Fright), 18 [Hallowed Bars](https://terraria.gamepedia.com/Hallowed_Bar), and 15 [Wire](https://terraria.gamepedia.com/Wire) | [Primer](https://github.com/Technotoad64/Jon-gedel-Nu-telkoltak-Mod/wiki/Buffs-and-Debuffs#debuffs) |
 </details>
 </details>
 </details>
