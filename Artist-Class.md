@@ -51,7 +51,7 @@ Pigment is consumed differently by each weapon type. While the pigment meter is 
 | ![]() | **Titanium Pen**  |  |  |
 | ![]() | **Hallowed Pen**  |  |  |
 | ![](https://i.imgur.com/1HnwRq0.png) | **Spooky Pencil**  | Crafted with 12 [Spooky Wood](https://terraria.gamepedia.com/Spooky_Wood) | _Words are the scariest thing_ | ![](https://i.imgur.com/5snHMof.png)
-| ![]() | **Yew-Wood Pencil¹**  | Crafted with 12 [Yew-Wood](https://thoriummod.gamepedia.com/Yew-Wood) and 5 [Unholy Shards](https://thoriummod.gamepedia.com/Unholy_Shards) | _For precise language_| ![]()
+| ![]() | **Yew Wood Pencil¹**  | Crafted with 12 [Yew Wood](https://thoriummod.gamepedia.com/Yew_Wood) and 5 [Unholy Shards](https://thoriummod.gamepedia.com/Unholy_Shards) | _For precise language_| ![]()
 | ![]() | **Elderbark Pencil²**  | Crafted with 12 [Elderbark](https://spiritmod.gamepedia.com/Elderbark) and 5 [Enchanted Leaves](https://spiritmod.gamepedia.com/Enchanted_Leaf) | _For natural language_ | ![]()
 | ![]() | **Duskwood Pencil²**  | Crafted with 12 [Duskwood](https://spiritmod.gamepedia.com/Duskwood) and 5 [Spirit Bars](https://spiritmod.gamepedia.com/Spirit_Bar) | _For spirited language_ | ![]()
 | ![]() | **Flame Wood Pencil³**  | Crafted with 12 [Flame Wood](https://sacredtools.gamepedia.com/Flame_Wood) and 5 [Flarium Crystals](https://sacredtools.gamepedia.com/Flarium_Crystal) | _For fiery language_ | ![]()
