@@ -150,10 +150,11 @@ Pigment is consumed differently by each weapon type. While the pigment meter is 
 ## Pigments
 <details>
 
-<summary>Liquid Pigments</summary>
+<summary>List of Pigments</summary>
 
 | Image  | Name | Obtaining | Tooltip | Notes | Projectile |
 | :----: | :--: | --------- | ------- | ----- | :--------: |
+| ![](https://imgur.com/mt3We2u.png) ![](https://imgur.com/UB1pnRJ.png) ![](https://imgur.com/DSEkMQK.png) ![](https://i.imgur.com/ALTwIAG.png) ![](https://i.imgur.com/8rQI3e2.png) ![](https://i.imgur.com/32k1W6H.png) ![](https://i.imgur.com/y8VkTcV.png) ![](https://i.imgur.com/wHLZJrK.png) ![](https://i.imgur.com/jttWnkB.png) ![](https://i.imgur.com/c87fmaj.png) ![](https://i.imgur.com/bwdiDlB.png) ![](https://i.imgur.com/QHjBwmD.png) ![](https://i.imgur.com/yPRSRb5.png) ![](https://i.imgur.com/unvMWDo.png) ![](https://i.imgur.com/jpuN8Tk.png) | **Basic Inks**  | Crafted from the matching [Dye](https://terraria.fandom.com/wiki/Dyes) at a [Dye Vat](https://terraria.fandom.com/wiki/Dye_Vat) | All basic inks have the same stats |
 | ![]() | **Alizarine Ink**  | TBA |  | _Alizarin adds attractive crimson coloration_ |
 | ![]() | **Stark's Ink**  | TBA |  | _Sufficient sulfate of indigo is iridescent_ |
 | ![](https://i.imgur.com/OCk27F4.png) | **Reflective Ink**  | A Basic Black Ballpoint and 8 [Diamonds](https://terraria.gamepedia.com/Diamond) | _Not as dark, but has a nice sheen_ |
