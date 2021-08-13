@@ -5,7 +5,7 @@ The artist class is fragile but highly effective from behind cover and against c
 
 **Pigment**: Pigment is a resource that artistic weapons consume during use. When depleted, artistic weapons can’t be used again until it has been refilled. Pigment does not naturally regenerate.
 The current supply is shown by a vertical violet bar behind the player. 
-All players have 100 maximum pigment, which can’t be increased inherently. (There is no Mana Star or Heart Crystal equivalent.) Maximum pigment can still be increased by buffs and equipment.
+All players have 1000 maximum pigment, which can’t be increased inherently. (There is no Mana Star or Heart Crystal equivalent.) Maximum pigment can still be increased by buffs and equipment.
 Pigment is consumed differently by each weapon type. While the pigment meter is not full, the player has a buff, "New Page". Right-clicking the buff to cancel it removes all artistic projectiles on screen and completely refills the pigment meter.
 
 ## Weapons
@@ -117,7 +117,6 @@ Pigment is consumed differently by each weapon type. While the pigment meter is 
 
 | Image  | Name | Obtaining | Notes | Projectile |
 | :----: | :--: | --------- | ----- | :--------: |
-| ![]() | **India Ink Brush**  | TBA |
 | ![](https://i.imgur.com/Qu3wh3D.png) | **Fude Pen** | Sold by Traveling Merchant | _A strange hybrid of pen and brush_ |
 | ![]() | **Possessed Pen** | TBA | While held, automatically seeks out highest-health enemy within 100 tiles, returns to player, and repeats the process | _Has a mind of its own_ |
 | ![](https://i.imgur.com/3rfKdEd.png) | **Mummy-Wrapped Wax-Pen** | 1 Titanium/Adamantine Pen and 1 Forbidden Fragment |  |
@@ -125,26 +124,12 @@ Pigment is consumed differently by each weapon type. While the pigment meter is 
 | ![]() | **Flaming Quill**  | A [Fire Feather](https://terraria.gamepedia.com/Fire_Feather) and a [Silver or Tungsten Nib](https://github.com/Technotoad64/Elasidel-Mod/wiki/Crafting-Materials#pre-hardmode) |
 | ![]() | **Bony Quill**  | A [Bone Feather](https://terraria.gamepedia.com/Bone_Feather) and a [Silver or Tungsten Nib](https://github.com/Technotoad64/Elasidel-Mod/wiki/Crafting-Materials#pre-hardmode) | 
 | ![]() | **Frozen Quill**  | An [Ice Feather](https://terraria.gamepedia.com/Ice_Feather) and a [Silver or Tungsten Nib](https://github.com/Technotoad64/Elasidel-Mod/wiki/Crafting-Materials#pre-hardmode) | 
-| ![]() | **Bee-Wing Quill**  | A [Tattered Bee Wing](https://terraria.gamepedia.com/Tattered_Bee_Wing) and a [Silver or Tungsten Nib](https://github.com/Technotoad64/Elasidel-Mod/wiki/Crafting-Materials#pre-hardmode) |
-| ![]() | **Black Fairy Quill**  | [Black Fairy Dust](https://terraria.gamepedia.com/Black_Fairy_Dust) and a [Silver or Tungsten Nib](https://github.com/Technotoad64/Elasidel-Mod/wiki/Crafting-Materials#pre-hardmode) | 
-| ![]() | **Vampiric Quill**  | A [Broken Bat Wing](https://terraria.gamepedia.com/Broken_Bat_Wing) and a [Silver or Tungsten Nib](https://github.com/Technotoad64/Elasidel-Mod/wiki/Crafting-Materials#pre-hardmode) | 
-| ![]() | **Butterfly Quill**  | [Butterfly Dust](https://terraria.gamepedia.com/Butterfly_Dust) and a [Silver or Tungsten Nib](https://github.com/Technotoad64/Elasidel-Mod/wiki/Crafting-Materials#pre-hardmode) | 
-| ![]() | **Spooky Quill**  | A [Spooky Twig](https://terraria.gamepedia.com/Spooky_Twig) and a [Silver or Tungsten Nib](https://github.com/Technotoad64/Elasidel-Mod/wiki/Crafting-Materials#pre-hardmode) |
 | ![](https://i.imgur.com/2S6YTWy.png) | **Cursed Highlighter**  | A Porous Nib, 20 [Cursed Flame](https://terraria.gamepedia.com/Cursed_Flame), and 15 [Souls of Night](https://terraria.gamepedia.com/Soul_of_Night) |
 | ![](https://i.imgur.com/Rq4FrC7.png) | **Ichor Highlighter**  | A Porous Nib, 20 [Ichor](https://terraria.gamepedia.com/Ichor), and 15 [Souls of Night](https://terraria.gamepedia.com/Soul_of_Night) |
 | ![]() | **Permanent Marker**  | TBA |
 </details>
 </details>
 </details>
-</details>
-
-## Potions
-<details>
-
-| Image  | Name | Effect | Obtaining | Buff Name |
-| :----: | :--: | ------ | --------- | :-------: |
-| ![]() | **Rainbow Crystal** | Permanently increases maximum Imagination | 3 Fallen Stars and 5 Cloud by hand | N/A |
-| ![]() | **Silverpoint Potion** | 30% increased stroke length and 30% increased damage for scribblers; scribbler projectiles move at double speed | A [Silverfish](https://github.com/Technotoad64/Elasidel-Mod/wiki/Forgotten#pre-hardmode-1), a [Graycho](https://github.com/Technotoad64/Elasidel-Mod/wiki/Crafting-Materials#pre-hardmode), and a [Bottled Water](https://terraria.gamepedia.com/Bottled_Water) at a [Placed Bottle](https://terraria.gamepedia.com/Bottle_(crafting_station))/[Alchemy Table](https://terraria.gamepedia.com/Alchemy_Table) | [Silverpoint](https://github.com/Technotoad64/Elasidel-Mod/wiki/Buffs-and-Debuffs#buffs-from-potions) |
 </details>
 
 ## Pigments
