@@ -11,6 +11,8 @@ While the ink meter is not full, the player has a buff, "New Page". Right-clicki
 ## Weapons
 <details>
 
+<summary>List of weapons</summary> 
+
 ### Styli
 
 **Styli** (singular: stylus) are artistic weapons based on tools used to carve lines into surfaces. While held, styli spawn a projectile that follows the cursor at high speed, dealing damage to enemies on contact. Styli do not consume ink.
@@ -23,14 +25,14 @@ While the ink meter is not full, the player has a buff, "New Page". Right-clicki
 | :----: | :--: | --------- | ----- | :--------: |
 | ![](https://i.imgur.com/r97Um5y.png) | **Wooden Stylus**  | Crafted with 12 [Wood](https://terraria.gamepedia.com/Wood) | | ![](https://i.imgur.com/c7j3Ibc.png) |
 | ![](https://i.imgur.com/QToabH8.png) | **Pine Stylus**  | Crafted with 12 [Pine Tree Block](https://terraria.gamepedia.com/Pine_Tree_Block)s | | ![](https://i.imgur.com/tClq3TT.png) |
-| ![]() | **Pumpkin Stylus**  | Crafted with 12 [Pumpkin](https://terraria.gamepedia.com/Pumpkin) | _Smells like pie_ | ![]() ![]() |
-| ![](https://i.imgur.com/1czYFIt.png) | **Palm Stylus**  | Crafted with 12 [Palm Wood](https://terraria.gamepedia.com/Palm_Wood) | _"Firmly grasp it!"_ | ![](https://i.imgur.com/Q8YpNVe.png)
-| ![]() | **Cactus Stylus**  | Crafted with 12 [Cactus](https://terraria.gamepedia.com/Cactus) and 5 [Iron](https://terraria.gamepedia.com/Cactus)/[Lead](https://terraria.gamepedia.com/Lead_Bar) Bars | _For masochists_ |
-| ![]() | **Rich Mahogany Stylus**  | Crafted with 12 [Rich Mahogany](https://terraria.gamepedia.com/Rich_Mahogany) | _Sustainably sourced_ | ![](https://i.imgur.com/oJgrevB.png)
-| ![]() | **Mushroom Stylus**  | Crafted with 12 [Glowing Mushroom](https://terraria.gamepedia.com/Glowing_Mushroom) | _Good for low light_ | ![](https://i.imgur.com/pItSnuT.png) |
-| ![]() | **Boreal Stylus**  | Crafted with 12 [Boreal Wood](https://terraria.gamepedia.com/Boreal_Wood) | _The eraser is also wooden_ | ![](https://i.imgur.com/yWRBgV5.png)
-| ![]() | **Ebonwood Stylus**  | Crafted with 12 [Ebonwood](https://terraria.gamepedia.com/Ebonwood) | _For writing in cursive_ | ![](https://i.imgur.com/Jd4dZIt.png)
-| ![]() | **Shadewood Stylus**  | Crafted with 12 [Shadewood](https://terraria.gamepedia.com/Shadewood) | _For shading_ | ![](https://i.imgur.com/2SunOta.png)
+| ![]() | **Pumpkin Stylus**  | Crafted with 12 [Pumpkin](https://terraria.gamepedia.com/Pumpkin) | | ![]() ![]() |
+| ![](https://i.imgur.com/1czYFIt.png) | **Palm Stylus**  | Crafted with 12 [Palm Wood](https://terraria.gamepedia.com/Palm_Wood) | | ![](https://i.imgur.com/Q8YpNVe.png)
+| ![]() | **Cactus Stylus**  | Crafted with 12 [Cactus](https://terraria.gamepedia.com/Cactus) and 5 [Iron](https://terraria.gamepedia.com/Cactus)/[Lead](https://terraria.gamepedia.com/Lead_Bar) Bars | |
+| ![]() | **Rich Mahogany Stylus**  | Crafted with 12 [Rich Mahogany](https://terraria.gamepedia.com/Rich_Mahogany) | | ![](https://i.imgur.com/oJgrevB.png)
+| ![]() | **Mushroom Stylus**  | Crafted with 12 [Glowing Mushroom](https://terraria.gamepedia.com/Glowing_Mushroom) | | ![](https://i.imgur.com/pItSnuT.png) |
+| ![]() | **Boreal Stylus**  | Crafted with 12 [Boreal Wood](https://terraria.gamepedia.com/Boreal_Wood) | | ![](https://i.imgur.com/yWRBgV5.png)
+| ![]() | **Ebonwood Stylus**  | Crafted with 12 [Ebonwood](https://terraria.gamepedia.com/Ebonwood) | | ![](https://i.imgur.com/Jd4dZIt.png)
+| ![]() | **Shadewood Stylus**  | Crafted with 12 [Shadewood](https://terraria.gamepedia.com/Shadewood) | | ![](https://i.imgur.com/2SunOta.png)
 | ![](https://i.imgur.com/DaynFAJ.png) | **Copper Stylus**  | Crafted with 8 [Copper Bars](https://terraria.gamepedia.com/Copper_Bar) at an Anvil | | |
 | ![](https://i.imgur.com/Ut07WxT.png) | **Tin Stylus**  | Crafted with 8 [Tin Bars](https://terraria.gamepedia.com/Tin_Bar) at an Anvil | | |
 | ![](https://i.imgur.com/oBmz2yH.png) | **Iron Stylus**  | Crafted with 8 [Iron Bars](https://terraria.gamepedia.com/Iron_Bar) at an Anvil | | |
@@ -39,7 +41,7 @@ While the ink meter is not full, the player has a buff, "New Page". Right-clicki
 | ![](https://i.imgur.com/2swet1L.png) | **Tungsten Stylus** | Crafted with 8 [Tungsten Bars](https://terraria.gamepedia.com/Tungsten_Bar) at an Anvil | | |
 | ![](https://i.imgur.com/JdDgArI.png) | **Gold Stylus**  | Crafted with 8 [Gold Bars](https://terraria.gamepedia.com/Gold_Bar) at an Anvil | | |
 | ![](https://i.imgur.com/XEJSjkv.png) | **Platinum Stylus**  | Crafted with 8 [Platinum Bars](https://terraria.gamepedia.com/Platinum_Bar) at an Anvil | | |
-| ![](https://i.imgur.com/XdDXNne.png) | **Dynasty Stylus**  | Crafted with 12 [Dynasty Wood](https://terraria.gamepedia.com/Dynasty_Wood) | _For the fanciest kakikomi_ | ![](https://i.imgur.com/jEUhW53.png)
+| ![](https://i.imgur.com/XdDXNne.png) | **Dynasty Stylus**  | Crafted with 12 [Dynasty Wood](https://terraria.gamepedia.com/Dynasty_Wood) | | ![](https://i.imgur.com/jEUhW53.png)
 | ![](https://i.imgur.com/ULfUBQq.png) | **Pearlwood Stylus** | Crafted with 12 [Pearlwood](https://terraria.gamepedia.com/Pearlwood) | | ![](https://i.imgur.com/J4rtYdU.png) |
 | ![](https://i.imgur.com/1HnwRq0.png) | **Spooky Stylus**  | Crafted with 12 [Spooky Wood](https://terraria.gamepedia.com/Spooky_Wood) | | ![](https://i.imgur.com/5snHMof.png)
 | ![]() | **Yew Wood Stylus**  | Crafted with 12 [Yew Wood](https://thoriummod.gamepedia.com/Yew_Wood) | | ![]()
@@ -171,8 +173,6 @@ While the ink meter is not full, the player has a buff, "New Page". Right-clicki
 | ![](https://i.imgur.com/2S6YTWy.png) | **Eldritch Chisel-Tip**  | 15 [Souls of Night](https://terraria.gamepedia.com/Soul_of_Night) | *"For a wiccan whiteboard"* |
 | ![]() | **Felt-Tip Marker**  | TBA |
 </details>
-</details>
-
 
 ### Pails
 
@@ -191,7 +191,6 @@ While the ink meter is not full, the player has a buff, "New Page". Right-clicki
 | ![]() | **Betsy’s Belch**  | Dropped by Betsy |
 | ![]() | **Super Sparkler**  | Dropped by the Empress of Light |
 | ![]() | **Rainbow Disaster**  | From 18 Ionic Fragments at an Ancient Manipulator |
-</details>
 </details>
 </details>
 
