@@ -11,6 +11,51 @@ Pigment is consumed differently by each weapon type. While the pigment meter is 
 ## Weapons
 <details>
 
+### Styli
+
+**Styli** (singular: stylus) are artistic weapons based on tools used to carve lines into surfaces. While held, styli spawn a projectile that follows the cursor at high speed, dealing damage to enemies on contact. Styli do not consume pigment.
+
+<details>
+
+<summary>List of pencils</summary> 
+
+| Image  | Name | Obtaining | Notes | Projectile |
+| :----: | :--: | --------- | ----- | :--------: |
+| ![](https://i.imgur.com/r97Um5y.png) | **Wooden Stylus**  | Crafted with 12 [Wood](https://terraria.gamepedia.com/Wood) | | ![](https://i.imgur.com/c7j3Ibc.png) |
+| ![](https://i.imgur.com/QToabH8.png) | **Pine Stylus**  | Crafted with 12 [Pine Tree Block](https://terraria.gamepedia.com/Pine_Tree_Block)s | _Smells like pine_ | ![](https://i.imgur.com/tClq3TT.png) |
+| ![]() | **Pumpkin Stylus**  | Crafted with 12 [Pumpkin](https://terraria.gamepedia.com/Pumpkin) | _Smells like pie_ | ![]() ![]() |
+| ![](https://i.imgur.com/1czYFIt.png) | **Palm Stylus**  | Crafted with 12 [Palm Wood](https://terraria.gamepedia.com/Palm_Wood) | _"Firmly grasp it!"_ | ![](https://i.imgur.com/Q8YpNVe.png)
+| ![](https://i.imgur.com/WZURbWU.png) | **Cactus Stylus**  | Crafted with 12 [Cactus](https://terraria.gamepedia.com/Cactus) and 5 [Iron](https://terraria.gamepedia.com/Cactus)/[Lead](https://terraria.gamepedia.com/Lead_Bar) Bars | _For masochists_ |
+| ![](https://i.imgur.com/cdHuzdN.png) | **Rich Mahogany Stylus**  | Crafted with 12 [Rich Mahogany](https://terraria.gamepedia.com/Rich_Mahogany) | _Sustainably sourced_ | ![](https://i.imgur.com/oJgrevB.png)
+| ![](https://i.imgur.com/d7txOou.png) | **Mushroom Stylus**  | Crafted with 12 [Glowing Mushroom](https://terraria.gamepedia.com/Glowing_Mushroom) | _Good for low light_ | ![](https://i.imgur.com/pItSnuT.png) |
+| ![](https://i.imgur.com/6Pimxcn.png) | **Boreal Stylus**  | Crafted with 12 [Boreal Wood](https://terraria.gamepedia.com/Boreal_Wood) | _The eraser is also wooden_ | ![](https://i.imgur.com/yWRBgV5.png)
+| ![](https://i.imgur.com/yCUDujI.png) | **Ebonwood Stylus**  | Crafted with 12 [Ebonwood](https://terraria.gamepedia.com/Ebonwood) | _For writing in cursive_ | ![](https://i.imgur.com/Jd4dZIt.png)
+| ![](https://i.imgur.com/DAgqAgU.png) | **Shadewood Stylus**  | Crafted with 12 [Shadewood](https://terraria.gamepedia.com/Shadewood) | _For shading_ | ![](https://i.imgur.com/2SunOta.png)
+| ![](https://i.imgur.com/DaynFAJ.png) | **Copper Stylus**  | Crafted with 8 [Copper Bars](https://terraria.gamepedia.com/Copper_Bar) at an Anvil | | |
+| ![](https://i.imgur.com/Ut07WxT.png) | **Tin Stylus**  | Crafted with 8 [Tin Bars](https://terraria.gamepedia.com/Tin_Bar) at an Anvil | | |
+| ![](https://i.imgur.com/oBmz2yH.png) | **Iron Stylus**  | Crafted with 8 [Iron Bars](https://terraria.gamepedia.com/Iron_Bar) at an Anvil | | |
+| ![](https://i.imgur.com/sCt0e42.png) | **Lead Stylus**  | Crafted with 8 [Lead Bars](https://terraria.gamepedia.com/Lead_Bar) at an Anvil | | |
+| ![](https://i.imgur.com/DbJXPfp.png) | **Silver Stylus**  | Crafted with 8 [Silver Bars](https://terraria.gamepedia.com/Silver_Bar) at an Anvil | | |
+| ![](https://i.imgur.com/2swet1L.png) | **Tungsten Stylus** | Crafted with 8 [Tungsten Bars](https://terraria.gamepedia.com/Tungsten_Bar) at an Anvil | | |
+| ![](https://i.imgur.com/JdDgArI.png) | **Gold Stylus**  | Crafted with 8 [Gold Bars](https://terraria.gamepedia.com/Gold_Bar) at an Anvil | | |
+| ![](https://i.imgur.com/XEJSjkv.png) | **Platinum Stylus**  | Crafted with 8 [Platinum Bars](https://terraria.gamepedia.com/Platinum_Bar) at an Anvil | | |
+| ![](https://i.imgur.com/XdDXNne.png) | **Dynasty Stylus**  | Crafted with 12 [Dynasty Wood](https://terraria.gamepedia.com/Dynasty_Wood) | _For the fanciest kakikomi_ | ![](https://i.imgur.com/jEUhW53.png)
+| ![](https://i.imgur.com/ULfUBQq.png) | **Pearlwood Stylus** | Crafted with 12 [Pearlwood](https://terraria.gamepedia.com/Pearlwood) | _Complete with pearl-white eraser_ | ![](https://i.imgur.com/J4rtYdU.png) |
+| ![](https://i.imgur.com/1HnwRq0.png) | **Spooky Stylus**  | Crafted with 12 [Spooky Wood](https://terraria.gamepedia.com/Spooky_Wood) | _Words are the scariest thing_ | ![](https://i.imgur.com/5snHMof.png)
+| ![]() | **Yew Wood Stylus**  | Crafted with 12 [Yew Wood](https://thoriummod.gamepedia.com/Yew_Wood) | _For precise language_| ![]()
+| ![]() | **Elderbark Stylus²**  | Crafted with 12 [Elderbark](https://spiritmod.gamepedia.com/Elderbark) | _For natural language_ | ![]()
+| ![]() | **Duskwood Stylus²**  | Crafted with 12 [Duskwood](https://spiritmod.gamepedia.com/Duskwood) and 5 [Spirit Bars](https://spiritmod.gamepedia.com/Spirit_Bar) | _For spirited language_ | ![]()
+| ![]() | **Flame Wood Stylus³**  | Crafted with 12 [Flame Wood](https://sacredtools.gamepedia.com/Flame_Wood) and 5 [Flarium Crystals](https://sacredtools.gamepedia.com/Flarium_Crystal) | _For fiery language_ | ![]()
+| ![]() | **Feather Stylus**  | Crafted with 10 [Wood](https://terraria.gamepedia.com/Wood), 5 [Iron](https://terraria.gamepedia.com/Iron_Bar)/[Lead](https://terraria.gamepedia.com/Lead_Bar) Bars, and 5 [Feathers](https://terraria.gamepedia.com/Feathers) | | ![]() ![]() |
+
+¹This item is dependent on [Thorium](http://thoriummod.gamepedia.com) Mod
+
+²This item is dependent on [Spirit](http://spiritmod.gamepedia.com) Mod
+
+³This item is dependent on [SacredTools](http://sacredtools.gamepedia.com) Mod
+
+</details>
+
 ### Pencils
 
 **Pencils** are artistic weapons based on tools used to draw thin, preliminary lines. While held, pencils spawn a projectile that follows the cursor at high speed, dealing damage to enemies on contact. When used with left-click, this projectile leaves behind a non-damaging trail that interacts with Brushes and Buckets. When used with right-click, the projectile erases the trail instead. Pencils do not consume pigment.
@@ -31,17 +76,17 @@ Pigment is consumed differently by each weapon type. While the pigment meter is 
 | ![](https://i.imgur.com/6Pimxcn.png) | **Boreal Pencil**  | Crafted with 12 [Boreal Wood](https://terraria.gamepedia.com/Boreal_Wood) | _The eraser is also wooden_ | ![](https://i.imgur.com/yWRBgV5.png)
 | ![](https://i.imgur.com/yCUDujI.png) | **Ebonwood Pencil**  | Crafted with 12 [Ebonwood](https://terraria.gamepedia.com/Ebonwood) | _For writing in cursive_ | ![](https://i.imgur.com/Jd4dZIt.png)
 | ![](https://i.imgur.com/DAgqAgU.png) | **Shadewood Pencil**  | Crafted with 12 [Shadewood](https://terraria.gamepedia.com/Shadewood) | _For shading_ | ![](https://i.imgur.com/2SunOta.png)
+| ![](https://i.imgur.com/DaynFAJ.png) | **Copper Pencil**  | Crafted with 8 [Copper Bars](https://terraria.gamepedia.com/Copper_Bar) at an Anvil | | |
+| ![](https://i.imgur.com/Ut07WxT.png) | **Tin Pencil**  | Crafted with 8 [Tin Bars](https://terraria.gamepedia.com/Tin_Bar) at an Anvil | | |
+| ![](https://i.imgur.com/oBmz2yH.png) | **Iron Pencil**  | Crafted with 8 [Iron Bars](https://terraria.gamepedia.com/Iron_Bar) at an Anvil | | |
+| ![](https://i.imgur.com/sCt0e42.png) | **Lead Pencil**  | Crafted with 8 [Lead Bars](https://terraria.gamepedia.com/Lead_Bar) at an Anvil | | |
+| ![](https://i.imgur.com/DbJXPfp.png) | **Silver Pencil**  | Crafted with 8 [Silver Bars](https://terraria.gamepedia.com/Silver_Bar) at an Anvil | | |
+| ![](https://i.imgur.com/2swet1L.png) | **Tungsten Pencil** | Crafted with 8 [Tungsten Bars](https://terraria.gamepedia.com/Tungsten_Bar) at an Anvil | | |
+| ![](https://i.imgur.com/JdDgArI.png) | **Gold Pencil**  | Crafted with 8 [Gold Bars](https://terraria.gamepedia.com/Gold_Bar) at an Anvil | | |
+| ![](https://i.imgur.com/XEJSjkv.png) | **Platinum Pencil**  | Crafted with 8 [Platinum Bars](https://terraria.gamepedia.com/Platinum_Bar) at an Anvil | | |
 | ![](https://i.imgur.com/XdDXNne.png) | **Dynasty Pencil**  | Crafted with 12 [Dynasty Wood](https://terraria.gamepedia.com/Dynasty_Wood) | _For the fanciest kakikomi_ | ![](https://i.imgur.com/jEUhW53.png)
-| ![]() | **Obsidiscribe**  |  |  |
 | ![](https://i.imgur.com/TQnN1l3.png) | **Mechanical Pencil**  | Dropped by the Wall of Flesh |  |
 | ![](https://i.imgur.com/ULfUBQq.png) | **Pearlwood Pencil** | Crafted with 12 [Pearlwood](https://terraria.gamepedia.com/Pearlwood) | _Complete with pearl-white eraser_ | ![](https://i.imgur.com/J4rtYdU.png) |
-| ![]() | **Cobalt Pen**  |  |  |
-| ![]() | **Palladium Pen**  |  |  |
-| ![]() | **Mythril Pen**  |  |  |
-| ![]() | **Orichalcum Pen**  |  |  |
-| ![]() | **Adamantite Pen**  |  |  |
-| ![]() | **Titanium Pen**  |  |  |
-| ![]() | **Hallowed Pen**  |  |  |
 | ![](https://i.imgur.com/1HnwRq0.png) | **Spooky Pencil**  | Crafted with 12 [Spooky Wood](https://terraria.gamepedia.com/Spooky_Wood) | _Words are the scariest thing_ | ![](https://i.imgur.com/5snHMof.png)
 | ![]() | **Yew Wood Pencil¹**  | Crafted with 12 [Yew Wood](https://thoriummod.gamepedia.com/Yew_Wood) and 5 [Unholy Shards](https://thoriummod.gamepedia.com/Unholy_Shards) | _For precise language_| ![]()
 | ![]() | **Elderbark Pencil²**  | Crafted with 12 [Elderbark](https://spiritmod.gamepedia.com/Elderbark) and 5 [Enchanted Leaves](https://spiritmod.gamepedia.com/Enchanted_Leaf) | _For natural language_ | ![]()
@@ -109,15 +154,14 @@ Pigment is consumed differently by each weapon type. While the pigment meter is 
 
 | Image  | Name | Obtaining | Notes | Projectile |
 | :----: | :--: | --------- | ----- | :--------: |
-| ![](https://i.imgur.com/DaynFAJ.png) | **Copper Pen**  | Crafted with 8 [Copper Bars](https://terraria.gamepedia.com/Copper_Bar) at an Anvil | | |
-| ![](https://i.imgur.com/Ut07WxT.png) | **Tin Pen**  | Crafted with 8 [Tin Bars](https://terraria.gamepedia.com/Tin_Bar) at an Anvil | | |
-| ![](https://i.imgur.com/oBmz2yH.png) | **Iron Pen**  | Crafted with 8 [Iron Bars](https://terraria.gamepedia.com/Iron_Bar) at an Anvil | | |
-| ![](https://i.imgur.com/sCt0e42.png) | **Lead Pen**  | Crafted with 8 [Lead Bars](https://terraria.gamepedia.com/Lead_Bar) at an Anvil | | |
-| ![](https://i.imgur.com/DbJXPfp.png) | **Silver Pen**  | Crafted with 8 [Silver Bars](https://terraria.gamepedia.com/Silver_Bar) at an Anvil | | |
-| ![](https://i.imgur.com/2swet1L.png) | **Tungsten Pen**  | Crafted with 8 [Tungsten Bars](https://terraria.gamepedia.com/Tungsten_Bar) at an Anvil | | |
-| ![](https://i.imgur.com/JdDgArI.png) | **Gold Pen**  | Crafted with 8 [Gold Bars](https://terraria.gamepedia.com/Gold_Bar) at an Anvil | | |
-| ![](https://i.imgur.com/XEJSjkv.png) | **Platinum Pen**  | Crafted with 8 [Platinum Bars](https://terraria.gamepedia.com/Platinum_Bar) at an Anvil | | |
 | ![](https://i.imgur.com/Qu3wh3D.png) | **Fude Pen** | Sold by Traveling Merchant | _A strange hybrid of pen and brush_ |
+| ![]() | **Cobalt Pen**  |  |  |
+| ![]() | **Palladium Pen**  |  |  |
+| ![]() | **Mythril Pen**  |  |  |
+| ![]() | **Orichalcum Pen**  |  |  |
+| ![]() | **Adamantite Pen**  |  |  |
+| ![]() | **Titanium Pen**  |  |  |
+| ![]() | **Hallowed Pen**  |  |  |
 | ![]() | **Possessed Pen** | TBA | While held, automatically seeks out highest-health enemy within 100 tiles, returns to player, and repeats the process <br/> _"Might have a mind of its own"_ |
 | ![](https://i.imgur.com/3rfKdEd.png) | **Mummy-Wrapped Wax-Pen** | 1 Titanium/Adamantine Pen and 1 Forbidden Fragment |  |
 | ![]() | **Harpy Quill**  | A [Giant Harpy Feather](https://terraria.gamepedia.com/Giant_Harpy_Feather) and a [Silver or Tungsten Nib](https://github.com/Technotoad64/Elasidel-Mod/wiki/Crafting-Materials#pre-hardmode) |
