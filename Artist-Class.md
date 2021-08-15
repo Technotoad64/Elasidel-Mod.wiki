@@ -76,15 +76,15 @@ Pigment is consumed differently by each weapon type. While the pigment meter is 
 | ![](https://i.imgur.com/6Pimxcn.png) | **Boreal Pencil**  | Crafted with 12 [Boreal Wood](https://terraria.gamepedia.com/Boreal_Wood) | _The eraser is also wooden_ | ![](https://i.imgur.com/yWRBgV5.png)
 | ![](https://i.imgur.com/yCUDujI.png) | **Ebonwood Pencil**  | Crafted with 12 [Ebonwood](https://terraria.gamepedia.com/Ebonwood) | _For writing in cursive_ | ![](https://i.imgur.com/Jd4dZIt.png)
 | ![](https://i.imgur.com/DAgqAgU.png) | **Shadewood Pencil**  | Crafted with 12 [Shadewood](https://terraria.gamepedia.com/Shadewood) | _For shading_ | ![](https://i.imgur.com/2SunOta.png)
-| ![](https://i.imgur.com/DaynFAJ.png) | **Copper Pencil**  | Crafted with 8 [Copper Bars](https://terraria.gamepedia.com/Copper_Bar) at an Anvil | | |
-| ![](https://i.imgur.com/Ut07WxT.png) | **Tin Pencil**  | Crafted with 8 [Tin Bars](https://terraria.gamepedia.com/Tin_Bar) at an Anvil | | |
-| ![](https://i.imgur.com/oBmz2yH.png) | **Iron Pencil**  | Crafted with 8 [Iron Bars](https://terraria.gamepedia.com/Iron_Bar) at an Anvil | | |
-| ![](https://i.imgur.com/sCt0e42.png) | **Lead Pencil**  | Crafted with 8 [Lead Bars](https://terraria.gamepedia.com/Lead_Bar) at an Anvil | | |
-| ![](https://i.imgur.com/DbJXPfp.png) | **Silver Pencil**  | Crafted with 8 [Silver Bars](https://terraria.gamepedia.com/Silver_Bar) at an Anvil | | |
-| ![](https://i.imgur.com/2swet1L.png) | **Tungsten Pencil** | Crafted with 8 [Tungsten Bars](https://terraria.gamepedia.com/Tungsten_Bar) at an Anvil | | |
-| ![](https://i.imgur.com/JdDgArI.png) | **Gold Pencil**  | Crafted with 8 [Gold Bars](https://terraria.gamepedia.com/Gold_Bar) at an Anvil | | |
-| ![](https://i.imgur.com/XEJSjkv.png) | **Platinum Pencil**  | Crafted with 8 [Platinum Bars](https://terraria.gamepedia.com/Platinum_Bar) at an Anvil | | |
 | ![](https://i.imgur.com/XdDXNne.png) | **Dynasty Pencil**  | Crafted with 12 [Dynasty Wood](https://terraria.gamepedia.com/Dynasty_Wood) | _For the fanciest kakikomi_ | ![](https://i.imgur.com/jEUhW53.png)
+| ![](https://i.imgur.com/QpedJjM.png) | **Copper-Extended Pencil**  | Crafted with 8 [Copper Bars](https://terraria.gamepedia.com/Copper_Bar) at an Anvil | | |
+| ![](https://i.imgur.com/aHO8y8E.png) | **Tin-Extended Pencil**  | Crafted with 8 [Tin Bars](https://terraria.gamepedia.com/Tin_Bar) at an Anvil | | |
+| ![]() | **Iron-Extended Pencil**  | Crafted with 8 [Iron Bars](https://terraria.gamepedia.com/Iron_Bar) at an Anvil | | |
+| ![]() | **Lead-Extended Pencil**  | Crafted with 8 [Lead Bars](https://terraria.gamepedia.com/Lead_Bar) at an Anvil | | |
+| ![]() | **Silver-Extended Pencil**  | Crafted with 8 [Silver Bars](https://terraria.gamepedia.com/Silver_Bar) at an Anvil | | |
+| ![]() | **Tungsten-Extended Pencil** | Crafted with 8 [Tungsten Bars](https://terraria.gamepedia.com/Tungsten_Bar) at an Anvil | | |
+| ![]() | **Gold-Extended Pencil**  | Crafted with 8 [Gold Bars](https://terraria.gamepedia.com/Gold_Bar) at an Anvil | | |
+| ![]() | **Platinum-Extended Pencil**  | Crafted with 8 [Platinum Bars](https://terraria.gamepedia.com/Platinum_Bar) and any of the previous pencils at an Anvil | | |
 | ![](https://i.imgur.com/TQnN1l3.png) | **Mechanical Pencil**  | Dropped by the Wall of Flesh |  |
 | ![](https://i.imgur.com/ULfUBQq.png) | **Pearlwood Pencil** | Crafted with 12 [Pearlwood](https://terraria.gamepedia.com/Pearlwood) | _Complete with pearl-white eraser_ | ![](https://i.imgur.com/J4rtYdU.png) |
 | ![](https://i.imgur.com/1HnwRq0.png) | **Spooky Pencil**  | Crafted with 12 [Spooky Wood](https://terraria.gamepedia.com/Spooky_Wood) | _Words are the scariest thing_ | ![](https://i.imgur.com/5snHMof.png)
