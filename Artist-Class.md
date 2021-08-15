@@ -1,19 +1,19 @@
 ## Overview
-The artist class is fragile but highly effective from behind cover and against crowds of enemies, focusing on lingering area-of-effect damage. It is held back by its fragility, limited range, and reliance on pigment. Projectiles created by artist class weapons add the player’s velocity to theirs, giving the impression that they’re applied directly onto the player’s screen itself (not accounting for things like binoculars). Damage dealt by the artist class's weapons is called "artistic damage".
+The artist class is fragile but highly effective from behind cover and against crowds of enemies, focusing on lingering area-of-effect damage. It is held back by its fragility, limited range, and reliance on a limited resource. Projectiles created by artist class weapons add the player’s velocity to theirs, giving the impression that they’re applied directly onto the player’s screen itself (not accounting for things like binoculars). Damage dealt by the artist class's weapons is called "artistic damage".
 
 ## Stats
 
-**Pigment**: Pigment is a resource that artistic weapons consume during use. When depleted, artistic weapons can’t be used again until it has been refilled. Pigment does not naturally regenerate.
-The current supply is shown by a vertical violet bar behind the player. 
-All players have 1000 maximum pigment, which can’t be increased inherently. (There is no Mana Star or Heart Crystal equivalent.) Maximum pigment can still be increased by buffs and equipment.
-Pigment is consumed differently by each weapon type. While the pigment meter is not full, the player has a buff, "New Page". Right-clicking the buff to cancel it removes all artistic projectiles on screen and completely refills the pigment meter.
+**Ink**: Ink is a resource that most artistic weapons consume during use. When depleted, artistic weapons can’t be used again until it has been refilled. Ink does not naturally regenerate.
+The current supply is shown by a vertical bar behind the player. Its color matches the color of ink currently in use.
+All players have 100 maximum ink, which can’t be increased inherently. (There is no Mana Star or Heart Crystal equivalent.) Maximum ink can still be increased by buffs and equipment.
+While the ink meter is not full, the player has a buff, "New Page". Right-clicking the buff to cancel it removes all artistic projectiles on screen and completely refills the ink meter.
 
 ## Weapons
 <details>
 
 ### Styli
 
-**Styli** (singular: stylus) are artistic weapons based on tools used to carve lines into surfaces. While held, styli spawn a projectile that follows the cursor at high speed, dealing damage to enemies on contact. Styli do not consume pigment.
+**Styli** (singular: stylus) are artistic weapons based on tools used to carve lines into surfaces. While held, styli spawn a projectile that follows the cursor at high speed, dealing damage to enemies on contact. Styli do not consume ink.
 
 <details>
 
@@ -58,7 +58,7 @@ Pigment is consumed differently by each weapon type. While the pigment meter is 
 
 ### Pencils
 
-**Pencils** are artistic weapons based on tools used to draw thin, preliminary lines. While held, pencils spawn a projectile that follows the cursor at high speed, dealing damage to enemies on contact. When used with left-click, this projectile leaves behind a non-damaging trail that interacts with Brushes and Buckets. When used with right-click, the projectile erases the trail instead. Pencils do not consume pigment.
+**Pencils** are artistic weapons based on tools used to draw thin, preliminary lines. While held, pencils spawn a projectile that follows the cursor at high speed, dealing damage to enemies on contact. When used with left-click, this projectile leaves behind a non-damaging trail that interacts with Brushes and Buckets. When used with right-click, the projectile erases the trail instead. Pencils do not consume ink.
 
 <details>
 
@@ -112,7 +112,7 @@ Pigment is consumed differently by each weapon type. While the pigment meter is 
 
 ### Brushes
 
-**Brushes** are artistic weapons based on tools used to draw thick, bold lines or fill in small areas. While held, brushes spawn a nondamaging projectile that follows the cursor at high speed. When used with left-click, this projectile leaves behind a damaging trail, consuming pigment in the process. The projectile is stopped by solid blocks, but its trail is not. When used with right-click, the projectile treats lines drawn by pencils and pens as if they were solid blocks. 
+**Brushes** are artistic weapons based on tools used to draw thick, bold lines or fill in small areas. While held, brushes spawn a nondamaging projectile that follows the cursor at high speed. When used with left-click, this projectile leaves behind a damaging trail, consuming ink in the process. The projectile is stopped by solid blocks, but its trail is not. When used with right-click, the projectile treats lines drawn by pencils and pens as if they were solid blocks. 
 
 <details>
 <summary>List of brushes</summary> 
@@ -147,7 +147,7 @@ Pigment is consumed differently by each weapon type. While the pigment meter is 
 
 ### Pens
 
-**Pens** are artistic weapons based on tools used to draw either thick, bold lines or thin preliminary ones. While held, pens spawn a projectile that follows the cursor at high speed, dealing damage to enemies on contact. When used with left-click, this projectile leaves behind a damaging trail, consuming pigment in the process. When used with right-click, the projectile treats lines drawn by pencils as if they were solid blocks.  
+**Pens** are artistic weapons based on tools used to draw either thick, bold lines or thin preliminary ones. While held, pens spawn a projectile that follows the cursor at high speed, dealing damage to enemies on contact. When used with left-click, this projectile leaves behind a damaging trail, consuming ink in the process. When used with right-click, the projectile treats lines drawn by pencils as if they were solid blocks.  
 
 <details>
 <summary>List of pens</summary> 
@@ -176,7 +176,7 @@ Pigment is consumed differently by each weapon type. While the pigment meter is 
 
 ### Pails
 
-**Pails** are artistic weapons based on tools used to fill in large areas. While held, droppers spawn a nondamaging projectile that follows the cursor at high speed. When used with left-click, this projectile starts moving extremely quickly in a random direction, bouncing off of obstacles, and leaving behind a damaging trail, consuming pigment in the process. When used with right-click, the projectile treats lines drawn by pencils and pens as if they were solid blocks. Effectively, this means that pails fill in the boundaries of marked areas.
+**Pails** are artistic weapons based on tools used to fill in large areas. While held, droppers spawn a nondamaging projectile that follows the cursor at high speed. When used with left-click, this projectile starts moving extremely quickly in a random direction, bouncing off of obstacles, and leaving behind a damaging trail, consuming ink in the process. When used with right-click, the projectile treats lines drawn by pencils and pens as if they were solid blocks. Effectively, this means that pails fill in the boundaries of marked areas.
 
 <details>
 <summary>List of pails</summary> 
@@ -194,10 +194,10 @@ Pigment is consumed differently by each weapon type. While the pigment meter is 
 </details>
 </details>
 
-## Pigments
+## Inks
 <details>
 
-<summary>List of Pigments</summary>
+<summary>List of Inks</summary>
 
 | Image  | Name | Obtaining | Notes | Projectile |
 | :----: | :--: | --------- | ----- | :--------: |
@@ -250,17 +250,12 @@ Pigment is consumed differently by each weapon type. While the pigment meter is 
 | ![](https://i.imgur.com/8QQvzJE.png) | **Blending Tortillon** | Scribblers' projectiles "overshoot" the cursor, as if by momentum; scribbler projectiles move more quickly | Smudging Stump and 5 [Graycho](https://github.com/Technotoad64/Elasidel-Mod/wiki/Crafting-Materials#pre-hardmode) at a Work Bench |  |
 | ![]() | **Inkwell** | Ink-based Painters' trails randomly "drip" ink projectiles | 6 [Clay Pots](https://terraria.gamepedia.com/Clay_Pot) and a Brown, Black, Blue, Red, Purple, and Silver [Dye](https://terraria.gamepedia.com/Dyes) at a pre-hardmode anvil |  |
 | ![]() | **Paint Pot Set** | Paint-based Painters' trails randomly "drip" [Paint](https://terraria.gamepedia.com/Paintball_Gun) projectiles | 6 [Clay Pots](https://terraria.gamepedia.com/Clay_Pot) and a Red, Orange, Yellow, Green, Blue, and Violet [Paint](https://terraria.gamepedia.com/Paint) at a pre-hardmode anvil |  |
-| ![]() | **Earth's Gift** | 8% reduced Imagination consumption | Harvested from [Anthodites](https://github.com/Technotoad64/Elasidel-Mod/wiki/Cavern-Expansion#pre-hardmode-2) |  |
-| ![]() | **Pigment Flower** | 15% reduced Imagination consumption, Painters' trails randomly "drip" ink projectiles | Inkwell, Paint Pot Set, and Earth's Gift at a Tinkerer's Workshop |  |
-| ![]() | **Blotting Roll** | Ink-based weapons' projectiles are "mirrored" (ЯR) in relation to the player, consuming a total of two times as much imagination | 40 [Paper](https://github.com/Technotoad64/Elasidel-Mod/wiki/Crafting-Materials#pre-hardmode) and a [Paint Roller](https://terraria.gamepedia.com/Paint_Roller) | "Mirrored" projectiles imitate the primary projectiles regardless of line-of-sight, homing properties, or tile collision |
-| ![]() | **Paint Thinner** | Paint-based weapons gain 50% increased fluidity | 15 [Petroleum](https://github.com/Technotoad64/Elasidel-Mod/wiki/Crafting-Materials#pre-boss), 10 [Lye](https://github.com/Technotoad64/Elasidel-Mod/wiki/Crafting-Materials#pre-boss), and a [Bottle](https://terraria.gamepedia.com/Bottle) at a [Placed Bottle](https://terraria.gamepedia.com/Bottle_(crafting_station))/[Alchemy Table](https://terraria.gamepedia.com/Alchemy_Table) |  |
-| ![]() | **Calligraphy Pounce** | When a painter's projectile touches a solid tile, instead of dissipating, it will break free of the cursor's control and ricochet from all tiles for the remaining duration of its setting time, continuing to drain Imagination | 30 [Bones](https://terraria.gamepedia.com/Bone) and 15 [Coral](https://terraria.gamepedia.com/Coral) |  |
-| ![]() | **Palette Knife** | Paint-based painters' projectiles are "reflected" (ⴻ) in relation to the player, consuming a total of two times as much imagination | 12 [Wood](https://terraria.gamepedia.com/Wood) and 6 [Cobalt](https://terraria.gamepedia.com/Cobalt_Bar)/[Palladium](https://terraria.gamepedia.com/Palladium_Bar) Bars at a Work Bench | "Reflected" projectiles imitate the primary projectiles regardless of line-of-sight, homing properties, or tile collision |
-| ![]() | **Bonefolder** | Non ink-based scribblers and painters' projectiles are "reflected" (ⴻ) in relation to the player, consuming a total of two times as much imagination | 50 [Eldritch Ivory](https://github.com/Technotoad64/Elasidel-Mod/wiki/Crafting-Materials#pre-plantera) and a Palette Knife | "Reflected" projectiles imitate the primary projectiles regardless of line-of-sight, homing properties, or tile collision |
-| ![]() | **The Rorschach** | Scribblers and painters' projectiles are "reflected and mirrored" (+) in relation to the player, consuming a total of four times as much imagination | A Blotting Roll and a Bonefolder at a Tinkerer's Workshop | _"I'm not locked up in here with you..."_ |
-| ![]() | **Memorium Kaleidoscope** | Scribblers and painters' projectiles are "reflected and mirrored", then copied again at a 45° angle (❋) in relation to the player, consuming a total of eight times as much imagination; stroke length is reduced by 50% | The Rorschach and 5 of any [Memorium Bar](https://github.com/Technotoad64/Elasidel-Mod/wiki/Crafting-Materials#pre-plantera) at a Hardmode Anvil |  |
-| ![]() | **<u>_Octarin_</u>** | If Imagination reaches 0, Mana will be instantly drained to instantly refill Imagination by an amount depending on how much was drained; Imagination must reach minimum, then maximum, naturally at least once before this can happen again | From [Van Ghost](https://github.com/Technotoad64/Elasidel-Mod/wiki/Bosses#van-ghost) <u>_Treasure Bag_</u> | Inflicts [Silenced](https://terraria.gamepedia.com/Silenced) and [Mana Sickness](https://terraria.gamepedia.com/Mana_Sickness) until unequipped |
-| ![]() | **Spectral Spirograph** | Scribblers' projectiles are "reflected and mirrored", copied again at a 45° angle, and copied again at a 22.5° angle (✺) in relation to the player, consuming a total of sixteen times as much imagination; stroke length is reduced by 50% | The Rorschach and 10 [Spectoplasm](https://github.com/Technotoad64/Elasidel-Mod/wiki/Crafting-Materials#post-plantera) at a Hardmode Anvil |
+| ![]() | **Earth's Gift** | TBD | Harvested from [Anthodites](https://github.com/Technotoad64/Elasidel-Mod/wiki/Cavern-Expansion#pre-hardmode-2) |  |
+| ![]() | **Inkwell Flower** | TBD | Inkwell, Paint Pot Set, and Earth's Gift at a Tinkerer's Workshop |  |
+| ![]() | **Blotting Roll** | Brushes' lines are horizontally "mirrored" (ЯR) in relation to the player, consuming a total of two times as much ink | 40 [Paper](https://github.com/Technotoad64/Elasidel-Mod/wiki/Crafting-Materials#pre-hardmode) | "Mirrored" projectiles imitate the primary projectiles regardless of line-of-sight, homing properties, or tile collision |
+| ![]() | **Pounce Pot** | TBD | 15 [Coral](https://terraria.gamepedia.com/Coral) |  |
+| ![]() | **Folding-Bone** | Brushes' lines are vertically "reflected" (ⴻ) in relation to the player, consuming a total of two times as much ink | 30 [Bones](https://terraria.gamepedia.com/Bone) | "Reflected" projectiles imitate the primary projectiles regardless of line-of-sight, homing properties, or tile collision |
+| ![]() | **Quarterfold Slip** | Brushes' lines are "reflected and mirrored" (+) in relation to the player, consuming a total of four times as much ink | A Blotting Roll and a Bonefolder at a Tinkerer's Workshop | |
 </details>
 
 ## Armor
@@ -268,8 +263,8 @@ Pigment is consumed differently by each weapon type. While the pigment meter is 
 
 | Image | Worn | Name | Head Recipe | Head Effects | Chest Recipe | Chest Effects | Legs Recipe | Legs Effects | Set Bonus | Notes |
 | :---: | :--: | :--: | ----------- | ------------ | ------------ | ------------- | ----------- | ------------ | --------- | ----- |
-| ![]() | ![]() | **Paper Armor** | 30 [Paper](https://github.com/Technotoad64/Elasidel-Mod/wiki/Crafting-Materials#pre-hardmode) and TBA | TBA | 60 [Paper](https://github.com/Technotoad64/Elasidel-Mod/wiki/Crafting-Materials#pre-hardmode) and TBA | TBA | 30 [Paper](https://github.com/Technotoad64/Elasidel-Mod/wiki/Crafting-Materials#pre-hardmode) and TBA | TBA | Double tap [▼ Down/▲ Up] to switch between [Perspectives](https://github.com/Technotoad64/Elasidel-Mod/wiki/Buffs-and-Debuffs#from-armor); Increased Artistic damage scaling on Imagination regen rate |
-| ![]() | ![]() | **Cryo Armor** | TBA | TBA |  |  |  |  | Double tap [▼ Down/▲ Up] to switch between [Shapes](https://github.com/Technotoad64/Elasidel-Mod/wiki/Buffs-and-Debuffs#from-armor); Increased Artistic damage scaling on Imagination regen rate |
+| ![]() | ![]() | **Paper Armor** | 30 [Paper](https://github.com/Technotoad64/Elasidel-Mod/wiki/Crafting-Materials#pre-hardmode) and TBA | TBA | 60 [Paper](https://github.com/Technotoad64/Elasidel-Mod/wiki/Crafting-Materials#pre-hardmode) and TBA | TBA | 30 [Paper](https://github.com/Technotoad64/Elasidel-Mod/wiki/Crafting-Materials#pre-hardmode) and TBA | TBA | Double tap [▼ Down/▲ Up] to switch between [Perspectives](https://github.com/Technotoad64/Elasidel-Mod/wiki/Buffs-and-Debuffs#from-armor) |
+| ![]() | ![]() | **Cryo Armor** | TBA | TBA |  |  |  |  | Double tap [▼ Down/▲ Up] to switch between [Shapes](https://github.com/Technotoad64/Elasidel-Mod/wiki/Buffs-and-Debuffs#from-armor) |
 | ![]() | ![]() | **Cobalt Beret** | 10 [Cobalt Bar](https://terraria.gamepedia.com/Cobalt_Bar)s at a [Pre-Hardmode Anvil](https://terraria.gamepedia.com/Pre-Hardmode_Anvils) | TBA |  |  |  |  | TBA
 | ![]()  | ![]() | **Palladium Beret** | 12 [Palladium Bar](https://terraria.gamepedia.com/Palladium_Bar)s at a [Pre-Hardmode Anvil](https://terraria.gamepedia.com/Pre-Hardmode_Anvils) | TBA |  |  |  |  | Greatly increases life regeneration after striking an enemy
 | ![]()  | ![]() | **Mythril Beret** | 10 [Mythril Bar](https://terraria.gamepedia.com/Mythril_Bar)s at a [Hardmode Anvil](https://terraria.gamepedia.com/Hardmode_Anvils) | TBA |  |  |  |  | TBA
@@ -278,5 +273,5 @@ Pigment is consumed differently by each weapon type. While the pigment meter is 
 | ![]()  | ![]() | **Titanium Beret** | 13 [Titanium Bar](https://terraria.gamepedia.com/Titanium_Bar)s at a [Hardmode Anvil](https://terraria.gamepedia.com/Hardmode_Anvils) | TBA |  |  |  |  | Briefly become invulnerable after striking an enemy
 | ![]()  | ![]() | **Hallowed Beret** | 12 [Hallowed Bar](https://terraria.gamepedia.com/Hallowed_Bar)s at a [Hardmode Anvil](https://terraria.gamepedia.com/Hardmode_Anvils) | TBA |  |  |  |  | TBA
 | ![]()  | ![]() | **Chlorophyte Beret** | 12 [Chlorophyte Bar](https://terraria.gamepedia.com/Chlorophyte_Bar)s at a [Hardmode Anvil](https://terraria.gamepedia.com/Hardmode_Anvils) | TBA |  |  |  |  | Summons a powerful leaf crystal to shoot at nearby enemies
-| ![]() | ![]() | **Stijlmeester Armor** | 10 [Spectoplasm](https://github.com/Technotoad64/Elasidel-Mod/wiki/Crafting-Materials#post-plantera) and 3 [Cursed Cloth](https://github.com/Technotoad64/Elasidel-Mod/wiki/Crafting-Materials#post-plantera) |  | 10 [Spectoplasm](https://github.com/Technotoad64/Elasidel-Mod/wiki/Crafting-Materials#post-plantera) and 4 [Cursed Cloth](https://github.com/Technotoad64/Elasidel-Mod/wiki/Crafting-Materials#post-plantera) |  | 10 [Spectoplasm](https://github.com/Technotoad64/Elasidel-Mod/wiki/Crafting-Materials#post-plantera) and 3 [Cursed Cloth](https://github.com/Technotoad64/Elasidel-Mod/wiki/Crafting-Materials#post-plantera) |  | Double tap [▼ Down/▲ Up] to switch between [Artistic Movements](https://github.com/Technotoad64/Elasidel-Mod/wiki/Buffs-and-Debuffs#from-armor); Increased Artistic damage scaling on Imagination regen rate |
-| ![]() | ![]() | **Comet Tail Armor** | 10 [Comet Fragments](https://github.com/Technotoad64/Elasidel-Mod/wiki/Crafting-Materials#post-plantera) and 8 [Luminite Bars](https://terraria.gamepedia.com/Luminite_Bar) |  | 20 [Comet Fragments](https://github.com/Technotoad64/Elasidel-Mod/wiki/Crafting-Materials#post-plantera) and 16 [Luminite Bars](https://terraria.gamepedia.com/Luminite_Bar) |  | 15 [Comet Fragments](https://github.com/Technotoad64/Elasidel-Mod/wiki/Crafting-Materials#post-plantera) and 12 [Luminite Bars](https://terraria.gamepedia.com/Luminite_Bar) |  | Double tap [▼ Down/▲ Up] to switch between [Comet Tails](https://github.com/Technotoad64/Elasidel-Mod/wiki/Buffs-and-Debuffs#from-armor); Increased Artistic damage scaling on Imagination regen rate |  |
+| ![]() | ![]() | **Stijlmeester Armor** | 10 [Spectoplasm](https://github.com/Technotoad64/Elasidel-Mod/wiki/Crafting-Materials#post-plantera) and 3 [Cursed Cloth](https://github.com/Technotoad64/Elasidel-Mod/wiki/Crafting-Materials#post-plantera) |  | 10 [Spectoplasm](https://github.com/Technotoad64/Elasidel-Mod/wiki/Crafting-Materials#post-plantera) and 4 [Cursed Cloth](https://github.com/Technotoad64/Elasidel-Mod/wiki/Crafting-Materials#post-plantera) |  | 10 [Spectoplasm](https://github.com/Technotoad64/Elasidel-Mod/wiki/Crafting-Materials#post-plantera) and 3 [Cursed Cloth](https://github.com/Technotoad64/Elasidel-Mod/wiki/Crafting-Materials#post-plantera) |  | Double tap [▼ Down/▲ Up] to switch between [Artistic Movements](https://github.com/Technotoad64/Elasidel-Mod/wiki/Buffs-and-Debuffs#from-armor) |
+| ![]() | ![]() | **Ionic Armor** | 10 [Ionic Fragments](https://github.com/Technotoad64/Elasidel-Mod/wiki/Crafting-Materials#post-plantera) and 8 [Luminite Bars](https://terraria.gamepedia.com/Luminite_Bar) |  | 20 [Ionic Fragments](https://github.com/Technotoad64/Elasidel-Mod/wiki/Crafting-Materials#post-plantera) and 16 [Luminite Bars](https://terraria.gamepedia.com/Luminite_Bar) |  | 15 [Ionic Fragments](https://github.com/Technotoad64/Elasidel-Mod/wiki/Crafting-Materials#post-plantera) and 12 [Luminite Bars](https://terraria.gamepedia.com/Luminite_Bar) |  | Double tap [▼ Down/▲ Up] to switch between [Ionic Rims](https://github.com/Technotoad64/Elasidel-Mod/wiki/Buffs-and-Debuffs#from-armor)|  |
