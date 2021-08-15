@@ -39,8 +39,8 @@ While the ink meter is not full, the player has a buff, "New Page". Right-clicki
 | ![](https://i.imgur.com/sCt0e42.png) | **Lead Stylus**  | Crafted with 8 [Lead Bars](https://terraria.gamepedia.com/Lead_Bar) at an Anvil | | |
 | ![](https://i.imgur.com/DbJXPfp.png) | **Silver Stylus**  | Crafted with 8 [Silver Bars](https://terraria.gamepedia.com/Silver_Bar) at an Anvil | | |
 | ![](https://i.imgur.com/2swet1L.png) | **Tungsten Stylus** | Crafted with 8 [Tungsten Bars](https://terraria.gamepedia.com/Tungsten_Bar) at an Anvil | | |
-| ![](https://i.imgur.com/JdDgArI.png) | **Gold Stylus**  | Crafted with 8 [Gold Bars](https://terraria.gamepedia.com/Gold_Bar) at an Anvil | | |
-| ![](https://i.imgur.com/XEJSjkv.png) | **Platinum Stylus**  | Crafted with 8 [Platinum Bars](https://terraria.gamepedia.com/Platinum_Bar) at an Anvil | | |
+| ![](https://i.imgur.com/wcyOFja.png) | **Gold Stylus**  | Crafted with 8 [Gold Bars](https://terraria.gamepedia.com/Gold_Bar) at an Anvil | | |
+| ![](https://i.imgur.com/0vXVhWI.png) | **Platinum Stylus**  | Crafted with 8 [Platinum Bars](https://terraria.gamepedia.com/Platinum_Bar) at an Anvil | | |
 | ![](https://i.imgur.com/XdDXNne.png) | **Dynasty Stylus**  | Crafted with 12 [Dynasty Wood](https://terraria.gamepedia.com/Dynasty_Wood) | | ![](https://i.imgur.com/jEUhW53.png)
 | ![](https://i.imgur.com/ULfUBQq.png) | **Pearlwood Stylus** | Crafted with 12 [Pearlwood](https://terraria.gamepedia.com/Pearlwood) | | ![](https://i.imgur.com/J4rtYdU.png) |
 | ![](https://i.imgur.com/1HnwRq0.png) | **Spooky Stylus**  | Crafted with 12 [Spooky Wood](https://terraria.gamepedia.com/Spooky_Wood) | | ![](https://i.imgur.com/5snHMof.png)
