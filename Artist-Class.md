@@ -83,8 +83,8 @@ While the ink meter is not full, the player has a buff, "New Page". Right-clicki
 | ![](https://i.imgur.com/aHO8y8E.png) | **Tin-Extended Pencil**  | Crafted with 8 [Tin Bars](https://terraria.gamepedia.com/Tin_Bar) and any pre-Hardmode pencil at an Anvil | | |
 | ![](https://i.imgur.com/yQ8Hiud.png) | **Iron-Extended Pencil**  | Crafted with 8 [Iron Bars](https://terraria.gamepedia.com/Iron_Bar) and any pre-Hardmode pencil at an Anvil | | |
 | ![](https://i.imgur.com/KrKdner.png) | **Lead-Extended Pencil**  | Crafted with 8 [Lead Bars](https://terraria.gamepedia.com/Lead_Bar) and any pre-Hardmode pencil at an Anvil | | |
-| ![](https://i.imgur.com/Yxvm64q.png) | **Silver-Extended Pencil**  | Crafted with 8 [Silver Bars](https://terraria.gamepedia.com/Silver_Bar) and any pre-Hardmode pencil at an Anvil | | |
-| ![](https://i.imgur.com/tSyf3jB.png) | **Tungsten-Extended Pencil** | Crafted with 8 [Tungsten Bars](https://terraria.gamepedia.com/Tungsten_Bar) and any pre-Hardmode pencil at an Anvil | | |
+| ![](https://i.imgur.com/Mw1qpX2.png) | **Silver-Extended Pencil**  | Crafted with 8 [Silver Bars](https://terraria.gamepedia.com/Silver_Bar) and any pre-Hardmode pencil at an Anvil | | |
+| ![](https://i.imgur.com/fkrsgjU.png) | **Tungsten-Extended Pencil** | Crafted with 8 [Tungsten Bars](https://terraria.gamepedia.com/Tungsten_Bar) and any pre-Hardmode pencil at an Anvil | | |
 | ![](https://i.imgur.com/wcyOFja.png) | **Gold-Extended Pencil**  | Crafted with 8 [Gold Bars](https://terraria.gamepedia.com/Gold_Bar) and any pre-Hardmode pencil at an Anvil | | |
 | ![](https://i.imgur.com/0vXVhWI.png) | **Platinum-Extended Pencil**  | Crafted with 8 [Platinum Bars](https://terraria.gamepedia.com/Platinum_Bar) and any pre-Hardmode pencil at an Anvil | | |
 | ![](https://i.imgur.com/TQnN1l3.png) | **Mechanical Pencil**  | Dropped by the Wall of Flesh |  |
