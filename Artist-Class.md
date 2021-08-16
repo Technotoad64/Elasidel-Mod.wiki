@@ -184,7 +184,7 @@ While the ink meter is not full, the player has a buff, "New Page". Right-clicki
 | Image  | Name | Obtaining | Notes | Projectile |
 | :----: | :--: | --------- | ----- | :--------: |
 | ![](https://i.imgur.com/RxkRtJY.png) | **Metal Pail**  | Crafted with 8 [Iron](https://terraria.gamepedia.com/Iron_Bar)/[Lead](https://terraria.gamepedia.com/Lead_Bar) Bars at an Anvil |
-| ![]() | **Splash Landing**  | Crafted with 8 [Meteorite Bars](https://terraria.gamepedia.com/Meteorite_Bar) at an Anvil |
+| ![](https://i.imgur.com/kelQJmt.png) | **Splash Landing**  | Crafted with 8 [Meteorite Bars](https://terraria.gamepedia.com/Meteorite_Bar) at an Anvil |
 | ![]() | **Molten Crucible**  | Crafted with 8 [Hellstone Bars](https://terraria.gamepedia.com/Hellstone_Bar) at an Anvil |
 | ![]() | **Sticker Bladder**  | dropped by Crimson Mimics |
 | ![]() | **Bromeliad Cup**  | Crafted with 8 [Chlorophyte Bars](https://terraria.gamepedia.com/Chlorophyte_Bar) at a hardmode Anvil |
