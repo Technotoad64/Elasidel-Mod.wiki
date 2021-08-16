@@ -183,7 +183,7 @@ While the ink meter is not full, the player has a buff, "New Page". Right-clicki
 
 | Image  | Name | Obtaining | Notes | Projectile |
 | :----: | :--: | --------- | ----- | :--------: |
-| ![]() | **Metal Pail**  | Crafted with 8 [Iron](https://terraria.gamepedia.com/Iron_Bar)/[Lead](https://terraria.gamepedia.com/Lead_Bar) Bars at an Anvil |
+| ![](https://i.imgur.com/RxkRtJY.png) | **Metal Pail**  | Crafted with 8 [Iron](https://terraria.gamepedia.com/Iron_Bar)/[Lead](https://terraria.gamepedia.com/Lead_Bar) Bars at an Anvil |
 | ![]() | **Splash Landing**  | Crafted with 8 [Meteorite Bars](https://terraria.gamepedia.com/Meteorite_Bar) at an Anvil |
 | ![]() | **Molten Crucible**  | Crafted with 8 [Hellstone Bars](https://terraria.gamepedia.com/Hellstone_Bar) at an Anvil |
 | ![]() | **Sticker Bladder**  | dropped by Crimson Mimics |
@@ -246,12 +246,8 @@ While the ink meter is not full, the player has a buff, "New Page". Right-clicki
 
 | Image  | Name | Effect | Obtaining | Notes |
 | :----: | :--: | ------ | --------- | ----- |
-| ![](https://i.imgur.com/cLXL0Dr.png) | **Smudging Stump** | Non-ink scribblers' projectiles "overshoot" the cursor, as if by momentum | 20 [Paper](https://github.com/Technotoad64/Elasidel-Mod/wiki/Crafting-Materials#pre-hardmode) and 10 [Tallow](https://github.com/Technotoad64/Elasidel-Mod/wiki/Crafting-Materials#pre-hardmode) at a Work Bench |  |
-| ![](https://i.imgur.com/8QQvzJE.png) | **Blending Tortillon** | Scribblers' projectiles "overshoot" the cursor, as if by momentum; scribbler projectiles move more quickly | Smudging Stump and 5 [Graycho](https://github.com/Technotoad64/Elasidel-Mod/wiki/Crafting-Materials#pre-hardmode) at a Work Bench |  |
-| ![]() | **Inkwell** | Ink-based Painters' trails randomly "drip" ink projectiles | 6 [Clay Pots](https://terraria.gamepedia.com/Clay_Pot) and a Brown, Black, Blue, Red, Purple, and Silver [Dye](https://terraria.gamepedia.com/Dyes) at a pre-hardmode anvil |  |
-| ![]() | **Paint Pot Set** | Paint-based Painters' trails randomly "drip" [Paint](https://terraria.gamepedia.com/Paintball_Gun) projectiles | 6 [Clay Pots](https://terraria.gamepedia.com/Clay_Pot) and a Red, Orange, Yellow, Green, Blue, and Violet [Paint](https://terraria.gamepedia.com/Paint) at a pre-hardmode anvil |  |
-| ![]() | **Earth's Gift** | TBD | Harvested from [Anthodites](https://github.com/Technotoad64/Elasidel-Mod/wiki/Cavern-Expansion#pre-hardmode-2) |  |
-| ![]() | **Inkwell Flower** | TBD | Inkwell, Paint Pot Set, and Earth's Gift at a Tinkerer's Workshop |  |
+| ![](https://i.imgur.com/8QQvzJE.png) | **Smudging Stump** | Pencils' and Styli's projectiles "overshoot" the cursor, as if by momentum | 20 [Paper](https://github.com/Technotoad64/Elasidel-Mod/wiki/Crafting-Materials#pre-hardmode) and 10 [Tallow](https://github.com/Technotoad64/Elasidel-Mod/wiki/Crafting-Materials#pre-hardmode) at a Work Bench |  |
+| ![]() | **Inkwell Siphon** | Brushes' trails randomly "drip" ink projectiles | TBD |  |
 | ![]() | **Blotting Roll** | Brushes' lines are horizontally "mirrored" (ЯR) in relation to the player, consuming a total of two times as much ink | 40 [Paper](https://github.com/Technotoad64/Elasidel-Mod/wiki/Crafting-Materials#pre-hardmode) | "Mirrored" projectiles imitate the primary projectiles regardless of line-of-sight, homing properties, or tile collision |
 | ![]() | **Pounce Pot** | TBD | 15 [Coral](https://terraria.gamepedia.com/Coral) |  |
 | ![]() | **Folding-Bone** | Brushes' lines are vertically "reflected" (ⴻ) in relation to the player, consuming a total of two times as much ink | 30 [Bones](https://terraria.gamepedia.com/Bone) | "Reflected" projectiles imitate the primary projectiles regardless of line-of-sight, homing properties, or tile collision |
