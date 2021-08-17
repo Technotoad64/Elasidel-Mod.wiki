@@ -75,26 +75,6 @@ Below is the list of all buffs and debuffs added in the Elasidel mod.
 | ![]() | **Church Grim** |  _The Church Grim will protect your immortal soul_ | Kyrkogrim Staff
 </details>
 
-### From Armor
-<details>
-
-| Icon | Name | Description | Tooltip | Armor Name |
-| :--: | :--: | ----------- | :-----: | :--------: |
-| ![](https://i.imgur.com/380bJhs.png) | **Linear Perspective** | Boss presence increases Imagination regeneration as the Boss(es)' health gets lower (caps at +5%) per boss (caps at 4 bosses), and normal enemy presence increases it by +0.5% per enemy on screen (caps at +10%) | _Extra Imagination against bosses and crowds_ | [Canvas Armor](https://github.com/Technotoad64/Elasidel-Mod/wiki/Artist-Class#armor) set bonus |
-| ![](https://i.imgur.com/HP220CL.png) | **Atmospheric Perspective** | Time of day increases Imagination regeneration (highest at sunrise/sunset, lowest at noon/midnight), [Rain](https://terraria.gamepedia.com/Rain) increases it more than normal, and [Sandstorms](https://terraria.gamepedia.com/Sandstorm) increase it instead of decreasing it | _Extra Imagination during dawn, dusk, and weather_ | [Canvas Armor](https://github.com/Technotoad64/Elasidel-Mod/wiki/Artist-Class#armor) set bonus |
-| ![](https://i.imgur.com/CCYUlZQ.png) | **Geometric Shapes** | Standing still puts player in stealth, increasing damage of painters and sprayers | _Stand still and paint_ | [Cryo Armor](https://github.com/Technotoad64/Elasidel-Mod/wiki/Artist-Class#armor) set bonus |
-| ![](https://i.imgur.com/It07eMP.png) | **Organic Shapes** | 5% increased movement speed; current horizontal movement speed increases critical strike chance of scribblers and rollers | _Run wild and sketch_ | [Cryo Armor](https://github.com/Technotoad64/Elasidel-Mod/wiki/Artist-Class#armor) set bonus |
-| ![]() | **Mudkip** | Effects of [Merfolk](https://terraria.gamepedia.com/Neptune%27s_Shell), 10% reduced mana usage, [Solar Beam](https://github.com/Technotoad64/Elasidel-Mod/wiki/Sorcerer-Class#weapons)'s laser is blue instead of green | _Breathe, move easily, and use less mana underwater_ | [Pocket Monster Armor](https://github.com/Technotoad64/Elasidel-Mod/wiki/Sorcerer-Class#armor) set bonus |
-| ![Impressionism buff icon](https://i.imgur.com/jvRNmVm.png) | **Impressionism** | Imagination regen is more heavily influenced by biomes and events | _Extra Imagination regen in pleasant circumstances_ | [Stijlmeester Armor](https://github.com/Technotoad64/Elasidel-Mod/wiki/Artist-Class#armor) set bonus |
-| ![Surrealism buff icon](https://i.imgur.com/l5u6okS.png) | **Surrealism** | Imagination regen is increased by biomes and events that normally decrease it, but decreased by biomes and events that normally increase it | _Extra Imagination regen in eerie circumstances_ | [Stijlmeester Armor](https://github.com/Technotoad64/Elasidel-Mod/wiki/Artist-Class#armor) set bonus |
-| ![]() | **Ice Tail** | Imagination regen is increased by horizontal speed, but decreased by moving vertical speed | _Extra Imagination regen moving horizontally_ | [Comet Tail Armor](https://github.com/Technotoad64/Elasidel-Mod/wiki/Artist-Class#armor) set bonus |
-| ![]() | **Gas Tail** | Imagination regen is increased by vertical speed, but decreased by moving horizontal speed | _Extra Imagination regen moving vertically_ | [Comet Tail Armor](https://github.com/Technotoad64/Elasidel-Mod/wiki/Artist-Class#armor) set bonus |
-| ![]() | **Lunatic** | Imagination regen is increased by height above the surface, but decreased by height below the surface | _Extra Imagination above ground_ | [TBA](https://github.com/Technotoad64/Elasidel-Mod/wiki/Artist-Class#armor) set bonus |
-| ![]() | **Down-to-Earth** | Imagination regen is increased by height below the surface, but decreased by height above the surface | _Extra Imagination regen underground_ | [TBA](https://github.com/Technotoad64/Elasidel-Mod/wiki/Artist-Class#armor) set bonus |
-| ![](https://i.imgur.com/9UJtnXq.png) | **A-Side** | Additional melee speed and damage, summons a free [Madeline/Badeline minion](https://github.com/Technotoad64/Elasidel-Mod/wiki/Summoner-Class-Expanded#others) | _Controlling your dark side_ | [Mountain Climber Armor](https://github.com/Technotoad64/Elasidel-Mod/wiki/Other-Classes#armor)
-| ![](https://i.imgur.com/0yr2RQf.png) | **B-Side** | Additional minion knockback and damage, summons a free [Madeline/Badeline minion](https://github.com/Technotoad64/Elasidel-Mod/wiki/Summoner-Class-Expanded#others) | _Embracing your dark side_ | [Mountain Climber Armor](https://github.com/Technotoad64/Elasidel-Mod/wiki/Other-Classes#armor) |
-</details>
-
 ### From other sources
 <details>
 
