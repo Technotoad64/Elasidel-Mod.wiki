@@ -259,9 +259,17 @@ While the ink meter is not full, the player has a buff, "New Page". Right-clicki
 
 | Image | Name | Obtaining | Effects | Notes |
 | :---: | :--: | :-------- | :------ | :---- |
-| ![]() | **Paper Armor** | 30 [Paper](https://github.com/Technotoad64/Elasidel-Mod/wiki/Crafting-Materials#pre-hardmode) | Enemies are less likely to target you |
-| ![]() | **Cryo Armor** | TBD | Enemies are less likely to target you |
+| ![]() | **Paper Armor** (Set Bonus) | 120 total [Paper](https://github.com/Technotoad64/Elasidel-Mod/wiki/Crafting-Materials#pre-hardmode) | Enemies are less likely to target you |
+| ![]() | **Paper Hat** | 20 [Paper](https://github.com/Technotoad64/Elasidel-Mod/wiki/Crafting-Materials#pre-hardmode) | 1 Defense <br> +10 Ink |
+| ![]() | **Paper Lamellar** | 60 [Paper](https://github.com/Technotoad64/Elasidel-Mod/wiki/Crafting-Materials#pre-hardmode) | 3 Defense <br> +4 Artistic damage per hit |
+| ![]() | **Paper Faulds** | 40 [Paper](https://github.com/Technotoad64/Elasidel-Mod/wiki/Crafting-Materials#pre-hardmode) | 2 Defense <br> 10% increased Artistic critical strike chance |
+| ![]() | **Icecube Armor** (Set Bonus) | TBD | You quickly regenerate health while [frozen](https://terraria.fandom.com/wiki/Frozen). <br> Double tap [▼ Down/▲ Up] to become frozen for 2 seconds. |
+| ![]() | **Icecube Helm** | TBD | 5 Defense <br> +15 Ink <br> Enemies are less likely to target you |
+| ![]() | **Icecube Cuirass** |TBD | 6 Defense <br> 14% Increased Artistic damage |
+| ![]() | **Icecube Jambeau** | TBD | 5 Defense <br> 10% Increased Artistic critical strike chance |
+| ![]() | **Cobalt Armor** (Set Bonus with Beret) | 45 total [Cobalt Bars](https://terraria.gamepedia.com/Cobalt_Bar) at a [Pre-Hardmode Anvil](https://terraria.gamepedia.com/Pre-Hardmode_Anvils) | Enemies are less likely to target you |
 | ![]() | **Cobalt Beret** | 10 [Cobalt Bar](https://terraria.gamepedia.com/Cobalt_Bar)s at a [Pre-Hardmode Anvil](https://terraria.gamepedia.com/Pre-Hardmode_Anvils) | Enemies are less likely to target you |
+| ![]()  | **Palladium Armor** (Set Bonus with Beret) | 54 total [Palladium Bars](https://terraria.gamepedia.com/Palladium_Bar) at a [Pre-Hardmode Anvil](https://terraria.gamepedia.com/Pre-Hardmode_Anvils) | Greatly increases life regeneration after striking an enemy
 | ![]()  | **Palladium Beret** | 12 [Palladium Bar](https://terraria.gamepedia.com/Palladium_Bar)s at a [Pre-Hardmode Anvil](https://terraria.gamepedia.com/Pre-Hardmode_Anvils) | Greatly increases life regeneration after striking an enemy
 | ![]()  | **Mythril Beret** | 10 [Mythril Bar](https://terraria.gamepedia.com/Mythril_Bar)s at a [Hardmode Anvil](https://terraria.gamepedia.com/Hardmode_Anvils) | Enemies are less likely to target you |
 | ![]()  | **Orichalcum Beret** | 12 [Orichalcum Bar](https://terraria.gamepedia.com/Orichalcum_Bar)s at a [Hardmode Anvil](https://terraria.gamepedia.com/Hardmode_Anvils) | Flower petals will fall on your target for extra damage
