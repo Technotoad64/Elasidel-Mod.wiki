@@ -1,7 +1,5 @@
 ## Overview
-The artist class is fragile but highly effective from behind cover and against crowds of enemies, focusing on lingering area-of-effect damage. It is held back by its fragility, limited range, and reliance on a limited resource. Projectiles created by artist class weapons add the player’s velocity to theirs, giving the impression that they’re applied directly onto the player’s screen itself (not accounting for things like binoculars). Damage dealt by the artist class's weapons is called "artistic damage".
-
-## Stats
+The artist class is highly effective from behind cover and against crowds of enemies, focusing on lingering area-of-effect damage. It is held back by its fragility, limited range, and reliance on a limited resource. Projectiles created by artist class weapons add the player’s velocity to theirs, giving the impression that they’re applied directly onto the player’s screen itself (not accounting for things like binoculars). Damage dealt by the artist class's weapons is called "artistic damage".
 
 **Ink**: Ink is a resource that most artistic weapons consume during use. When depleted, artistic weapons can’t be used again until it has been refilled. Ink does not naturally regenerate.
 The current supply is shown by a vertical bar behind the player. Its color matches the color of ink currently in use.
