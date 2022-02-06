@@ -49,6 +49,19 @@ The Savanna biome is a border area between a forest and a desert.
 | ![](https://static.wikia.nocookie.net/terraria_gamepedia/images/c/cd/Acorn.png) | ![](https://i.imgur.com/4LOkVkC.png) | **Baobab Tree** | Tree
 </details>
 
+# Taiga
+
+The Taiga biome is a border area between a Cascade biome and a Snow biome.
+
+## Terrain
+<details>
+
+| Dropped | Placed | Name | Replaces |
+| :-----: | :----: | :--: | -------- |
+| ![]() | ![]() | **Gelisol** | Snow or Podzol
+| ![](https://static.wikia.nocookie.net/terraria_gamepedia/images/c/cd/Acorn.png) | ![]() | **Snowy Pine Tree** | Pine Tree
+</details>
+
 # Wither
 
 The Wither biome is a "weaker" version of the Corruption, serving as a warning that an area is in danger of being corrupted.
