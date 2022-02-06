@@ -1,3 +1,3 @@
-Mossglow is a peaceful event that naturally occurs underground on nights with a new moon. 
+Mossglow is an event that naturally occurs underground (below 0ft depth) at night. It has a 1/8 (12.5%) chance to begin at sundown (7:30 PM) and lasts until sunrise (4:30 AM)
 
-During the event, all types of moss give off light and spread to blocks much more quickly, and moss that already glows will glow much brighter. Although this is mostly cosmetic, the widespread visibility in what is normally a dark environment makes exploring the underground much easier than normal.
+During the event, all types of moss give off light, and moss that already glows will glow much brighter. Although this is mostly cosmetic, the widespread visibility in what is normally a dark environment can make exploring easier than normal.
