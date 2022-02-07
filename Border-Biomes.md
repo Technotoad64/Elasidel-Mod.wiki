@@ -8,7 +8,7 @@ The Savanna biome is a border area between a forest and a desert.
 | Dropped | Placed | Name | Replaces |
 | :-----: | :----: | :--: | -------- |
 | ![](https://i.imgur.com/HFkrXwy.png) | ![](https://i.imgur.com/5jPEw1Z.png) | **Esparto Grass** | Grass or Sand
-| ![](https://static.wikia.nocookie.net/terraria_gamepedia/images/c/cd/Acorn.png) | ![](https://i.imgur.com/4LOkVkC.png) | **Baobab Tree** | Tree or Oasis Palm Tree
+| ![](https://static.wikia.nocookie.net/terraria_gamepedia/images/c/cd/Acorn.png)<br>![](https://static.wikia.nocookie.net/terraria_gamepedia/images/d/d6/Palm_Wood.png) ![](https://static.wikia.nocookie.net/terraria_gamepedia/images/d/df/Wood.png) | ![](https://i.imgur.com/4LOkVkC.png) | **Baobab Tree** | Tree or Oasis Palm Tree
 </details>
 
 # Taiga
@@ -21,7 +21,7 @@ The Taiga biome is a border area between a Cascade biome and a Snow biome.
 | Dropped | Placed | Name | Replaces |
 | :-----: | :----: | :--: | -------- |
 | ![](https://i.imgur.com/xVFcAeA.png) | ![](https://i.imgur.com/GpO8sgX.png) | **Gelisol** | Snow or Podzol
-| ![](https://static.wikia.nocookie.net/terraria_gamepedia/images/c/cd/Acorn.png) | ![](https://i.imgur.com/eP7pC1J.png) | **Snowy Pine Tree** | Boreal Tree or Pine Tree
+| ![](https://static.wikia.nocookie.net/terraria_gamepedia/images/c/cd/Acorn.png)<br>![](https://static.wikia.nocookie.net/terraria_gamepedia/images/d/d3/Boreal_Wood.png) ![](https://i.imgur.com/2uJNDCo.png) | ![](https://i.imgur.com/BXeKfff.png) | **Snowy Pine Tree** | Boreal Tree or Pine Tree
 </details>
 
 # Wither
