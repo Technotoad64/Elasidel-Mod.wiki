@@ -92,11 +92,11 @@ While the ink meter is not full, the player has a buff, "New Page". Right-clicki
 | ![]() | **Elderbark Pencil²**  | Crafted with 12 [Elderbark](https://spiritmod.gamepedia.com/Elderbark) and 5 [Enchanted Leaves](https://spiritmod.gamepedia.com/Enchanted_Leaf) | _For natural language_ | ![]()
 | ![]() | **Duskwood Pencil²**  | Crafted with 12 [Duskwood](https://spiritmod.gamepedia.com/Duskwood) and 5 [Spirit Bars](https://spiritmod.gamepedia.com/Spirit_Bar) | _For spirited language_ | ![]()
 | ![]() | **Flame Wood Pencil³**  | Crafted with 12 [Flame Wood](https://sacredtools.gamepedia.com/Flame_Wood) and 5 [Flarium Crystals](https://sacredtools.gamepedia.com/Flarium_Crystal) | _For fiery language_ | ![]()
-| ![]() | **Feather Pencil**  | Crafted with 10 [Wood](https://terraria.gamepedia.com/Wood), 5 [Iron](https://terraria.gamepedia.com/Iron_Bar)/[Lead](https://terraria.gamepedia.com/Lead_Bar) Bars, and 5 [Feathers](https://terraria.gamepedia.com/Feathers) | _"Yes, the feather IS necessary"_ | ![]() ![]() |
+| ![]() | **Feather Pencil**  | Dropped by Deerclops (33% chance) | _"Yes, the feather IS necessary"_ | ![]() ![]() |
 | ![]() | **Faber-Castell Pencil**  | Dropped by [Van Ghost](https://github.com/Technotoad64/Jon-gedel-Nu-telkoltak-Mod/wiki/Bosses#van-ghost) | Projectile passes through solid blocks | _"A capital black and most agreeable"_ |
-| ![]() | **Blackwing 602**  | TBA |  | _"Half the Pressure, Twice the Speed"_ |
+| ![]() | **Blackwing**  | TBA |  | _"Half the Pressure, Twice the Speed"_ |
 | ![]() | **Full-Graphite Pencil**  | 12 [Graphite]( | |
-| ![]() | **Chinagraph**  | TBA | |
+| ![]() | **Wax Pencil**  | TBA | |
 | ![]() | **Liquid Pencil**  | TBA | |
 | ![]() | **Charcoal Pencil**  | TBA | |
 | ![]() | **Lamp-Black Pencil**  | TBA | |
@@ -179,9 +179,9 @@ While the ink meter is not full, the player has a buff, "New Page". Right-clicki
 <details>
 <summary>List of pails</summary> 
 
-| Image  | Name | Obtaining | Notes | Projectile |
-| :----: | :--: | --------- | ----- | :--------: |
-| ![](https://i.imgur.com/RxkRtJY.png) | **Metal Pail**  | Crafted with 8 [Iron](https://terraria.gamepedia.com/Iron_Bar)/[Lead](https://terraria.gamepedia.com/Lead_Bar) Bars at an Anvil |
+| Image | Name | Obtaining | Notes | When Used |
+| :---: | :--: | --------- | ----- | :-------: |
+| ![](https://i.imgur.com/RxkRtJY.png) | **Metal Pail**  | Crafted with 8 [Iron](https://terraria.gamepedia.com/Iron_Bar)/[Lead](https://terraria.gamepedia.com/Lead_Bar) Bars at an Anvil | ![](https://i.imgur.com/egoLg6e.png)
 | ![](https://i.imgur.com/kelQJmt.png) | **Splash Landing**  | Crafted with 8 [Meteorite Bars](https://terraria.gamepedia.com/Meteorite_Bar) at an Anvil |
 | ![](https://i.imgur.com/TqSr2PB.png) | **Molten Crucible**  | Crafted with 8 [Hellstone Bars](https://terraria.gamepedia.com/Hellstone_Bar) at an Anvil |
 | ![]() | **Sticker Bladder**  | dropped by Crimson Mimics |
@@ -257,19 +257,20 @@ While the ink meter is not full, the player has a buff, "New Page". Right-clicki
 | Image | Name | Obtaining | Effects | Notes |
 | :---: | :--: | :-------- | :------ | :---- |
 | ![]() | **Paper Armor** (Set Bonus) | 120 total [Paper](https://github.com/Technotoad64/Elasidel-Mod/wiki/Crafting-Materials#pre-hardmode) | Enemies are less likely to target you |
-| ![]() | **Paper Hat** | 20 [Paper](https://github.com/Technotoad64/Elasidel-Mod/wiki/Crafting-Materials#pre-hardmode) | 1 Defense <br> +10 Ink |
-| ![]() | **Paper Lamellar** | 60 [Paper](https://github.com/Technotoad64/Elasidel-Mod/wiki/Crafting-Materials#pre-hardmode) | 3 Defense <br> +4 Artistic damage per hit |
-| ![]() | **Paper Faulds** | 40 [Paper](https://github.com/Technotoad64/Elasidel-Mod/wiki/Crafting-Materials#pre-hardmode) | 2 Defense <br> 10% increased Artistic critical strike chance |
-| ![]() | **Icecube Armor** (Set Bonus) | TBD | You quickly regenerate health while [frozen](https://terraria.fandom.com/wiki/Frozen). <br> Double tap [▼ Down/▲ Up] to become frozen for 2 seconds. |
-| ![]() | **Icecube Helm** | TBD | 5 Defense <br> +15 Ink <br> Enemies are less likely to target you |
-| ![]() | **Icecube Cuirass** |TBD | 6 Defense <br> 14% Increased Artistic damage |
-| ![]() | **Icecube Jambeau** | TBD | 5 Defense <br> 10% Increased Artistic critical strike chance |
+| ![]() | **Paper Hat** | 20 [Paper](https://github.com/Technotoad64/Elasidel-Mod/wiki/Crafting-Materials#pre-hardmode) | • 1 Defense <br> • +10 Ink |
+| ![]() | **Paper Lamellar** | 60 [Paper](https://github.com/Technotoad64/Elasidel-Mod/wiki/Crafting-Materials#pre-hardmode) | • 3 Defense <br> • +4 Artistic damage per hit |
+| ![]() | **Paper Faulds** | 40 [Paper](https://github.com/Technotoad64/Elasidel-Mod/wiki/Crafting-Materials#pre-hardmode) | • 2 Defense <br> • 10% increased Artistic critical strike chance |
+| ![]() | **Icecube Armor** (Set Bonus) | TBD | • While [frozen](https://terraria.fandom.com/wiki/Frozen), you are immune to damage and quickly regenerate health. <br> • Double tap [▼ Down/▲ Up] to become frozen for 2 seconds. |
+| ![]() | **Icecube Helm** | TBD | • 5 Defense <br> • +15 Ink <br> • Enemies are less likely to target you |
+| ![]() | **Icecube Cuirass** |TBD | • 6 Defense <br> • 14% Increased Artistic damage |
+| ![]() | **Icecube Jambeau** | TBD | • 5 Defense <br> • 10% Increased Artistic critical strike chance |
 | ![]() | **Cobalt Armor** (Set Bonus with Beret) | 45 total [Cobalt Bars](https://terraria.gamepedia.com/Cobalt_Bar) at a [Pre-Hardmode Anvil](https://terraria.gamepedia.com/Pre-Hardmode_Anvils) | Enemies are less likely to target you |
-| ![]() | **Cobalt Beret** | 10 [Cobalt Bar](https://terraria.gamepedia.com/Cobalt_Bar)s at a [Pre-Hardmode Anvil](https://terraria.gamepedia.com/Pre-Hardmode_Anvils) | Enemies are less likely to target you |
+| ![]() | **Cobalt Beret** | 10 [Cobalt Bars](https://terraria.gamepedia.com/Cobalt_Bar) at a [Pre-Hardmode Anvil](https://terraria.gamepedia.com/Pre-Hardmode_Anvils) | Enemies are less likely to target you |
 | ![]()  | **Palladium Armor** (Set Bonus with Beret) | 54 total [Palladium Bars](https://terraria.gamepedia.com/Palladium_Bar) at a [Pre-Hardmode Anvil](https://terraria.gamepedia.com/Pre-Hardmode_Anvils) | Greatly increases life regeneration after striking an enemy
-| ![]()  | **Palladium Beret** | 12 [Palladium Bar](https://terraria.gamepedia.com/Palladium_Bar)s at a [Pre-Hardmode Anvil](https://terraria.gamepedia.com/Pre-Hardmode_Anvils) | Greatly increases life regeneration after striking an enemy
+| ![]()  | **Palladium Beret** | 12 [Palladium Bar](https://terraria.gamepedia.com/Palladium_Bar)s at a [Pre-Hardmode Anvil](https://terraria.gamepedia.com/Pre-Hardmode_Anvils) | 
 | ![]()  | **Mythril Beret** | 10 [Mythril Bar](https://terraria.gamepedia.com/Mythril_Bar)s at a [Hardmode Anvil](https://terraria.gamepedia.com/Hardmode_Anvils) | Enemies are less likely to target you |
-| ![]()  | **Orichalcum Beret** | 12 [Orichalcum Bar](https://terraria.gamepedia.com/Orichalcum_Bar)s at a [Hardmode Anvil](https://terraria.gamepedia.com/Hardmode_Anvils) | Flower petals will fall on your target for extra damage
+| ![]()  | **Orichalcum Armor** (Set Bonus with Beret) | XX total [Orichalcum Bars](https://terraria.gamepedia.com/Orichalcum_Bar) at a [Hardmode Anvil](https://terraria.gamepedia.com/Hardmode_Anvils) | Flower petals will fall on your target for extra damage
+| ![]()  | **Orichalcum Beret** | 12 [Orichalcum Bar](https://terraria.gamepedia.com/Orichalcum_Bar)s at a [Hardmode Anvil](https://terraria.gamepedia.com/Hardmode_Anvils) | 
 | ![]()  | **Adamantite Beret** | 12 [Adamantite Bar](https://terraria.gamepedia.com/Adamantite_Bar)s at a [Hardmode Anvil](https://terraria.gamepedia.com/Hardmode_Anvils) | Enemies are less likely to target you |
 | ![]()  | **Titanium Beret** | 13 [Titanium Bar](https://terraria.gamepedia.com/Titanium_Bar)s at a [Hardmode Anvil](https://terraria.gamepedia.com/Hardmode_Anvils) | Attacking generates a defensive barrier of titanium shards |
 | ![]()  | **Hallowed Beret** | 12 [Hallowed Bar](https://terraria.gamepedia.com/Hallowed_Bar)s at a [Hardmode Anvil](https://terraria.gamepedia.com/Hardmode_Anvils) | Become immune after striking an enemy |
