@@ -21,7 +21,7 @@ The Taiga biome is a border area between a Cascade biome and a Snow biome.
 | Dropped | Placed | Name | Replaces |
 | :-----: | :----: | :--: | -------- |
 | ![](https://i.imgur.com/xVFcAeA.png) | ![](https://i.imgur.com/GpO8sgX.png) | **Gelisol** | Snow or Podzol
-| ![](https://static.wikia.nocookie.net/terraria_gamepedia/images/c/cd/Acorn.png)<br>![](https://static.wikia.nocookie.net/terraria_gamepedia/images/d/d3/Boreal_Wood.png) ![](https://i.imgur.com/2uJNDCo.png) | ![](https://i.imgur.com/BXeKfff.png) | **Snowy Pine Tree** | Boreal Tree or Pine Tree
+| ![](https://static.wikia.nocookie.net/terraria_gamepedia/images/c/cd/Acorn.png)<br>![](https://static.wikia.nocookie.net/terraria_gamepedia/images/d/d3/Boreal_Wood.png) ![](https://i.imgur.com/BXeKfff.png) | ![](https://i.imgur.com/eP7pC1J.png) | **Snowy Pine Tree** | Boreal Tree or Pine Tree
 </details>
 
 # Wither
