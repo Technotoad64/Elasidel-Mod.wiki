@@ -2,51 +2,13 @@
 
 The Savanna biome is a border area between a forest and a desert.
 
-## Enemies
-<details>
-
-### Pre-Hardmode
-<details>
-
-| Image | Name | Drops | Bane |
-| :---: | :--: | ----- | ---- |
-</details>
-
-### Hardmode
-<details>
-
-| Image | Name | Drops | Bane | Notes |
-| :---: | :--: | ----- | ---- | ----- |
-</details>
-</details>
-
-## Fishing Catches
-<details>
-
-### Pre-Hardmode
-<details>
-
-| Image | Name | Value | Chance | Notes |
-| :---: | :--: | :---: | :----: | ----- |
-
-</details>
-
-### Hardmode
-<details>
-
-| Image | Name | Value | Chance | Notes |
-| :---: | :--: | :---: | :----: | ----- |
-</details>
-</details>
-
 ## Terrain
 <details>
 
 | Dropped | Placed | Name | Replaces |
 | :-----: | :----: | :--: | -------- |
 | ![](https://i.imgur.com/HFkrXwy.png) | ![](https://i.imgur.com/5jPEw1Z.png) | **Esparto Grass** | Grass or Sand
-| ![]() | ![]() | **Mowed Esparto Grass** | Mowed Grass
-| ![](https://static.wikia.nocookie.net/terraria_gamepedia/images/c/cd/Acorn.png) | ![](https://i.imgur.com/4LOkVkC.png) | **Baobab Tree** | Tree
+| ![](https://static.wikia.nocookie.net/terraria_gamepedia/images/c/cd/Acorn.png) | ![](https://i.imgur.com/4LOkVkC.png) | **Baobab Tree** | Tree or Oasis Palm Tree
 </details>
 
 # Taiga
@@ -58,8 +20,8 @@ The Taiga biome is a border area between a Cascade biome and a Snow biome.
 
 | Dropped | Placed | Name | Replaces |
 | :-----: | :----: | :--: | -------- |
-| ![]() | ![]() | **Gelisol** | Snow or Podzol
-| ![](https://static.wikia.nocookie.net/terraria_gamepedia/images/c/cd/Acorn.png) | ![]() | **Snowy Pine Tree** | Pine Tree
+| ![](https://i.imgur.com/xVFcAeA.png) | ![](https://i.imgur.com/GpO8sgX.png) | **Gelisol** | Snow or Podzol
+| ![](https://static.wikia.nocookie.net/terraria_gamepedia/images/c/cd/Acorn.png) | ![](https://i.imgur.com/eP7pC1J.png) | **Snowy Pine Tree** | Boreal Tree or Pine Tree
 </details>
 
 # Wither
