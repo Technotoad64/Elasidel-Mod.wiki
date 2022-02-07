@@ -1,7 +1,7 @@
 [**Home**](https://github.com/Technotoad64/Elasidel-Mod/wiki/)
 
 **Classes:**
-
+<br>
 * [**Acrobat**](https://github.com/Technotoad64/Elasidel-Mod/wiki/Acrobat-class)
 * [**Artist**](https://github.com/Technotoad64/Elasidel-Mod/wiki/Artist-Class)
 * [**Hermeticist**](https://github.com/Technotoad64/Elasidel-Mod/wiki/Hermeticist-class)
