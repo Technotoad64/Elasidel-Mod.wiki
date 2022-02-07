@@ -1,6 +1,6 @@
 # Savanna 
 
-The Savanna biome is a border area between a forest and a desert.
+The Savanna biome is a border area between a forest and a desert. When desert tiles and forest tiles are within range of each other, desert tiles convert forest tiles to Savanna tiles and forest tiles convert desert tiles to Savanna tiles. Savanna tiles are valid terrain to spawn both desert and forest enemies.
 
 ## Terrain
 <details>
@@ -13,7 +13,7 @@ The Savanna biome is a border area between a forest and a desert.
 
 # Taiga
 
-The Taiga biome is a border area between a Cascade biome and a Snow biome.
+The Taiga biome is a border area between a Cascade biome and a Snow biome. Taiga tiles are valid terrain to spawn both Cascade and Snow enemies.
 
 ## Terrain
 <details>
@@ -26,11 +26,11 @@ The Taiga biome is a border area between a Cascade biome and a Snow biome.
 
 # Wither
 
-The Wither biome is a "weaker" version of the Corruption, serving as a warning that an area is in danger of being corrupted.
+The Wither biome is a weaker version of the Corruption, serving as a warning that an area is in danger of being corrupted.
 
-Corruption converts non-Wither tiles to Wither tiles at a faster rate and further range than Corruption normally spreads itself. Corruption converts Wither tiles to Corruption tiles at a slower rate and shorter range than Corruption normally spreads itself. Wither, itself, does not spread. 
+Corruption converts non-corrupted tiles to Wither tiles at a faster rate and further range than Corruption normally spreads itself. Wither, itself, does not spread. Corruption spreads to Wither tiles at the speed Corruption normally spreads to non-corrupted tiles.
 
-All Wither enemy spawns are identical to the Corruption's, but the spawn rates are lower, and [Corruption Keys](https://terraria.gamepedia.com/Biome_Key) and [Souls of Night](https://terraria.gamepedia.com/Soul_of_Night) will not drop. 
+Wither tiles are valid terrain to spawn Corruption enemies, though at a spawn rate lower than that of Corruption.
 NPCs can live in Wither, as Withered tiles do not contribute to a house's "[Corruption/Crimson rating](https://terraria.gamepedia.com/House#Location)", and will sell any items that they would sell in a Corruption biome (in terms of vanilla content, this amounts to only the "[Lightless Chasms](https://terraria.gamepedia.com/Lightless_Chasms)" painting). If there is a vacant house built in the Wither biome, the [Kishin](https://github.com/Technotoad64/Elasidel-Mod/wiki/NPCs#-kishin) [NPC](https://github.com/Technotoad64/Elasidel-Mod/wiki/NPCs) can move in.
 
 ## Terrain
@@ -53,7 +53,7 @@ The Carnage biome is a "weaker" version of the Crimson, serving as a warning tha
 
 Crimson converts non-Carnage tiles to Carnage at a faster rate and further range than Crimson normally spreads itself. 
 
-All Carnage enemy spawns are identical to the Crimson's, but the spawn rates are lower, and [Crimson Keys](https://terraria.gamepedia.com/Biome_Key) and [Souls of Night](https://terraria.gamepedia.com/Soul_of_Night) will not drop. 
+Carnage tiles are valid terrain to spawn Crimson enemies, though at a spawn rate lower than that of Crimson.
 NPCs can live in Carnage, as Carnage tiles do not contribute to a house's "[Corruption/Crimson rating](https://terraria.gamepedia.com/House#Location)", and will sell any items that they would sell in a Crimson biome (in terms of vanilla content, this amounts to only the "[Deadland Comes Alive](https://terraria.gamepedia.com/Deadland_Comes_Alive)" painting). If there is a vacant house built in the Carnage biome, the [Maniac](https://github.com/Technotoad64/Elasidel-Mod/wiki/NPCs#-maniac) [NPC](https://github.com/Technotoad64/Elasidel-Mod/wiki/NPCs) can move in.
 
 
