@@ -53,16 +53,10 @@ A crafting material is an item used to make one or more other items. Only items 
 
 | Image  | Name | Obtaining | Used to Craft | Other |
 | :----: | :--: | --------- | :-----------: | :---: |
-| ![](https://i.imgur.com/lsas6lH.png) | **L1 XM Cube** |
-| ![]() | **Mind Control Unit** | Bought from [Agent](https://github.com/Technotoad64/Elasidel-Mod/wiki/NPCs#-agent) | [Fielding Potion](https://github.com/Technotoad64/Elasidel-Mod/wiki/Illusionist-Class) | _"Maybe this will change your mind?"_ |
-| ![](https://i.imgur.com/vfAoVax.png) | **L2 XM Cube** |
-| ![](https://i.imgur.com/hGiJ9Zy.png) | **L3 XM Cube** |
 | ![](https://i.imgur.com/0I73WJw.png) | **Ancient Cobalt Bar** | Crafted from any [Dungeon](https://terraria.gamepedia.com/Dungeon) Chest item at a [Hellforge](https://terraria.gamepedia.com/Hellforge) | [Lion Staff](https://github.com/Technotoad64/Elasidel-Mod/wiki/Summoner-Class#weapons), [Delfino](https://github.com/Technotoad64/Elasidel-Mod/wiki/Artist-Class#weapons), and [Heraldic Wand](https://github.com/Technotoad64/Elasidel-Mod/wiki/Hermeticist-class#weapons) |  |
-| ![](https://i.imgur.com/kJr5z3d.png) | **L4 XM Cube** |
 | ![]() | **Ancient Titanium Scrap** | Dropped by [Ice Cubist](https://github.com/Technotoad64/Elasidel-Mod/wiki/Bosses) (45-75, 100% chance) | Ancient Titanium Bar |  |
 | ![]() | **Ancient Titanium Bar** | 3 Ancient Titanium Scraps at a [Hellforge](https://terraria.gamepedia.com/Hellforge) | [Cryo Armor](https://github.com/Technotoad64/Elasidel-Mod/wiki/Artist-Class#armor) |  |
 | ![]() | **Fungal Chitin** | Dropped by [Lord Chitin](https://github.com/Technotoad64/Elasidel-Mod/wiki/Bosses#lord-chitin) (15-25, 100% chance) | [Chitinous Armor](https://github.com/Technotoad64/Elasidel-Mod/wiki/Illusionist-Class#armor), [Fungal Gauntlet](https://github.com/Technotoad64/Elasidel-Mod/wiki/Illusionist-Class#tactile-barriers) |  |
-| ![]() | **Petroleum** | Dropped by [Himzern](https://github.com/Technotoad64/Elasidel-Mod/wiki/Bosses) (45-75, 100% chance) | Plastic, Paraffin, [Lamp-Black Pencil](https://github.com/Technotoad64/Elasidel-Mod/wiki/Artist-Class#other-pencils)
 | ![]() | **Paraffin** | Crafted from Petroleum at a [Bottle](https://terraria.gamepedia.com/Placed_Bottle)/[Alchemy Station](https://terraria.gamepedia.com/Alchemy_Table) | [Paraffin Crayon](https://github.com/Technotoad64/Elasidel-Mod/wiki/Artist-Class#pastel-based)
 | ![]() | **Plastic** | Crafted from Petroleum at a [Bottle](https://terraria.gamepedia.com/Placed_Bottle)/[Alchemy Station](https://terraria.gamepedia.com/Alchemy_Table) | [Shiny Red Balloon](https://terraria.gamepedia.com/Shiny_Red_Balloon), [Counterweights](https://terraria.gamepedia.com/Counterweight), [Aglet](https://terraria.gamepedia.com/Aglet) |  |
 </details>
@@ -77,9 +71,7 @@ A crafting material is an item used to make one or more other items. Only items 
 | ![](https://i.imgur.com/4nHTBu8.png) | **Etched Marble** | Dropped by [Marble Knights, Bishops, and Rooks](https://github.com/Technotoad64/Elasidel-Mod/wiki/Cavern-Expansion#hardmode) |  |  |
 | ![](https://i.imgur.com/aCE0qTn.png) | **Etched Granite** | Dropped by [Granite Knights, Bishops, and Rooks](https://github.com/Technotoad64/Elasidel-Mod/wiki/Cavern-Expansion#hardmode) |  |  |
 | ![]() | **Osteostalactite** | Dropped by [Osteoarachnids](https://github.com/Technotoad64/Elasidel-Mod/wiki/Cavern-Expansion#boneyard) | [Osteopanoplia Armor](https://github.com/Technotoad64/Elasidel-Mod/wiki/Throwing-Class-Expanded#armor), [Osteodory](https://github.com/Technotoad64/Elasidel-Mod/wiki/Throwing-Class-Expanded#javelins) |  |
-| ![]() | **Eldritch Ivory** | Drops from Rematch Bosses | [Violet Ivory Wand](https://github.com/Technotoad64/Elasidel-Mod/wiki/Hermeticist-class#wands), [Scarlet Ivory Wand](https://github.com/Technotoad64/Elasidel-Mod/wiki/Hermeticist-class#wands), [White Ivory Wand](https://github.com/Technotoad64/Elasidel-Mod/wiki/Hermeticist-class#wands), [Bonefolder](https://github.com/Technotoad64/Elasidel-Mod/wiki/Artist-Class#accessories) |  |
 | ![](https://i.imgur.com/9Szcd6W.png) | **Blue Thread** | Crafted with 3 [Hallowed Seeds](https://terraria.gamepedia.com/Hallowed_Seeds) at a [Loom](https://terraria.gamepedia.com/Loom) | Blue Glove |  |
-| ![]() | **Hemacite Bar** | 3 Hemacite Shards at a [Hardmode Anvil](https://terraria.gamepedia.com/Hardmode_Anvils) | [Hemacite Sword](https://github.com/Technotoad64/Elasidel-Mod/wiki/Warrior-Class#weapons), [Hemacite Javelin](https://github.com/Technotoad64/Elasidel-Mod/wiki/Throwing-Class-Expanded), [Hemacite Bow](https://github.com/Technotoad64/Elasidel-Mod/wiki/Ranger-Class#weapons), [Grim Pen](https://github.com/Technotoad64/Elasidel-Mod/wiki/Artist-Class#ballpoint-pens), [Coin of Myths](https://github.com/Technotoad64/Elasidel-Mod/wiki/Multi-Class#accessories)
 </details>
 
 ## Post-[Plantera](https://terraria.gamepedia.com/Plantera)
@@ -87,7 +79,6 @@ A crafting material is an item used to make one or more other items. Only items 
 
 | Image  | Name | Obtaining | Used to Craft | Other |
 | :----: | :--: | --------- | :-----------: | :---: |
-| ![](https://i.imgur.com/sn9wg5n.png) | **Black Blood** | Bought from Kishin or Maniac post-Plantera | [Vajra Splinter](https://github.com/Technotoad64/Elasidel-Mod/wiki/Ninja-(Throwing)-Class), [Uncanny Sword](https://github.com/Technotoad64/Elasidel-Mod/wiki/Warrior-Class#beam-swords), [Vajra](https://github.com/Technotoad64/Elasidel-Mod/wiki/Sorcerer-Class#weapons), [Smoke Spirit's Lamp](https://github.com/Technotoad64/Elasidel-Mod/wiki/Summoner-Class#weapons), [Evanscythe](https://github.com/Technotoad64/Elasidel-Mod/wiki/Warrior-Class#weapons), [Twin Thompsons](https://github.com/Technotoad64/Elasidel-Mod/wiki/Ranger-Class#weapons) |  |
 | ![](https://i.imgur.com/skbgIKT.png) | **Runecarved Marble** | Dropped by [Marble Kings and Queens](https://github.com/Technotoad64/Elasidel-Mod/wiki/Cavern-Expansion#hardmode) |  |  |
 | ![](https://i.imgur.com/LLzVQnu.png) | **Runecarved Granite** | Dropped by [Granite Kings and Queens](https://github.com/Technotoad64/Elasidel-Mod/wiki/Cavern-Expansion#hardmode) |  |  |
 | ![](https://i.imgur.com/t3wAIwW.png) | **Scorching Memorium Bar** | TBA | [Memorium Kaleidoscope](https://github.com/Technotoad64/Elasidel-Mod/wiki/Artist-Class#accessories), [Choleric](https://github.com/Technotoad64/Elasidel-Mod/wiki/Acrobat-Class#spinners) |  |
@@ -100,17 +91,10 @@ A crafting material is an item used to make one or more other items. Only items 
 ## Post-[Lunatic Cultist](https://terraria.gamepedia.com/Lunatic_Cultist)
 <details>
 
-| Image  | Name | Obtaining | Used to Craft | Other |
-| :----: | :--: | --------- | :-----------: | :---: |
-| ![](https://i.imgur.com/98kEVP9.png) | **Mercurial Fragment**  | Dropped by Mercurial Pillar; crafted from three of any fragment | [Hydrargyrum](https://github.com/Technotoad64/Elasidel-Mod/wiki/Acrobat-Class#freehands), [Quicksilver Sling](https://github.com/Technotoad64/Elasidel-Mod/wiki/Acrobat-Class#slings), [Mercurial Armor](https://github.com/Technotoad64/Elasidel-Mod/wiki/Acrobat-Class#armor), [Mercurial Pickaxe](https://github.com/Technotoad64/Elasidel-Mod/wiki/Terraformer-Class#swung-tools), [Mercurial Hamaxe](https://github.com/Technotoad64/Elasidel-Mod/wiki/Terraformer-Class#swung-tools) | Acrobat |
-| ![](https://i.imgur.com/5gjmTYL.png) | **Comet Fragment** | Dropped by Comet Pillar; crafted from three of any fragment | [TBA], [Comet Tail Armor](https://github.com/Technotoad64/Elasidel-Mod/wiki/Artist-Class#armor), [Comet Tail Pickaxe](https://github.com/Technotoad64/Elasidel-Mod/wiki/Terraformer-Class#swung-tools), [Comet Tail Hamaxe](https://github.com/Technotoad64/Elasidel-Mod/wiki/Terraformer-Class#swung-tools) | Artist |
-| ![](https://i.imgur.com/QTgpWXm.png) | **Tesseract Fragment** | Dropped by Tesseract Pillar; crafted from three of any fragment | [Delirium](https://github.com/Technotoad64/Elasidel-Mod/wiki/Illusionist-Class), [Tesseract Armor](https://github.com/Technotoad64/Elasidel-Mod/wiki/Illusionist-Class#armor-sets), [Tesseract Pickaxe](https://github.com/Technotoad64/Elasidel-Mod/wiki/Terraformer-Class#swung-tools), [Tesseract Hamaxe](https://github.com/Technotoad64/Elasidel-Mod/wiki/Terraformer-Class#swung-tools) | Illusionist |
-| ![](https://i.imgur.com/v98D17f.png) | **Fusion Fragment** | Dropped by Fusion Pillar; crafted from three of any fragment | [Himalayan Salt](https://github.com/Technotoad64/Elasidel-Mod/wiki/Banes), [Fusion Armor](https://github.com/Technotoad64/Elasidel-Mod/wiki/Hermeticist-Class#armor), [Fusion Pickaxe](https://github.com/Technotoad64/Elasidel-Mod/wiki/Terraformer-Class#swung-tools), [Fusion Hamaxe](https://github.com/Technotoad64/Elasidel-Mod/wiki/Terraformer-Class#swung-tools) | Hermeticist |
-| ![](https://i.imgur.com/kfGdkqW.png) | **Gas Giant Fragment¹** | Dropped by Gas Giant Pillar; crafted from three of any fragment | [TBA] | Angler |
-| ![](https://i.imgur.com/p7eDr6o.png) | **Verdant Memorium Bar** | TBA | [Sanguine](https://github.com/Technotoad64/Elasidel-Mod/wiki/Acrobat-Class#loopers) |  |
-| ![](https://i.imgur.com/ojHOHOv.png) | **Macabre Memorium Bar** | TBA | [Phosphorous](https://github.com/Technotoad64/Elasidel-Mod/wiki/Warrior-Class#weapons), [Melancholic](https://github.com/Technotoad64/Elasidel-Mod/wiki/Acrobat-Class#off-strings) |  |
-
-¹This item is dependant on [Battle Rods](https://github.com/JPANv2/UnuBattleRods/wiki) Mod
+| Image  | Name | Obtaining | Used to Craft |
+| :----: | :--: | --------- | :-----------: |
+| ![]() | **Fusion Fragment** | Dropped by Fusion Pillar; crafted from three of any fragment | [Himalayan Salt](https://github.com/Technotoad64/Elasidel-Mod/wiki/Banes), [Fusion Armor](https://github.com/Technotoad64/Elasidel-Mod/wiki/Hermeticist-Class#armor), [Fusion Pickaxe](https://github.com/Technotoad64/Elasidel-Mod/wiki/Terraformer-Class#swung-tools), [Fusion Hamaxe](https://github.com/Technotoad64/Elasidel-Mod/wiki/Terraformer-Class#swung-tools) | |
+| ![]() | **Ionic Fragment** | Dropped by Ionic Pillar; crafted from three of any fragment |  |  |
 </details>
 </details>
 
