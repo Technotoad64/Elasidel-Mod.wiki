@@ -210,7 +210,7 @@ While the ink meter is not full, the player has a buff, "New Page". Right-clicki
 | ![](https://i.imgur.com/qZmDaGG.png) ![](https://i.imgur.com/36aBMKn.png) ![](https://i.imgur.com/TIQp8SX.png) | **Flame and Silver Inks**  | Crafted from the matching Dye at a [Dye Vat](https://terraria.fandom.com/wiki/Dye_Vat) | 8 damage |
 | ![](https://i.imgur.com/tyDpeHz.png) ![](https://i.imgur.com/ONdgg5z.png) ![](https://i.imgur.com/kTX5RxQ.png) | **Intense Flame Inks**  | Crafted from the matching Dye at a [Dye Vat](https://terraria.fandom.com/wiki/Dye_Vat) | 9 damage |
 | ![](https://i.imgur.com/cOnme2d.png) | **Rainbow Ink**  | Crafted from Rainbow Dye at a [Dye Vat](https://terraria.fandom.com/wiki/Dye_Vat) | 10 damage |
-| ![](https://i.imgur.com/cOnme2d.png) | **Intense Rainbow Ink**  | Crafted from Intense Rainbow Dye at a [Dye Vat](https://terraria.fandom.com/wiki/Dye_Vat) | 11 damage |
+| ![](https://i.imgur.com/u5crG2Y.png) | **Intense Rainbow Ink**  | Crafted from Intense Rainbow Dye at a [Dye Vat](https://terraria.fandom.com/wiki/Dye_Vat) | 11 damage |
 | ![](https://i.imgur.com/0UTq69U.png) | **Alizarine Ink**  | Dropped by broken [Crimson Heart](https://terraria.fandom.com/wiki/Crimson_Heart) (30% chance) | _Alizarin adds attractive crimson coloration_ |
 | ![](https://i.imgur.com/3YVG99H.png) | **Stark Ink**  | Dropped by broken [Shadow Orb](https://terraria.fandom.com/wiki/Shadow_Orb) (30% chance) | _Sufficient sulfate of indigo is iridescent_ |
 | ![](https://i.imgur.com/6EKwtdO.png) | **Lampblack Ink**  | From 1 Tar and 1 Wood Alcohol at a Dye Vat | Inflicts [Inverted](https://github.com/Technotoad64/Elasidel-Mod/wiki/Buffs-and-Debuffs#debuffs) for 1 second <br/> *"Purer carbon than charcoal or graphite"*
