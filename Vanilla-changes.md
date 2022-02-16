@@ -165,8 +165,9 @@ These are additional ways of purchasing vanilla items, and can be disabled in th
 ## ![]() Miscellaneous Changes
 <details>
 
+* While a [thunderstorm](https://terraria.gamepedia.com/Thunderstorm) is active, there is a 1/10 (10%) chance every second that a random tile within 60 tiles of a random player will be struck by lightning. The lightning strike deals 120 damage in a column, 200 tiles tall and 10 tiles wide. The damage increases to 240 in hardmode.
 * [King Slime](https://terraria.gamepedia.com/King_Slime) spawns a [Pinky](https://terraria.gamepedia.com/Pinky) on death, and also a [Rainbow Slime](https://terraria.gamepedia.com/Rainbow_Slime) if defeated in the [Hallow](https://terraria.gamepedia.com/The_Hallow)
-* King Slime can drop a [Slime Staff](https://terraria.gamepedia.com/Slime_Staff) (5% chance)
+* King Slime can drop a [Slime Staff](https://terraria.gamepedia.com/Slime_Staff) (25% chance)
 * [Mothron](https://terraria.gamepedia.com/Mothron) can drop [Butterfly Dust](https://terraria.gamepedia.com/Butterfly_Dust) (10% chance) (Plantera kill not required)
 </details>
 
