@@ -7,7 +7,7 @@ The Savanna biome is a border area between a forest and a desert. Dirt with Gras
 
 | Dropped | Placed | Name | 
 | :-----: | :----: | :--: |
-| ![Esparto Seeds]() | ![Esparto Grass on Sand](https://i.imgur.com/5jPEw1Z.png) ![Esparto Grass on Dirt](https://i.imgur.com/6pFrHAc.png) | **Esparto Grass** |
+| ![Esparto Seeds](https://i.imgur.com/9VE3Lx4.png) | ![Esparto Grass on Sand](https://i.imgur.com/5jPEw1Z.png) ![Esparto Grass on Dirt](https://i.imgur.com/6pFrHAc.png) | **Esparto Grass** |
 | ![Acorn](https://static.wikia.nocookie.net/terraria_gamepedia/images/c/cd/Acorn.png) ![Wood](https://static.wikia.nocookie.net/terraria_gamepedia/images/d/df/Wood.png) | ![Baobab Tree](https://i.imgur.com/4LOkVkC.png) | **Baobab Tree** |
 </details>
 
@@ -20,7 +20,7 @@ The Taiga biome is a border area between a Forest biome and a Snow biome. Dirt w
 
 | Dropped | Placed | Name | 
 | :-----: | :----: | :--: | 
-| ![Grass Seeds](https://static.wikia.nocookie.net/terraria_gamepedia/images/e/ef/Grass_Seeds.png) | ![](https://i.imgur.com/GpO8sgX.png) | **Gelisol** | 
+| ![Podzol Seeds](https://i.imgur.com/myGDLvD.png) | ![](https://i.imgur.com/GpO8sgX.png) | **Gelisol** | 
 | ![Acorn](https://static.wikia.nocookie.net/terraria_gamepedia/images/c/cd/Acorn.png) ![Pine Wood](https://i.imgur.com/BXeKfff.png) |  ![Snowy Pine Tree](https://i.imgur.com/eP7pC1J.png) | **Snowy Pine Tree** | 
 | ![Podzol Seeds](https://i.imgur.com/myGDLvD.png) | ![Podzol](https://i.imgur.com/5tUsHZT.png) | **Podzol** | 
 | ![Acorn](https://static.wikia.nocookie.net/terraria_gamepedia/images/c/cd/Acorn.png) ![Pine Wood](https://i.imgur.com/BXeKfff.png) | ![Pine Tree](https://i.imgur.com/or0EHWa.png) | **Pine Tree** | 
@@ -42,6 +42,7 @@ NPCs can live in Wither, as Withered tiles do not contribute to a house's "[Corr
 | :-----: | :----: | :--: | -------- |
 | ![Wither Seeds](https://i.imgur.com/JoIV8r7.png) | ![](https://i.imgur.com/1LWmjZG.png) | **Night Grass** | 
 | ![Wither Seeds](https://i.imgur.com/JoIV8r7.png) | ![]() | **Mowed Night Grass** | 
+| ![Acorn](https://static.wikia.nocookie.net/terraria_gamepedia/images/c/cd/Acorn.png) ![Taupe Wood]() |  ![Wither Tree]() | **Wither Tree** | 
 | ![](https://i.imgur.com/9WIsZi8.png) | ![](https://i.imgur.com/jLHUOlg.png) | **Witherstone** | 
 | ![](https://i.imgur.com/oKK9rIa.png) | ![](https://i.imgur.com/B4k3Rf7.png) | **Taupesand** | 
 | ![](https://i.imgur.com/HkHjMdM.png) | ![](https://i.imgur.com/oQqMzCO.png) | **Hardened Taupesand** | 
@@ -66,6 +67,7 @@ NPCs can live in Carnage, as Carnage tiles do not contribute to a house's "[Corr
 | :-----: | :----: | :--: | 
 | ![Carnal Seeds](https://i.imgur.com/UdCEcTV.png) | ![](https://i.imgur.com/Fn6tdvk.png) | **Carnal Grass** | 
 | ![Carnal Seeds](https://i.imgur.com/UdCEcTV.png) | ![]() | **Mowed Carnal Grass** | 
+| ![Acorn](https://static.wikia.nocookie.net/terraria_gamepedia/images/c/cd/Acorn.png) ![Carnal Wood]() |  ![Carnal Tree]() | **Carnal Tree** | 
 | ![](https://i.imgur.com/s03aFUD.png) | ![](https://i.imgur.com/XRtxxaz.png) | **Carnalstone** | 
 | ![](https://i.imgur.com/ciqb2rb.png) | ![](https://i.imgur.com/gnssncx.png) | **Carnalsand** | 
 | ![]() | ![]() | **Hardened Carnalsand** | 
@@ -83,7 +85,7 @@ The Lavender Biome forms at the intersection of Hallow with Corruption or Crimso
 | Dropped | Placed | Name  | Replaces |
 | :-----: | :----: | :---: | -------- |
 | ![Lavender Seeds](https://i.imgur.com/W4Rrk3x.png) | ![](https://i.imgur.com/ZJ3k7N3.png) | **Lavender Grass** | Hallowed Grass
-| ![Acorn](https://static.wikia.nocookie.net/terraria_gamepedia/images/c/cd/Acorn.png) ![Charowood]() | ![]() | **Lavender Tree** | Hallowed Tree
+| ![Acorn](https://static.wikia.nocookie.net/terraria_gamepedia/images/c/cd/Acorn.png) ![Charowood]() | ![Lavender Tree]() | **Lavender Tree** | Hallowed Tree
 | ![]() | ![]() | **Charostone** | Pearlstone
 | ![](https://i.imgur.com/9dAfxVS.png) | ![](https://i.imgur.com/UegiIpM.png) | **Charosand** | Pearlsand 
 | ![]() | ![]() | **Hardened Charosand** | Hardened Pearlsand
