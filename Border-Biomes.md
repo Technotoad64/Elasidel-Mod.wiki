@@ -40,7 +40,7 @@ NPCs can live in Wither, as Withered tiles do not contribute to a house's "[Corr
 | :-----: | :----: | :--: | -------- |
 | ![Wither Seeds](https://i.imgur.com/JoIV8r7.png) | ![](https://i.imgur.com/1LWmjZG.png) | **Night Grass** | 
 | ![Wither Seeds](https://i.imgur.com/JoIV8r7.png) | ![]() | **Mowed Night Grass** | 
-| ![Acorn](https://static.wikia.nocookie.net/terraria_gamepedia/images/c/cd/Acorn.png) ![Taupe Wood]() |  ![Wither Tree]() | **Wither Tree** | 
+| ![Acorn](https://static.wikia.nocookie.net/terraria_gamepedia/images/c/cd/Acorn.png) ![Taupe Wood](https://i.imgur.com/36pt7ob.png) |  ![Wither Tree]() | **Wither Tree** | 
 | ![](https://i.imgur.com/9WIsZi8.png) | ![](https://i.imgur.com/jLHUOlg.png) | **Witherstone** | 
 | ![](https://i.imgur.com/oKK9rIa.png) | ![](https://i.imgur.com/B4k3Rf7.png) | **Taupesand** | 
 | ![](https://i.imgur.com/HkHjMdM.png) | ![](https://i.imgur.com/oQqMzCO.png) | **Hardened Taupesand** | 
@@ -65,7 +65,7 @@ NPCs can live in Carnage, as Carnage tiles do not contribute to a house's "[Corr
 | :-----: | :----: | :--: | 
 | ![Carnal Seeds](https://i.imgur.com/UdCEcTV.png) | ![](https://i.imgur.com/Fn6tdvk.png) | **Carnal Grass** | 
 | ![Carnal Seeds](https://i.imgur.com/UdCEcTV.png) | ![]() | **Mowed Carnal Grass** | 
-| ![Acorn](https://static.wikia.nocookie.net/terraria_gamepedia/images/c/cd/Acorn.png) ![Carnal Wood]() |  ![Carnal Tree]() | **Carnal Tree** | 
+| ![Acorn](https://static.wikia.nocookie.net/terraria_gamepedia/images/c/cd/Acorn.png) ![Carnal Wood](https://i.imgur.com/x4h8obq.png) |  ![Carnal Tree]() | **Carnal Tree** | 
 | ![](https://i.imgur.com/s03aFUD.png) | ![](https://i.imgur.com/XRtxxaz.png) | **Carnalstone** | 
 | ![](https://i.imgur.com/ciqb2rb.png) | ![](https://i.imgur.com/gnssncx.png) | **Carnalsand** | 
 | ![]() | ![]() | **Hardened Carnalsand** | 
