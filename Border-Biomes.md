@@ -1,21 +1,25 @@
-# Savanna 
+## Savanna 
 
-The Savanna biome is a border area between a forest and a desert. When desert tiles and forest tiles are within range of each other, desert tiles convert forest tiles to Savanna tiles and forest tiles convert desert tiles to Savanna tiles. Savanna tiles are valid terrain to spawn both desert and forest enemies.
+The Savanna biome is a border area between a forest and a desert. Dirt with Grass spreads Esparto Grass to Sand within 30 tiles of it. Sand with Esparto Grass on it converts Grass to Esparto Grass within 30 tiles of it. Sand with Esparto Grass on it is no longer affected by gravity until the Esparto Grass is removed. Savanna tiles are valid terrain to spawn both desert and forest enemies.
 
-## Terrain
+### Terrain
 <details>
 
 | Dropped | Placed | Name | Replaces |
 | :-----: | :----: | :--: | -------- |
-| ![](https://i.imgur.com/HFkrXwy.png) | ![](https://i.imgur.com/5jPEw1Z.png) | **Esparto Grass** | Grass or Sand
-| ![](https://static.wikia.nocookie.net/terraria_gamepedia/images/c/cd/Acorn.png)<br>![](https://static.wikia.nocookie.net/terraria_gamepedia/images/d/d6/Palm_Wood.png) ![](https://static.wikia.nocookie.net/terraria_gamepedia/images/d/df/Wood.png) | ![](https://i.imgur.com/4LOkVkC.png) | **Baobab Tree** | Tree or Oasis Palm Tree
+| ![Grass Seeds](https://static.wikia.nocookie.net/terraria_gamepedia/images/e/ef/Grass_Seeds.png) | ![Esparto Grass on Sand](https://i.imgur.com/5jPEw1Z.png) ![Esparto Grass on Dirt](https://i.imgur.com/6pFrHAc.png) | **Esparto Grass** | Sand, Dirt
+| ![Acorn](https://static.wikia.nocookie.net/terraria_gamepedia/images/c/cd/Acorn.png)<br>![Palm Wood](https://static.wikia.nocookie.net/terraria_gamepedia/images/d/d6/Palm_Wood.png) ![Wood](https://static.wikia.nocookie.net/terraria_gamepedia/images/d/df/Wood.png) | ![Baobab Tree](https://i.imgur.com/4LOkVkC.png) | **Baobab Tree** | Tree
 </details>
 
-# Taiga
+## Pine Forest
+
+While a [thunderstorm](https://terraria.gamepedia.com/Thunderstorm) is active, there is a 1/10 (10%) chance every second that a random tile within 60 tiles of a random player will be struck by lightning. The lightning strike deals 120 damage in a column, 200 tiles tall and 10 tiles wide. The damage increases to 240 in hardmode.
+
+## Taiga
 
 The Taiga biome is a border area between a Cascade biome and a Snow biome. Taiga tiles are valid terrain to spawn both Cascade and Snow enemies.
 
-## Terrain
+### Terrain
 <details>
 
 | Dropped | Placed | Name | Replaces |
@@ -24,7 +28,7 @@ The Taiga biome is a border area between a Cascade biome and a Snow biome. Taiga
 | ![](https://static.wikia.nocookie.net/terraria_gamepedia/images/c/cd/Acorn.png)<br>![](https://static.wikia.nocookie.net/terraria_gamepedia/images/d/d3/Boreal_Wood.png) ![](https://i.imgur.com/BXeKfff.png) | ![](https://i.imgur.com/eP7pC1J.png) | **Snowy Pine Tree** | Boreal Tree or Pine Tree
 </details>
 
-# Wither
+## Wither
 
 The Wither biome is a weaker version of the Corruption, serving as a warning that an area is in danger of being corrupted.
 
@@ -33,7 +37,7 @@ Corruption converts non-corrupted tiles to Wither tiles at a faster rate and fur
 Wither tiles are valid terrain to spawn Corruption enemies, though at a spawn rate lower than that of Corruption.
 NPCs can live in Wither, as Withered tiles do not contribute to a house's "[Corruption/Crimson rating](https://terraria.gamepedia.com/House#Location)", and will sell any items that they would sell in a Corruption biome (in terms of vanilla content, this amounts to only the "[Lightless Chasms](https://terraria.gamepedia.com/Lightless_Chasms)" painting). If there is a vacant house built in the Wither biome, the [Kishin](https://github.com/Technotoad64/Elasidel-Mod/wiki/NPCs#-kishin) [NPC](https://github.com/Technotoad64/Elasidel-Mod/wiki/NPCs) can move in.
 
-## Terrain
+### Terrain
 <details>
 
 | Dropped | Placed | Name | Replaces |
@@ -47,7 +51,7 @@ NPCs can live in Wither, as Withered tiles do not contribute to a house's "[Corr
 | ![](https://i.imgur.com/d7SCEqi.png) | ![](https://i.imgur.com/EckYuM3.png) | **Purplish Ice** | Ice or Purple Ice
 </details>
 
-# Carnage
+## Carnage
 
 The Carnage biome is a "weaker" version of the Crimson, serving as a warning that an area is in danger of being corrupted.
 
@@ -57,7 +61,7 @@ Carnage tiles are valid terrain to spawn Crimson enemies, though at a spawn rate
 NPCs can live in Carnage, as Carnage tiles do not contribute to a house's "[Corruption/Crimson rating](https://terraria.gamepedia.com/House#Location)", and will sell any items that they would sell in a Crimson biome (in terms of vanilla content, this amounts to only the "[Deadland Comes Alive](https://terraria.gamepedia.com/Deadland_Comes_Alive)" painting). If there is a vacant house built in the Carnage biome, the [Maniac](https://github.com/Technotoad64/Elasidel-Mod/wiki/NPCs#-maniac) [NPC](https://github.com/Technotoad64/Elasidel-Mod/wiki/NPCs) can move in.
 
 
-## Terrain
+### Terrain
 <details>
 
 | Dropped | Placed | Name | Replaces |
@@ -71,11 +75,11 @@ NPCs can live in Carnage, as Carnage tiles do not contribute to a house's "[Corr
 | ![](https://i.imgur.com/uImQhQn.png) | ![](https://i.imgur.com/X6zxJMl.png) | **Reddish Ice** | Ice or Red Ice
 </details>
 
-# Lavender
+## Lavender
 
 The Lavender Biome forms at the intersection of Hallow with Corruption or Crimson. The biome has a pale violet color scheme. When Hallow and Crimson or Corruption are adjacent, Hallow tiles convert Crimson and Corruption tiles to Lavender tiles, and Crimson and Corruption tiles convert Hallow tiles to Lavender tiles. Lavender tiles are valid terrain to spawn Crimson, Corruption, and Hallow enemies, and at a spawn rate even higher than that of Crimson or Corruption.
 
-## Terrain
+### Terrain
 <details>
 
 | Dropped | Placed | Name  | Replaces |
