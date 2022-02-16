@@ -13,17 +13,15 @@ The Savanna biome is a border area between a forest and a desert. Dirt with Gras
 
 ## Taiga
 
-The Taiga biome is a border area between a Forest biome and a Snow biome. Dirt with Grass or Podzol spreads Gelisol to Snow within 30 tiles of it. Snow with Gelisol on it converts Grass to Podzol within 30 tiles of it. Taiga tiles are valid terrain to spawn both Snow biome and forest enemies. Taiga tiles are valid terrain to spawn both Forest and Snow enemies.
+The Taiga biome is a border area between a Forest biome and a Snow biome. Dirt with Grass or Podzol spreads Podzol to Snow within 30 tiles of it. Snow with Podzol on it converts Grass to Podzol within 30 tiles of it. Taiga tiles are valid terrain to spawn both Snow biome and forest enemies. Taiga tiles are valid terrain to spawn both Forest and Snow enemies.
 
 ### Terrain
 <details>
 
 | Dropped | Placed | Name | 
 | :-----: | :----: | :--: | 
-| ![Podzol Seeds](https://i.imgur.com/myGDLvD.png) | ![](https://i.imgur.com/GpO8sgX.png) | **Gelisol** | 
-| ![Acorn](https://static.wikia.nocookie.net/terraria_gamepedia/images/c/cd/Acorn.png) ![Pine Wood](https://i.imgur.com/BXeKfff.png) |  ![Snowy Pine Tree](https://i.imgur.com/eP7pC1J.png) | **Snowy Pine Tree** | 
-| ![Podzol Seeds](https://i.imgur.com/myGDLvD.png) | ![Podzol](https://i.imgur.com/5tUsHZT.png) | **Podzol** | 
-| ![Acorn](https://static.wikia.nocookie.net/terraria_gamepedia/images/c/cd/Acorn.png) ![Pine Wood](https://i.imgur.com/BXeKfff.png) | ![Pine Tree](https://i.imgur.com/or0EHWa.png) | **Pine Tree** | 
+| ![Podzol Seeds](https://i.imgur.com/myGDLvD.png) | ![Podzol](https://i.imgur.com/5tUsHZT.png) ![Snowy Podzol](https://i.imgur.com/okLQhhe.png) | **Podzol** | 
+| ![Acorn](https://static.wikia.nocookie.net/terraria_gamepedia/images/c/cd/Acorn.png) ![Pine Wood](https://i.imgur.com/BXeKfff.png) | ![Pine Tree](https://i.imgur.com/or0EHWa.png) ![Snowy Pine Tree](https://i.imgur.com/7TusaNZ.png) | **Pine Tree** | 
 </details>
 
 ## Wither
