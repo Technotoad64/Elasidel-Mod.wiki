@@ -11,10 +11,6 @@ The Savanna biome is a border area between a forest and a desert. Dirt with Gras
 | ![Acorn](https://static.wikia.nocookie.net/terraria_gamepedia/images/c/cd/Acorn.png)<br>![Palm Wood](https://static.wikia.nocookie.net/terraria_gamepedia/images/d/d6/Palm_Wood.png) ![Wood](https://static.wikia.nocookie.net/terraria_gamepedia/images/d/df/Wood.png) | ![Baobab Tree](https://i.imgur.com/4LOkVkC.png) | **Baobab Tree** | Tree
 </details>
 
-## Pine Forest
-
-While a [thunderstorm](https://terraria.gamepedia.com/Thunderstorm) is active, there is a 1/10 (10%) chance every second that a random tile within 60 tiles of a random player will be struck by lightning. The lightning strike deals 120 damage in a column, 200 tiles tall and 10 tiles wide. The damage increases to 240 in hardmode.
-
 ## Taiga
 
 The Taiga biome is a border area between a Cascade biome and a Snow biome. Taiga tiles are valid terrain to spawn both Cascade and Snow enemies.
