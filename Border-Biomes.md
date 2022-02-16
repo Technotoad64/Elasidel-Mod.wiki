@@ -1,6 +1,6 @@
 ## Savanna 
 
-The Savanna biome is a border area between a forest and a desert. Dirt with Grass spreads Esparto Grass to Sand within 30 tiles of it. Sand with Esparto Grass on it converts Grass to Esparto Grass within 30 tiles of it. Sand with Esparto Grass on it is no longer affected by gravity until the Esparto Grass is removed. Savanna tiles are valid terrain to spawn both desert and forest enemies.
+The Savanna biome is a border area between a forest and a desert. Dirt with Grass or Esparto Grass spreads Esparto Grass to Sand within 30 tiles of it. Sand with Esparto Grass on it converts Grass to Esparto Grass within 30 tiles of it. Sand with Esparto Grass on it is no longer affected by gravity until the Esparto Grass is removed. Savanna tiles are valid terrain to spawn both desert and forest enemies.
 
 ### Terrain
 <details>
@@ -13,15 +13,17 @@ The Savanna biome is a border area between a forest and a desert. Dirt with Gras
 
 ## Taiga
 
-The Taiga biome is a border area between a Cascade biome and a Snow biome. Taiga tiles are valid terrain to spawn both Cascade and Snow enemies.
+The Taiga biome is a border area between a Forest biome and a Snow biome. Dirt with Grass or Podzol spreads Gelisol to Snow within 30 tiles of it. Snow with Gelisol on it converts Grass to Podzol within 30 tiles of it. Taiga tiles are valid terrain to spawn both Snow biome and forest enemies. Taiga tiles are valid terrain to spawn both Forest and Snow enemies.
 
 ### Terrain
 <details>
 
 | Dropped | Placed | Name | Replaces |
 | :-----: | :----: | :--: | -------- |
-| ![](https://i.imgur.com/xVFcAeA.png) | ![](https://i.imgur.com/GpO8sgX.png) | **Gelisol** | Snow or Podzol
-| ![](https://static.wikia.nocookie.net/terraria_gamepedia/images/c/cd/Acorn.png)<br>![](https://static.wikia.nocookie.net/terraria_gamepedia/images/d/d3/Boreal_Wood.png) ![](https://i.imgur.com/BXeKfff.png) | ![](https://i.imgur.com/eP7pC1J.png) | **Snowy Pine Tree** | Boreal Tree or Pine Tree
+| ![Grass Seeds](https://static.wikia.nocookie.net/terraria_gamepedia/images/e/ef/Grass_Seeds.png) | ![](https://i.imgur.com/GpO8sgX.png) | **Gelisol** | Snow 
+| ![](https://static.wikia.nocookie.net/terraria_gamepedia/images/c/cd/Acorn.png) ![](https://i.imgur.com/BXeKfff.png) | ![](https://i.imgur.com/eP7pC1J.png) | **Snowy Pine Tree** | Boreal Tree |
+| ![Grass Seeds](https://static.wikia.nocookie.net/terraria_gamepedia/images/e/ef/Grass_Seeds.png) | ![](https://i.imgur.com/5tUsHZT.png) | **Podzol** | Grass
+| ![](https://static.wikia.nocookie.net/terraria_gamepedia/images/c/cd/Acorn.png) ![](https://i.imgur.com/BXeKfff.png) | ![](https://i.imgur.com/or0EHWa.png) | **Pine Tree** | Tree |
 </details>
 
 ## Wither
