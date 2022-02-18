@@ -60,12 +60,12 @@ Below is a list of all bosses added in the Elasidel mod.
 
 **Description**: [This](https://cdn.discordapp.com/attachments/414030761021145091/471745548257591296/20180725_132607.jpg)
 
-**Attacks**: Lord Chitin has a Psychedelic Aura that inflicts [Confused](https://terraria.gamepedia.com/Confused) for 2 <u>_(5)_</u> seconds and deals no damage. 
+**Attacks**: Lord Chitin has a Psychedelic Aura that inflicts [Confused](https://terraria.gamepedia.com/Confused) for 2 seconds (5 seconds in expert mode) and deals no damage. 
 * Climbs on walls, with Psychedelic Aura dealing damage only during this attack, and also being smaller. <u>_During this attack, [Brain of Cthulhu](https://terraria.gamepedia.com/Brain_of_Cthulhu)-style decoys appear._</u> 
 * Raises shell, releasing seeking Shroomlets (similar to [Fungi Spore](https://terraria.gamepedia.com/Fungi_Spore)), which have 10hp and 5 defense; aura is inactive during this attack. 
 * Charges forward, leaving damaging mushroom trail (similar to [Hammush](https://terraria.gamepedia.com/Hammush) or [Mushroom Spear](https://terraria.gamepedia.com/Mushroom_Spear)); stops if hits a wall of solid blocks or tactile barriers. <u>_Charges the other direction instead of stopping._</u>
 
-**Lore**: Queen Bee, ruler of the insect kingdom, presides over all the six-legged arthropods of Terraria. The Jungle, the seat of her power, flourishes in the light of day, extending far and wide. But scattered throughout the underground, hidden in the darkness, there are those who oppose her rule. They are the beetles, heavier in armor, greater in guile, banished from the jungle for their strange and forbidden experiments with mana and lifeforce. Their new homes are their artificially-created fungal "jungles", with vegetation feeding from arcane power, rather than light. Lord Chitin, the lord of beetles and master of illusion, plots for the day that his forces will become strong enough to retake their native lands—the day he will become king...
+**Lore**: Queen Bee, ruler of the insect kingdom, presides over all the six-legged arthropods of Terraria. The Jungle, the seat of her power, flourishes in the light of day, extending far and wide. But scattered throughout the underground, hidden in the darkness, there are those who oppose her rule. They are the beetles, heavier in armor, greater in guile, banished from the jungle for their strange and forbidden experiments with glowing mushrooms. Their new homes are their artificially-created fungal "jungles", with vegetation feeding from arcane power, rather than light. Lord Chitin, the lord of beetles, plots for the day that his forces will become strong enough to retake their native lands—— the day he will become king.
 
 ### Drops
 
@@ -124,39 +124,5 @@ Below is a list of all bosses added in the Elasidel mod.
 | ![](https://i.imgur.com/w1noSRt.png) | **Van Ghost Trophy** | 1 | 10% |
 | ![](https://i.imgur.com/g44mzHU.png) | **Ghostly Ear** | 1 | 5% |
 | ![]() | **<u>_[Octarin](https://github.com/Technotoad64/Elasidel-Mod/wiki/Artist-Class#accessories)_</u>** | 1 | <u>_100%_</u> |
-</details>
-</details>
-
-## ![](https://i.imgur.com/uFncEfE.png) ![](https://i.imgur.com/tyJp9KW.png) ![](https://i.imgur.com/flq1IL4.png) Grayscale Rematches
-<details>
-
-![]()
-
-> _[Mechanical Trio](https://terraria.gamepedia.com/Mechanical_Bosses) Alternative_
-
-> **Damage**: TBA/<u>_TBA_</u>
-
-> **Max Life**: TBA/<u>_TBA_</u>
-
-> **Defense**: TBA/<u>_TBA_</u>
-
-> **KB Resist**: 100%
-
-> **Immune to**: TBA
-
-**Spawn**: TBA, Forgotten biome
-
-**Description**: TBA
-
-**Attack(s)**: TBA <u>_TBA_</u>
-
-**Lore**: TBA...
-
-### Drops
-<details>
-
-| Image | Name | Quantity | Rate |
-| :---: | :--: | :------: | :--: |
-| ![]() | **Gray Scale** | 15-25 | 100% |
 </details>
 </details>
