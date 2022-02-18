@@ -1,3 +1,11 @@
+# Mossglow
+
+Mossglow is an event that naturally occurs underground (below 0ft depth) at night. It has a 1/8 (12.5%) chance to begin at sundown (7:30 PM) and lasts until sunrise (4:30 AM)
+
+During the event, all types of moss and gem tree give off light. Although this is mostly cosmetic, the widespread visibility in what is normally a dark environment can make exploring easier than normal.
+
+# Mineral Caves
+
 Mineral Caves are underground mini-biomes in which the usual stone of the underground is covered in a layer of mineral. The enemies found in a mineral cave are generally the same as those found in the rest of the underground purity, with a few additions. Mineral caves have special natural walls that "deposit" their respective mineral on nearby blocks, building up over time. Unlike most natural walls, the natural walls of a mineral cave are immune to explosives.
 
 ### Enemies
@@ -14,7 +22,6 @@ Mineral Caves are underground mini-biomes in which the usual stone of the underg
 | ![]() | **Eightbones** | Spider AI on wall, Fighter AI otherwise | none | Cadmium, Diatomaceous Earth, Ultraviolet Light |
 | ![](https://static.wikia.nocookie.net/terraria_gamepedia/images/8/85/Cave_Bat.png) | **[Cave Bat](https://terraria.gamepedia.com/Cave_Bat)** | | [Chain Knife](https://terraria.gamepedia.com/Chain_Knife) (0.4% chance), [Depth Meter](https://terraria.gamepedia.com/Depth_Meter) (1% chance) | Osmium, Ultraviolet Light
 | ![](https://static.wikia.nocookie.net/terraria_gamepedia/images/9/9b/Cochineal_Beetle.png) | **[Cochineal Beetle](https://terraria.gamepedia.com/Cochineal_Beetle)** | | [Red Husk](https://terraria.gamepedia.com/Red_Husk) (100% chance) | Diatomaceous Earth, Ultraviolet Light
-| ![]() | **Despereaux** | Fighter AI, attacks with [Sewing Needles](https://github.com/Technotoad64/Elasidel-Mod/wiki/Throwing-Class-Expanded#knives)| [Sewing Needle](https://github.com/Technotoad64/Elasidel-Mod/wiki/Throwing-Class-Expanded#knives) (20-25, 100% chance), [Bowl of Soup](https://terraria.gamepedia.com/Bowl_of_Soup) (17% chance) | Ultraviolet Light
 | ![]() | **Snottite** | Slime AI, inflicts [Caustic Burn](https://github.com/Technotoad64/Elasidel-Mod/wiki/Buffs-and-Debuffs#debuffs) | Gel (1-2, 100% chance), Slime Staff (0.01% chance), Lye (2-3, 33% chance) | Fast-acting Desiccant, Ultraviolet Light
 | ![]() | **Nicodemus** | Fighter AI, attacks with a [Revolver](https://terraria.gamepedia.com/Revolver) | Revolver (5% chance), Marksmanship Potion (25% chance) | Ultraviolet Light
 </details>
