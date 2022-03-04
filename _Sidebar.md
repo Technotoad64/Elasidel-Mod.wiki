@@ -18,7 +18,6 @@
 
 **Events:**
 * [**Ancient Clash**](https://github.com/Technotoad64/Elasidel-Mod/wiki/Ancient-Clash)
-* [**Mossglow**](https://github.com/Technotoad64/Elasidel-Mod/wiki/Mossglow)
 * [**Solar Storm**](https://github.com/Technotoad64/Elasidel-Mod/wiki/Solar-Storm)
 * [**Celestial Pillars**](https://github.com/Technotoad64/Elasidel-Mod/wiki/Pillars)
 
