@@ -6,15 +6,9 @@
 | ![](https://i.imgur.com/vBRd5Zt.png) | **Fiery Embers** | [Unbound Spell Tome](https://github.com/Technotoad64/Elasidel-Mod/wiki/Crafting-Materials#pre-hardmode) and 15 [Pink Gel](https://terraria.gamepedia.com/Pink_Gel) at a [Work Bench](https://terraria.gamepedia.com/Work_Bench) |
 | ![](https://i.imgur.com/nEKtmz5.png) ![](https://i.imgur.com/Q7rScSM.png) | **Flying Gashes** | [Unbound Spell Tome](https://github.com/Technotoad64/Elasidel-Mod/wiki/Crafting-Materials#pre-hardmode) and 5 [Demonite](https://terraria.gamepedia.com/Demonite_Bar) or [Crimtane](https://terraria.gamepedia.com/Crimtane_Bar) Bars at a [Work Bench](https://terraria.gamepedia.com/Work_Bench) |  | Both versions functionally identical |
 | ![](https://i.imgur.com/6eDtYXS.png) | **Caustic Stream** | [Unbound Spell Tome](https://github.com/Technotoad64/Elasidel-Mod/wiki/Crafting-Materials#pre-hardmode) and 3 [Lye](https://github.com/Technotoad64/Elasidel-Mod/wiki/Crafting-Materials#pre-hardmode) at a [Work Bench](https://terraria.gamepedia.com/Work_Bench) |
-| ![]() | **White-Noise Washout** | Noise Box (White) at a [Pre-Hardmode Anvil](https://terraria.gamepedia.com/Pre-Hardmode_Anvils) |
-| ![]() | **L1 XM Pulse Burster** | Sold by Agent NPC | ![]() |
 | ![](https://i.imgur.com/Z3rnUrA.png) | **Ω-Corundum Blaster** | A Corundum Dual-Staff, an α-Corundum Dual-Staff, and 25 [Crystal Shard](https://terraria.gamepedia.com/Crystal_Shard) at a pre-hardmode anvil | ![]() |
 | ![](https://i.imgur.com/B1QddPN.png) | **Silicon Blaster** | A Quartz Dual-Staff, a Nesosil Dual-Staff, and 25 [Crystal Shard](https://terraria.gamepedia.com/Crystal_Shard) at a pre-hardmode anvil | ![]() |
 | ![](https://i.imgur.com/4ImHe9a.png) | **Cyclosil Blaster** | A Beryl Dual-Staff, a Carbon Dual-Staff, and 25 [Crystal Shard](https://terraria.gamepedia.com/Crystal_Shard) at a pre-hardmode anvil | ![]() |
-| ![]() | **Tome of the Unknown Soldier** | TBA | ![]() |
-| ![]() | **Book of Omichles** | Dropped by [Hecate](https://github.com/Technotoad64/Elasidel-Mod/wiki/Olympian-Invasion) |
-| ![](https://i.imgur.com/89Lr2Q4.png) | **Vajra** | 15 Black Blood at a [Hardmode Anvil](https://terraria.gamepedia.com/Hardmode_Anvils) |
-| ![]() | **Solar Beam** | [TBA, materials dropped from Plantera and Golem] |
 
 ### Gem Staves
 <details>
@@ -38,12 +32,4 @@
 </details>
 </details>
 </details>
-</details>
-
-## Armor
-<details>
-
-| Image | Worn | Name | Head Recipe | Head Effects | Chest Recipe | Chest Effects | Legs Recipe | Legs Effects | Set Bonus | Notes |
-| :---: | :--: | :--: | ----------- | ------------ | ------------ | ------------- | ----------- | ------------ | --------- | ----- |
-| ![]() | ![]() | **Pocket Monster Armor** | [TBA, materials dropped from Plantera and Golem] | TBA, Reduces charge time of Solar Beam | TBA | TBA, double tap [↑/↓] to quickly regenerate health | TBA | TBA | Become a [Mudkip](https://github.com/Technotoad64/Elasidel-Mod/wiki/Buffs-and-Debuffs#buffs) when [Wet](https://github.com/Technotoad64/Elasidel-Mod/wiki/Vanilla-changes#-wet-debuff) | Movement speed is lowered by 75% when regenerating health, unless in Mudkip form |
 </details>
