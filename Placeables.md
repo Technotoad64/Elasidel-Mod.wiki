@@ -106,15 +106,11 @@ Below is a list of all placeable objects added by the Elasidel mod.
 | N/A | [![](https://i.imgur.com/IBIEaay.png)](https://i.imgur.com/bZarM3p.png) | **Offline Graphite Gemspark Block** | Graphite Gemspark Block when powered by wiring |
 | ![](https://i.imgur.com/oKK9rIa.png) | [![](https://i.imgur.com/B4k3Rf7.png)](https://i.imgur.com/DKFR8HY.png) | **Taupesand** | Found in [Wither](https://github.com/Technotoad64/Elasidel-Mod/wiki/Wither#terrain) |
 | ![](https://i.imgur.com/RHDzVTA.png) | ![](https://i.imgur.com/s8rd4OR.png) | Taupe Brick | 2 [Taupestone](https://github.com/Technotoad64/Elasidel-Mod/wiki/Wither#terrain) or [Taupesand](https://github.com/Technotoad64/Elasidel-Mod/wiki/Wither#terrain) at a [Furnace](https://terraria.gamepedia.com/Furnace)
-| ![](https://i.imgur.com/IRS2L6c.png) | [![](https://i.imgur.com/6iScTPp.png)](https://i.imgur.com/5Xp62lP.png) | **Taupewood** | Harvested from [Withertrees](https://github.com/Technotoad64/Elasidel-Mod/wiki/Wither#vegetation) | [Material](https://github.com/Technotoad64/Elasidel-Mod/wiki/Crafting-Materials#pre-boss)
+| ![](https://i.imgur.com/745QHMO.png) | [![](https://i.imgur.com/5R806l6.png)](https://i.imgur.com/ni48QFa.png) | **Taupewood** | Harvested from [Withertrees](https://github.com/Technotoad64/Elasidel-Mod/wiki/Border-Biomes#terrain-2) |
+| ![](https://i.imgur.com/uWJ0Xex.png) | [![](https://i.imgur.com/eHzBiw5.png)](https://i.imgur.com/5Io1MB7.png) | **Taupewood Wall** | 4 from 1 Taupewood at a Work Bench |
 | ![](https://i.imgur.com/rLYJCb4.png) | [![](https://i.imgur.com/COXLEr7.png)](https://i.imgur.com/bITykRO.png) | **Carnalstone** | Found in [Carnage](https://github.com/Technotoad64/Elasidel-Mod/wiki/Carnage#terrain) |
 | ![](https://i.imgur.com/rYpP4vx.png) | ![](https://i.imgur.com/TcuVunr.png) | Carnal Brick | 2 [Carnalstone](https://github.com/Technotoad64/Elasidel-Mod/wiki/Carnage#terrain) or [Carnalsand](https://github.com/Technotoad64/Elasidel-Mod/wiki/Carnage#terrain) at a [Furnace](https://terraria.gamepedia.com/Furnace)
-| ![](https://i.imgur.com/4jfIFm8.png) | [![](https://i.imgur.com/qMprSaj.png)](https://i.imgur.com/SpZe9BJ.png) | **Penumbrawood** | Harvested from [Carnagetrees](https://github.com/Technotoad64/Elasidel-Mod/wiki/Carnage#vegetation) | [Material](https://github.com/Technotoad64/Elasidel-Mod/wiki/Crafting-Materials#pre-boss)
-| ![](https://i.imgur.com/joaJRc5.png) | [![](https://i.imgur.com/8oMgn34.png)](https://i.imgur.com/qSdTEJm.png) | **Hemacite Brick** | 5 from 4 stone blocks and 1 [Hemacite Shards](https://github.com/Technotoad64/Elasidel-Mod/wiki/Crafting-Materials#pre-boss-surface) |
-| ![](https://i.imgur.com/5wjeq15.png) | [![](https://i.imgur.com/DB5Hlls.png)](https://i.imgur.com/oyyQoHS.png) | **Hemacite Brick** | 5 from 4 stone blocks and 1 [Ligninium Ore](https://github.com/Technotoad64/Elasidel-Mod/wiki/Crafting-Materials#pre-boss-surface) |
-| ![](https://i.imgur.com/Qtlxl1b.png) | [![](https://i.imgur.com/T1SMEk5.png)](https://i.imgur.com/Lo10qJ9.png) | **Xenocite Brick** | 5 from 3 stone blocks, 2 XM Cubes, and 1 MU |
-| ![](https://i.imgur.com/IXnR9u5.png) | [![](https://i.imgur.com/G8MQYJm.png)](https://i.imgur.com/12QNhak.png) | **Resistant Xenocite Brick** | 5 from 3 stone blocks, 2 XM Cubes, and 1 Resistance MU |
-| ![](https://i.imgur.com/mPbyKKE.png) | [![](https://i.imgur.com/FAlEjkJ.png)](https://i.imgur.com/C8Pi4nK.png) | **Enlightened Xenocite Brick** | 5 from 3 stone blocks, 2 XM Cubes, and 1 Enlightenment MU |
+| ![]() | [![]()]() | **Carnalwood** | Harvested from [Carnagetrees](https://github.com/Technotoad64/Elasidel-Mod/wiki/Carnage#vegetation) | [Material](https://github.com/Technotoad64/Elasidel-Mod/wiki/Crafting-Materials#pre-boss)
 </details>
 
 ## Banners
