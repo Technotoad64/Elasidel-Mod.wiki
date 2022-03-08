@@ -80,14 +80,14 @@ The Lavender Biome forms at the intersection of Hallow with Corruption or Crimso
 ### Terrain
 <details>
 
-| Dropped | Placed | Name  | Replaces |
-| :-----: | :----: | :---: | -------- |
-| ![Lavender Seeds](https://i.imgur.com/W4Rrk3x.png) | ![](https://i.imgur.com/ZJ3k7N3.png) | **Lavender Grass** | Hallowed Grass
-| ![Acorn](https://static.wikia.nocookie.net/terraria_gamepedia/images/c/cd/Acorn.png) ![Charowood]() | ![Lavender Tree](https://i.imgur.com/xyqbXtf.png) | **Lavender Tree** | Hallowed Tree
-| ![]() | ![]() | **Charostone** | Pearlstone
-| ![](https://i.imgur.com/9dAfxVS.png) | ![](https://i.imgur.com/UegiIpM.png) | **Charosand** | Pearlsand 
-| ![]() | ![]() | **Hardened Charosand** | Hardened Pearlsand
-| ![]() | ![]() | **Charosandstone** | Pearlsandstone
-| ![](https://i.imgur.com/6oCJEti.png) | ![](https://i.imgur.com/J0Zcomn.png) | **Lavender Ice** | Pink Ice
-| ![]() | ![]() | **Charoite Shard** | Crystal Shard
+| Dropped | Placed | Name  | 
+| :-----: | :----: | :---: |
+| ![Lavender Seeds](https://i.imgur.com/W4Rrk3x.png) | ![](https://i.imgur.com/lVeA60j.png) | **Lavender Grass** | Hallowed Grass
+| ![Acorn](https://static.wikia.nocookie.net/terraria_gamepedia/images/c/cd/Acorn.png) [![Pearlwood](https://static.wikia.nocookie.net/terraria_gamepedia/images/f/fd/Pearlwood.png)](https://terraria.fandom.com/wiki/Pearlwood) | ![Lavender Tree](https://i.imgur.com/xyqbXtf.png) | **Lavender Tree** | 
+| ![]() | ![]() | **Charostone** | 
+| ![](https://i.imgur.com/9dAfxVS.png) | ![](https://i.imgur.com/UegiIpM.png) | **Charosand** | 
+| ![]() | ![]() | **Hardened Charosand** | 
+| ![]() | ![]() | **Charosandstone** | 
+| ![](https://i.imgur.com/6oCJEti.png) | ![](https://i.imgur.com/J0Zcomn.png) | **Lavender Ice** | 
+| ![]() | ![]() | **Charoite Shard** | 
 </details>
