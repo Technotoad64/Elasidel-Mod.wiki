@@ -13,7 +13,7 @@
 **Biomes:**
 * [**Border Biomes**](https://github.com/Technotoad64/Elasidel-Mod/wiki/Border-Biomes)
 * [**Mineral Caves**](https://github.com/Technotoad64/Elasidel-Mod/wiki/Mineral-Caves)
-* [**Lunar Colony**](https://github.com/Technotoad64/Elasidel-Mod/wiki/Lunar-Colony)
+* [**Celestial Colony**](https://github.com/Technotoad64/Elasidel-Mod/wiki/Celestial-Colony)
 
 **Events:**
 * [**Ancient Clash**](https://github.com/Technotoad64/Elasidel-Mod/wiki/Ancient-Clash)
