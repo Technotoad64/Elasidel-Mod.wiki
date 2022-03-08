@@ -1,23 +1,14 @@
 ## Weapons
 <details>
 
-### Broadswords
+### Pre-Hardmode
 <details>
 
 | Image  | Name | Obtaining | Notes |
 | :----: | :--: | --------- | ----- |
 | ![](https://i.imgur.com/jvpLJmL.png) | **Taupewood Sword** | 7 [Taupewood](https://github.com/Technotoad64/Elasidel-Mod/wiki/Crafting-Materials#pre-boss) at a Work Bench |
 | ![](https://i.imgur.com/YrcVqyt.png) | **Penumbrawood Sword** | 7 [Penumbrawood](https://github.com/Technotoad64/Elasidel-Mod/wiki/Crafting-Materials#pre-boss) at a Work Bench |
-| ![](https://i.imgur.com/WxVAj5O.png) | **Ligninium Sword** | 8 [Ligninium Bars](https://github.com/Technotoad64/Elasidel-Mod/wiki/Crafting-Materials#pre-boss) at a Pre-Hardmode Anvil |
-| ![](https://i.imgur.com/OY5Ulrv.png) | **Hemacite Sword** | 12 [Hemacite Bars](https://github.com/Technotoad64/Elasidel-Mod/wiki/Crafting-Materials#pre-plantera) at a Hardmode Anvil | 4% lifesteal |
-| ![](https://i.imgur.com/G3NVecU.png) | **Hywelbane** | 12 [Lavendrite Bars](https://github.com/Technotoad64/Elasidel-Mod/wiki/Crafting-Materials#pre-plantera) at a [Hardmode Anvil](https://terraria.gamepedia.com/Hardmode_Anvils) | Hitting an enemy releases a piercing homing projectile |
-| ![](https://i.imgur.com/1mh020O.png) | **Uncanny Sword** | 10 Black Blood at a [Hardmode Anvil](https://terraria.gamepedia.com/Hardmode_Anvils) | ![]() 
-
-#### Phaseblades
-<details>
-
-| Image  | Name | Obtaining | Notes |
-| :----: | :--: | --------- | ----- |
+| ![]() | **Wrap Assassin** | 20 [Paper](https://github.com/Technotoad64/Elasidel-Mod/wiki/Crafting-Materials#pre-hardmode) and 6 [Glass](https://terraria.gamepedia.com/Glass) at a Work Bench | Launches a ![Bauble](https://i.imgur.com/8DQpc5Q.png) Bauble that shatters on impact, inflicting [Bleeding](https://terraria.fandom.com/wiki/Bleeding) within 4 tiles |
 | ![](https://i.imgur.com/3KPIigm.png) | **Ochre Phaseblade** | 15 [Meteorite Bars](https://terraria.gamepedia.com/Meteorite_Bar) and 10 [Citrine]() at a [Pre-Hardmode Anvil](https://terraria.gamepedia.com/Pre-Hardmode_Anvils) |
 | ![](https://i.imgur.com/i6RFqDW.png) | **Lime Phaseblade** | 15 [Meteorite Bars](https://terraria.gamepedia.com/Meteorite_Bar) and 10 [Limestone]() at a [Pre-Hardmode Anvil](https://terraria.gamepedia.com/Pre-Hardmode_Anvils) |
 | ![](https://i.imgur.com/rjejDlY.png) | **Teal Phaseblade** | 15 [Meteorite Bars](https://terraria.gamepedia.com/Meteorite_Bar) and 10 [Aquamarine]() at a [Pre-Hardmode Anvil](https://terraria.gamepedia.com/Pre-Hardmode_Anvils) |
@@ -27,7 +18,7 @@
 | ![](https://i.imgur.com/9HvtL3e.png) | **Neapolitan Phaseblade**¹ | A Grey Phaseblade, a Brown Phaseblade, a [Black Phaseblade](https://thoriummod.gamepedia.com/Phaseblades), a [Pink Phaseblade](https://thoriummod.gamepedia.com/Phaseblades), a [Cyan Phaseblade](https://thoriummod.gamepedia.com/Phaseblades), and a [White Phaseblade](https://terraria.gamepedia.com/Phaseblade) at a [Pre-Hardmode Anvil](https://terraria.gamepedia.com/Pre-Hardmode_Anvils) |
 </details>
 
-#### Phasesabers
+### Hardmode
 <details>
 
 | Image  | Name | Obtaining | Notes |
@@ -47,9 +38,7 @@
 ### Beam Swords
 <details>
 
-| Image  | Name | Obtaining | Projectile | Notes |
-| :----: | :--: | --------- | :--------: | ----- |
-| ![]() | **Wrap Assassin** | 20 [Paper](https://github.com/Technotoad64/Elasidel-Mod/wiki/Crafting-Materials#pre-hardmode) and 6 [Glass](https://terraria.gamepedia.com/Glass) at a Work Bench | ![]() | Projectile inflicts [Bleeding](https://terraria.gamepedia.com/Bleeding) |
+
 
 </details>
 
