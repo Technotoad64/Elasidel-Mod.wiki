@@ -65,7 +65,7 @@ NPCs can live in Carnage, as Carnage tiles do not contribute to a house's "[Corr
 | :-----: | :----: | :--: | 
 | ![Carnal Seeds](https://i.imgur.com/UdCEcTV.png) | ![](https://i.imgur.com/Fn6tdvk.png) | **Carnal Grass** | 
 | ![Carnal Seeds](https://i.imgur.com/UdCEcTV.png) | ![]() | **Mowed Carnal Grass** | 
-| ![Acorn](https://static.wikia.nocookie.net/terraria_gamepedia/images/c/cd/Acorn.png) ![Carnal Wood](https://i.imgur.com/ewDt9mP.png) |  ![Carnal Tree]() | **Carnal Tree** | 
+| ![Acorn](https://static.wikia.nocookie.net/terraria_gamepedia/images/c/cd/Acorn.png) ![Carnal Wood](https://i.imgur.com/ewDt9mP.png) |  ![Carnal Tree](https://i.imgur.com/oKkUbgX.png) | **Carnal Tree** | 
 | ![](https://i.imgur.com/s03aFUD.png) | ![](https://i.imgur.com/XRtxxaz.png) | **Carnalstone** | 
 | ![](https://i.imgur.com/ciqb2rb.png) | ![](https://i.imgur.com/gnssncx.png) | **Carnalsand** | 
 | ![]() | ![]() | **Hardened Carnalsand** | 
