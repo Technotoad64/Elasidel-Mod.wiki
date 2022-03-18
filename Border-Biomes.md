@@ -38,7 +38,7 @@ NPCs can live in Wither, as Withered tiles do not contribute to a house's "[Corr
 
 | Dropped | Placed | Name | Replaces |
 | :-----: | :----: | :--: | -------- |
-| ![Wither Seeds](https://i.imgur.com/JoIV8r7.png) | ![](https://i.imgur.com/1LWmjZG.png) | **Night Grass** | 
+| ![Wither Seeds](https://i.imgur.com/JoIV8r7.png) | ![](https://i.imgur.com/NBQSMX5.png) | **Night Grass** | 
 | ![Wither Seeds](https://i.imgur.com/JoIV8r7.png) | [![](https://i.imgur.com/HBm9zvS.png)](https://i.imgur.com/w3FHiVu.png) | **Mowed Night Grass** | 
 | ![Acorn](https://static.wikia.nocookie.net/terraria_gamepedia/images/c/cd/Acorn.png) ![Taupe Wood](https://i.imgur.com/UhiN443.png) |  ![Wither Tree](https://i.imgur.com/mYIXkdT.png) | **Wither Tree** | 
 | ![](https://i.imgur.com/9WIsZi8.png) | ![](https://i.imgur.com/jLHUOlg.png) | **Witherstone** | 
