@@ -4,9 +4,7 @@
 
 * Blessing: right click to spawn a projectile at the cursor's location. This projectile homes in on the nearest player (including the one that fired it), ignoring tiles, and applies a buff. This gives the user [Divine Limitation](https://github.com/Technotoad64/Elasidel-Mod/wiki/Buffs-and-Debuffs#debuffs), a debuff that prevents them from blessing any players until it runs out, effectively putting all blessings on cooldown.
 
-**Tokens**: click anywhere onscreen to place a pentacle where you clicked. Pentacles ignore tiles, and their velocity always exactly matches the player's, giving the effect that they are placed on the screen rather than the world. When an enemy gets near it, it detonates, sending out damaging projectiles. Each player can only one pentacle active at once.
-
-The bane that hermetic weapons apply depends on which payload the player is using. To determine which one will be prioritized, check how [ammunition](https://terraria.gamepedia.com/Ammunition) works. Payloads aren't consumed, but hermetic weapons don't work without at least one compatible one in the inventory.
+The bane that hermetic weapons apply depends on which payload the player is using, prioritized like [ammunition](https://terraria.gamepedia.com/Ammunition). Payloads aren't consumed, but hermetic weapons don't work without at least one compatible one in the inventory.
 
 ### Stats
 
