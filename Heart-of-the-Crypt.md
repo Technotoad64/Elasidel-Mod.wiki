@@ -1,5 +1,3 @@
-### Heart of the Crypt
-<details>
 The Heart of the Crypt is an accessory that removes auto-reuse, sets all weapons' base damage to an amount dependent on boss progression, sets all weapons' use time to 10, and reduces all damage by 99%, but increases all damage by 100% if the player clicks and the time since their most recent previous click is within 25% of (1/60x) seconds, where x is the beats-per-minute of the music track currently playing. Both left and right click count as a "click", whether they make anything happen or not.
 
 
