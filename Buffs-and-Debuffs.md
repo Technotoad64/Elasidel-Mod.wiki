@@ -82,11 +82,7 @@ Below is the list of all buffs and debuffs added in the Elasidel mod.
 
 | Icon | Name | Description | Tooltip | Sources | Affects bosses as if |
 | :--: | :--: | ----------- | :-----: | ------- | :------------------: |
-| ![](https://i.imgur.com/DEiXYpW.png) | **Sickly** | Lose 1HP per second, cannot regen HP | _Slowly losing life_ | Dark Daeva Rod, Red Daeva Rod | Sickly
 | ![]() | **Caustic Burn** | -2 hp per second, cannot regen hp; -8 additional hp per second if also afflicted with [Bleeding](https://terraria.gamepedia.com/Bleeding) | _Slowly losing life_ | [Snottite](https://github.com/Technotoad64/Elasidel-Mod/wiki/Cavern-Expansion#drapery) | Caustic Burn
-| ![]()  | **Cosmic Rays**  | -20 hp per second, defense reduced by 30 | _Consumed by solar rays_ | Nuclear Rod, going into  during a Solar Flare | Cosmic Rays
-| ![]()  | **Ossifying** | Combination of [Venom](https://terraria.gamepedia.com/Venom) and [Weak](https://terraria.gamepedia.com/Weak) | _Flesh is turning to bone_ | Osteoarachnid (stab attack) | Venom
-| ![](https://i.imgur.com/fvnkBGA.png)  | **Hellenic Flames**  | Defense reduced by 15 and -5 hp per second | _Reduced defence and losing life_ | Hades Pen (and upgrades) | Hellenic Flames
 | ![](https://i.imgur.com/dEhSNVH.png) | **Mercury Sickness** | Inflicts 4 damage per second and can stack up to 5 times per enemy (only stacks on player in expert mode) | _Mercury spreads through your veins_ | (Mercurial Pillar enemy, TBA) | Mercury Sickness
 | ![]() | **Bane of Terrarians** | Combination of [Cursed Inferno](https://terraria.gamepedia.com/Cursed_Inferno) and [Cursed](https://terraria.gamepedia.com/Cursed) | _You're coming apart_ | (Fusion Pillar enemy, TBA) | Cursed Inferno
 </details>
