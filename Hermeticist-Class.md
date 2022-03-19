@@ -22,7 +22,7 @@ The bane that hermetic weapons apply depends on which payload the player is usin
 
 #### Aspergillums
 
-Aspergillums' rituals' projectiles move downwards, accelerating over time, like [Demon Scythe](https://terraria.gamepedia.com/Demon_Scythe) projectiles. Aspergillums' Blessings are usually mobility-based buffs.
+Aspergillums' Blessings are usually mobility-based buffs.
 
 <details>
 
@@ -38,7 +38,7 @@ Aspergillums' rituals' projectiles move downwards, accelerating over time, like 
 
 #### Fans
 
-Fans' rituals' projectiles move in the opposite horizontal direction the user is facing, accelerating over time. Blessings have an emphasis on offensive buffs.
+Fans' blessings are offensive buffs.
 
 <details>
 
@@ -54,7 +54,7 @@ Fans' rituals' projectiles move in the opposite horizontal direction the user is
 
 #### Crystals
 
-Crystals' rituals' projectiles move in the same horizontal direction the user is facing, *de*celerating over time. Blessings have an emphasis on defensive buffs.
+Crystals' blessings are defensive buffs.
 
 <details>
 
@@ -67,7 +67,7 @@ Crystals' rituals' projectiles move in the same horizontal direction the user is
 
 #### Candles
 
-Candles' rituals' projectiles move upwards, decelerating over time. Blessings have an emphasis on miscellaneous buffs, including curing and preventing debuffs.
+Candles' blessings are miscellaneous buffs, usually curing and preventing debuffs or allowing players to apply debuffs.
 
 <details>
 
