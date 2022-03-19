@@ -26,6 +26,8 @@
 
 [**Crafting Materials**](https://github.com/Technotoad64/Elasidel-Mod/wiki/Crafting-Materials)
 
+[**Heart of the Crypt**](https://github.com/Technotoad64/Elasidel-Mod/wiki/Heart-of-the-Crypt)
+
 [**Placeables**](https://github.com/Technotoad64/Elasidel-Mod/wiki/Placeables)
 
 [**Vanilla Changes**](https://github.com/Technotoad64/Elasidel-Mod/wiki/Vanilla-changes)
