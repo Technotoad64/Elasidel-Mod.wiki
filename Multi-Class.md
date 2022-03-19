@@ -151,16 +151,20 @@ The following is a list of Terraria's [music tracks](https://terraria.gamepedia.
 ## Armor
 <details>
 
-| Image | Name | Obtaining | Effects | Notes |
-| :---: | :--: | :-------- | :------ | :---- |
-![](https://i.imgur.com/kjXurbK.png) ![](https://i.imgur.com/WuhCfAX.png) | **Taupewood Armor** <br> (Set Bonus) | 75 total [Taupewood](https://github.com/Technotoad64/Elasidel-Mod/wiki/Crafting-Materials#pre-boss) at a [Work Bench](https://terraria.gamepedia.com/Work_Benches) | 1 Defense |
+| Image | Name | Obtaining | Effects |
+| :---: | :--: | :-------- | :------ |
+| ![](https://i.imgur.com/kjXurbK.png) ![](https://i.imgur.com/WuhCfAX.png) | **Taupewood Armor** <br> (Set Bonus) | 75 total [Taupewood](https://github.com/Technotoad64/Elasidel-Mod/wiki/Crafting-Materials#pre-boss) at a [Work Bench](https://terraria.gamepedia.com/Work_Benches) | 1 Defense |
 | ![](https://i.imgur.com/St4F3Kv.png) | **Taupewood Helmet** | 20 [Taupewood](https://github.com/Technotoad64/Elasidel-Mod/wiki/Crafting-Materials#pre-boss) at a [Work Bench](https://terraria.gamepedia.com/Work_Benches) | 1 Defense |
 | ![](https://i.imgur.com/4CnggOh.png) | **Taupewood Breastplate** | 30 [Taupewood](https://github.com/Technotoad64/Elasidel-Mod/wiki/Crafting-Materials#pre-boss) at a [Work Bench](https://terraria.gamepedia.com/Work_Benches) | 2 Defense |
-| ![](https://i.imgur.com/FIapd1X.png) | **Taupewood Greaves** | 25 [Taupewood](https://github.com/Technotoad64/Elasidel-Mod/wiki/Crafting-Materials#pre-boss) at a [Work Bench](https://terraria.gamepedia.com/Work_Benches) | 1 Defense 
+| ![](https://i.imgur.com/FIapd1X.png) | **Taupewood Greaves** | 25 [Taupewood](https://github.com/Technotoad64/Elasidel-Mod/wiki/Crafting-Materials#pre-boss) at a [Work Bench](https://terraria.gamepedia.com/Work_Benches) | 1 Defense |
 | ![](https://i.imgur.com/EdKKriv.png) ![](https://i.imgur.com/eAz2Hty.png) | **Carnalwood Armor** <br> (Set Bonus) | 1 Defense |
 | ![](https://i.imgur.com/rEyiIyj.png) | **Carnalwood Helmet** | 20 [Carnalwood](https://github.com/Technotoad64/Elasidel-Mod/wiki/Crafting-Materials#pre-boss) at a [Work Bench](https://terraria.gamepedia.com/Work_Benches) | 1 Defense |
 | ![](https://i.imgur.com/d5oICsK.png) | **Carnalwood Breastplate** | 30 [Carnalwood](https://github.com/Technotoad64/Elasidel-Mod/wiki/Crafting-Materials#pre-boss) at a [Work Bench](https://terraria.gamepedia.com/Work_Benches) | 2 Defense
 | ![](https://i.imgur.com/dvINU23.png) | **Carnalwood Greaves** | 25 [Carnalwood](https://github.com/Technotoad64/Elasidel-Mod/wiki/Crafting-Materials#pre-boss) at a [Work Bench](https://terraria.gamepedia.com/Work_Benches) | 1 Defense |
+| ![Male Chainmail Demo](https://i.imgur.com/II9la7P.png) ![Female Chainmail Demo](https://i.imgur.com/MvOUPbu.png) | **Chainmail Armor** <br> (Set Bonus) | 600 total [Chains](https://terraria.fandom.com/wiki/Chain) at a [Pre-Hardmode Anvil](https://terraria.gamepedia.com/Pre-Hardmode_Anvils) | 3 Defense |
+| ![Chainmail Coif item sprite](https://i.imgur.com/fnq6Csf.png) | **Chainmail Coif** | 150 [Chains](https://terraria.fandom.com/wiki/Chain) at a [Pre-Hardmode Anvil](https://terraria.gamepedia.com/Pre-Hardmode_Anvils) | 3 Defense |
+| ![Chainmail Hauberk item sprite](https://i.imgur.com/8OG6YmA.png) | **Chainmail Hauberk** | 250 [Chains](https://terraria.fandom.com/wiki/Chain) at a [Pre-Hardmode Anvil](https://terraria.gamepedia.com/Pre-Hardmode_Anvils) | 3 Defense |
+| ![Chainmail Chausses item sprite](https://i.imgur.com/Y7GSQq8.png) | **Chainmail Chausses** | 200 [Chains](https://terraria.fandom.com/wiki/Chain) at a [Pre-Hardmode Anvil](https://terraria.gamepedia.com/Pre-Hardmode_Anvils) | 3 Defense |
 | ![](https://i.imgur.com/UH7IgML.png) | **Cobalt Armor** <br> (Set Bonus with Visor) | XX [Cobalt Bars](https://terraria.gamepedia.com/Cobalt_Bar) at a [Pre-Hardmode Anvil](https://terraria.gamepedia.com/Pre-Hardmode_Anvils) | 
 | ![](https://i.imgur.com/DPxEBFB.png) | **Cobalt Visor** | 10 [Cobalt Bars](https://terraria.gamepedia.com/Cobalt_Bar) at a [Pre-Hardmode Anvil](https://terraria.gamepedia.com/Pre-Hardmode_Anvils) | 
 | ![](https://i.imgur.com/tAHYkK7.png) | **Palladium Armor** <br> (Set Bonus with Visor) | XX [Palladium Bars](https://terraria.gamepedia.com/Palladium_Bar) at a [Pre-Hardmode Anvil](https://terraria.gamepedia.com/Pre-Hardmode_Anvils) | Greatly increases life regeneration after striking an enemy
