@@ -21,11 +21,11 @@ During the event, all types of moss and gem tree give off light. Although this i
 | :-----: | :----: | :--: |
 | [![Stone Block](https://static.wikia.nocookie.net/terraria_gamepedia/images/3/37/Stone_Block.png)](https://terraria.fandom.com/wiki/Stone_Block) | ![Pyrope Tree](https://i.imgur.com/I4TU9Wr.png) | **Pyrope Tree**
 | [![Stone Block](https://static.wikia.nocookie.net/terraria_gamepedia/images/3/37/Stone_Block.png)](https://terraria.fandom.com/wiki/Stone_Block) | ![Kyanite Tree](https://i.imgur.com/NknMKCw.png) | **Kyanite Tree**
-| [![Stone Block](https://static.wikia.nocookie.net/terraria_gamepedia/images/3/37/Stone_Block.png)](https://terraria.fandom.com/wiki/Stone_Block) | ![Grandidierite Tree]() | **Grandidierite Tree**
-| [![Stone Block](https://static.wikia.nocookie.net/terraria_gamepedia/images/3/37/Stone_Block.png)](https://terraria.fandom.com/wiki/Stone_Block) | ![Tsavorite Tree]() | **Tsavorite Tree**
+| [![Grandidierite](https://i.imgur.com/LE4LkkR.png)](https://github.com/Technotoad64/Elasidel-Mod/wiki/Crafting-Materials) [![Stone Block](https://static.wikia.nocookie.net/terraria_gamepedia/images/3/37/Stone_Block.png)](https://terraria.fandom.com/wiki/Stone_Block) | ![Grandidierite Tree]() | **Grandidierite Tree**
+| [![Tsavorite](https://i.imgur.com/J7m6cjT.png)](https://github.com/Technotoad64/Elasidel-Mod/wiki/Crafting-Materials) [![Stone Block](https://static.wikia.nocookie.net/terraria_gamepedia/images/3/37/Stone_Block.png)](https://terraria.fandom.com/wiki/Stone_Block) | ![Tsavorite Tree]() | **Tsavorite Tree**
 | [![Stone Block](https://static.wikia.nocookie.net/terraria_gamepedia/images/3/37/Stone_Block.png)](https://terraria.fandom.com/wiki/Stone_Block) | ![Aquamarine Tree](https://i.imgur.com/QjPIsL4.png) | **Aquamarine Tree**
 | [![Stone Block](https://static.wikia.nocookie.net/terraria_gamepedia/images/3/37/Stone_Block.png)](https://terraria.fandom.com/wiki/Stone_Block) | ![Spinel Tree](https://i.imgur.com/ZPDeeTV.png) | **Spinel Tree**
 | [![Stone Block](https://static.wikia.nocookie.net/terraria_gamepedia/images/3/37/Stone_Block.png)](https://terraria.fandom.com/wiki/Stone_Block) | ![Citrine Tree](https://i.imgur.com/lVm8iSE.png) | **Citrine Tree**
-| [![Stone Block](https://static.wikia.nocookie.net/terraria_gamepedia/images/3/37/Stone_Block.png)](https://terraria.fandom.com/wiki/Stone_Block) | ![Larimar Tree]() | **Larimar Tree**
+| [![Larimar](https://i.imgur.com/VmjLhDJ.png)](https://github.com/Technotoad64/Elasidel-Mod/wiki/Crafting-Materials) [![Stone Block](https://static.wikia.nocookie.net/terraria_gamepedia/images/3/37/Stone_Block.png)](https://terraria.fandom.com/wiki/Stone_Block) | ![Larimar Tree]() | **Larimar Tree**
 | [![Stone Block](https://static.wikia.nocookie.net/terraria_gamepedia/images/3/37/Stone_Block.png)](https://terraria.fandom.com/wiki/Stone_Block) | ![Jet Tree](https://i.imgur.com/vV0PGua.png) | **Jet Tree**
 </details>
