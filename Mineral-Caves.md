@@ -11,7 +11,9 @@ During the event, all types of moss and gem tree give off light. Although this i
 | :-----: | :----: | :--: |
 | ![](https://i.imgur.com/JS1kWfY.png) | ![](https://i.imgur.com/6WP3uuV.png) | **Brimstone**
 | ![](https://i.imgur.com/enZUwGk.png) | ![](https://i.imgur.com/wXCtnrA.png) | **Limestone**
-| ![](https://i.imgur.com/YCMzqGM.png) | ![](https://i.imgur.com/KCLp43g.png) | **Rock Salt**
+| ![](https://i.imgur.com/Lg1rS0I.png) | ![](https://i.imgur.com/TaCpO4c.png) | **Halite**
+| ![](https://i.imgur.com/1QjzocS.png) | ![](https://i.imgur.com/9ETgo3R.png) | **Sylvite**
+| ![]() | ![]() | **Salammoniac**
 </details>
 
 ### Gem Trees
