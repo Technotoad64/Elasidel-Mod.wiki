@@ -14,9 +14,7 @@
 * [**Mineral Caves**](https://github.com/Technotoad64/Elasidel-Mod/wiki/Mineral-Caves)
 * [**Celestial Colony**](https://github.com/Technotoad64/Elasidel-Mod/wiki/Celestial-Colony)
 
-**Events:**
-* [**Ancient Clash**](https://github.com/Technotoad64/Elasidel-Mod/wiki/Ancient-Clash)
-* [**Celestial Pillars**](https://github.com/Technotoad64/Elasidel-Mod/wiki/Pillars)
+[**Celestial Pillars**](https://github.com/Technotoad64/Elasidel-Mod/wiki/Pillars)
 
 [**Bosses**](https://github.com/Technotoad64/Elasidel-Mod/wiki/Bosses)
 
