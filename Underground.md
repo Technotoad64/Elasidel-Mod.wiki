@@ -19,9 +19,9 @@ During the event, all types of moss and gem tree give off light. Although this i
 | [![Tsavorite](https://i.imgur.com/J7m6cjT.png)](https://github.com/Technotoad64/Elasidel-Mod/wiki/Crafting-Materials) | ![]() | **Tsavorite Stone Block** | Can be crafted from 1 Tsavorite and 1 Stone Block at a Heavy Work Bench in Ecto Mist |
 | [![Aquamarine](https://i.imgur.com/bnMURdG.png)](https://github.com/Technotoad64/Elasidel-Mod/wiki/Crafting-Materials) | ![]() | **Aquamarine Stone Block** | Can be crafted from 1 Aquamarine and 1 Stone Block at a Heavy Work Bench in Ecto Mist |
 | [![Spinel](https://i.imgur.com/lhIv6HY.png)](https://github.com/Technotoad64/Elasidel-Mod/wiki/Crafting-Materials) | ![]() | **Spinel Stone Block** | Can be crafted from 1 Spinel and 1 Stone Block at a Heavy Work Bench in Ecto Mist |
-| [![Citrine](https://i.imgur.com/9lBucbv.png)](https://github.com/Technotoad64/Elasidel-Mod/wiki/Crafting-Materials) | ![]() | **Citrine Stone Block ** | Can be crafted from 1 Citrine and 1 Stone Block at a Heavy Work Bench in Ecto Mist |
-| [![Larimar](https://i.imgur.com/VmjLhDJ.png)](https://github.com/Technotoad64/Elasidel-Mod/wiki/Crafting-Materials) | ![]() | **Larimar Stone Block ** | Can be crafted from 1 Larimar and 1 Stone Block at a Heavy Work Bench in Ecto Mist |
-| [![Jet](https://i.imgur.com/TLV73Z3.png)](https://github.com/Technotoad64/Elasidel-Mod/wiki/Crafting-Materials) | ![]() | **Jet Stone Block ** | Can be crafted from 1 Jet and 1 Stone Block at a Heavy Work Bench in Ecto Mist |
+| [![Citrine](https://i.imgur.com/9lBucbv.png)](https://github.com/Technotoad64/Elasidel-Mod/wiki/Crafting-Materials) | ![]() | **Citrine Stone Block** | Can be crafted from 1 Citrine and 1 Stone Block at a Heavy Work Bench in Ecto Mist |
+| [![Larimar](https://i.imgur.com/VmjLhDJ.png)](https://github.com/Technotoad64/Elasidel-Mod/wiki/Crafting-Materials) | ![]() | **Larimar Stone Block** | Can be crafted from 1 Larimar and 1 Stone Block at a Heavy Work Bench in Ecto Mist |
+| [![Jet](https://i.imgur.com/TLV73Z3.png)](https://github.com/Technotoad64/Elasidel-Mod/wiki/Crafting-Materials) | ![]() | **Jet Stone Block** | Can be crafted from 1 Jet and 1 Stone Block at a Heavy Work Bench in Ecto Mist |
 </details>
 
 ### Gem Trees
