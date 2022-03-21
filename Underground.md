@@ -7,8 +7,8 @@ During the event, all types of moss and gem tree give off light. Although this i
 ### Ores
 <details>
 
-| Drops <br> (If different) | Image | Placed| Name | Notes |
-| :-----------------------: | :---: | :---: | :--: | ----- |
+| Drops | Image | Placed| Name | Notes |
+| :---: | :---: | :---: | :--: | ----- |
 | | ![](https://i.imgur.com/JS1kWfY.png) | ![](https://i.imgur.com/6WP3uuV.png) | **Brimstone**
 | | ![](https://i.imgur.com/enZUwGk.png) | ![](https://i.imgur.com/wXCtnrA.png) | **Limestone**
 | | ![](https://i.imgur.com/Lg1rS0I.png) | ![](https://i.imgur.com/TaCpO4c.png) | **Halite**
