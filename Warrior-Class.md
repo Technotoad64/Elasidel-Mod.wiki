@@ -9,13 +9,15 @@
 | ![](https://i.imgur.com/jvpLJmL.png) | **Taupewood Sword** | 7 [Taupewood](https://github.com/Technotoad64/Elasidel-Mod/wiki/Crafting-Materials#pre-boss) at a Work Bench |
 | ![](https://i.imgur.com/YrcVqyt.png) | **Penumbrawood Sword** | 7 [Penumbrawood](https://github.com/Technotoad64/Elasidel-Mod/wiki/Crafting-Materials#pre-boss) at a Work Bench |
 | ![]() | **Wrap Assassin** | 20 [Paper](https://github.com/Technotoad64/Elasidel-Mod/wiki/Crafting-Materials#pre-hardmode) and 6 [Glass](https://terraria.gamepedia.com/Glass) at a Work Bench | Launches a ![Bauble](https://i.imgur.com/8DQpc5Q.png) Bauble that shatters on impact, inflicting [Bleeding](https://terraria.fandom.com/wiki/Bleeding) within 4 tiles |
-| ![](https://i.imgur.com/3KPIigm.png) | **Ochre Phaseblade** | 15 [Meteorite Bars](https://terraria.gamepedia.com/Meteorite_Bar) and 10 [Citrine]() at a [Pre-Hardmode Anvil](https://terraria.gamepedia.com/Pre-Hardmode_Anvils) |
-| ![](https://i.imgur.com/i6RFqDW.png) | **Lime Phaseblade** | 15 [Meteorite Bars](https://terraria.gamepedia.com/Meteorite_Bar) and 10 [Limestone]() at a [Pre-Hardmode Anvil](https://terraria.gamepedia.com/Pre-Hardmode_Anvils) |
-| ![](https://i.imgur.com/rjejDlY.png) | **Teal Phaseblade** | 15 [Meteorite Bars](https://terraria.gamepedia.com/Meteorite_Bar) and 10 [Aquamarine]() at a [Pre-Hardmode Anvil](https://terraria.gamepedia.com/Pre-Hardmode_Anvils) |
-| ![](https://i.imgur.com/EW8ZpCU.png) | **Grey Phaseblade** | 15 [Meteorite Bars](https://terraria.gamepedia.com/Meteorite_Bar) and 10 [Graphite]() at a [Pre-Hardmode Anvil](https://terraria.gamepedia.com/Pre-Hardmode_Anvils) |
-| ![](https://i.imgur.com/UsRoakJ.png) | **Brown Phaseblade** | 15 [Meteorite Bars](https://terraria.gamepedia.com/Meteorite_Bar) and 10 [Pyrope]() at a [Pre-Hardmode Anvil](https://terraria.gamepedia.com/Pre-Hardmode_Anvils) |
-| ![](https://i.imgur.com/vaO4gY3.png) | **Spectrum Phaseblade** | A [Red Phaseblade](https://terraria.gamepedia.com/Phaseblade), an [Orange Phaseblade](https://terraria.gamepedia.com/Phaseblade), an Ochre Phaseblade, a [Yellow Phaseblade](https://terraria.gamepedia.com/Phaseblade), a Lime Phaseblade, a [Green Phaseblade](https://terraria.gamepedia.com/Phaseblade), a Teal Phaseblade, a [Blue Phaseblade](https://terraria.gamepedia.com/Phaseblade), and a Purple Phaseblade at a [Pre-Hardmode Anvil](https://terraria.gamepedia.com/Pre-Hardmode_Anvils)|
-| ![](https://i.imgur.com/9HvtL3e.png) | **Neapolitan Phaseblade**¹ | A Grey Phaseblade, a Brown Phaseblade, a [Black Phaseblade](https://thoriummod.gamepedia.com/Phaseblades), a [Pink Phaseblade](https://thoriummod.gamepedia.com/Phaseblades), a [Cyan Phaseblade](https://thoriummod.gamepedia.com/Phaseblades), and a [White Phaseblade](https://terraria.gamepedia.com/Phaseblade) at a [Pre-Hardmode Anvil](https://terraria.gamepedia.com/Pre-Hardmode_Anvils) |
+| ![Auburn Phaseblade](https://i.imgur.com/hZUnYix.png) | **Auburn Phaseblade** | 15 [Meteorite Bars](https://terraria.gamepedia.com/Meteorite_Bar) and 10 [Pyrope](https://github.com/Technotoad64/Elasidel-Mod/wiki/Crafting-Materials) at a [Pre-Hardmode Anvil](https://terraria.gamepedia.com/Pre-Hardmode_Anvils) |
+| ![Indigo Phaseblade](https://i.imgur.com/uK4NrOp.png) | **Indigo Phaseblade** | 15 [Meteorite Bars](https://terraria.gamepedia.com/Meteorite_Bar) and 10 [Kyanite](https://github.com/Technotoad64/Elasidel-Mod/wiki/Crafting-Materials) at a [Pre-Hardmode Anvil](https://terraria.gamepedia.com/Pre-Hardmode_Anvils) |
+| ![Teal Phaseblade](https://i.imgur.com/X764Pqy.png) | **Teal Phaseblade** | 15 [Meteorite Bars](https://terraria.gamepedia.com/Meteorite_Bar) and 10 [Grandidierite](https://github.com/Technotoad64/Elasidel-Mod/wiki/Crafting-Materials) at a [Pre-Hardmode Anvil](https://terraria.gamepedia.com/Pre-Hardmode_Anvils) |
+| ![Lime Phaseblade](https://i.imgur.com/IjHi6Cy.png) | **Lime Phaseblade** | 15 [Meteorite Bars](https://terraria.gamepedia.com/Meteorite_Bar) and 10 [Tsavorite](https://github.com/Technotoad64/Elasidel-Mod/wiki/Crafting-Materials) at a [Pre-Hardmode Anvil](https://terraria.gamepedia.com/Pre-Hardmode_Anvils) |
+| ![Cyan Phaseblade](https://i.imgur.com/AjvNhSb.png) | **Cyan Phaseblade** | 15 [Meteorite Bars](https://terraria.gamepedia.com/Meteorite_Bar) and 10 [Aquamarine](https://github.com/Technotoad64/Elasidel-Mod/wiki/Crafting-Materials) at a [Pre-Hardmode Anvil](https://terraria.gamepedia.com/Pre-Hardmode_Anvils) |
+| ![Pink Phaseblade](https://i.imgur.com/QsToQCg.png) | **Pink Phaseblade** | 15 [Meteorite Bars](https://terraria.gamepedia.com/Meteorite_Bar) and 10 [Spinel](https://github.com/Technotoad64/Elasidel-Mod/wiki/Crafting-Materials) at a [Pre-Hardmode Anvil](https://terraria.gamepedia.com/Pre-Hardmode_Anvils) |
+| ![Ochre Phaseblade](https://i.imgur.com/FYVkeEv.png) | **Ochre Phaseblade** | 15 [Meteorite Bars](https://terraria.gamepedia.com/Meteorite_Bar) and 10 [Spinel](https://github.com/Technotoad64/Elasidel-Mod/wiki/Crafting-Materials) at a [Pre-Hardmode Anvil](https://terraria.gamepedia.com/Pre-Hardmode_Anvils) |
+| ![Black Phaseblade](https://i.imgur.com/XuzqmCn.png) | **Black Phaseblade** | 15 [Meteorite Bars](https://terraria.gamepedia.com/Meteorite_Bar) and 10 [Jet](https://github.com/Technotoad64/Elasidel-Mod/wiki/Crafting-Materials) at a [Pre-Hardmode Anvil](https://terraria.gamepedia.com/Pre-Hardmode_Anvils) |
+| ![Azure Phaseblade](https://i.imgur.com/267eClT.png) | **Azure Phaseblade** | 15 [Meteorite Bars](https://terraria.gamepedia.com/Meteorite_Bar) and 10 [Larimar](https://github.com/Technotoad64/Elasidel-Mod/wiki/Crafting-Materials) at a [Pre-Hardmode Anvil](https://terraria.gamepedia.com/Pre-Hardmode_Anvils) |
 </details>
 
 ### Hardmode
@@ -23,15 +25,15 @@
 
 | Image  | Name | Obtaining | Notes |
 | :----: | :--: | --------- | ----- |
-| ![](https://i.imgur.com/Z3Txc26.png) | **Ochre Phasesaber** | 50 [Crystal Shards](https://terraria.gamepedia.com/Crystal_Shard) and an Ochre Phaseblade at a [Hardmode Anvil](https://terraria.gamepedia.com/Hardmode_Anvils) |
-| ![](https://i.imgur.com/Mto42Al.png) | **Lime Phasesaber** | 50 [Crystal Shards](https://terraria.gamepedia.com/Crystal_Shard) and a Lime Phaseblade at a [Hardmode Anvil](https://terraria.gamepedia.com/Hardmode_Anvils) |
-| ![](https://i.imgur.com/1pSGqKG.png) | **Teal Phasesaber** | 50 [Crystal Shards](https://terraria.gamepedia.com/Crystal_Shard) and a Teal Phaseblade at a [Hardmode Anvil](https://terraria.gamepedia.com/Hardmode_Anvils) |
-| ![](https://i.imgur.com/SvMP3Lm.png) | **Grey Phasesaber** | 50 [Crystal Shards](https://terraria.gamepedia.com/Crystal_Shard) and a Grey Phaseblade at a [Hardmode Anvil](https://terraria.gamepedia.com/Hardmode_Anvils) |
-| ![](https://i.imgur.com/yDZtdV5.png) | **Brown Phasesaber** | 50 [Crystal Shards](https://terraria.gamepedia.com/Crystal_Shard) and a Brown Phaseblade at a [Hardmode Anvil](https://terraria.gamepedia.com/Hardmode_Anvils) |
-| ![](https://i.imgur.com/yDOBYqE.gif) | **Spectrum Phasesaber** | 50 [Crystal Shards](https://terraria.gamepedia.com/Crystal_Shard) and a Spectrum Phaseblade at a [Hardmode Anvil](https://terraria.gamepedia.com/Hardmode_Anvils) |
-| ![](https://i.imgur.com/fQaE8cC.gif) | **Neapolitan Phasesaber**¹ | 50 [Crystal Shards](https://terraria.gamepedia.com/Crystal_Shard) and a Neapolitan Phaseblade at a [Hardmode Anvil](https://terraria.gamepedia.com/Hardmode_Anvils) |
-
-¹This item is dependant on [Thorium Mod](https://thoriummod.gamepedia.com)
+| ![]() | **Auburn Phasesaber** | 50 [Crystal Shards](https://terraria.gamepedia.com/Crystal_Shard) and an Auburn Phaseblade at a [Hardmode Anvil](https://terraria.gamepedia.com/Hardmode_Anvils) |
+| ![]() | **Indigo Phasesaber** | 50 [Crystal Shards](https://terraria.gamepedia.com/Crystal_Shard) and an Indigo Phaseblade at a [Hardmode Anvil](https://terraria.gamepedia.com/Hardmode_Anvils) |
+| ![]() | **Teal Phasesaber** | 50 [Crystal Shards](https://terraria.gamepedia.com/Crystal_Shard) and an Teal Phaseblade at a [Hardmode Anvil](https://terraria.gamepedia.com/Hardmode_Anvils) |
+| ![]() | **Lime Phasesaber** | 50 [Crystal Shards](https://terraria.gamepedia.com/Crystal_Shard) and an Lime Phaseblade at a [Hardmode Anvil](https://terraria.gamepedia.com/Hardmode_Anvils) |
+| ![]() | **Cyan Phasesaber** | 50 [Crystal Shards](https://terraria.gamepedia.com/Crystal_Shard) and an Cyan Phaseblade at a [Hardmode Anvil](https://terraria.gamepedia.com/Hardmode_Anvils) |
+| ![]() | **Pink Phasesaber** | 50 [Crystal Shards](https://terraria.gamepedia.com/Crystal_Shard) and an Pink Phaseblade at a [Hardmode Anvil](https://terraria.gamepedia.com/Hardmode_Anvils) |
+| ![]() | **Ochre Phasesaber** | 50 [Crystal Shards](https://terraria.gamepedia.com/Crystal_Shard) and an Ochre Phaseblade at a [Hardmode Anvil](https://terraria.gamepedia.com/Hardmode_Anvils) |
+| ![]() | **Black Phasesaber** | 50 [Crystal Shards](https://terraria.gamepedia.com/Crystal_Shard) and an Black Phaseblade at a [Hardmode Anvil](https://terraria.gamepedia.com/Hardmode_Anvils) |
+| ![]() | **Azure Phasesaber** | 50 [Crystal Shards](https://terraria.gamepedia.com/Crystal_Shard) and an Azure Phaseblade at a [Hardmode Anvil](https://terraria.gamepedia.com/Hardmode_Anvils) |
 </details>
 </details>
 
