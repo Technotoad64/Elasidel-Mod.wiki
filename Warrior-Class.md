@@ -25,15 +25,15 @@
 
 | Image  | Name | Obtaining | Notes |
 | :----: | :--: | --------- | ----- |
-| ![]() | **Auburn Phasesaber** | 50 [Crystal Shards](https://terraria.gamepedia.com/Crystal_Shard) and an Auburn Phaseblade at a [Hardmode Anvil](https://terraria.gamepedia.com/Hardmode_Anvils) |
-| ![]() | **Indigo Phasesaber** | 50 [Crystal Shards](https://terraria.gamepedia.com/Crystal_Shard) and an Indigo Phaseblade at a [Hardmode Anvil](https://terraria.gamepedia.com/Hardmode_Anvils) |
-| ![]() | **Teal Phasesaber** | 50 [Crystal Shards](https://terraria.gamepedia.com/Crystal_Shard) and an Teal Phaseblade at a [Hardmode Anvil](https://terraria.gamepedia.com/Hardmode_Anvils) |
-| ![]() | **Lime Phasesaber** | 50 [Crystal Shards](https://terraria.gamepedia.com/Crystal_Shard) and an Lime Phaseblade at a [Hardmode Anvil](https://terraria.gamepedia.com/Hardmode_Anvils) |
-| ![]() | **Cyan Phasesaber** | 50 [Crystal Shards](https://terraria.gamepedia.com/Crystal_Shard) and an Cyan Phaseblade at a [Hardmode Anvil](https://terraria.gamepedia.com/Hardmode_Anvils) |
-| ![]() | **Pink Phasesaber** | 50 [Crystal Shards](https://terraria.gamepedia.com/Crystal_Shard) and an Pink Phaseblade at a [Hardmode Anvil](https://terraria.gamepedia.com/Hardmode_Anvils) |
-| ![]() | **Ochre Phasesaber** | 50 [Crystal Shards](https://terraria.gamepedia.com/Crystal_Shard) and an Ochre Phaseblade at a [Hardmode Anvil](https://terraria.gamepedia.com/Hardmode_Anvils) |
-| ![]() | **Black Phasesaber** | 50 [Crystal Shards](https://terraria.gamepedia.com/Crystal_Shard) and an Black Phaseblade at a [Hardmode Anvil](https://terraria.gamepedia.com/Hardmode_Anvils) |
-| ![]() | **Azure Phasesaber** | 50 [Crystal Shards](https://terraria.gamepedia.com/Crystal_Shard) and an Azure Phaseblade at a [Hardmode Anvil](https://terraria.gamepedia.com/Hardmode_Anvils) |
+| ![](https://i.imgur.com/dSeihWa.png) | **Auburn Phasesaber** | 50 [Crystal Shards](https://terraria.gamepedia.com/Crystal_Shard) and an Auburn Phaseblade at a [Hardmode Anvil](https://terraria.gamepedia.com/Hardmode_Anvils) |
+| ![](https://i.imgur.com/CZrnxW2.png) | **Indigo Phasesaber** | 50 [Crystal Shards](https://terraria.gamepedia.com/Crystal_Shard) and an Indigo Phaseblade at a [Hardmode Anvil](https://terraria.gamepedia.com/Hardmode_Anvils) |
+| ![](https://i.imgur.com/htOmrRq.png) | **Teal Phasesaber** | 50 [Crystal Shards](https://terraria.gamepedia.com/Crystal_Shard) and an Teal Phaseblade at a [Hardmode Anvil](https://terraria.gamepedia.com/Hardmode_Anvils) |
+| ![](https://i.imgur.com/QzuPzZc.png) | **Lime Phasesaber** | 50 [Crystal Shards](https://terraria.gamepedia.com/Crystal_Shard) and an Lime Phaseblade at a [Hardmode Anvil](https://terraria.gamepedia.com/Hardmode_Anvils) |
+| ![](https://i.imgur.com/JK7pqm6.png) | **Cyan Phasesaber** | 50 [Crystal Shards](https://terraria.gamepedia.com/Crystal_Shard) and an Cyan Phaseblade at a [Hardmode Anvil](https://terraria.gamepedia.com/Hardmode_Anvils) |
+| ![](https://i.imgur.com/Epul7vw.png) | **Pink Phasesaber** | 50 [Crystal Shards](https://terraria.gamepedia.com/Crystal_Shard) and an Pink Phaseblade at a [Hardmode Anvil](https://terraria.gamepedia.com/Hardmode_Anvils) |
+| ![](https://i.imgur.com/eJp4k2b.png) | **Ochre Phasesaber** | 50 [Crystal Shards](https://terraria.gamepedia.com/Crystal_Shard) and an Ochre Phaseblade at a [Hardmode Anvil](https://terraria.gamepedia.com/Hardmode_Anvils) |
+| ![](https://i.imgur.com/GkWKnei.png) | **Black Phasesaber** | 50 [Crystal Shards](https://terraria.gamepedia.com/Crystal_Shard) and an Black Phaseblade at a [Hardmode Anvil](https://terraria.gamepedia.com/Hardmode_Anvils) |
+| ![](https://i.imgur.com/d7otyNe.png) | **Azure Phasesaber** | 50 [Crystal Shards](https://terraria.gamepedia.com/Crystal_Shard) and an Azure Phaseblade at a [Hardmode Anvil](https://terraria.gamepedia.com/Hardmode_Anvils) |
 </details>
 </details>
 
