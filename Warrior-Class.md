@@ -35,13 +35,6 @@
 </details>
 </details>
 
-### Beam Swords
-<details>
-
-
-
-</details>
-
 ### Others
 <details>
 
