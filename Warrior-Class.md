@@ -35,17 +35,6 @@
 </details>
 </details>
 
-### Others
-<details>
-
-| Image  | Name | Obtaining | Projectile (if any) | Type | Notes |
-| :----: | :--: | --------- | :-----------------: | :--: | ----- |
-| ![](https://i.imgur.com/F2vMUr7.png) | **Red Razor** | Sold by Traveling Artist | ![]() | [Arkhalis](https://terraria.gamepedia.com/Arkhalis) |
-| ![]() | **Osteoacutid** | Dropped by [Osteoarachnids](https://github.com/Technotoad64/Elasidel-Mod/wiki/Cavern-Expansion#boneyard) |  | Spear | Inflicts [Ossifying](https://github.com/Technotoad64/Elasidel-Mod/wiki/Buffs-and-Debuffs#damaging) |
-| ![]() | **Grayscale Tonfa** | TBA |  | Tonfa | Left-click attacks like spear; holding right-click reduces incoming damage by 10%, but prevents movement; tapping right-click just before being hit by a projectile will deflect it towards the cursor, making it damage enemies instead of players
-</details>
-</details>
-
 ## Flasks
 <details>
 
