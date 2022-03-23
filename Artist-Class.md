@@ -13,7 +13,7 @@ While the ink meter is not full, the player has a buff, "New Page". Right-clicki
 
 ### Pencils
 
-**Pencils** are artistic weapons based on tools used to draw thin, preliminary lines. While held, pencils spawn a projectile that follows the cursor at high speed, dealing damage to enemies on contact. When used with left-click, this projectile leaves behind a non-damaging trail that interacts with Brushes and Buckets. When used with right-click, the projectile erases the trail instead. Pencils do not consume ink.
+While held, pencils spawn a projectile that follows the cursor at high speed, dealing damage to enemies on contact. When used with left-click, this projectile leaves behind a non-damaging trail that interacts with Brushes and Buckets. When used with right-click, the projectile erases the trail instead. Pencils do not consume ink.
 
 <details>
 
@@ -67,7 +67,7 @@ While the ink meter is not full, the player has a buff, "New Page". Right-clicki
 
 ### Brushes
 
-**Brushes** are artistic weapons based on tools used to draw thick, bold lines or fill in small areas. While held, brushes spawn a nondamaging projectile that follows the cursor at high speed. When used with left-click, this projectile leaves behind a damaging trail, consuming ink in the process. The projectile is stopped by solid blocks, but its trail is not. When used with right-click, the projectile treats lines drawn by pencils and pens as if they were solid blocks. 
+While held, brushes spawn a nondamaging projectile that follows the cursor at high speed. When used with left-click, this projectile leaves behind a damaging trail, consuming ink in the process. The projectile is stopped by solid blocks, but its trail is not. When used with right-click, the projectile treats lines drawn by pencils and pens as if they were solid blocks. 
 
 <details>
 <summary>List of brushes</summary> 
@@ -102,7 +102,7 @@ While the ink meter is not full, the player has a buff, "New Page". Right-clicki
 
 ### Pens
 
-**Pens** are artistic weapons based on tools used to draw either thick, bold lines or thin preliminary ones. While held, pens spawn a projectile that follows the cursor at high speed, dealing damage to enemies on contact. When used with left-click, this projectile leaves behind a damaging trail, consuming ink in the process. When used with right-click, the projectile treats lines drawn by pencils as if they were solid blocks.  
+While held, pens spawn a projectile that follows the cursor at high speed, dealing damage to enemies on contact. When used with left-click, this projectile leaves behind a damaging trail, consuming ink in the process. When used with right-click, the projectile treats lines drawn by pencils as if they were solid blocks.  
 
 <details>
 <summary>List of pens</summary> 
