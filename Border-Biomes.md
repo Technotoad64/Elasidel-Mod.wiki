@@ -38,10 +38,10 @@ NPCs can live in Wither, as Withered tiles do not contribute to a house's "[Corr
 
 | Dropped | Placed | Name | Replaces |
 | :-----: | :----: | :--: | -------- |
-| ![Wither Seeds](https://i.imgur.com/JoIV8r7.png) | ![](https://i.imgur.com/NBQSMX5.png) | **Night Grass** | 
-| ![Wither Seeds](https://i.imgur.com/JoIV8r7.png) | [![](https://i.imgur.com/HBm9zvS.png)](https://i.imgur.com/w3FHiVu.png) | **Mowed Night Grass** | 
-| ![Acorn](https://static.wikia.nocookie.net/terraria_gamepedia/images/c/cd/Acorn.png) ![Taupe Wood](https://i.imgur.com/UhiN443.png) |  ![Wither Tree](https://i.imgur.com/mYIXkdT.png) | **Wither Tree** | 
-| ![](https://i.imgur.com/9WIsZi8.png) | ![](https://i.imgur.com/jLHUOlg.png) | **Witherstone** | 
+| ![Withered Seeds](https://i.imgur.com/JoIV8r7.png) | ![](https://i.imgur.com/NBQSMX5.png) | **Withered Grass** | 
+| ![Withered Seeds](https://i.imgur.com/JoIV8r7.png) | [![](https://i.imgur.com/HBm9zvS.png)](https://i.imgur.com/w3FHiVu.png) | **Mowed Withered Grass** | 
+| ![Acorn](https://static.wikia.nocookie.net/terraria_gamepedia/images/c/cd/Acorn.png) ![Taupewood](https://i.imgur.com/UhiN443.png) |  ![Withered Tree](https://i.imgur.com/mYIXkdT.png) | **Withered Tree** | 
+| ![](https://i.imgur.com/9WIsZi8.png) | ![](https://i.imgur.com/jLHUOlg.png) | **Taupestone** | 
 | ![](https://i.imgur.com/oKK9rIa.png) | ![](https://i.imgur.com/B4k3Rf7.png) | **Taupesand** | 
 | ![](https://i.imgur.com/HkHjMdM.png) | ![](https://i.imgur.com/oQqMzCO.png) | **Hardened Taupesand** | 
 | ![](https://i.imgur.com/uaSGlQw.png) | ![](https://i.imgur.com/LNZlrGb.png) | **Taupesandstone** | 
