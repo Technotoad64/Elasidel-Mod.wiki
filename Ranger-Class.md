@@ -6,7 +6,7 @@
 | ![](https://i.imgur.com/Zp7B0ih.png) | **Taupewood Bow** | 10 [Taupewood](https://github.com/Technotoad64/Elasidel-Mod/wiki/Crafting-Materials#pre-boss) at a Work Bench | Arrows |
 | ![](https://i.imgur.com/CoeOmmL.png) | **Carnalwood Bow** | 10 [Carnalwood](https://github.com/Technotoad64/Elasidel-Mod/wiki/Crafting-Materials#pre-boss) at a Work Bench | Arrows |
 | ![](https://i.imgur.com/lSTZWzl.png) | **Weed Burner** | Dropped by [King Slime](https://terraria.gamepedia.com/King_Slime) (33% chance) | [Gel](https://terraria.gamepedia.com/Gel) | Inflicts On Fire! |
-| ![]() | **Duck Launcher** | [Illegal Gun Parts](https://terraria.gamepedia.com/Illegal_Gun_Parts), 25 [Feather](https://terraria.gamepedia.com/Feather)s, and 5 [Souls of Flight](https://terraria.gamepedia.com/Soul_of_Flight) at a [Hardmode Anvil](https://terraria.gamepedia.com/Hardmode_Anvils) | [Ducks](https://terraria.gamepedia.com/Duck) or [Mallard Ducks](https://terraria.gamepedia.com/Mallard_Duck) | Ducks bob up and down in flight and aren't slowed by liquid |
+| ![]() | **Duck Launcher** | [Illegal Gun Parts](https://terraria.gamepedia.com/Illegal_Gun_Parts), 25 [Feather](https://terraria.gamepedia.com/Feather)s, and 5 [Souls of Flight](https://terraria.gamepedia.com/Soul_of_Flight) at a [Hardmode Anvil](https://terraria.gamepedia.com/Hardmode_Anvils) | Explosive Ducks | Ducks bob up and down in flight and aren't slowed by liquid |
 </details>
 
 ## Ammo
@@ -14,6 +14,7 @@
 
 | Image  | Name | Obtaining | Damage | Velocity | Knockback | Hits | Recovery | Notes |
 | :----: | :--: | --------- | :----: | :------: | :-------: | ---- | -------- | ----- |
+| ![]() | **Explosive Duck** | 1 [Duck](https://terraria.gamepedia.com/Duck) or [Mallard Duck](https://terraria.gamepedia.com/Mallard_Duck) and 1 [Dynamite](https://terraria.fandom.com/wiki/Dynamite) by hand | 400 | 1.5 | 10 | 
 | ![]() | **Paper Dart** | 100 from 4 [Paper](https://github.com/Technotoad64/Elasidel-Mod/wiki/Crafting-Materials#pre-hardmode) at a [Work Bench](https://terraria.gamepedia.com/Work_Bench) | 10 | 1.5 | 2 | 5 | 40% | Inflicts [Bleeding](https://terraria.gamepedia.com/Bleeding) |
 | ![](https://i.imgur.com/SzEuSHG.png) | **Steel-Tipped Arrow** | 60 from 3 [Wood](https://terraria.gamepedia.com/Wood) and 1 [Iron](https://terraria.gamepedia.com/Iron_Bar)/[Lead](https://terraria.gamepedia.com/Lead_Bar) Bar at a [Pre-Hardmode Anvil](https://terraria.gamepedia.com/Pre-Hardmode_Anvils) | 10 | 4 | 7 | 2 | 75% |
 | ![](https://i.imgur.com/I23n2tx.png) | **Bloody Arrow** | 5 from 5 [Wooden Arrows](https://terraria.gamepedia.com/Wooden_Arrow) and one [Crawler Fang](https://github.com/Technotoad64/Elasidel-Mod/wiki/Crafting-Materials) at a [Pre-Hardmode Anvil](https://terraria.gamepedia.com/Pre-Hardmode_Anvils); dropped by [Eye of Cthulhu](https://terraria.gamepedia.com/Eye_of_Cthulhu); bought from [Arms Dealer](https://terraria.gamepedia.com/Arms_Dealer) post-[EoW](https://terraria.gamepedia.com/Eater_of_Worlds)/[BoC](https://terraria.gamepedia.com/Brain_of_Cthulhu) at [night](https://terraria.gamepedia.com/Day_and_night_cycle) | 13 | 3.5 | 3 | 5 | 25% |
