@@ -63,7 +63,7 @@ During the event, all types of moss and gem tree give off light. Although this i
 | ![](https://static.wikia.nocookie.net/terraria_gamepedia/images/b/b2/Cursed_Torch.png) | ![]() | **Cursed Light Flower** |
 </details>
 
-### Crimson/Carnage
+#### Crimson/Carnage
 <details>
 
 | Drops | Image | Name | Notes |
@@ -74,12 +74,12 @@ During the event, all types of moss and gem tree give off light. Although this i
 | ![](https://static.wikia.nocookie.net/terraria_gamepedia/images/e/ef/Ichor_Torch.png) | ![]() | **Ichor Light Flower** | 
 </details>
 
-### Hallow
+#### Hallow
 <details>
 
 | Drops | Image | Name | Notes |
 | :---: | :---: | :--: | :---: |
 | ![](https://i.imgur.com/wKQGfqC.png) | ![](https://i.imgur.com/64i5grd.png) | **Crystal Frostwork** | Grows on [Pearlstone](https://terraria.gamepedia.com/Pearlstone_Block) |
-| ![]() | ![]() | **Crystal Light Flower** | Crystal Frostwork | Drops [Crystal Shard](https://terraria.gamepedia.com/Crystal_Shard) (always), glows bright pink
+| ![](https://static.wikia.nocookie.net/terraria_gamepedia/images/2/2c/Hallowed_Torch.png) | ![]() | **Crystal Light Flower** | Grows on Pearlstone | 
 </details>
 </details>
