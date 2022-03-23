@@ -49,7 +49,7 @@ During the event, all types of moss and gem tree give off light. Although this i
 | [![Larimar](https://i.imgur.com/HoyvQe8.png)](https://github.com/Technotoad64/Elasidel-Mod/wiki/Crafting-Materials) [![Stone Block](https://static.wikia.nocookie.net/terraria_gamepedia/images/3/37/Stone_Block.png)](https://terraria.fandom.com/wiki/Stone_Block) <br> ![Larimar Gemcorn](https://i.imgur.com/QRmrasK.png) | ![Larimar Tree]() | **Larimar Tree**
 | [![Jet](https://i.imgur.com/5yvgkJZ.png)](https://github.com/Technotoad64/Elasidel-Mod/wiki/Crafting-Materials) [![Stone Block](https://static.wikia.nocookie.net/terraria_gamepedia/images/3/37/Stone_Block.png)](https://terraria.fandom.com/wiki/Stone_Block) <br> ![Jet Gemcorn](https://i.imgur.com/t8ngr4y.png) | ![Jet Tree](https://i.imgur.com/vV0PGua.png) | **Jet Tree**
 | ![](https://static.wikia.nocookie.net/terraria_gamepedia/images/b/b1/Coral.png) | | **Cave Coral** |
-| ![]() | **Light Flower** |
+| ![](https://static.wikia.nocookie.net/terraria_gamepedia/images/b/b2/Torch.png) | ![]() | **Light Flower** |
 </details>
 
 #### Corruption/Wither
