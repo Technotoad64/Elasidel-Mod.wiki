@@ -24,8 +24,8 @@
 ## Armor
 <details>
 
-| Image | Name | Obtaining | Effects | Notes |
-| :---: | :--: | :-------- | :------ | :---- |
+| Image | Name | Obtaining | Effects | 
+| :---: | :--: | :-------- | :------ |
 | ![]() | **Wormy Armor** <br> (Set Bonus) | 15 total [Rotten Chunks](https://terraria.fandom.com/wiki/Rotten_Chunk), 15 total [Worm Teeth](https://terraria.fandom.com/wiki/Worm_Tooth), and 30 total [Vile Powder](https://terraria.fandom.com/wiki/Thrown_Powder) at a Work Bench |
 | ![]() | **Wormy Helmet** | 5 [Rotten Chunks](https://terraria.fandom.com/wiki/Rotten_Chunk), 5 [Worm Teeth](https://terraria.fandom.com/wiki/Worm_Tooth), and 10 [Vile Powder](https://terraria.fandom.com/wiki/Thrown_Powder) at a Work Bench |
 | ![]() | **Wormy Chestplate** | 5 [Rotten Chunks](https://terraria.fandom.com/wiki/Rotten_Chunk), 5 [Worm Teeth](https://terraria.fandom.com/wiki/Worm_Tooth), and 10 [Vile Powder](https://terraria.fandom.com/wiki/Thrown_Powder) at a Work Bench |
