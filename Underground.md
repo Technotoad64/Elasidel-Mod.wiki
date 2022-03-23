@@ -56,7 +56,7 @@ During the event, all types of moss and gem tree give off light. Although this i
 <details>
 
 | Drops | Image | Name | Notes |
-| :---: | :---: | :--: | :---: |
+| :---: | :---: | :--: | :---- |
 | ![]() | ![](https://i.imgur.com/KO9qwmq.png) | **Mildew** | Grows on [Ebonstone](https://terraria.gamepedia.com/Ebonstone_Block) and [Taupestone](https://github.com/Technotoad64/Elasidel-Mod/wiki/Border-Biomes#wither) near water |
 | ![](https://i.imgur.com/F0p3wjQ.png) | ![](https://i.imgur.com/KdLSwiG.png) | **Illdew** | Grows on Ebonstone and Taupestone near water in the cavern layer during Hardmode |
 | ![](https://static.wikia.nocookie.net/terraria_gamepedia/images/b/be/Corrupt_Torch.png) | ![]() | **Vile Light Flower** |
@@ -66,10 +66,10 @@ During the event, all types of moss and gem tree give off light. Although this i
 #### Crimson/Carnage
 <details>
 
-| Drops | Image | Name | Notes |
-| :---: | :---: | :--: | :---: |
-| ![](https://i.imgur.com/sCyJtAl.png) | ![](https://i.imgur.com/0xycht6.png) | **Liverwort** | Grows on [Crimstone](https://terraria.fandom.com/wiki/Crimstone_Block) and [Carnalstone](https://github.com/Technotoad64/Elasidel-Mod/wiki/Border-Biomes#carnage) near water |
-| ![](https://i.imgur.com/nNLItGN.png) | ![](https://i.imgur.com/8pbclqb.png) | **Ichorwort** | Grows on Crimstone and Carnalstone near water in the cavern layer during Hardmode |
+| Drops | Image | Name |
+| :---: | :---: | :--: |
+| ![](https://i.imgur.com/sCyJtAl.png) | ![](https://i.imgur.com/0xycht6.png) | **Liverwort** |
+| ![](https://i.imgur.com/nNLItGN.png) | ![](https://i.imgur.com/8pbclqb.png) | **Ichorwort** |
 | ![](https://static.wikia.nocookie.net/terraria_gamepedia/images/e/ea/Crimson_Torch.png) | ![]() | **Vicious Light Flower** | 
 | ![](https://static.wikia.nocookie.net/terraria_gamepedia/images/e/ef/Ichor_Torch.png) | ![]() | **Ichor Light Flower** | 
 </details>
@@ -77,9 +77,9 @@ During the event, all types of moss and gem tree give off light. Although this i
 #### Hallow
 <details>
 
-| Drops | Image | Name | Notes |
-| :---: | :---: | :--: | :---: |
-| ![](https://i.imgur.com/wKQGfqC.png) | ![](https://i.imgur.com/64i5grd.png) | **Crystal Frostwork** | Grows on [Pearlstone](https://terraria.gamepedia.com/Pearlstone_Block) |
-| ![](https://static.wikia.nocookie.net/terraria_gamepedia/images/2/2c/Hallowed_Torch.png) | ![]() | **Crystal Light Flower** | Grows on Pearlstone | 
+| Drops | Image | Name |
+| :---: | :---: | :--: |
+| ![](https://i.imgur.com/wKQGfqC.png) | ![](https://i.imgur.com/64i5grd.png) | **Crystal Frostwork** | 
+| ![](https://static.wikia.nocookie.net/terraria_gamepedia/images/2/2c/Hallowed_Torch.png) | ![]() | **Crystal Light Flower** | 
 </details>
 </details>
