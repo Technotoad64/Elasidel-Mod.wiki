@@ -13,7 +13,7 @@ While the ink meter is not full, the player has a buff, "New Page". Right-clicki
 
 ### Pencils
 
-While held, pencils spawn a projectile that follows the cursor at high speed, dealing damage to enemies on contact. When used with left-click, this projectile leaves behind a non-damaging trail that interacts with Brushes and Buckets. When used with right-click, the projectile erases the trail instead. Pencils do not consume ink.
+While held, pencils spawn a projectile that follows the cursor at high speed, dealing damage to enemies on contact. When used with left-click, this projectile leaves behind a damaging trail, consuming ink. When used with right-click, the projectile erases the trail instead, restoring ink.
 
 <details>
 
@@ -44,9 +44,9 @@ While held, pencils spawn a projectile that follows the cursor at high speed, de
 | ![](https://i.imgur.com/ULfUBQq.png) | **Pearlwood Pencil** | Crafted with 12 [Pearlwood](https://terraria.gamepedia.com/Pearlwood) | _Complete with pearl-white eraser_ | ![](https://i.imgur.com/J4rtYdU.png) |
 | ![](https://i.imgur.com/1HnwRq0.png) | **Spooky Pencil**  | Crafted with 12 [Spooky Wood](https://terraria.gamepedia.com/Spooky_Wood) | _Words are the scariest thing_ | ![](https://i.imgur.com/5snHMof.png)
 | ![]() | **Yew Wood Pencil¹**  | Crafted with 12 [Yew Wood](https://thoriummod.gamepedia.com/Yew_Wood) and 5 [Unholy Shards](https://thoriummod.gamepedia.com/Unholy_Shards) | _For precise language_| ![]()
-| ![]() | **Elderbark Pencil²**  | Crafted with 12 [Elderbark](https://spiritmod.gamepedia.com/Elderbark) and 5 [Enchanted Leaves](https://spiritmod.gamepedia.com/Enchanted_Leaf) | _For natural language_ | ![]()
+| ![]() | **Elderbark Pencil²**  | Crafted with 12 [Elderbark](https://spiritmod.gamepedia.com/Elderbark) and 5 [Enchanted Leaves](https://spiritmod.gamepedia.com/Enchanted_Leaf) | _For wild language_ | ![]()
 | ![]() | **Duskwood Pencil²**  | Crafted with 12 [Duskwood](https://spiritmod.gamepedia.com/Duskwood) and 5 [Spirit Bars](https://spiritmod.gamepedia.com/Spirit_Bar) | _For spirited language_ | ![]()
-| ![]() | **Flame Wood Pencil³**  | Crafted with 12 [Flame Wood](https://sacredtools.gamepedia.com/Flame_Wood) and 5 [Flarium Crystals](https://sacredtools.gamepedia.com/Flarium_Crystal) | _For fiery language_ | ![]()
+| ![]() | **Flame Wood Pencil³**  | Crafted with 12 [Emberbark](https://shadowsofabaddon.miraheze.org/wiki/Emberbark) and 5 [Flarium Crystals](https://shadowsofabaddon.miraheze.org/wiki/Flarium_Crystal) | _For fiery language_ | ![]()
 | ![]() | **Feather Pencil**  | Dropped by Deerclops (33% chance) | _"Yes, the feather IS necessary"_ | ![]() ![]() |
 | ![]() | **Faber-Castell Pencil**  | Dropped by [Van Ghost](https://github.com/Technotoad64/Jon-gedel-Nu-telkoltak-Mod/wiki/Bosses#van-ghost) | Projectile passes through solid blocks | _"A capital black and most agreeable"_ |
 | ![]() | **Blackwing**  | TBA |  | _"Half the Pressure, Twice the Speed"_ |
@@ -61,7 +61,7 @@ While held, pencils spawn a projectile that follows the cursor at high speed, de
 
 ²This item is dependent on [Spirit](http://spiritmod.gamepedia.com) Mod
 
-³This item is dependent on [SacredTools](http://sacredtools.gamepedia.com) Mod
+³This item is dependent on [Shadows of Abaddon](https://shadowsofabaddon.miraheze.org/wiki/Shadows_of_Abaddon_Mod_Wiki) Mod
 
 </details>
 
