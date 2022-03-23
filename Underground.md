@@ -17,6 +17,7 @@ During the event, all types of moss and gem tree give off light. Although this i
 
 ### Gemstones
 <details>
+
 | Drops | Image | Placed | Name | Notes |
 | :---: | :---: | :----: | :--: | ----- |
 | [![Pyrope](https://i.imgur.com/zAJUGc1.png)](https://github.com/Technotoad64/Elasidel-Mod/wiki/Crafting-Materials) | ![Dropped Pyrope Stone Block](https://i.imgur.com/xdOd747.png) | ![]() | **Pyrope Stone Block** | Can be crafted from 1 [Pyrope](https://github.com/Technotoad64/Elasidel-Mod/wiki/Crafting-Materials) and 1 [Stone Block](https://terraria.fandom.com/wiki/Stone_Block) at a [Heavy Work Bench](https://terraria.fandom.com/wiki/Heavy_Work_Bench) in [Ecto Mist](https://terraria.fandom.com/wiki/Ecto_Mist) |
