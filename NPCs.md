@@ -122,7 +122,7 @@ The **Broker** is an NPC that moves into any available housing if the player has
 * I tried to buy stock from \<Name of Arms Dealer\>, but I wound up the butt of his jokes.
 * Odd that, in this day and age, people still barter. (if Angler or Dye Trader is present)
 * \<Name of Cyborg\> tried to show me how he does markup; his version seems to involve a lot of brackets, slashes, and parentheses.
-* Anything can be bought and sold for the right oooooil! Uh, I mean currency. (if Himzern has been defeated)
+* Anything can be bought and sold for the right oil!
 * That's quite the collection of antiques. As a buyer and seller of the rare and unusual, I respect that. (if the player has [Serendipity](https://github.com/Technotoad64/Elasidel-Mod/wiki/Other-Classes#hardmode))
 </details>
 
@@ -200,14 +200,11 @@ The **Traveling Chemist** is an NPC that randomly spawns on the Overworld. The T
 
 * To obtain, something of equal value must be lost, so don't complain about my prices.
 * My mentor always told me, "people always need arrows, yoyos, and torches." I dunno about the yoyos, but I try not to question his teachings.
-* Technically, the "Ultraviolet Light" component is a sort of lens that filters out non-ultraviolet light so that you can shine very bright light and not go blind.
-* How does Purification Powder turn Tungsten into Purified Silver? I dunno, ask \<name of Dryad\>.
-* Electrum doesn't actually do any harm to the thing it's a "bane" to, it's just so appealing that those affected get distracted from fighting.
-* Can I bother you for a drink? All I've had is distilled water, and this stuff tastes *awful.* (in Desert)
+* How does Purification Powder turn Tungsten into Purified Silver? I dunno, ask \<name of Dryad\>. Or an alchemist. I'm just a chemist.
+* Can I bother you for a drink? Distilled water tastes *awful.* (in Desert)
 * Thermite burns at around two-and-a-half thousand degrees, so if that doesn't warm you up, I don't know what will. (in Snow)
 * Oh right, the poison. The poison for the Eater. The poison chosen 'specially to kill the Eater. The Eater's poison. That poison? Gotcha covered. (in Corruption, if Eater of Worlds is defeated)
 * Oh right, the poison. The poison for the Brain. The poison chosen 'specially to kill the Brain. The Brain's poison. That poison? Gotcha covered. (in Crimson, if Brain of Cthulhu is defeated)
-* Technically, the "Infrared Radiation" component is something that *produces* the actual radiation. (during Hardmode)
 * "If any living creature eat or drink, a mouthful ere he has the time to think, though he took less than makes a grain of wheat, you’ll see him fall down dying at your feet." (in Hallow)
 </details>
 
@@ -224,14 +221,6 @@ The **Traveling Chemist** is an NPC that randomly spawns on the Overworld. The T
 | ![](https://i.imgur.com/h10LhoG.png) | **Diatomite-Tipped Arrow** | TBA | While in the [Jungle](https://terraria.gamepedia.com/Jungle) after [Queen Bee](https://terraria.gamepedia.com/Queen_Bee) has been defeated |
 | ![](https://i.imgur.com/fMdjf6y.png) | **Liquid Air-Tipped Arrow** | TBA | During a [Blood Moon](https://terraria.gamepedia.com/Blood_Moon) |
 | ![](https://cdn.discordapp.com/attachments/415293860759994370/422477384323956736/AcidTippedArrow.png) | **Acid-Tipped Arrow** | TBA | While in the [Jungle](https://terraria.gamepedia.com/Jungle) after [Golem](https://terraria.gamepedia.com/Golem) has been defeated |
-| ![](https://camo.githubusercontent.com/9b7f7f464a188548b0d2f637e8f092701eb58d49/68747470733a2f2f692e696d6775722e636f6d2f476f53455058482e706e67) | **Hybrid °0** | TBA | While no other [yoyo](https://github.com/Technotoad64/Elasidel-Mod/wiki/Acrobat-Class) is being sold |
-| ![](https://camo.githubusercontent.com/98855bf20bbf4ea65f33b651fb7ee8c6c62f9aa7/68747470733a2f2f692e696d6775722e636f6d2f716a3759697a4b2e706e67) | **Hybrid °0Ds** | TBA | While in the [Ocean](https://terraria.gamepedia.com/Ocean) |
-| ![](https://camo.githubusercontent.com/3a212a8f56f8d77e55aee6b8f33cc11b298a0620/68747470733a2f2f692e696d6775722e636f6d2f6a386a524f554d2e706e67) | **Hybrid °0Th** | TBA | While in the [Snow Biome](https://terraria.gamepedia.com/Snow_biome) |
-| ![](https://camo.githubusercontent.com/54674704bdac3a5106f0fcd7d1fde03f89e8f40f/68747470733a2f2f692e696d6775722e636f6d2f39645969375a482e706e67) | **Hybrid °0Ag** | TBA | During a Full Moon |
-| ![](https://camo.githubusercontent.com/f0317f8f0ba82df2369fda36fb9a728fca3cd30d/68747470733a2f2f692e696d6775722e636f6d2f4b5754454a564f2e706e67) | **Hybrid °0El** | TBA | While in the outer Jungle-side third of the map, after at least one [Goblin Army](https://terraria.gamepedia.com/Goblin_Army) has been defeated |
-| ![](https://camo.githubusercontent.com/be8d9dc5d6573b9dadfe516d7a0b9a5e026ee41d/68747470733a2f2f692e696d6775722e636f6d2f634750466249572e706e67) | **Hybrid °0Os** | TBA | At night, while in the center third of the map, after the [Eye of Cthulhu](https://terraria.gamepedia.com/Eye_of_Cthulhu) has been defeated |
-| ![](https://camo.githubusercontent.com/c605b3d624a8bf29644894d5433f2fe9711e3c09/68747470733a2f2f692e696d6775722e636f6d2f48707a48534f4b2e706e67) | **Hybrid °0Di** | TBA | While in the [Jungle](https://terraria.gamepedia.com/Jungle) after [Queen Bee](https://terraria.gamepedia.com/Queen_Bee) has been defeated |
-| ![](https://camo.githubusercontent.com/fe8eae81dc61e0ed8a2cc322f4e7621bb3b6d82a/68747470733a2f2f692e696d6775722e636f6d2f464a364d4c76592e706e67) | **Hybrid °0Cd** | TBA | At night, while in the outer Dungeon-side third of the map, after the [Eye of Cthulhu](https://terraria.gamepedia.com/Eye_of_Cthulhu) has been defeated |
 | ![]() | **Flask of Desiccant** | TBA | While in the [Ocean](https://terraria.gamepedia.com/Ocean) |
 | ![]() | **Flask of Thermite** | TBA | While in the [Snow Biome](https://terraria.gamepedia.com/Snow_biome) |
 | ![]() | **Flask of Allicin** | TBA | While in the [Corruption](https://terraria.gamepedia.com/The_Corruption) after the [Eater of Worlds](https://terraria.gamepedia.com/Eater_of_Worlds) has been defeated |
@@ -257,7 +246,7 @@ The **Traveling Chemist** is an NPC that randomly spawns on the Overworld. The T
 ## ![](https://cdn.discordapp.com/attachments/414226376674115595/458841486767816707/Kishin_v2.png) Kishin
 <details>
 
-The **Kishin** is an NPC that results from using Stable Powder on an Eater of Souls for the first time in a world, then moves into any vacant house built in the Ebony biome. The Kishin will attack nearby enemies with [Poisoned Knives](https://terraria.gamepedia.com/Poisoned_Knife) to defend himself. In Hardmode, he will upgrade to Cursed Throwing Darts.
+The **Kishin** is an NPC that results from using Purification Powder on an Eater of Souls for the first time in a world, then moves into any vacant house built in the Ebony biome. The Kishin will attack nearby enemies with [Poisoned Knives](https://terraria.gamepedia.com/Poisoned_Knife) to defend himself. In Hardmode, he will upgrade to a [Dart Rifle](https://terraria.fandom.com/wiki/Dart_Rifle) with [Cursed Darts](https://terraria.fandom.com/wiki/Cursed_Dart).
 
 ### Possible Names
 <details>
@@ -277,17 +266,17 @@ The **Kishin** is an NPC that results from using Stable Powder on an Eater of So
 ### Quotes
 <details>
 
-* Alright, you have me convinced. From now on, I'll only eat the souls of the wicked. (when homeless)
-* Why am I suddenly wearing clothes, you ask? Because nakedness is so wrong. I prefer the macho look. (when homeless)
-* I don't use the Purple Ooze Pen because Artistic weapons terrify me. After all, the root of all fear is imagination.
+* From now on, I'll only eat the souls of things that deserve it. (when homeless)
+* In hindsight, nakedness is so wrong. I prefer the macho look. (when homeless)
+* Imagination is the root of all fear. Hopefully that fearful, imaginative soul can find rest now. (after Van Ghost has been defeated)
 * Hey. My blood is black, you know. Just felt like mentioning it.
-* My eyes are up here. (Yes, I have more than one.)
-* Don't eat it, it's for the customers... Don't eat it, it's for the customers... Don't eat it, it's for the customers... (at night, at or below Cavern depth)
-* \<name of Santa Claus or any traveling NPC present\> isn't going to put me in that sack, right?
+* My eyes are up here! Well, most of them.
+* Don't eat it, it's for the customers... Oh, hi! Can I sell you some evil souls? (at night, at or below Cavern depth)
+* \<name of Santa Claus\> isn't going to put me in that sack, right?
 * \<name of Maniac\> and I go way back. 
 * Ever been to Nevada? It's lovely this time of year.
 * That isn't *the* "Excalibur" by chance, is it? Phew, I was worried I'd have to listen to his awful singing. (if the player has Excalibur or True Excalibur)
-* \*Cough, gag\* Is that *garlic* I smell? That's the most vile and putrid thing I ever... \*cough\* Ugh... (if the player has Concentrated Allicin or an Allicin Payload)
+* What is that, garlic? It's the most vile and putrid thing I've ever smelled! (if the player has Concentrated Allicin or an Allicin Payload)
 * Oh, what a night! What a lovely night! (during a Blood Moon)
 * Oh, what a day! What a lovely day! (during an Eclipse)
 </details>
@@ -297,22 +286,16 @@ The **Kishin** is an NPC that results from using Stable Powder on an Eater of So
 
 | Image  | Name | Cost | Availability |
 | :----: | :--: | :--: | ------------ |
+| ![](https://static.wikia.nocookie.net/terraria_gamepedia/images/5/5a/Meat_Grinder.png) | **[Meat Grinder](https://terraria.fandom.com/wiki/Meat_Grinder)** | 10 ![Gold Coins](https://i.imgur.com/rIMFSGV.png) | At all times |
 | ![](https://d1u5p3l4wpay3k.cloudfront.net/terraria_gamepedia/0/04/Rotten_Chunk.png) | **Rotten Chunk** | 10 ![Copper Coins](https://i.imgur.com/pjRtpVm.png) | At all times |
 | ![](https://d1u5p3l4wpay3k.cloudfront.net/terraria_gamepedia/2/23/Worm_Tooth.png) | **Worm Tooth** | 1 ![Silver Coins](https://i.imgur.com/9jhvX78.png) | At all times |
 | ![](https://d1u5p3l4wpay3k.cloudfront.net/terraria_gamepedia/8/88/Vile_Powder.png) | **Vile Powder** | 1 ![Silver Coins](https://i.imgur.com/9jhvX78.png) | At all times |
-| ![](https://i.imgur.com/36hVYnl.png) | **Duskweed Planter Box** | 1 ![Silver Coins](https://i.imgur.com/9jhvX78.png) | At all times |
 | ![](https://d1u5p3l4wpay3k.cloudfront.net/terraria_gamepedia/a/a6/Deathweed_Planter_Box.png?version=681b1c3ac67ec1b1713aa1f1e947becb) | **Deathweed Planter Box** | 1 ![Silver Coins](https://i.imgur.com/9jhvX78.png) | At all times |
-| ![](https://i.imgur.com/IK98nrn.png) | **Duskweed Seeds** | 80 ![Copper Coins](https://i.imgur.com/pjRtpVm.png) | During the day |
 | ![](https://d1u5p3l4wpay3k.cloudfront.net/terraria_gamepedia/5/54/Deathweed_Seeds.png) | **Deathweed Seeds** | 80 ![Copper Coins](https://i.imgur.com/pjRtpVm.png) | [Moon Phase](https://terraria.gamepedia.com/Moon_phase) 1 or during a Blood Moon |
 | ![](https://d1u5p3l4wpay3k.cloudfront.net/terraria_gamepedia/6/65/Corrupt_Grass_Wall.png) | **Corrupt Grass Wall** | 10 ![Copper Coins](https://i.imgur.com/pjRtpVm.png) | At all times |
 | ![](https://d1u5p3l4wpay3k.cloudfront.net/terraria_gamepedia/f/fa/Ebonstone_Wall.png) | **Ebonstone Wall** | 10 ![Copper Coins](https://i.imgur.com/pjRtpVm.png) | At all times |
-| ![](https://d1u5p3l4wpay3k.cloudfront.net/terraria_gamepedia/8/80/Corrupt_Seeds.png) | **Corrupt Seeds** | 5 ![Silver Coins](https://i.imgur.com/9jhvX78.png) | At all times in a Corrupt world |
-| ![](https://d1u5p3l4wpay3k.cloudfront.net/terraria_gamepedia/c/c9/Unholy_Water.png) | **Unholy Water** | 2 ![Silver Coins](https://i.imgur.com/9jhvX78.png) | At all times in a Corrupt world |
-| ![](https://i.imgur.com/XCw5WsZ.png) | **Shade Water** | 2 ![Silver Coins](https://i.imgur.com/9jhvX78.png) | At all times |
-| ![](https://i.imgur.com/2gTsn35.png) | **Tainted Water** | 3 ![Silver Coins](https://i.imgur.com/9jhvX78.png) | After Eater of Worlds has been defeated in a Corrupt world|
-| ![](https://d1u5p3l4wpay3k.cloudfront.net/terraria_gamepedia/8/80/Corrupt_Seeds.png) | **Corrupt Seeds** | 6 ![Silver Coins](https://i.imgur.com/9jhvX78.png) | After Skeletron has been defeated in a Crimson world |
-| ![](https://d1u5p3l4wpay3k.cloudfront.net/terraria_gamepedia/c/c9/Unholy_Water.png) | **Unholy Water** | 3 ![Silver Coins](https://i.imgur.com/9jhvX78.png) | After Skeletron has been defeated in a Crimson world |
-| ![]() | **Purple Ooze Pen** | 3 ![Gold Coins](https://i.imgur.com/rIMFSGV.png) 75 ![Silver Coins](https://i.imgur.com/9jhvX78.png) | If the Dye Trader is present |
+| ![](https://d1u5p3l4wpay3k.cloudfront.net/terraria_gamepedia/8/80/Corrupt_Seeds.png) | **Corrupt Seeds** | 5 ![Silver Coins](https://i.imgur.com/9jhvX78.png) | At all times |
+| ![](https://d1u5p3l4wpay3k.cloudfront.net/terraria_gamepedia/c/c9/Unholy_Water.png) | **Unholy Water** | 2 ![Silver Coins](https://i.imgur.com/9jhvX78.png) | At all times |
 | ![](https://d1u5p3l4wpay3k.cloudfront.net/terraria_gamepedia/b/b2/Cursed_Torch.png) | **Cursed Torch** | 3 ![Silver Coins](https://i.imgur.com/9jhvX78.png) | During [Hardmode](https://terraria.gamepedia.com/Hardmode) |
 | ![](https://d1u5p3l4wpay3k.cloudfront.net/terraria_gamepedia/1/19/Cursed_Flame.png) | **Cursed Flame** | 40 ![Silver Coins](https://i.imgur.com/9jhvX78.png) | During [Hardmode](https://terraria.gamepedia.com/Hardmode) at or below [Cavern](https://terraria.gamepedia.com/Cavern) Depth |
 | ![](https://d1u5p3l4wpay3k.cloudfront.net/terraria_gamepedia/0/02/Soul_of_Night.gif) | **Soul of Night** | 10 ![Silver Coins](https://i.imgur.com/9jhvX78.png) | During [Hardmode](https://terraria.gamepedia.com/Hardmode) at night, at or below [Cavern](https://terraria.gamepedia.com/Cavern) Depth |
@@ -320,15 +303,13 @@ The **Kishin** is an NPC that results from using Stable Powder on an Eater of So
 | ![](https://d1u5p3l4wpay3k.cloudfront.net/terraria_gamepedia/a/a4/Vitamins.png) | **Vitamins** | 10 ![Gold Coins](https://i.imgur.com/rIMFSGV.png) | During [Hardmode](https://terraria.gamepedia.com/Hardmode), [Moon Phase](https://terraria.gamepedia.com/Moon_phase) 3-4 |
 | ![](https://d1u5p3l4wpay3k.cloudfront.net/terraria_gamepedia/1/16/Nazar.png) | **Nazar** | 10 ![Gold Coins](https://i.imgur.com/rIMFSGV.png) | During [Hardmode](https://terraria.gamepedia.com/Hardmode), [Moon Phase](https://terraria.gamepedia.com/Moon_phase) 5-6 |
 | ![](https://d1u5p3l4wpay3k.cloudfront.net/terraria_gamepedia/1/14/Purple_Solution.png) | **Purple Solution** | 25 ![Silver Coins](https://i.imgur.com/9jhvX78.png) | After any [Mechanical Boss](https://terraria.gamepedia.com/Mechanical_Bosses) has been defeated |
-| ![](https://i.imgur.com/14t8zlU.png) | **Diluted Purple Solution** | 12 ![Silver Coins](https://i.imgur.com/9jhvX78.png) | After any [Mechanical Boss](https://terraria.gamepedia.com/Mechanical_Bosses) has been defeated |
-| ![](https://i.imgur.com/LovJt4u.png) | **Black Blood** | 2 ![Gold Coins](https://i.imgur.com/rIMFSGV.png) | During Hardmode, when Maniac is present and Plantera has been defeated |
 </details>
 </details>
 
 ## ![](https://i.imgur.com/ifxDdtq.png) Maniac
 <details>
 
-The **Maniac** is an NPC that results from using Stable Powder on a Face Monster for the first time in a world, then moves into any vacant house built in the Carnage biome. The Maniac will attack nearby enemies with Crawler Throwing Darts to defend himself. In Hardmode, he will upgrade to Ichor Throwing Darts.
+The **Maniac** is an NPC that results from using Purification Powder on a Face Monster for the first time in a world, then moves into any vacant house built in the Carnage biome. The Maniac will attack nearby enemies with [Poisoned Knives](https://terraria.gamepedia.com/Poisoned_Knife) to defend himself. In Hardmode, he will upgrade to a [Dart Pistol](https://terraria.fandom.com/wiki/Dart_Pistol) with [Ichor Darts](https://terraria.fandom.com/wiki/Ichor_Dart).
 
 ### Possible Names
 <details>
@@ -346,17 +327,19 @@ The **Maniac** is an NPC that results from using Stable Powder on a Face Monster
 ### Quotes
 <details>
 
-* Wenn ich behave, kann ich get ein haus, bitte? (when homeless)
-* Du willst dass ich close meinen mouth? Jawohl, bürgermeister. (when homeless)
-* Du bist was du isst! Ich eat only pflanzen, but die pflanzen are made of fleisch.
-* Radda. Radda radda radda, radda radda-radda. Just kidding.
-* Guten tag, bürgermeister! (day)
-* Guten nacht, bürgermeister! (night)
-* Guten nacht, herr weaponmeister! Wait, you are not \<name of Kishin\>... (night)
-* Es ist eine *beautiful* nacht! (during a blood moon)
-* Es ist eine *beautiful* nacht! (during a solar flare)
-* Mein kopf aches... (if the player has Ferrous Sulfate or Ferrous Payload)
-* With all due respekt, you are ein hamsterer! (if the player has [Serendipity](https://github.com/Technotoad64/Elasidel-Mod/wiki/Other-Classes#hardmode))
+* Can I please a House having? (when homeless)
+* You will, that I my Mouth closing? Yes, townmaster. (when homeless)
+* You are what you eat! I eat only Plants, but the Plants here are of Flesh.
+* Radda radda radda. (if name is Schnitzel)
+* Good Day, Townmaster! (day)
+* Good Night, Townmaster! (night)
+* Silent Night... Unholy night... (night, christmas season active)
+* Good Night, Mister Weaponmaster! Wait, you are not \<name of Kishin\>... (night)
+* This Night is wonderful! (during a blood moon)
+* What is loose? (player below 66% health or debuffed)
+* Brings the Attaching of Spikes at the Armor something? Appear grisly? Why is it popular?
+* I feel me sick... (if the player has Ferrous Sulfate or Ferrous Payload)
+* You have those all collected? What is you, a Hamster? (if the player has [Serendipity](https://github.com/Technotoad64/Elasidel-Mod/wiki/Other-Classes#hardmode))
 </details>
 
 ### Items sold
@@ -364,21 +347,15 @@ The **Maniac** is an NPC that results from using Stable Powder on a Face Monster
 
 | Image  | Name | Cost | Availability |
 | :---: | :---: | :---: | --- |
+| ![](https://static.wikia.nocookie.net/terraria_gamepedia/images/5/5a/Meat_Grinder.png) | **[Meat Grinder](https://terraria.fandom.com/wiki/Meat_Grinder)** | 10 ![Gold Coins](https://i.imgur.com/rIMFSGV.png) | At all times |
 | ![](https://d1u5p3l4wpay3k.cloudfront.net/terraria_gamepedia/f/f2/Vertebrae.png) | **Vertebrae** | 10 ![Copper Coins](https://i.imgur.com/pjRtpVm.png) | At all times |
 | ![](https://d1u5p3l4wpay3k.cloudfront.net/terraria_gamepedia/d/d2/Vicious_Powder.png) | **Vicious Powder** | 1 ![Silver Coins](https://i.imgur.com/9jhvX78.png) | At all times |
-| ![](https://i.imgur.com/QsmKsnd.png) | **Duskweed Planter Box** | 1 ![Silver Coins](https://i.imgur.com/9jhvX78.png) | At all times |
 | ![](https://d1u5p3l4wpay3k.cloudfront.net/terraria_gamepedia/4/48/Crimsonweed_Planter_Box.png?version=06e965e4f663f632eabe259949666205) | **Deathweed Planter Box** | 1 ![Silver Coins](https://i.imgur.com/9jhvX78.png) | At all times |
-| ![](https://i.imgur.com/IK98nrn.png) | **Duskweed Seeds** | 80 ![Copper Coins](https://i.imgur.com/pjRtpVm.png) | During the day |
 | ![](https://d1u5p3l4wpay3k.cloudfront.net/terraria_gamepedia/5/54/Deathweed_Seeds.png) | **Deathweed Seeds** | 80 ![Copper Coins](https://i.imgur.com/pjRtpVm.png) | [Moon Phase](https://terraria.gamepedia.com/Moon_phase) 1 |
 | ![](https://d1u5p3l4wpay3k.cloudfront.net/terraria_gamepedia/8/85/Crimson_Grass_Wall.png) | **Crimson Grass Wall** | 10 ![Copper Coins](https://i.imgur.com/pjRtpVm.png) | At all times |
 | ![](https://d1u5p3l4wpay3k.cloudfront.net/terraria_gamepedia/0/0c/Crimstone_Wall.png) | **Crimstone Wall** | 10 ![Copper Coins](https://i.imgur.com/pjRtpVm.png) | At all times |
-| ![](https://d1u5p3l4wpay3k.cloudfront.net/terraria_gamepedia/d/d3/Crimson_Seeds.png) | **Crimson Seeds** | 5 ![Silver Coins](https://i.imgur.com/9jhvX78.png) | At all times in a Crimson world |
-| ![](https://d1u5p3l4wpay3k.cloudfront.net/terraria_gamepedia/e/ec/Blood_Water.png) | **Blood Water** | 2 ![Silver Coins](https://i.imgur.com/9jhvX78.png) | At all times in a Crimson world |
-| ![](https://i.imgur.com/2gTsn35.png) | **Tainted Water** | 2 ![Silver Coins](https://i.imgur.com/9jhvX78.png) | At all times |
-| ![](https://i.imgur.com/XCw5WsZ.png) | **Shade Water** | 3 ![Silver Coins](https://i.imgur.com/9jhvX78.png) | After Brain of Cthulhu has been defeated in a Crimson world|
-| ![](https://d1u5p3l4wpay3k.cloudfront.net/terraria_gamepedia/d/d3/Crimson_Seeds.png) | **Crimson Seeds** | 6 ![Silver Coins](https://i.imgur.com/9jhvX78.png) | After Skeletron has been defeated in a Corrupt world |
-| ![](https://d1u5p3l4wpay3k.cloudfront.net/terraria_gamepedia/e/ec/Blood_Water.png) | **Blood Water** | 3 ![Silver Coins](https://i.imgur.com/9jhvX78.png) | After Skeletron has been defeated in a Corrupt world |
-| ![]() | **Purple Ooze Pen** | 3 ![Gold Coins](https://i.imgur.com/rIMFSGV.png) 75 ![Silver Coins](https://i.imgur.com/9jhvX78.png) | If the Dye Trader is present |
+| ![](https://d1u5p3l4wpay3k.cloudfront.net/terraria_gamepedia/d/d3/Crimson_Seeds.png) | **Crimson Seeds** | 5 ![Silver Coins](https://i.imgur.com/9jhvX78.png) | At all times |
+| ![](https://d1u5p3l4wpay3k.cloudfront.net/terraria_gamepedia/e/ec/Blood_Water.png) | **Blood Water** | 2 ![Silver Coins](https://i.imgur.com/9jhvX78.png) | At all times |
 | ![](https://d1u5p3l4wpay3k.cloudfront.net/terraria_gamepedia/e/ef/Ichor_Torch.png) | **Ichor Torch** | 3 ![Silver Coins](https://i.imgur.com/9jhvX78.png) | During [Hardmode](https://terraria.gamepedia.com/Hardmode) |
 | ![](https://d1u5p3l4wpay3k.cloudfront.net/terraria_gamepedia/4/47/Ichor.png) | **Ichor** | 45 ![Silver Coins](https://i.imgur.com/9jhvX78.png) | During [Hardmode](https://terraria.gamepedia.com/Hardmode) at or below [Cavern](https://terraria.gamepedia.com/Cavern) Depth |
 | ![](https://d1u5p3l4wpay3k.cloudfront.net/terraria_gamepedia/0/02/Soul_of_Night.gif) | **Soul of Night** | 10 ![Silver Coins](https://i.imgur.com/9jhvX78.png) | During [Hardmode](https://terraria.gamepedia.com/Hardmode) at night, at or below [Cavern](https://terraria.gamepedia.com/Cavern) Depth |
@@ -386,8 +363,6 @@ The **Maniac** is an NPC that results from using Stable Powder on a Face Monster
 | ![](https://d1u5p3l4wpay3k.cloudfront.net/terraria_gamepedia/a/a4/Vitamins.png) | **Vitamins** | 10 ![Gold Coins](https://i.imgur.com/rIMFSGV.png) | During [Hardmode](https://terraria.gamepedia.com/Hardmode), [Moon Phase](https://terraria.gamepedia.com/Moon_phase) 5-6 |
 | ![](https://d1u5p3l4wpay3k.cloudfront.net/terraria_gamepedia/1/16/Nazar.png) | **Nazar** | 10 ![Gold Coins](https://i.imgur.com/rIMFSGV.png) | During [Hardmode](https://terraria.gamepedia.com/Hardmode), [Moon Phase](https://terraria.gamepedia.com/Moon_phase) 7-8 |
 | ![](https://d1u5p3l4wpay3k.cloudfront.net/terraria_gamepedia/5/5d/Red_Solution.png) | **Red Solution** | 25 ![Silver Coins](https://i.imgur.com/9jhvX78.png) | After any [Mechanical Boss](https://terraria.gamepedia.com/Mechanical_Bosses) has been defeated |
-| ![](https://i.imgur.com/TVsZsBD.png) | **Diluted Red Solution** | 12 ![Silver Coins](https://i.imgur.com/9jhvX78.png) | After any [Mechanical Boss](https://terraria.gamepedia.com/Mechanical_Bosses) has been defeated |
-| ![](https://i.imgur.com/LovJt4u.png) | **Black Blood** | 2 ![Gold Coins](https://i.imgur.com/rIMFSGV.png) | During Hardmode, when Kishin is present and Plantera has been defeated |
 </details>
 </details>
 
