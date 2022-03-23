@@ -42,3 +42,58 @@ During the event, all types of moss and gem tree give off light. Although this i
 | [![Larimar](https://i.imgur.com/HoyvQe8.png)](https://github.com/Technotoad64/Elasidel-Mod/wiki/Crafting-Materials) [![Stone Block](https://static.wikia.nocookie.net/terraria_gamepedia/images/3/37/Stone_Block.png)](https://terraria.fandom.com/wiki/Stone_Block) <br> ![Larimar Gemcorn](https://i.imgur.com/QRmrasK.png) | ![Larimar Tree]() | **Larimar Tree**
 | [![Jet](https://i.imgur.com/5yvgkJZ.png)](https://github.com/Technotoad64/Elasidel-Mod/wiki/Crafting-Materials) [![Stone Block](https://static.wikia.nocookie.net/terraria_gamepedia/images/3/37/Stone_Block.png)](https://terraria.fandom.com/wiki/Stone_Block) <br> ![Jet Gemcorn](https://i.imgur.com/t8ngr4y.png) | ![Jet Tree](https://i.imgur.com/vV0PGua.png) | **Jet Tree**
 </details>
+
+## Underground Corruption
+<details>
+
+### Terrain
+<details>
+
+| Dropped | Placed | Name | Notes |
+| :-----: | :----: | :--: | :---: |
+| ![](https://i.imgur.com/KO9qwmq.png) | **Mildew** | Grows on [Ebonstone](https://terraria.gamepedia.com/Ebonstone_Block) near water in the cavern layer during Hardmode |
+| ![](https://i.imgur.com/F0p3wjQ.png) | ![](https://i.imgur.com/KdLSwiG.png) | **Illdew** | Grows on [Ebonstone](https://terraria.gamepedia.com/Ebonstone_Block) near water in the cavern layer during Hardmode |
+| ![]() | ![]() | **Vile Light Flower** | Drops [Cursed Flame](https://terraria.gamepedia.com/Cursed_Flame) (30% chance), glows bright green
+</details>
+</details>
+
+## Underground Crimson
+<details>
+
+### Terrain
+<details>
+
+| Dropped | Placed | Name | Notes |
+| :-----: | :----: | :--: | :---: |
+| ![](https://i.imgur.com/sCyJtAl.png) | ![](https://i.imgur.com/0xycht6.png) | **Liverwort** | Underground Crimson | Grows on [Crimstone](https://terraria.gamepedia.com/Crimstone_Block) near water |
+| ![](https://i.imgur.com/nNLItGN.png) | ![](https://i.imgur.com/8pbclqb.png) | **Ichorwort** | Grows on [Crimstone](https://terraria.gamepedia.com/Crimstone_Block) near water in the cavern layer during Hardmode |
+| ![]() | ![]() | **Vicious Light Flower** | Blood Moss | Drops [Ichor](https://terraria.gamepedia.com/Ichor) (30% chance), glows bright orange
+</details>
+</details>
+
+## Underground Hallow
+<details>
+
+### Terrain
+<details>
+
+| Dropped | Placed | Name | Notes |
+| :-----: | :----: | :--: | :---: |
+| ![](https://i.imgur.com/wKQGfqC.png) | ![](https://i.imgur.com/64i5grd.png) | **Crystal Frostwork** | Grows on [Pearlstone](https://terraria.gamepedia.com/Pearlstone_Block) |
+| ![]() | ![]() | **Crystal Light Flower** | Holy Moss | Drops [Crystal Shard](https://terraria.gamepedia.com/Crystal_Shard) (always), glows bright pink
+</details>
+</details>
+
+## Underground Purity
+<details>
+
+### Terrain
+<details>
+
+| Dropped | Placed | Name | Notes |
+| :-----: | :----: | :--: | :---: |
+| ![](https://i.imgur.com/QIfKwdD.png) | **Anthodite** | [Stone](https://terraria.gamepedia.com/Stone_Block) (underside) | Underground Purity (uncommon) | [Earth's Gift](https://github.com/Technotoad64/Elasidel-Mod/wiki/Artist-Class#accessories) (5% chance) | Glows dim white
+| ![]() | **Cave Coral** | [Stone](https://terraria.gamepedia.com/Stone_Block) (underwater) | Underground Purity | [Coral](https://terraria.gamepedia.com/Coral) (always) |
+| ![]() | **Light Bulb** | [Moss](https://terraria.gamepedia.com/Moss) | Underground Purity | [Light Bulb](https://github.com/Technotoad64/Elasidel-Mod/wiki/Crafting-Materials#pre-hardmode) (always) | Glows bright white
+</details>
+</details>
