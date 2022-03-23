@@ -45,8 +45,10 @@ A crafting material is an item used to make one or more other items. Only items 
 ## Cross-Mod recipes
 <details>
 
-| Image | Name | Obtaining | Other |
-| :---: | :--: | --------- | :---: |
+| Image | Name | Obtaining |
+| :---: | :--: | --------- |
+| ![](https://static.wikia.nocookie.net/thoriummod_gamepedia_en/images/0/0a/Smooth_Coal.png) | **[Smooth Coal](https://thoriummod.fandom.com/wiki/Smooth_Coal)** | 1 [Coal](https://terraria.fandom.com/wiki/Coal) at a [Work Bench](https://terraria.fandom.com/wiki/Work_Benches) |
+| ![](https://static.wikia.nocookie.net/terraria_gamepedia/images/a/a7/Coal.png) | **[Coal](https://terraria.fandom.com/wiki/Coal)** | 1 [Smooth Coal](https://thoriummod.fandom.com/wiki/Smooth_Coal) at a [Work Bench](https://terraria.fandom.com/wiki/Work_Benches) |
 | [![](https://static.wikia.nocookie.net/thoriummod_gamepedia_en/images/8/8c/Stream_Sting.png)](https://thoriummod.fandom.com/wiki/Stream_Sting) [![](https://static.wikia.nocookie.net/thoriummod_gamepedia_en/images/4/4a/High_Tide.png)](https://thoriummod.fandom.com/wiki/High_Tide) [![](https://static.wikia.nocookie.net/thoriummod_gamepedia_en/images/6/6c/Bone_Reaper.png)](https://thoriummod.fandom.com/wiki/Bone_Reaper) | **Thorium Dungeon Items** | One Ancient Cobalt Bar each at a Pre-Hardmode Anvil
 | ![](https://static.miraheze.org/shadowsofabaddonwiki/8/85/Nihongo.png) | **[Nihongo](https://shadowsofabaddon.miraheze.org/wiki/Nihongo)** | An Ancient Cobalt Bar at a Pre-Hardmode Anvil
 | [![](https://static.wikia.nocookie.net/thoriummod_gamepedia_en/images/2/2c/Ninja_Emblem.png)](https://thoriummod.fandom.com/wiki/Ninja_Emblem) [![](https://static.wikia.nocookie.net/thoriummod_gamepedia_en/images/0/02/Bard_Emblem.png)](https://thoriummod.fandom.com/wiki/Bard_Emblem) [![](https://static.wikia.nocookie.net/thoriummod_gamepedia_en/images/1/1e/Cleric_Emblem.png)](https://thoriummod.fandom.com/wiki/Cleric_Emblem) | **Thorium Emblems** | One Blank Emblem each at a [Tinkerer's Workshop](https://terraria.gamepedia.com/Tinkerer%27s_Workshop)
