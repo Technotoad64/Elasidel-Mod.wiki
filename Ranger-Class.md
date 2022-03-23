@@ -24,9 +24,16 @@
 ## Armor
 <details>
 
-| Image | Worn | Name | Head Recipe | Head Effects | Chest Recipe | Chest Effects | Legs Recipe | Legs Effects | Set Bonus | Notes |
-| :---: | :--: | :--: | ----------- | ------------ | ------------ | ------------- | ----------- | ------------ | --------- | ----- |
-| ![]() | ![]() | **Powdered Armor** | 20 [Taupewood](https://github.com/Technotoad64/Elasidel-Mod/wiki/Crafting-Materials#pre-boss)/[Penumbrawood](https://github.com/Technotoad64/Elasidel-Mod/wiki/Crafting-Materials#pre-boss), 8 [Antlion Mandibles](https://terraria.gamepedia.com/Antlion_Mandible), and 13 17 [Vile/Vicious Powder](https://terraria.fandom.com/wiki/Thrown_Powder) at a Work Bench | 2 Defense, +3 increased ranged damage | 30 [Taupewood](https://github.com/Technotoad64/Elasidel-Mod/wiki/Crafting-Materials#pre-boss)/[Penumbrawood](https://github.com/Technotoad64/Elasidel-Mod/wiki/Crafting-Materials#pre-boss), 10 [Antlion Mandibles](https://terraria.gamepedia.com/Antlion_Mandible), and 20 17 [Vile/Vicious Powder](https://terraria.fandom.com/wiki/Thrown_Powder) at a Work Bench | 3 Defense, +3 increased ranged damage | 25 [Taupewood](https://github.com/Technotoad64/Elasidel-Mod/wiki/Crafting-Materials#pre-boss)/[Penumbrawood](https://github.com/Technotoad64/Elasidel-Mod/wiki/Crafting-Materials#pre-boss), 6 [Antlion Mandibles](https://terraria.gamepedia.com/Antlion_Mandible), and 17 [Vile/Vicious Powder](https://terraria.fandom.com/wiki/Thrown_Powder) at a Work Bench | 2 Defense, +3 increased ranged damage | 1 Defense, 4% increased ranged critical strike chance
+| Image | Name | Obtaining | Effects | Notes |
+| :---: | :--: | :-------- | :------ | :---- |
+| ![]() | **Wormy Armor** <br> (Set Bonus) | 15 total [Rotten Chunks](https://terraria.fandom.com/wiki/Rotten_Chunk), 15 total [Worm Teeth](https://terraria.fandom.com/wiki/Worm_Tooth), and 30 total [Vile Powder](https://terraria.fandom.com/wiki/Thrown_Powder) at a Work Bench |
+| ![]() | **Wormy Helmet** | 5 [Rotten Chunks](https://terraria.fandom.com/wiki/Rotten_Chunk), 5 [Worm Teeth](https://terraria.fandom.com/wiki/Worm_Tooth), and 10 [Vile Powder](https://terraria.fandom.com/wiki/Thrown_Powder) at a Work Bench |
+| ![]() | **Wormy Chestplate** | 5 [Rotten Chunks](https://terraria.fandom.com/wiki/Rotten_Chunk), 5 [Worm Teeth](https://terraria.fandom.com/wiki/Worm_Tooth), and 10 [Vile Powder](https://terraria.fandom.com/wiki/Thrown_Powder) at a Work Bench |
+| ![]() | **Wormy Greaves** | 5 [Rotten Chunks](https://terraria.fandom.com/wiki/Rotten_Chunk), 5 [Worm Teeth](https://terraria.fandom.com/wiki/Worm_Tooth), and 10 [Vile Powder](https://terraria.fandom.com/wiki/Thrown_Powder) at a Work Bench |
+| ![]() | **Gory Armor** <br> (Set Bonus) | 15 total [Vertebrae](https://terraria.fandom.com/wiki/Vertebra), 15 total [Crawler Fangs](https://github.com/Technotoad64/Elasidel-Mod/wiki/Crafting-Materials), and 30 total [Vicious Powder](https://terraria.fandom.com/wiki/Thrown_Powder) at a Work Bench |
+| ![]() | **Gory Helmet** | 5 [Vertebrae](https://terraria.fandom.com/wiki/Vertebra), 5 [Crawler Fangs](https://github.com/Technotoad64/Elasidel-Mod/wiki/Crafting-Materials), and 10 [Vicious Powder](https://terraria.fandom.com/wiki/Thrown_Powder) at a Work Bench |
+| ![]() | **Gory Chestplate** | 5 [Vertebrae](https://terraria.fandom.com/wiki/Vertebra), 5 [Crawler Fangs](https://github.com/Technotoad64/Elasidel-Mod/wiki/Crafting-Materials), and 10 [Vicious Powder](https://terraria.fandom.com/wiki/Thrown_Powder) at a Work Bench |
+| ![]() | **Gory Greaves** | 5 [Vertebrae](https://terraria.fandom.com/wiki/Vertebra), 5 [Crawler Fangs](https://github.com/Technotoad64/Elasidel-Mod/wiki/Crafting-Materials), and 10 [Vicious Powder](https://terraria.fandom.com/wiki/Thrown_Powder) at a Work Bench |
 </details>
 
 ## Potions
@@ -34,6 +41,6 @@
 
 | Image  | Name | Effect | Obtaining | Buff Name |
 | :----: | :--: | ------ | --------- | :-------: |
-| ![]() | **Marksmanship Potion** | **•** 20% increased bullet damage <br> **•** Bullets gain +1 pierce | A [Bottled Water](https://terraria.gamepedia.com/Bottled_Water), a [Shiverthorn](https://terraria.gamepedia.com/Shiverthorn), and a [Lens](https://terraria.gamepedia.com/Lens) at a [Placed Bottle](https://terraria.gamepedia.com/Placed_Bottle) or [Alchemy Table](https://terraria.gamepedia.com/Alchemy_Table) | [Marksmanship](https://github.com/Technotoad64/Elasidel-Mod/wiki/Buffs-and-Debuffs#buffs-from-potions) |
+| ![]() | **Marksmanship Potion** | **·** 20% increased bullet damage <br> **·** Bullets gain +1 pierce | A [Bottled Water](https://terraria.gamepedia.com/Bottled_Water), a [Shiverthorn](https://terraria.gamepedia.com/Shiverthorn), and a [Lens](https://terraria.gamepedia.com/Lens) at a [Placed Bottle](https://terraria.gamepedia.com/Placed_Bottle) or [Alchemy Table](https://terraria.gamepedia.com/Alchemy_Table) | [Marksmanship](https://github.com/Technotoad64/Elasidel-Mod/wiki/Buffs-and-Debuffs#buffs-from-potions) |
 </details>
 </details>
