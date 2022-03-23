@@ -11,51 +11,6 @@ While the ink meter is not full, the player has a buff, "New Page". Right-clicki
 
 <summary>List of weapons</summary> 
 
-### Styli
-
-**Styli** (singular: stylus) are artistic weapons based on tools used to carve lines into surfaces. While held, styli spawn a projectile that follows the cursor at high speed, dealing damage to enemies on contact. Styli do not consume ink.
-
-<details>
-
-<summary>List of pencils</summary> 
-
-| Image  | Name | Obtaining | Notes | Projectile |
-| :----: | :--: | --------- | ----- | :--------: |
-| ![](https://i.imgur.com/r97Um5y.png) | **Wooden Stylus**  | Crafted with 12 [Wood](https://terraria.gamepedia.com/Wood) | | ![](https://i.imgur.com/c7j3Ibc.png) |
-| ![](https://i.imgur.com/QToabH8.png) | **Pine Stylus**  | Crafted with 12 [Pine Tree Block](https://terraria.gamepedia.com/Pine_Tree_Block)s | | ![](https://i.imgur.com/tClq3TT.png) |
-| ![]() | **Pumpkin Stylus**  | Crafted with 12 [Pumpkin](https://terraria.gamepedia.com/Pumpkin) | | ![]() ![]() |
-| ![](https://i.imgur.com/1czYFIt.png) | **Palm Stylus**  | Crafted with 12 [Palm Wood](https://terraria.gamepedia.com/Palm_Wood) | | ![](https://i.imgur.com/Q8YpNVe.png)
-| ![]() | **Cactus Stylus**  | Crafted with 12 [Cactus](https://terraria.gamepedia.com/Cactus) and 5 [Iron](https://terraria.gamepedia.com/Cactus)/[Lead](https://terraria.gamepedia.com/Lead_Bar) Bars | |
-| ![]() | **Rich Mahogany Stylus**  | Crafted with 12 [Rich Mahogany](https://terraria.gamepedia.com/Rich_Mahogany) | | ![](https://i.imgur.com/oJgrevB.png)
-| ![]() | **Mushroom Stylus**  | Crafted with 12 [Glowing Mushroom](https://terraria.gamepedia.com/Glowing_Mushroom) | | ![](https://i.imgur.com/pItSnuT.png) |
-| ![]() | **Boreal Stylus**  | Crafted with 12 [Boreal Wood](https://terraria.gamepedia.com/Boreal_Wood) | | ![](https://i.imgur.com/yWRBgV5.png)
-| ![]() | **Ebonwood Stylus**  | Crafted with 12 [Ebonwood](https://terraria.gamepedia.com/Ebonwood) | | ![](https://i.imgur.com/Jd4dZIt.png)
-| ![]() | **Shadewood Stylus**  | Crafted with 12 [Shadewood](https://terraria.gamepedia.com/Shadewood) | | ![](https://i.imgur.com/2SunOta.png)
-| ![](https://i.imgur.com/DaynFAJ.png) | **Copper Stylus**  | Crafted with 8 [Copper Bars](https://terraria.gamepedia.com/Copper_Bar) at an Anvil | | |
-| ![](https://i.imgur.com/Ut07WxT.png) | **Tin Stylus**  | Crafted with 8 [Tin Bars](https://terraria.gamepedia.com/Tin_Bar) at an Anvil | | |
-| ![](https://i.imgur.com/oBmz2yH.png) | **Iron Stylus**  | Crafted with 8 [Iron Bars](https://terraria.gamepedia.com/Iron_Bar) at an Anvil | | |
-| ![](https://i.imgur.com/sCt0e42.png) | **Lead Stylus**  | Crafted with 8 [Lead Bars](https://terraria.gamepedia.com/Lead_Bar) at an Anvil | | |
-| ![](https://i.imgur.com/DbJXPfp.png) | **Silver Stylus**  | Crafted with 8 [Silver Bars](https://terraria.gamepedia.com/Silver_Bar) at an Anvil | | |
-| ![](https://i.imgur.com/2swet1L.png) | **Tungsten Stylus** | Crafted with 8 [Tungsten Bars](https://terraria.gamepedia.com/Tungsten_Bar) at an Anvil | | |
-| ![](https://i.imgur.com/4hyD0VT.png) | **Gold Stylus**  | Crafted with 8 [Gold Bars](https://terraria.gamepedia.com/Gold_Bar) at an Anvil | | |
-| ![](https://i.imgur.com/XEJSjkv.png) | **Platinum Stylus**  | Crafted with 8 [Platinum Bars](https://terraria.gamepedia.com/Platinum_Bar) at an Anvil | | |
-| ![](https://i.imgur.com/XdDXNne.png) | **Dynasty Stylus**  | Crafted with 12 [Dynasty Wood](https://terraria.gamepedia.com/Dynasty_Wood) | | ![](https://i.imgur.com/jEUhW53.png)
-| ![](https://i.imgur.com/ULfUBQq.png) | **Pearlwood Stylus** | Crafted with 12 [Pearlwood](https://terraria.gamepedia.com/Pearlwood) | | ![](https://i.imgur.com/J4rtYdU.png) |
-| ![](https://i.imgur.com/1HnwRq0.png) | **Spooky Stylus**  | Crafted with 12 [Spooky Wood](https://terraria.gamepedia.com/Spooky_Wood) | | ![](https://i.imgur.com/5snHMof.png)
-| ![]() | **Yew Wood Stylus**  | Crafted with 12 [Yew Wood](https://thoriummod.gamepedia.com/Yew_Wood) | | ![]()
-| ![]() | **Elderbark Stylus²**  | Crafted with 12 [Elderbark](https://spiritmod.gamepedia.com/Elderbark) | | ![]()
-| ![]() | **Duskwood Stylus²**  | Crafted with 12 [Duskwood](https://spiritmod.gamepedia.com/Duskwood) | | ![]()
-| ![]() | **Flame Wood Stylus³**  | Crafted with 12 [Flame Wood](https://sacredtools.gamepedia.com/Flame_Wood) | | ![]()
-| ![]() | **Feather Stylus**  | Crafted with 10 [Wood](https://terraria.gamepedia.com/Wood), 5 [Iron](https://terraria.gamepedia.com/Iron_Bar)/[Lead](https://terraria.gamepedia.com/Lead_Bar) Bars, and 5 [Feathers](https://terraria.gamepedia.com/Feathers) | | ![]() ![]() |
-
-¹This item is dependent on [Thorium](http://thoriummod.gamepedia.com) Mod
-
-²This item is dependent on [Spirit](http://spiritmod.gamepedia.com) Mod
-
-³This item is dependent on [SacredTools](http://sacredtools.gamepedia.com) Mod
-
-</details>
-
 ### Pencils
 
 **Pencils** are artistic weapons based on tools used to draw thin, preliminary lines. While held, pencils spawn a projectile that follows the cursor at high speed, dealing damage to enemies on contact. When used with left-click, this projectile leaves behind a non-damaging trail that interacts with Brushes and Buckets. When used with right-click, the projectile erases the trail instead. Pencils do not consume ink.
