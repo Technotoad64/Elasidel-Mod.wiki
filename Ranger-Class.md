@@ -34,6 +34,6 @@
 
 | Image  | Name | Effect | Obtaining | Buff Name |
 | :----: | :--: | ------ | --------- | :-------: |
-| ![]() | **Marksmanship Potion** | **•** 20% increased bullet damage **•** Bullets gain +1 pierce | A [Bottled Water](https://terraria.gamepedia.com/Bottled_Water), a [Shiverthorn](https://terraria.gamepedia.com/Shiverthorn), and a [Lens](https://terraria.gamepedia.com/Lens) at a [Placed Bottle](https://terraria.gamepedia.com/Placed_Bottle) or [Alchemy Table](https://terraria.gamepedia.com/Alchemy_Table) | [Marksmanship](https://github.com/Technotoad64/Elasidel-Mod/wiki/Buffs-and-Debuffs#buffs-from-potions) |
+| ![]() | **Marksmanship Potion** | **•** 20% increased bullet damage <br> **•** Bullets gain +1 pierce | A [Bottled Water](https://terraria.gamepedia.com/Bottled_Water), a [Shiverthorn](https://terraria.gamepedia.com/Shiverthorn), and a [Lens](https://terraria.gamepedia.com/Lens) at a [Placed Bottle](https://terraria.gamepedia.com/Placed_Bottle) or [Alchemy Table](https://terraria.gamepedia.com/Alchemy_Table) | [Marksmanship](https://github.com/Technotoad64/Elasidel-Mod/wiki/Buffs-and-Debuffs#buffs-from-potions) |
 </details>
 </details>
