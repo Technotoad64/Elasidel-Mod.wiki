@@ -21,17 +21,18 @@ While held, pencils spawn a projectile that follows the cursor at high speed, de
 
 | Image  | Name | Obtaining | Notes | Projectile |
 | :----: | :--: | --------- | ----- | :--------: |
-| ![](https://i.imgur.com/lBWJkPX.png) | **Wood Pencil**  | Crafted with 12 [Wood](https://terraria.gamepedia.com/Wood) | _HB: Hyper Basic_ | ![](https://i.imgur.com/c7j3Ibc.png) |
-| ![](https://i.imgur.com/QToabH8.png) | **Pine Pencil**  | Crafted with 12 [Pine Tree Block](https://terraria.gamepedia.com/Pine_Tree_Block)s | _Smells like pine_ | ![](https://i.imgur.com/tClq3TT.png) |
-| ![](https://i.imgur.com/hwNrE8R.png) | **Pumpkin Pencil**  | Crafted with 12 [Pumpkin](https://terraria.gamepedia.com/Pumpkin) | _Smells like pie_ | ![]() ![]() |
-| ![](https://i.imgur.com/1czYFIt.png) | **Palm Pencil**  | Crafted with 12 [Palm Wood](https://terraria.gamepedia.com/Palm_Wood) | _"Firmly grasp it!"_ | ![](https://i.imgur.com/Q8YpNVe.png)
-| ![](https://i.imgur.com/WZURbWU.png) | **Cactus Pencil**  | Crafted with 12 [Cactus](https://terraria.gamepedia.com/Cactus) and 5 [Iron](https://terraria.gamepedia.com/Cactus)/[Lead](https://terraria.gamepedia.com/Lead_Bar) Bars | _For masochists_ |
-| ![](https://i.imgur.com/cdHuzdN.png) | **Rich Mahogany Pencil**  | Crafted with 12 [Rich Mahogany](https://terraria.gamepedia.com/Rich_Mahogany) | _Sustainably sourced_ | ![](https://i.imgur.com/oJgrevB.png)
-| ![](https://i.imgur.com/d7txOou.png) | **Mushroom Pencil**  | Crafted with 12 [Glowing Mushroom](https://terraria.gamepedia.com/Glowing_Mushroom) | _Good for low light_ | ![](https://i.imgur.com/pItSnuT.png) |
-| ![](https://i.imgur.com/6Pimxcn.png) | **Boreal Pencil**  | Crafted with 12 [Boreal Wood](https://terraria.gamepedia.com/Boreal_Wood) | _The eraser is also wooden_ | ![](https://i.imgur.com/yWRBgV5.png)
-| ![](https://i.imgur.com/yCUDujI.png) | **Ebonwood Pencil**  | Crafted with 12 [Ebonwood](https://terraria.gamepedia.com/Ebonwood) | _For writing in cursive_ | ![](https://i.imgur.com/Jd4dZIt.png)
-| ![](https://i.imgur.com/DAgqAgU.png) | **Shadewood Pencil**  | Crafted with 12 [Shadewood](https://terraria.gamepedia.com/Shadewood) | _For shading_ | ![](https://i.imgur.com/2SunOta.png)
-| ![](https://i.imgur.com/XdDXNne.png) | **Dynasty Pencil**  | Crafted with 12 [Dynasty Wood](https://terraria.gamepedia.com/Dynasty_Wood) | _For the fanciest kakikomi_ | ![](https://i.imgur.com/jEUhW53.png)
+| ![]() | **Charcoal Stick**  | Crafted with 12 [Coal](https://terraria.fandom.com/wiki/Coal) | _"Get your hands dirty!"_ |  |
+| ![](https://i.imgur.com/lBWJkPX.png) | **Wood Pencil**  | Crafted with 12 [Wood](https://terraria.gamepedia.com/Wood) and 12 [Coal](https://terraria.fandom.com/wiki/Coal) | _HB: Hyper Basic_ | ![](https://i.imgur.com/c7j3Ibc.png) |
+| ![](https://i.imgur.com/QToabH8.png) | **Pine Pencil**  | Crafted with 12 [Pine Tree Blocks](https://terraria.gamepedia.com/Pine_Tree_Block) and 12 [Coal](https://terraria.fandom.com/wiki/Coal) | _Smells like pine_ | ![](https://i.imgur.com/tClq3TT.png) |
+| ![](https://i.imgur.com/hwNrE8R.png) | **Pumpkin Pencil**  | Crafted with 12 [Pumpkin](https://terraria.gamepedia.com/Pumpkin) and 12 [Coal](https://terraria.fandom.com/wiki/Coal) | _Smells like pie_ | ![]() ![]() |
+| ![](https://i.imgur.com/1czYFIt.png) | **Palm Pencil**  | Crafted with 12 [Palm Wood](https://terraria.gamepedia.com/Palm_Wood) and 12 [Coal](https://terraria.fandom.com/wiki/Coal) | _"Firmly grasp it!"_ | ![](https://i.imgur.com/Q8YpNVe.png)
+| ![](https://i.imgur.com/WZURbWU.png) | **Cactus Pencil**  | Crafted with 12 [Cactus](https://terraria.gamepedia.com/Cactus) and 12 [Coal](https://terraria.fandom.com/wiki/Coal) | _For masochists_ |
+| ![](https://i.imgur.com/cdHuzdN.png) | **Rich Mahogany Pencil**  | Crafted with 12 [Rich Mahogany](https://terraria.gamepedia.com/Rich_Mahogany) and 12 [Coal](https://terraria.fandom.com/wiki/Coal) | _"Sustainably sourced?"_ | ![](https://i.imgur.com/oJgrevB.png)
+| ![](https://i.imgur.com/d7txOou.png) | **Mushroom Pencil**  | Crafted with 12 [Glowing Mushroom](https://terraria.gamepedia.com/Glowing_Mushroom) and 12 [Coal](https://terraria.fandom.com/wiki/Coal) | _Good for low light_ | ![](https://i.imgur.com/pItSnuT.png) |
+| ![](https://i.imgur.com/6Pimxcn.png) | **Boreal Pencil**  | Crafted with 12 [Boreal Wood](https://terraria.gamepedia.com/Boreal_Wood) and 12 [Coal](https://terraria.fandom.com/wiki/Coal) | _The eraser is also wooden_ | ![](https://i.imgur.com/yWRBgV5.png)
+| ![](https://i.imgur.com/yCUDujI.png) | **Ebonwood Pencil**  | Crafted with 12 [Ebonwood](https://terraria.gamepedia.com/Ebonwood) and 12 [Coal](https://terraria.fandom.com/wiki/Coal) | _For writing in cursive_ | ![](https://i.imgur.com/Jd4dZIt.png)
+| ![](https://i.imgur.com/DAgqAgU.png) | **Shadewood Pencil**  | Crafted with 12 [Shadewood](https://terraria.gamepedia.com/Shadewood) and 12 [Coal](https://terraria.fandom.com/wiki/Coal) | _For shading_ | ![](https://i.imgur.com/2SunOta.png)
+| ![](https://i.imgur.com/XdDXNne.png) | **Dynasty Pencil**  | Crafted with 12 [Dynasty Wood](https://terraria.gamepedia.com/Dynasty_Wood) and 12 [Coal](https://terraria.fandom.com/wiki/Coal) | _For the fanciest kakikomi_ | ![](https://i.imgur.com/jEUhW53.png)
 | ![](https://i.imgur.com/QpedJjM.png) | **Copper-Extended Pencil**  | Crafted with 8 [Copper Bars](https://terraria.gamepedia.com/Copper_Bar) and any pre-Hardmode pencil at an Anvil | | |
 | ![](https://i.imgur.com/aHO8y8E.png) | **Tin-Extended Pencil**  | Crafted with 8 [Tin Bars](https://terraria.gamepedia.com/Tin_Bar) and any pre-Hardmode pencil at an Anvil | | |
 | ![](https://i.imgur.com/yQ8Hiud.png) | **Iron-Extended Pencil**  | Crafted with 8 [Iron Bars](https://terraria.gamepedia.com/Iron_Bar) and any pre-Hardmode pencil at an Anvil | | |
@@ -41,19 +42,17 @@ While held, pencils spawn a projectile that follows the cursor at high speed, de
 | ![](https://i.imgur.com/wcyOFja.png) | **Gold-Extended Pencil**  | Crafted with 8 [Gold Bars](https://terraria.gamepedia.com/Gold_Bar) and any pre-Hardmode pencil at an Anvil | | |
 | ![](https://i.imgur.com/0vXVhWI.png) | **Platinum-Extended Pencil**  | Crafted with 8 [Platinum Bars](https://terraria.gamepedia.com/Platinum_Bar) and any pre-Hardmode pencil at an Anvil | | |
 | ![](https://i.imgur.com/TQnN1l3.png) | **Mechanical Pencil**  | Dropped by the Wall of Flesh |  |
-| ![](https://i.imgur.com/ULfUBQq.png) | **Pearlwood Pencil** | Crafted with 12 [Pearlwood](https://terraria.gamepedia.com/Pearlwood) | _Complete with pearl-white eraser_ | ![](https://i.imgur.com/J4rtYdU.png) |
-| ![](https://i.imgur.com/1HnwRq0.png) | **Spooky Pencil**  | Crafted with 12 [Spooky Wood](https://terraria.gamepedia.com/Spooky_Wood) | _Words are the scariest thing_ | ![](https://i.imgur.com/5snHMof.png)
-| ![]() | **Yew Wood Pencil¹**  | Crafted with 12 [Yew Wood](https://thoriummod.gamepedia.com/Yew_Wood) and 5 [Unholy Shards](https://thoriummod.gamepedia.com/Unholy_Shards) | _For precise language_| ![]()
-| ![]() | **Elderbark Pencil²**  | Crafted with 12 [Elderbark](https://spiritmod.gamepedia.com/Elderbark) and 5 [Enchanted Leaves](https://spiritmod.gamepedia.com/Enchanted_Leaf) | _For wild language_ | ![]()
-| ![]() | **Duskwood Pencil²**  | Crafted with 12 [Duskwood](https://spiritmod.gamepedia.com/Duskwood) and 5 [Spirit Bars](https://spiritmod.gamepedia.com/Spirit_Bar) | _For spirited language_ | ![]()
-| ![]() | **Flame Wood Pencil³**  | Crafted with 12 [Emberbark](https://shadowsofabaddon.miraheze.org/wiki/Emberbark) and 5 [Flarium Crystals](https://shadowsofabaddon.miraheze.org/wiki/Flarium_Crystal) | _For fiery language_ | ![]()
+| ![](https://i.imgur.com/ULfUBQq.png) | **Pearlwood Pencil** | Crafted with 12 [Pearlwood](https://terraria.gamepedia.com/Pearlwood) and 12 [Coal](https://terraria.fandom.com/wiki/Coal) | _Complete with pearl-white eraser_ | ![](https://i.imgur.com/J4rtYdU.png) |
+| ![](https://i.imgur.com/1HnwRq0.png) | **Spooky Pencil**  | Crafted with 12 [Spooky Wood](https://terraria.gamepedia.com/Spooky_Wood) and 12 [Coal](https://terraria.fandom.com/wiki/Coal) | _Words are the scariest thing_ | ![](https://i.imgur.com/5snHMof.png)
+| ![]() | **Yew Wood Pencil¹**  | Crafted with 12 [Yew Wood](https://thoriummod.fandom.com/Yew_Wood) and 12 [Coal](https://terraria.fandom.com/wiki/Coal) | _For provocative language_| ![]()
+| ![]() | **Elderbark Pencil²**  | Crafted with 12 [Elderbark](https://spiritmod.fandom.com/wiki/Elderbark) and 12 [Coal](https://terraria.fandom.com/wiki/Coal) | _For wild language_ | ![]()
+| ![]() | **Duskwood Pencil²**  | Crafted with 12 [Duskwood](https://spiritmod.gamepedia.com/Duskwood) and 12 [Coal](https://terraria.fandom.com/wiki/Coal) | _For spirited language_ | ![]()
+| ![]() | **Flame Wood Pencil³**  | Crafted with 12 [Emberbark](https://shadowsofabaddon.miraheze.org/wiki/Emberbark) and 12 [Coal](https://terraria.fandom.com/wiki/Coal) | _For fiery language_ | ![]()
 | ![]() | **Feather Pencil**  | Dropped by Deerclops (33% chance) | _"Yes, the feather IS necessary"_ | ![]() ![]() |
 | ![]() | **Faber-Castell Pencil**  | Dropped by [Van Ghost](https://github.com/Technotoad64/Jon-gedel-Nu-telkoltak-Mod/wiki/Bosses#van-ghost) | Projectile passes through solid blocks | _"A capital black and most agreeable"_ |
 | ![]() | **Blackwing**  | TBA |  | _"Half the Pressure, Twice the Speed"_ |
-| ![]() | **Full-Graphite Pencil**  | 12 [Graphite]( | |
 | ![]() | **Wax Pencil**  | TBA | |
 | ![]() | **Liquid Pencil**  | TBA | |
-| ![]() | **Charcoal Pencil**  | TBA | |
 | ![]() | **Lamp-Black Pencil**  | TBA | |
 | ![]() | **Watercolour Pencil**  | TBA | |
 
