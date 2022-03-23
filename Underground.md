@@ -13,7 +13,10 @@ During the event, all types of moss and gem tree give off light. Although this i
 | ![](https://i.imgur.com/enZUwGk.png) | ![](https://i.imgur.com/wXCtnrA.png) | **Limestone**
 | ![](https://i.imgur.com/Lg1rS0I.png) | ![](https://i.imgur.com/TaCpO4c.png) | **Halite**
 | ![](https://i.imgur.com/1QjzocS.png) | ![](https://i.imgur.com/9ETgo3R.png) | **Sylvite**
+</details>
 
+### Gems
+<details>
 | Drops | Image | Placed| Name | Notes |
 | :---: | :---: | :---: | :--: | ----- |
 | [![Pyrope](https://i.imgur.com/zAJUGc1.png)](https://github.com/Technotoad64/Elasidel-Mod/wiki/Crafting-Materials) | ![Dropped Pyrope Stone Block](https://i.imgur.com/xdOd747.png) | ![]() | **Pyrope Stone Block** | Can be crafted from 1 [Pyrope](https://github.com/Technotoad64/Elasidel-Mod/wiki/Crafting-Materials) and 1 [Stone Block](https://terraria.fandom.com/wiki/Stone_Block) at a [Heavy Work Bench](https://terraria.fandom.com/wiki/Heavy_Work_Bench) in [Ecto Mist](https://terraria.fandom.com/wiki/Ecto_Mist) |
@@ -30,6 +33,9 @@ During the event, all types of moss and gem tree give off light. Although this i
 ### Plants
 <details>
 
+#### Purity
+<details>
+
 | Drops | Image | Name |
 | :---: | :---: | :--: |
 | [![Pyrope](https://i.imgur.com/zAJUGc1.png)](https://github.com/Technotoad64/Elasidel-Mod/wiki/Crafting-Materials) [![Stone Block](https://static.wikia.nocookie.net/terraria_gamepedia/images/3/37/Stone_Block.png)](https://terraria.fandom.com/wiki/Stone_Block) <br> ![Pyrope Gemcorn](https://i.imgur.com/3c5PWf9.png) | ![Pyrope Tree](https://i.imgur.com/I4TU9Wr.png) | **Pyrope Tree**
@@ -43,6 +49,7 @@ During the event, all types of moss and gem tree give off light. Although this i
 | [![Jet](https://i.imgur.com/5yvgkJZ.png)](https://github.com/Technotoad64/Elasidel-Mod/wiki/Crafting-Materials) [![Stone Block](https://static.wikia.nocookie.net/terraria_gamepedia/images/3/37/Stone_Block.png)](https://terraria.fandom.com/wiki/Stone_Block) <br> ![Jet Gemcorn](https://i.imgur.com/t8ngr4y.png) | ![Jet Tree](https://i.imgur.com/vV0PGua.png) | **Jet Tree**
 | ![](https://static.wikia.nocookie.net/terraria_gamepedia/images/b/b1/Coral.png) | | **Cave Coral** |
 | ![]() | **Light Flower** |
+</details>
 
 #### Corruption/Wither
 <details>
