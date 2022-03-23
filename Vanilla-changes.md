@@ -44,7 +44,7 @@ The Wet debuff has the following effects:
 * Activates [Jellyfish Necklace](https://terraria.gamepedia.com/Jellyfish_Necklace)
 </details>
 
-## ![](https://gamepedia.cursecdn.com/terraria_gamepedia/a/a3/Lucky_Coin.png?version=a33c9fe0cb8e2fb39f1df8b211511858) Sold Items
+## Sold Items
 <details>
 
 These are additional ways of purchasing vanilla items, and can be disabled in the mod config.
