@@ -53,14 +53,14 @@ During the event, all types of moss and gem tree give off light. Although this i
 #### Cave Coral
 <details>
 
+Coral can now grow (and be placed) on stone. Its drops are unaffected, but its appearance is slightly different.
+
 | Drops | Image | Name |
 | :---: | :---: | :--: |
-| ![](https://static.wikia.nocookie.net/terraria_gamepedia/images/b/b1/Coral.png) | | **Cave Coral** |
-| ![](https://static.wikia.nocookie.net/terraria_gamepedia/images/b/b1/Coral.png) | | **Vile Cave Coral** |
-| ![](https://static.wikia.nocookie.net/terraria_gamepedia/images/b/b1/Coral.png) | | **Cursed Cave Coral** |
-| ![](https://static.wikia.nocookie.net/terraria_gamepedia/images/b/b1/Coral.png) | | **Vicious Cave Coral** |
-| ![](https://static.wikia.nocookie.net/terraria_gamepedia/images/b/b1/Coral.png) | | **Ichor Cave Coral** |
-| ![](https://static.wikia.nocookie.net/terraria_gamepedia/images/b/b1/Coral.png) | | **Crystal Cave Coral** |
+| [![Coral](https://static.wikia.nocookie.net/terraria_gamepedia/images/b/b1/Coral.png)](https://terraria.fandom.com/wiki/Coral) | [![Cave Coral](https://i.imgur.com/McbOKoh.png)](https://i.imgur.com/1s307Su.png) | **Cave Coral** |
+| [![Coral](https://static.wikia.nocookie.net/terraria_gamepedia/images/b/b1/Coral.png)](https://terraria.fandom.com/wiki/Coral) | [![Ebony Cave Coral](https://i.imgur.com/K6FW5PW.png)](https://i.imgur.com/8ibPyDW.png) | **Ebony Cave Coral** |
+| [![Coral](https://static.wikia.nocookie.net/terraria_gamepedia/images/b/b1/Coral.png)](https://terraria.fandom.com/wiki/Coral) | [![Crimson Cave Coral](https://i.imgur.com/hLPKMh4.png)](https://i.imgur.com/2VvAGHE.png) | **Crimson Cave Coral** |
+| [![Coral](https://static.wikia.nocookie.net/terraria_gamepedia/images/b/b1/Coral.png)](https://terraria.fandom.com/wiki/Coral) | [![Pearl Cave Coral](https://i.imgur.com/UB1pb0v.png)](https://i.imgur.com/K1ETHC9.png) | **Pearl Cave Coral** |
 </details>
 
 #### Light Flower
@@ -68,12 +68,12 @@ During the event, all types of moss and gem tree give off light. Although this i
 
 | Drops | Image | Name |
 | :---: | :---: | :--: |
-| ![](https://static.wikia.nocookie.net/terraria_gamepedia/images/b/b2/Torch.png) ![](https://i.imgur.com/2N0FGnv.png) | ![]() | **Light Flower** |
-| ![](https://static.wikia.nocookie.net/terraria_gamepedia/images/b/be/Corrupt_Torch.png) | ![]() | **Vile Light Flower** |
-| ![](https://static.wikia.nocookie.net/terraria_gamepedia/images/b/b2/Cursed_Torch.png) | ![]() | **Cursed Light Flower** |
-| ![](https://static.wikia.nocookie.net/terraria_gamepedia/images/e/ea/Crimson_Torch.png) | ![]() | **Vicious Light Flower** | 
-| ![](https://static.wikia.nocookie.net/terraria_gamepedia/images/e/ef/Ichor_Torch.png) | ![]() | **Ichor Light Flower** | 
-| ![](https://static.wikia.nocookie.net/terraria_gamepedia/images/2/2c/Hallowed_Torch.png) | ![]() | **Crystal Light Flower** | 
+| ![Light Flower Seeds](https://i.imgur.com/2N0FGnv.png) ![](https://static.wikia.nocookie.net/terraria_gamepedia/images/b/b2/Torch.png) | ![]() | **Light Flower** |
+| ![Light Flower Seeds](https://i.imgur.com/2N0FGnv.png) ![](https://static.wikia.nocookie.net/terraria_gamepedia/images/b/be/Corrupt_Torch.png) | ![]() | **Vile Light Flower** |
+| ![Light Flower Seeds](https://i.imgur.com/2N0FGnv.png) ![](https://static.wikia.nocookie.net/terraria_gamepedia/images/b/b2/Cursed_Torch.png) | ![]() | **Cursed Light Flower** |
+| ![Light Flower Seeds](https://i.imgur.com/2N0FGnv.png) ![](https://static.wikia.nocookie.net/terraria_gamepedia/images/e/ea/Crimson_Torch.png) | ![]() | **Vicious Light Flower** | 
+| ![Light Flower Seeds](https://i.imgur.com/2N0FGnv.png) ![](https://static.wikia.nocookie.net/terraria_gamepedia/images/e/ef/Ichor_Torch.png) | ![]() | **Ichor Light Flower** | 
+| ![Light Flower Seeds](https://i.imgur.com/2N0FGnv.png) ![](https://static.wikia.nocookie.net/terraria_gamepedia/images/2/2c/Hallowed_Torch.png) | ![]() | **Crystal Light Flower** | 
 </details>
 
 #### Corrupted Moss
