@@ -53,7 +53,7 @@ During the event, all types of moss and gem tree give off light. Although this i
 #### Cave Coral
 <details>
 
-Coral can now grow (and be placed) on stone. Its drops are unaffected, but its appearance is slightly different.
+Coral can now grow (and be placed) on stone. [Stone](https://terraria.fandom.com/wiki/Stone_Block), [Ebonstone](https://terraria.fandom.com/wiki/Ebonstone_Block), [Crimstone](https://terraria.fandom.com/wiki/Crimstone_Block), and [Pearlstone](https://terraria.fandom.com/wiki/Pearlstone_Block) underwater with a free 2x2 space above them have a 1/60,000 (~0.0000167%) chance each tick to grow coral. (One usually grows every ten seconds per hundred eligible stone blocks.)
 
 | Drops | Image | Name |
 | :---: | :---: | :--: |
@@ -65,6 +65,8 @@ Coral can now grow (and be placed) on stone. Its drops are unaffected, but its a
 
 #### Light Flower
 <details>
+
+Light Flower is a plant that grows natively on [Stone](https://terraria.fandom.com/wiki/Stone_Block), [Ebonstone](https://terraria.fandom.com/wiki/Ebonstone_Block), [Crimstone](https://terraria.fandom.com/wiki/Crimstone_Block), and [Pearlstone](https://terraria.fandom.com/wiki/Pearlstone_Block) with a free 1x1 space above it at a 1/1200,000 (~0.00000083%) chance each tick. (One usually grows every ten seconds per two thousand eligible stone blocks.) A Light Flower has three growth stages. On its first growth stage, a harvested Light Flower drops nothing. On its second, it drops only seeds. On its third, it drops seeds and a torch. A different torch is dropped depending on where the the flower grows. Normal Stone yields a normal Torch, Ebonstone yields a Corrupt Torch, Crimstone yields a Crimson Torch, and Pearlstone yields a Hallowed Torch. If underwater, Stone instead yields a Coral Torch, Ebonstone yields a Cursed Torch, and Crimstone yields an Ichor Torch.
 
 | Drops | Image | Name |
 | :---: | :---: | :--: |
