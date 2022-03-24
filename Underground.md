@@ -34,7 +34,7 @@ During the event, all types of moss and gem tree give off light. Although this i
 ### Plants
 <details>
 
-#### Purity
+#### Gem Trees
 <details>
 
 | Drops | Image | Name |
@@ -48,38 +48,42 @@ During the event, all types of moss and gem tree give off light. Although this i
 | [![Citrine](https://i.imgur.com/lLdk5DQ.png)](https://github.com/Technotoad64/Elasidel-Mod/wiki/Crafting-Materials) [![Stone Block](https://static.wikia.nocookie.net/terraria_gamepedia/images/3/37/Stone_Block.png)](https://terraria.fandom.com/wiki/Stone_Block) <br> ![Citrine Gemcorn](https://i.imgur.com/K17caaN.png) | ![Citrine Tree](https://i.imgur.com/lVm8iSE.png) | **Citrine Tree**
 | [![Larimar](https://i.imgur.com/HoyvQe8.png)](https://github.com/Technotoad64/Elasidel-Mod/wiki/Crafting-Materials) [![Stone Block](https://static.wikia.nocookie.net/terraria_gamepedia/images/3/37/Stone_Block.png)](https://terraria.fandom.com/wiki/Stone_Block) <br> ![Larimar Gemcorn](https://i.imgur.com/QRmrasK.png) | ![Larimar Tree]() | **Larimar Tree**
 | [![Jet](https://i.imgur.com/5yvgkJZ.png)](https://github.com/Technotoad64/Elasidel-Mod/wiki/Crafting-Materials) [![Stone Block](https://static.wikia.nocookie.net/terraria_gamepedia/images/3/37/Stone_Block.png)](https://terraria.fandom.com/wiki/Stone_Block) <br> ![Jet Gemcorn](https://i.imgur.com/t8ngr4y.png) | ![Jet Tree](https://i.imgur.com/vV0PGua.png) | **Jet Tree**
-| ![](https://static.wikia.nocookie.net/terraria_gamepedia/images/b/b1/Coral.png) | | **Cave Coral** |
-| ![](https://static.wikia.nocookie.net/terraria_gamepedia/images/b/b2/Torch.png) | ![]() | **Light Flower** |
 </details>
 
-#### Corruption/Wither
+#### Cave Coral
 <details>
 
-| Drops | Image | Name | Notes |
-| :---: | :---: | :--: | :---- |
-| ![]() | ![](https://i.imgur.com/KO9qwmq.png) | **Mildew** | Grows on [Ebonstone](https://terraria.gamepedia.com/Ebonstone_Block) and [Taupestone](https://github.com/Technotoad64/Elasidel-Mod/wiki/Border-Biomes#wither) near water |
-| ![](https://i.imgur.com/F0p3wjQ.png) | ![](https://i.imgur.com/KdLSwiG.png) | **Illdew** | Grows on Ebonstone and Taupestone near water in the cavern layer during Hardmode |
+| Drops | Image | Name |
+| :---: | :---: | :--: |
+| ![](https://static.wikia.nocookie.net/terraria_gamepedia/images/b/b1/Coral.png) | | **Cave Coral** |
+| ![](https://static.wikia.nocookie.net/terraria_gamepedia/images/b/b1/Coral.png) | | **Vile Cave Coral** |
+| ![](https://static.wikia.nocookie.net/terraria_gamepedia/images/b/b1/Coral.png) | | **Cursed Cave Coral** |
+| ![](https://static.wikia.nocookie.net/terraria_gamepedia/images/b/b1/Coral.png) | | **Vicious Cave Coral** |
+| ![](https://static.wikia.nocookie.net/terraria_gamepedia/images/b/b1/Coral.png) | | **Ichor Cave Coral** |
+| ![](https://static.wikia.nocookie.net/terraria_gamepedia/images/b/b1/Coral.png) | | **Crystal Cave Coral** |
+</details>
+
+#### Light Flower
+<details>
+
+| Drops | Image | Name |
+| :---: | :---: | :--: |
+| ![](https://static.wikia.nocookie.net/terraria_gamepedia/images/b/b2/Torch.png) ![](https://i.imgur.com/2N0FGnv.png) | ![]() | **Light Flower** |
 | ![](https://static.wikia.nocookie.net/terraria_gamepedia/images/b/be/Corrupt_Torch.png) | ![]() | **Vile Light Flower** |
 | ![](https://static.wikia.nocookie.net/terraria_gamepedia/images/b/b2/Cursed_Torch.png) | ![]() | **Cursed Light Flower** |
-</details>
-
-#### Crimson/Carnage
-<details>
-
-| Drops | Image | Name |
-| :---: | :---: | :--: |
-| ![](https://i.imgur.com/sCyJtAl.png) | ![](https://i.imgur.com/0xycht6.png) | **Liverwort** |
-| ![](https://i.imgur.com/nNLItGN.png) | ![](https://i.imgur.com/8pbclqb.png) | **Ichorwort** |
 | ![](https://static.wikia.nocookie.net/terraria_gamepedia/images/e/ea/Crimson_Torch.png) | ![]() | **Vicious Light Flower** | 
 | ![](https://static.wikia.nocookie.net/terraria_gamepedia/images/e/ef/Ichor_Torch.png) | ![]() | **Ichor Light Flower** | 
-</details>
-
-#### Hallow
-<details>
-
-| Drops | Image | Name |
-| :---: | :---: | :--: |
-| ![](https://i.imgur.com/wKQGfqC.png) | ![](https://i.imgur.com/64i5grd.png) | **Crystal Frostwork** | 
 | ![](https://static.wikia.nocookie.net/terraria_gamepedia/images/2/2c/Hallowed_Torch.png) | ![]() | **Crystal Light Flower** | 
 </details>
+
+#### Corrupted Moss
+<details>
+
+| Drops | Image | Name | 
+| :---: | :---: | :--: | 
+| ![]() | ![](https://i.imgur.com/KO9qwmq.png) | **Mildew** |
+| ![](https://i.imgur.com/F0p3wjQ.png) | ![](https://i.imgur.com/KdLSwiG.png) | **Illdew** | 
+| ![](https://i.imgur.com/sCyJtAl.png) | ![](https://i.imgur.com/0xycht6.png) | **Liverwort** |
+| ![](https://i.imgur.com/nNLItGN.png) | ![](https://i.imgur.com/8pbclqb.png) | **Ichorwort** |
+| ![](https://i.imgur.com/wKQGfqC.png) | ![](https://i.imgur.com/64i5grd.png) | **Crystal Frostwork** | 
 </details>
