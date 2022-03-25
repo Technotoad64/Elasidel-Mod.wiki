@@ -2,7 +2,7 @@
 
 Mossglow is an event that naturally occurs underground (below 0ft depth) at night. It has a 1/8 (12.5%) chance to begin at sundown (7:30 PM) and lasts until sunrise (4:30 AM)
 
-During the event, all types of moss and gem tree give off light. Although this is cosmetic, the widespread visibility in what is normally a dark environment can make exploring easier than normal.
+During the event, all types of moss and gem tree give off dim light. Although this is cosmetic, it can make exploring easier.
 
 ### Ores
 <details>
@@ -53,7 +53,7 @@ During the event, all types of moss and gem tree give off light. Although this i
 #### Cave Coral
 <details>
 
-Coral can now grow (and be placed) on stone. [Stone](https://terraria.fandom.com/wiki/Stone_Block), [Ebonstone](https://terraria.fandom.com/wiki/Ebonstone_Block), [Crimstone](https://terraria.fandom.com/wiki/Crimstone_Block), and [Pearlstone](https://terraria.fandom.com/wiki/Pearlstone_Block) underwater with a free 2x2 space above them have a 1/60,000 (~0.0000167%) chance each tick to grow coral. (One usually grows every ten seconds per hundred eligible stone blocks.)
+Coral can now grow (and be placed) on stone. [Stone](https://terraria.fandom.com/wiki/Stone_Block), [Sandstone](https://terraria.fandom.com/wiki/Sandstone_Blocks), [Ebonstone](https://terraria.fandom.com/wiki/Ebonstone_Block), [Crimstone](https://terraria.fandom.com/wiki/Crimstone_Block), and [Pearlstone](https://terraria.fandom.com/wiki/Pearlstone_Block) with a free 2x2 space above them have a 1/60,000 (~0.0000167%) chance each tick to grow coral. (One grows every ten seconds per hundred eligible stone blocks.)
 
 | Drops | Image | Name |
 | :---: | :---: | :--: |
@@ -67,16 +67,18 @@ Coral can now grow (and be placed) on stone. [Stone](https://terraria.fandom.com
 #### Light Flower
 <details>
 
-Light Flower is a plant that grows natively on [Stone](https://terraria.fandom.com/wiki/Stone_Block), [Ebonstone](https://terraria.fandom.com/wiki/Ebonstone_Block), [Crimstone](https://terraria.fandom.com/wiki/Crimstone_Block), and [Pearlstone](https://terraria.fandom.com/wiki/Pearlstone_Block) with a free 1x1 space above it at a 1/120,000 (~0.0000083%) chance each tick. (One usually grows every ten seconds per two thousand eligible stone blocks.) A Light Flower has three growth stages. On its first growth stage, a harvested Light Flower drops nothing. On its second, it drops only seeds. On its third, it drops seeds and a torch. A different torch is dropped depending on where the the flower grows. Normal Stone yields a normal Torch, Ebonstone yields a Corrupt Torch, Crimstone yields a Crimson Torch, and Pearlstone yields a Hallowed Torch. If underwater, Stone instead yields a Coral Torch, Ebonstone yields a Cursed Torch, and Crimstone yields an Ichor Torch.
+Light Flower is a plant that grows natively on [Stone](https://terraria.fandom.com/wiki/Stone_Block), [Sandstone](https://terraria.fandom.com/wiki/Sandstone_Blocks), [Sand](https://terraria.fandom.com/wiki/Sand_Blocks), [Ebonstone](https://terraria.fandom.com/wiki/Ebonstone_Block), [Crimstone](https://terraria.fandom.com/wiki/Crimstone_Block), and [Pearlstone](https://terraria.fandom.com/wiki/Pearlstone_Block) with a free 1x1 space above it at a 1/120,000 (~0.0000083%) chance each tick. (One grows every twenty seconds per hundred eligible stone blocks.) A Light Flower has three growth stages. On its first growth stage, a harvested Light Flower drops nothing. On its second, it drops only seeds. On its third, it drops seeds and a torch. A different torch is dropped depending on where the the flower grows. Stone yields a Torch, Sand, Hardened Sand, or Sandstone yields a Desert Torch, Ebonstone, Hardened Ebonsand, Ebonsand, or Ebonsandstone yields a Corrupt Torch, Crimstone, Hardened Crimsand, Crimsand, or Crimsandstone yields a Crimson Torch, and Pearlstone, Hardened Pearlsand, Pearlsand, or Pearlsandstone yields a Hallowed Torch. If underwater, Stone, Sand, Hardened Sand, or Sandstone instead yields a Coral Torch, Ebonstone, Hardened Ebonsand, Ebonsand, or Ebonsandstone yields a Cursed Torch, and Crimstone, Hardened Crimsand, Crimsand, or Crimsandstone yields an Ichor Torch.
 
 | Drops | Image | Name |
 | :---: | :---: | :--: |
-| ![Light Flower Seeds](https://i.imgur.com/2N0FGnv.png) ![](https://static.wikia.nocookie.net/terraria_gamepedia/images/b/b2/Torch.png) | ![]() | **Light Flower** |
-| ![Light Flower Seeds](https://i.imgur.com/2N0FGnv.png) ![](https://static.wikia.nocookie.net/terraria_gamepedia/images/b/be/Corrupt_Torch.png) | ![]() | **Vile Light Flower** |
-| ![Light Flower Seeds](https://i.imgur.com/2N0FGnv.png) ![](https://static.wikia.nocookie.net/terraria_gamepedia/images/b/b2/Cursed_Torch.png) | ![]() | **Cursed Light Flower** |
-| ![Light Flower Seeds](https://i.imgur.com/2N0FGnv.png) ![](https://static.wikia.nocookie.net/terraria_gamepedia/images/e/ea/Crimson_Torch.png) | ![]() | **Vicious Light Flower** | 
+| ![Light Flower Seeds](https://i.imgur.com/2N0FGnv.png) ![](https://static.wikia.nocookie.net/terraria_gamepedia/images/b/b2/Torch.png) | ![](https://i.imgur.com/PwYYgyb.png) | **Light Flower** |
+| ![Light Flower Seeds](https://i.imgur.com/2N0FGnv.png) ![](https://static.wikia.nocookie.net/terraria_gamepedia/images/7/73/Coral_Torch.png) | ![](https://i.imgur.com/0zFkZ48.png ) | **Coral Light Flower** |
+| ![Light Flower Seeds](https://i.imgur.com/2N0FGnv.png) ![](https://static.wikia.nocookie.net/terraria_gamepedia/images/a/ae/Desert_Torch.png) | ![](https://i.imgur.com/YTx9IMo.png) | **Desert Light Flower** |
+| ![Light Flower Seeds](https://i.imgur.com/2N0FGnv.png) ![](https://static.wikia.nocookie.net/terraria_gamepedia/images/b/be/Corrupt_Torch.png) | ![](https://i.imgur.com/5NaQyGe.png) | **Vile Light Flower** |
+| ![Light Flower Seeds](https://i.imgur.com/2N0FGnv.png) ![](https://static.wikia.nocookie.net/terraria_gamepedia/images/b/b2/Cursed_Torch.png) | ![](https://i.imgur.com/Nh5JBKF.png) | **Cursed Light Flower** |
+| ![Light Flower Seeds](https://i.imgur.com/2N0FGnv.png) ![](https://static.wikia.nocookie.net/terraria_gamepedia/images/e/ea/Crimson_Torch.png) | ![](https://i.imgur.com/abtuK22.png) | **Vicious Light Flower** | 
 | ![Light Flower Seeds](https://i.imgur.com/2N0FGnv.png) ![](https://static.wikia.nocookie.net/terraria_gamepedia/images/e/ef/Ichor_Torch.png) | ![]() | **Ichor Light Flower** | 
-| ![Light Flower Seeds](https://i.imgur.com/2N0FGnv.png) ![](https://static.wikia.nocookie.net/terraria_gamepedia/images/2/2c/Hallowed_Torch.png) | ![]() | **Crystal Light Flower** | 
+| ![Light Flower Seeds](https://i.imgur.com/2N0FGnv.png) ![](https://static.wikia.nocookie.net/terraria_gamepedia/images/2/2c/Hallowed_Torch.png) | ![](https://i.imgur.com/DZbHu14.png) | **Crystal Light Flower** | 
 </details>
 
 #### Corrupted Moss
