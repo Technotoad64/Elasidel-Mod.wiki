@@ -83,7 +83,7 @@ Light Flower is a plant that grows natively on [Stone](https://terraria.fandom.c
 
 | Drops | Image | Name | 
 | :---: | :---: | :--: | 
-| ![]() | ![](https://i.imgur.com/KO9qwmq.png) | **Mildew** |
+| ![](https://i.imgur.com/4zz2b99.png) | ![](https://i.imgur.com/KO9qwmq.png) | **Mildew** |
 | ![](https://i.imgur.com/F0p3wjQ.png) | ![](https://i.imgur.com/KdLSwiG.png) | **Illdew** | 
 | ![](https://i.imgur.com/sCyJtAl.png) | ![](https://i.imgur.com/0xycht6.png) | **Liverwort** |
 | ![](https://i.imgur.com/nNLItGN.png) | ![](https://i.imgur.com/8pbclqb.png) | **Ichorwort** |
