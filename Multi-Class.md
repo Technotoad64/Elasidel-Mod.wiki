@@ -23,8 +23,8 @@
 | ![]() | ![]() | **Mushroom Princess Crown** | [Mushroom Cap](https://terraria.gamepedia.com/Mushroom_Cap) and [Gold Crown](https://terraria.gamepedia.com/Gold_Crown)/[Platinum Crown](https://terraria.gamepedia.com/Platinum_Crown) at a [Pre-Hardmode Anvil](https://terraria.gamepedia.com/Pre-Hardmode_Anvils) | Sets gender to female (works in vanity slot, reverts when removed) | Overrides helmet slot <br> [Shows "flattened" version of hair](https://terraria.fandom.com/wiki/Vanity_items#Interactions_with_Hair) | 
 | ![](https://i.imgur.com/nkiQ0Tf.png) | ![]() | **Rabbit's Foot** | +5% Critical Strike Chance | Dropped by [Bunny](https://terraria.fandom.com/wiki/Bunny) | *"Lucky for you, not so much the rabbit"* |
 | ![](https://i.imgur.com/1CV1lyq.png) | ![]() | **Four-Leaf Clover** | 5% chance to dodge damage | Sold by [Dryad](https://terraria.gamepedia.com/Dryad) |
-| ![](https://i.imgur.com/WG24aSk.png) | ![]() | **Preserved Paws** | +5% Critical Strike Chance, increased jump speed, and autojump | Rabbit's Foot and [Frog Leg](https://terraria.gamepedia.com/Frog_Leg) at a Tinkerer's Workshop |
-| ![](https://i.imgur.com/jaJEKpw.png) | ![]() | **String of Knick-Knacks** | +5% Critical Strike Chance <br> Increased jump speed <br> Provides autojump <br> +10% fishing power | Preserved Paws and [Angler Earring](https://terraria.gamepedia.com/Angler_Earring) at a Tinkerer's Workshop |
+| ![](https://i.imgur.com/WG24aSk.png) | ![]() | **Preserved Paws** | • +5% Critical Strike Chance <br> • Increased jump speed <br> • Provides autojump | Rabbit's Foot and [Frog Leg](https://terraria.gamepedia.com/Frog_Leg) at a Tinkerer's Workshop |
+| ![](https://i.imgur.com/jaJEKpw.png) | ![]() | **String of Knick-Knacks** | +5% Critical Strike Chance <br> • Increased jump speed <br> • Provides autojump <br> • +10% fishing power | Preserved Paws and [Angler Earring](https://terraria.gamepedia.com/Angler_Earring) at a Tinkerer's Workshop |
 </details>
 
 ### Hardmode
