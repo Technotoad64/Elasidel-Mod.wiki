@@ -58,6 +58,7 @@ Coral can now grow (and be placed) on stone. [Stone](https://terraria.fandom.com
 | Drops | Image | Name |
 | :---: | :---: | :--: |
 | [![Coral](https://static.wikia.nocookie.net/terraria_gamepedia/images/b/b1/Coral.png)](https://terraria.fandom.com/wiki/Coral) | [![Cave Coral](https://i.imgur.com/McbOKoh.png)](https://i.imgur.com/1s307Su.png) | **Cave Coral** |
+| [![Coral](https://static.wikia.nocookie.net/terraria_gamepedia/images/b/b1/Coral.png)](https://terraria.fandom.com/wiki/Coral) | [![Sandy Cave Coral](https://i.imgur.com/z0NWuqn.png)](https://i.imgur.com/RKCgMIW.png) | **Sandy Cave Coral** |
 | [![Coral](https://static.wikia.nocookie.net/terraria_gamepedia/images/b/b1/Coral.png)](https://terraria.fandom.com/wiki/Coral) | [![Ebony Cave Coral](https://i.imgur.com/K6FW5PW.png)](https://i.imgur.com/8ibPyDW.png) | **Ebony Cave Coral** |
 | [![Coral](https://static.wikia.nocookie.net/terraria_gamepedia/images/b/b1/Coral.png)](https://terraria.fandom.com/wiki/Coral) | [![Crimson Cave Coral](https://i.imgur.com/hLPKMh4.png)](https://i.imgur.com/2VvAGHE.png) | **Crimson Cave Coral** |
 | [![Coral](https://static.wikia.nocookie.net/terraria_gamepedia/images/b/b1/Coral.png)](https://terraria.fandom.com/wiki/Coral) | [![Pearl Cave Coral](https://i.imgur.com/UB1pb0v.png)](https://i.imgur.com/K1ETHC9.png) | **Pearl Cave Coral** |
