@@ -12,19 +12,19 @@
 ### Pre-Hardmode
 <details>
 
-| Image  | Worn | Name | Obtaining | Effects| Notes |
-| :----: | :--: | :--: | --------- | ------ | ----- |
+| Image  | Worn | Name | Obtaining | Effects | Notes |
+| :----: | :--: | :--: | --------- | ------- | ----- |
 | ![]() | ![]() | **Heavy Horseshoe** | 2 Defense <br> Negates fall damage <br> Grants immunity to fire blocks <br> Provides normal movement underwater and in Space | [Obsidian Horseshoe](https://terraria.gamepedia.com/Obsidian_Horseshoe) and 5 [Iron](https://terraria.gamepedia.com/Iron_Bar)/[Lead](https://terraria.gamepedia.com/Lead_Bar) Bars at a Tinkerer's Workshop | |
 | ![]() | ![]() | **Spiked Choker** | Increases armor penetration by 5 <br> Allows the ability to climb walls | [Shark Tooth Necklace](https://terraria.gamepedia.com/Shark_Tooth_Necklace), and [Tiger Climbing Gear](https://terraria.gamepedia.com/Tiger_Climbing_Gear) at a Tinkerer's Workshop | |
 | ![]() | ![]() | **Obsidian Cuffs** | 2 Defense <br> Grants immunity to fire blocks <br> Reduces damage from touching lava <br> Inflicts fire damage on melee attack | [Shackle](https://terraria.gamepedia.com/Shackle), [Obsidian Skull](https://terraria.gamepedia.com/Obsidian_Skull), [Obsidian Rose](https://terraria.gamepedia.com/Obsidian_Rose), and [Magma Stone](https://terraria.gamepedia.com/Magma_Stone) at a Tinkerer's Workshop | |
 | ![]() | ![]() | **Obsidian Bracing** | 2 Defense <br> Increases armor penetration by 5 <br> Allows the ability to climb walls <br> Grants immunity to fire blocks <br> Reduces damage from touching lava <br> Inflicts fire damage on melee attack | Spiked Choker and Obsidian Cuffs at a Tinkerer's Workshop | _"Gwahahaha!"_ |
 | ![]() | ![]() | **Magnifying Goggles** | [Goggles](https://terraria.gamepedia.com/Goggles) and [Binoculars](https://terraria.gamepedia.com/Binoculars) at a Tinkerer's Workshop | 1 Defense <br> Increase view range by holding right-click |
 | ![]() | ![]() | **Recon Helmet** | Magnifying Goggles and [Night Vision Helmet](https://terraria.gamepedia.com/Night_Vision_Helmet) at a Tinkerer's Workshop | 3 Defense <br> Increase view range by holding right-click <br> Increased night vision | Overrides helmet slot
-| ![]() | ![]() | **Mushroom Princess Crown** | [Mushroom Cap](https://terraria.gamepedia.com/Mushroom_Cap) and [Gold Crown](https://terraria.gamepedia.com/Gold_Crown)/[Platinum Crown](https://terraria.gamepedia.com/Platinum_Crown) at a [Pre-Hardmode Anvil](https://terraria.gamepedia.com/Pre-Hardmode_Anvils) | Player uses female armor sprites and "hurt" sound effect (works in vanity slot) |  |  | 
+| ![]() | ![]() | **Mushroom Princess Crown** | [Mushroom Cap](https://terraria.gamepedia.com/Mushroom_Cap) and [Gold Crown](https://terraria.gamepedia.com/Gold_Crown)/[Platinum Crown](https://terraria.gamepedia.com/Platinum_Crown) at a [Pre-Hardmode Anvil](https://terraria.gamepedia.com/Pre-Hardmode_Anvils) | Player uses female armor sprites and "hurt" sound effect (works in vanity slot) | Overrides helmet slot <br> [Shows "flattened" version of hair](https://terraria.fandom.com/wiki/Vanity_items#Interactions_with_Hair) | 
 | ![](https://i.imgur.com/nkiQ0Tf.png) | ![]() | **Rabbit's Foot** | +5% Critical Strike Chance | Dropped by [Bunny](https://terraria.fandom.com/wiki/Bunny) | *"Lucky for you, not so much the rabbit"* |
 | ![](https://i.imgur.com/1CV1lyq.png) | ![]() | **Four-Leaf Clover** | 5% chance to dodge damage | Sold by [Dryad](https://terraria.gamepedia.com/Dryad) |
 | ![](https://i.imgur.com/WG24aSk.png) | ![]() | **Preserved Paws** | +5% Critical Strike Chance, increased jump speed, and autojump | Rabbit's Foot and [Frog Leg](https://terraria.gamepedia.com/Frog_Leg) at a Tinkerer's Workshop |
-| ![](https://i.imgur.com/jaJEKpw.png) | ![]() | **String of Knick-Knacks** | +5% Critical Strike Chance <br>I ncreased jump speed <br> Provides autojump <br> +10% fishing power | Preserved Paws and [Angler Earring](https://terraria.gamepedia.com/Angler_Earring) at a Tinkerer's Workshop |
+| ![](https://i.imgur.com/jaJEKpw.png) | ![]() | **String of Knick-Knacks** | +5% Critical Strike Chance <br> Increased jump speed <br> Provides autojump <br> +10% fishing power | Preserved Paws and [Angler Earring](https://terraria.gamepedia.com/Angler_Earring) at a Tinkerer's Workshop |
 </details>
 
 ### Hardmode
