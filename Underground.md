@@ -67,7 +67,7 @@ Coral can now grow (and be placed) on stone. [Stone](https://terraria.fandom.com
 #### Light Flower
 <details>
 
-Light Flower is a plant that grows natively on [Stone](https://terraria.fandom.com/wiki/Stone_Block), [Sandstone](https://terraria.fandom.com/wiki/Sandstone_Blocks), [Sand](https://terraria.fandom.com/wiki/Sand_Blocks), [Ebonstone](https://terraria.fandom.com/wiki/Ebonstone_Block), [Crimstone](https://terraria.fandom.com/wiki/Crimstone_Block), and [Pearlstone](https://terraria.fandom.com/wiki/Pearlstone_Block) with a free 1x1 space above it at a 1/120,000 (~0.0000083%) chance each tick. (One grows every twenty seconds per hundred eligible stone blocks.) A Light Flower has three growth stages. On its first growth stage, a harvested Light Flower drops nothing. On its second, it drops only seeds. On its third, it drops seeds and a torch. A different torch is dropped depending on where the the flower grows.
+Light Flower is a plant that grows natively on [Stone](https://terraria.fandom.com/wiki/Stone_Block), [Hardened Sand](https://terraria.fandom.com/wiki/Hardened_Sand_Block), [Sandstone](https://terraria.fandom.com/wiki/Sandstone_Blocks), and their corrupted equivalents with a free 1x1 space above it at a 1/120,000 (~0.0000083%) chance each tick. (One grows every twenty seconds per hundred eligible stone blocks.) A Light Flower has three growth stages. On its first growth stage, a harvested Light Flower drops nothing. On its second, it drops only seeds. On its third, it drops seeds and a torch. A different torch is dropped depending on where the the flower grows.
 
 | Where | Drops | Image | Name |
 | :---: | :---: | :---: | :--: |
