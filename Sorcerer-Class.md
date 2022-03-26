@@ -1,35 +1,33 @@
 ## Weapons
 <details>
 
-| Image  | Name | Obtaining | Projectile | Notes |
-| :----: | :--: | --------- | :--------: | ----- |
-| ![](https://i.imgur.com/vBRd5Zt.png) | **Fiery Embers** | [Unbound Spell Tome](https://github.com/Technotoad64/Elasidel-Mod/wiki/Crafting-Materials#pre-hardmode) and 15 [Pink Gel](https://terraria.gamepedia.com/Pink_Gel) at a [Work Bench](https://terraria.gamepedia.com/Work_Bench) |
-| ![](https://i.imgur.com/nEKtmz5.png) ![](https://i.imgur.com/Q7rScSM.png) | **Flying Gashes** | [Unbound Spell Tome](https://github.com/Technotoad64/Elasidel-Mod/wiki/Crafting-Materials#pre-hardmode) and 5 [Demonite](https://terraria.gamepedia.com/Demonite_Bar) or [Crimtane](https://terraria.gamepedia.com/Crimtane_Bar) Bars at a [Work Bench](https://terraria.gamepedia.com/Work_Bench) |  | Both versions functionally identical |
-| ![](https://i.imgur.com/6eDtYXS.png) | **Caustic Stream** | [Unbound Spell Tome](https://github.com/Technotoad64/Elasidel-Mod/wiki/Crafting-Materials#pre-hardmode) and 3 [Lye](https://github.com/Technotoad64/Elasidel-Mod/wiki/Crafting-Materials#pre-hardmode) at a [Work Bench](https://terraria.gamepedia.com/Work_Bench) |
-| ![](https://i.imgur.com/Z3rnUrA.png) | **Ω-Corundum Blaster** | A Corundum Dual-Staff, an α-Corundum Dual-Staff, and 25 [Crystal Shard](https://terraria.gamepedia.com/Crystal_Shard) at a pre-hardmode anvil | ![]() |
-| ![](https://i.imgur.com/B1QddPN.png) | **Silicon Blaster** | A Quartz Dual-Staff, a Nesosil Dual-Staff, and 25 [Crystal Shard](https://terraria.gamepedia.com/Crystal_Shard) at a pre-hardmode anvil | ![]() |
-| ![](https://i.imgur.com/4ImHe9a.png) | **Cyclosil Blaster** | A Beryl Dual-Staff, a Carbon Dual-Staff, and 25 [Crystal Shard](https://terraria.gamepedia.com/Crystal_Shard) at a pre-hardmode anvil | ![]() |
-
 ### Gem Staves
 <details>
 
-| Image  | Name | Obtaining | Projectile |
-| :----: | :--: | --------- | :--------: |
-| ![](https://i.imgur.com/Zvvt0DR.png) | **Pyrope Staff** | 10 [Pyrope](https://github.com/Technotoad64/Elasidel-Mod/wiki/Crafting-Materials) and 8 [Tin Bars](https://terraria.gamepedia.com/Tin_Bar) at a pre-hardmode anvil | ![]() |
-| ![](https://i.imgur.com/DJJ4qfg.png) | **Nesosil Dual-Staff** | A Pyrope Staff and a [Topaz Staff](https://terraria.gamepedia.com/Topaz_Staff) at a pre-hardmode anvil | ![]() |
-| ![](https://i.imgur.com/jdD7Ltw.png) | **Citrine Staff** | 10 [Citrine](https://github.com/Technotoad64/Elasidel-Mod/wiki/Crafting-Materials) and 8 [Copper Bars](https://terraria.gamepedia.com/Copper_Bar) at a pre-hardmode anvil | ![]() |
-| ![](https://i.imgur.com/BWfBKrF.png) | **Quartz Dual-Staff** | A Citrine Staff and an [Amethyst Staff](https://terraria.gamepedia.com/Amethyst_Staff) at a pre-hardmode anvil | ![]() |
-| ![](https://i.imgur.com/t4xRIfv.png) | **Aquamarine Staff** | 10 [Aquamarine](https://github.com/Technotoad64/Elasidel-Mod/wiki/Crafting-Materials) and 8 [Tungsten Bars](https://terraria.gamepedia.com/Tungsten_Bar) at a pre-hardmode anvil | ![]() |
-| ![](https://i.imgur.com/EfufReZ.png) | **Beryl Dual-Staff** | An Aquamarine Staff and an [Emerald](https://terraria.gamepedia.com/Emerald_Staff) Staff at a pre-hardmode anvil | ![]() |
-| ![](https://i.imgur.com/MYFGTjE.png) | **α-Ruby Staff** | 10 [Ruby](https://terraria.gamepedia.com/Ruby) and 8 [Silver Bars](https://terraria.gamepedia.com/Silver_Bar) at a pre-hardmode anvil | ![]() |
-| ![](https://i.imgur.com/8GjiUxy.png) | **Corundum Dual-Staff** | A [Ruby Staff](https://terraria.gamepedia.com/Ruby_Staff) and a [Sapphire Staff](https://terraria.gamepedia.com/Sapphire_Staff) at a pre-hardmode anvil | ![]() |
-| ![](https://i.imgur.com/4wN4wFv.png) | **Graphite Staff** | 10 [Graphite](https://github.com/Technotoad64/Elasidel-Mod/wiki/Crafting-Materials) and 8 [Platinum Bars](https://terraria.gamepedia.com/Platinum_Bar) at a pre-hardmode anvil | ![]() |
-| ![](https://i.imgur.com/sOEVAVV.png) | **Carbon Dual-Staff** | A Graphite Staff and a Diamond Staff at a pre-hardmode anvil | ![]() |
-| ![](https://i.imgur.com/MoAjrEt.png) | **α-Sapphire Staff** | 10 [Sapphire](https://terraria.gamepedia.com/Sapphire) and 8 [Gold Bars](https://terraria.gamepedia.com/Gold_bar) at a pre-hardmode anvil | ![]() |
-| ![](https://i.imgur.com/B8ID0tB.png) | **α-Corundum Dual-Staff** | An α-Ruby Staff and an α-Sapphire Staff at a pre-hardmode anvil | ![]() |
-| ![](https://i.imgur.com/hBzuuU3.png) | **Limestone Staff** | 10 [Limestone](https://github.com/Technotoad64/Elasidel-Mod/wiki/Crafting-Materials) and 15 [Sturdy Fossil](https://terraria.gamepedia.com/Sturdy_Fossil) at a pre-hardmode anvil | ![]() |
-| ![](https://i.imgur.com/D7oa1jW.png) | **Fossil Dual-Staff** | A Limestone Staff and an [Amber Staff](https://terraria.gamepedia.com/Amber_Staff) at a pre-hardmode anvil | ![]() |
+| Image  | Name | Obtaining | 
+| :----: | :--: | --------- | 
+| ![]() | **Pyrope Staff** | 8 [Pyrope](https://github.com/Technotoad64/Elasidel-Mod/wiki/Crafting-Materials) and 10 [Copper Bars](https://terraria.fandom.com/wiki/Copper_Bar) at a [pre-hardmode anvil](https://terraria.fandom.com/wiki/Pre-Hardmode_Anvils) |
+| ![]() | **Kyanite Staff** | 8 [Kyanite](https://github.com/Technotoad64/Elasidel-Mod/wiki/Crafting-Materials) and 10 [Tin Bars](https://terraria.gamepedia.com/Tin_Bar) at a [pre-hardmode anvil](https://terraria.fandom.com/wiki/Pre-Hardmode_Anvils) |
+| ![]() | **Grandidierite Staff** | 8 [Grandidierite](https://github.com/Technotoad64/Elasidel-Mod/wiki/Crafting-Materials) and 10 [Iron Bars](https://terraria.gamepedia.com/Iron_Bar) at a [pre-hardmode anvil](https://terraria.fandom.com/wiki/Pre-Hardmode_Anvils) |
+| ![]() | **Tsavorite Staff** | 8 [Tsavorite](https://github.com/Technotoad64/Elasidel-Mod/wiki/Crafting-Materials) and 10 [Lead Bars](https://terraria.gamepedia.com/Lead_Bar) at a [pre-hardmode anvil](https://terraria.fandom.com/wiki/Pre-Hardmode_Anvils) |
+| ![](https://i.imgur.com/bTLBjRv.png) | **Aquamarine Staff** | 8 [Aquamarine](https://github.com/Technotoad64/Elasidel-Mod/wiki/Crafting-Materials) and 10 [Silver Bars](https://terraria.gamepedia.com/Silver_Bar) at a [pre-hardmode anvil](https://terraria.fandom.com/wiki/Pre-Hardmode_Anvils) |
+| ![]() | **Spinel Staff** | 8 [Spinel](https://github.com/Technotoad64/Elasidel-Mod/wiki/Crafting-Materials) and 10 [Tungsten Bars](https://terraria.gamepedia.com/Tungsten_Bar) at a [pre-hardmode anvil](https://terraria.fandom.com/wiki/Pre-Hardmode_Anvils) |
+| ![]() | **Citrine Staff** | 8 [Citrine](https://github.com/Technotoad64/Elasidel-Mod/wiki/Crafting-Materials) and 10 [Gold Bars](https://terraria.gamepedia.com/Gold_Bar) at a [pre-hardmode anvil](https://terraria.fandom.com/wiki/Pre-Hardmode_Anvils) |
+| ![]() | **Jet Staff** | 8 [Jet](https://github.com/Technotoad64/Elasidel-Mod/wiki/Crafting-Materials) and 10 [Platinum Bars](https://terraria.gamepedia.com/Platinum_Bar) at a [pre-hardmode anvil](https://terraria.fandom.com/wiki/Pre-Hardmode_Anvils) |
+| ![]() | **Larimar Staff** | 8 [Larimar](https://github.com/Technotoad64/Elasidel-Mod/wiki/Crafting-Materials) and 15 [Sturdy Fossil](https://terraria.fandom.com/wiki/Sturdy_Fossil) at a [pre-hardmode anvil](https://terraria.fandom.com/wiki/Pre-Hardmode_Anvils) |
 </details>
+
+### Other Weapons
+<details>
+
+| Image  | Name | Obtaining | Notes |
+| :----: | :--: | --------- | ----- |
+| ![]() | **Fiery Embers** | 1 [Book](https://terraria.fandom.com/wiki/Book) and 15 [Pink Gel](https://terraria.gamepedia.com/Pink_Gel) at a [Work Bench](https://terraria.gamepedia.com/Work_Bench) |
+| ![]() ![]() | **Flying Gashes** | 1 [Book](https://terraria.fandom.com/wiki/Book) and 5 [Demonite](https://terraria.gamepedia.com/Demonite_Bar) or [Crimtane](https://terraria.gamepedia.com/Crimtane_Bar) Bars at a [Work Bench](https://terraria.gamepedia.com/Work_Bench) |
+| ![]() | **Caustic Stream** | 1 [Book](https://terraria.fandom.com/wiki/Book) and 3 [Lye](https://github.com/Technotoad64/Elasidel-Mod/wiki/Crafting-Materials#pre-hardmode) at a [Work Bench](https://terraria.gamepedia.com/Work_Bench) |
+| ![](https://i.imgur.com/Z3rnUrA.png) | **Ω-Corundum Blaster** | A Corundum Dual-Staff, an α-Corundum Dual-Staff, and 25 [Crystal Shard](https://terraria.gamepedia.com/Crystal_Shard) at a pre-hardmode anvil |
+| ![](https://i.imgur.com/B1QddPN.png) | **Silicon Blaster** | A Quartz Dual-Staff, a Nesosil Dual-Staff, and 25 [Crystal Shard](https://terraria.gamepedia.com/Crystal_Shard) at a pre-hardmode anvil |
+| ![](https://i.imgur.com/4ImHe9a.png) | **Cyclosil Blaster** | A Beryl Dual-Staff, a Carbon Dual-Staff, and 25 [Crystal Shard](https://terraria.gamepedia.com/Crystal_Shard) at a pre-hardmode anvil |
 </details>
 </details>
 </details>
