@@ -6,11 +6,11 @@ Elasidel adds a few new types of furniture.
 
 | Examples | Name | Dimensions | Obtaining | Notes |
 | :------: | :--: | :--------: | --------- | ----- |
-| ![](https://i.imgur.com/uK0ftZd.png) | **Barrel** | 2 wide × 2 high | 9 of base material and 1 [Iron](https://terraria.gamepedia.com/Iron_Bar)/[Lead](https://terraria.gamepedia.com/Lead_Bar) Bar at a [Sawmill](https://terraria.fandom.com/wiki/Sawmill) | [Storage item](https://terraria.fandom.com/wiki/Storage_items) <br> Top works as platform |
+| ![](https://i.imgur.com/uK0ftZd.png) | **Barrel** | 2 wide × 2 high | 9 of base material and 1 [Iron](https://terraria.gamepedia.com/Iron_Bar)/[Lead](https://terraria.gamepedia.com/Lead_Bar) Bar at a [Sawmill](https://terraria.fandom.com/wiki/Sawmill) | [Storage item](https://terraria.fandom.com/wiki/Storage_items) |
 | ![](https://i.imgur.com/9Qql1HL.png) | **Cup** | 1 wide × 1 high | 2 of base material at a [Work Bench](https://terraria.gamepedia.com/Work_Bench) | [Crafting station](https://terraria.fandom.com/wiki/Bottle_(crafting_station))
-| ![](https://i.imgur.com/I1hXzPu.png) | **Keg** | 3 wide × 2 high | 14 of base material at a [Sawmill](https://terraria.fandom.com/wiki/Sawmill) | [Crafting station](https://terraria.fandom.com/wiki/Keg) <br> Can be stood on |
+| ![](https://i.imgur.com/I1hXzPu.png) | **Keg** | 3 wide × 2 high | 14 of base material at a [Sawmill](https://terraria.fandom.com/wiki/Sawmill) | [Crafting station](https://terraria.fandom.com/wiki/Keg) <br> Counts as a [flat-surface item](https://terraria.fandom.com/wiki/House#Flat-surface_items) |
 | ![](https://i.imgur.com/ajTLaR8.png) | **Sconce** | 1 wide × 2 high | 2 of base material and 1 Torch at a [Work Bench](https://terraria.gamepedia.com/Work_Bench) | Emits light <br> Can be placed on walls
-| ![](https://i.imgur.com/g4dpRiA.png) | **Vase** | 2 wide × 3 high | 14 of base material at a [Sawmill](https://terraria.fandom.com/wiki/Sawmill) | [Storage item](https://terraria.fandom.com/wiki/Storage_items) <br> [Flat-surface item](https://terraria.fandom.com/wiki/House#Flat-surface_items) |
+| ![](https://i.imgur.com/g4dpRiA.png) | **Vase** | 2 wide × 3 high | 14 of base material at a [Sawmill](https://terraria.fandom.com/wiki/Sawmill) | [Storage item](https://terraria.fandom.com/wiki/Storage_items) |
 </details>
 
 ## Furniture Sets
