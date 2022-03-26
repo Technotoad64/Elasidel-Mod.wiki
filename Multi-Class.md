@@ -6,6 +6,14 @@
 | ![]() | **Cool Potion** | Reduces damage from heat-themed enemies (anything that can inflict [On Fire!](https://terraria.gamepedia.com/On_Fire!), as well as [Hellbats](https://terraria.gamepedia.com/Hellbat), [Lava Slimes](https://terraria.gamepedia.com/Lava_Slime), and [Lava Bats](https://terraria.gamepedia.com/Lava_Bat)) by 30% | A [Bottled Water](https://terraria.gamepedia.com/Bottled_Water), a [Waterleaf](https://terraria.gamepedia.com/Waterleaf), and a [Cactus](https://terraria.gamepedia.com/Cactus#Cactus_item) at a [Placed Bottle](https://terraria.gamepedia.com/Placed_Bottle) or [Alchemy Table](https://terraria.gamepedia.com/Alchemy_Table) | [Cool](https://github.com/Technotoad64/Elasidel-Mod/wiki/Buffs-and-Debuffs#buffs-from-potions) |
 </details>
 
+## Grappling Hooks
+<details>
+
+| Image | Name | Obtaining | 
+| :---: | :--: | --------- | 
+| ![]() | Aquamarine Hook | 15 Aquamarine at a [Pre-Hardmode Anvil](https://terraria.fandom.com/wiki/Pre-Hardmode_Anvils) | 
+</details>
+
 ## Accessories
 <details>
 
