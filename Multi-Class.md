@@ -11,15 +11,15 @@
 
 | Image | Name | Obtaining | 
 | :---: | :--: | --------- | 
-| ![](https://i.imgur.com/YtXRU5T.png) | **Pyrope Hook** | 15 Pyrope at a [Pre-Hardmode Anvil](https://terraria.fandom.com/wiki/Pre-Hardmode_Anvils) | 
+| ![](https://i.imgur.com/1osq7dU.png) | **Pyrope Hook** | 15 Pyrope at a [Pre-Hardmode Anvil](https://terraria.fandom.com/wiki/Pre-Hardmode_Anvils) | 
 | ![](https://i.imgur.com/347IgLW.png) | **Kyanite Hook** | 15 Kyanite at a [Pre-Hardmode Anvil](https://terraria.fandom.com/wiki/Pre-Hardmode_Anvils) | 
-| ![]() | **Grandidierite Hook** | 15 Grandidierite at a [Pre-Hardmode Anvil](https://terraria.fandom.com/wiki/Pre-Hardmode_Anvils) | 
-| ![]() | **Tsavorite Hook** | 15 Tsavorite at a [Pre-Hardmode Anvil](https://terraria.fandom.com/wiki/Pre-Hardmode_Anvils) | 
+| ![](https://i.imgur.com/qoSMf4r.png) | **Grandidierite Hook** | 15 Grandidierite at a [Pre-Hardmode Anvil](https://terraria.fandom.com/wiki/Pre-Hardmode_Anvils) | 
+| ![](https://i.imgur.com/7QdAtp3.png) | **Tsavorite Hook** | 15 Tsavorite at a [Pre-Hardmode Anvil](https://terraria.fandom.com/wiki/Pre-Hardmode_Anvils) | 
 | ![](https://i.imgur.com/B4WqFxa.png) | **Aquamarine Hook** | 15 Aquamarine at a [Pre-Hardmode Anvil](https://terraria.fandom.com/wiki/Pre-Hardmode_Anvils) | 
-| ![]() | **Spinel Hook** | 15 Spinel at a [Pre-Hardmode Anvil](https://terraria.fandom.com/wiki/Pre-Hardmode_Anvils) | 
-| ![]() | **Citrine Hook** | 15 Citrine at a [Pre-Hardmode Anvil](https://terraria.fandom.com/wiki/Pre-Hardmode_Anvils) | 
-| ![]() | **Larimar Hook** | 15 Larimar at a [Pre-Hardmode Anvil](https://terraria.fandom.com/wiki/Pre-Hardmode_Anvils) | 
-| ![]() | **Jet Hook** | 15 Jet at a [Pre-Hardmode Anvil](https://terraria.fandom.com/wiki/Pre-Hardmode_Anvils) | 
+| ![](https://i.imgur.com/L2xylpl.png) | **Spinel Hook** | 15 Spinel at a [Pre-Hardmode Anvil](https://terraria.fandom.com/wiki/Pre-Hardmode_Anvils) | 
+| ![](https://i.imgur.com/5raUnYv.png) | **Citrine Hook** | 15 Citrine at a [Pre-Hardmode Anvil](https://terraria.fandom.com/wiki/Pre-Hardmode_Anvils) | 
+| ![](https://i.imgur.com/lB9fsMG.png) | **Larimar Hook** | 15 Larimar at a [Pre-Hardmode Anvil](https://terraria.fandom.com/wiki/Pre-Hardmode_Anvils) | 
+| ![](https://i.imgur.com/vvFk0io.png) | **Jet Hook** | 15 Jet at a [Pre-Hardmode Anvil](https://terraria.fandom.com/wiki/Pre-Hardmode_Anvils) | 
 </details>
 
 ## Accessories
