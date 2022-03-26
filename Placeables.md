@@ -83,15 +83,15 @@ All Gemspark Blocks are made with 20 [Glass](https://terraria.gamepedia.com/Glas
 
 | Icon | Online | Offline | Name | 
 | :--: | :----: | :-----: | :--: | 
-| ![]() | [![Placed Pyrope Gemspark Block]()](https://i.imgur.com/s7aZJ3E.png) | [![Placed Offline Pyrope Gemspark Block]()](https://i.imgur.com/HnNI10f.png) | **Pyrope Gemspark Block** |
-| ![]() | [![Placed Kyanite Gemspark Block]()](https://i.imgur.com/XsSpwkk.png) | [![Placed Offline Kyanite Gemspark Block]()](https://i.imgur.com/eu3bV0F.png) | **Kyanite Gemspark Block** |
-| ![]() | [![Placed Grandidierite Gemspark Block]()](https://i.imgur.com/6gFmsro.png) | [![Placed Offline Grandidierite Gemspark Block]()](https://i.imgur.com/hAF7XtX.png) | **Grandidierite Gemspark Block** |
-| ![]() | [![Placed Tsavorite Gemspark Block]()](https://i.imgur.com/OfI30wc.png) | [![Placed Offline Tsavorite Gemspark Block]()](https://i.imgur.com/Boc52vO.png) | **Tsavorite Gemspark Block** |
-| ![]() | [![Placed Aquamarine Gemspark Block]()](https://i.imgur.com/2LKedRt.png) | [![Placed Offline Aquamarine Gemspark Block]()](https://i.imgur.com/EVdc6pH.png) | **Aquamarine Gemspark Block** |
-| ![]() | [![Placed Spinel Gemspark Block]()](https://i.imgur.com/QPttPZk.png) | [![Placed Offline Spinel Gemspark Block]()](https://i.imgur.com/vSGBDfJ.png) | **Spinel Gemspark Block** |
-| ![]() | [![Placed Citrine Gemspark Block]()](https://i.imgur.com/pF8xseU.png) | [![Placed Offline Citrine Gemspark Block]()](https://i.imgur.com/Dxx1bLW.png) | **Citrine Gemspark Block** |
-| ![]() | [![Placed Larimar Gemspark Block]()](https://i.imgur.com/ZgdI3nE.png) | [![Placed Offline Larimar Gemspark Block]()](https://i.imgur.com/yfrGOKw.png) | **Larimar Gemspark Block** |
-| ![]() | [![Placed Jet Gemspark Block]()](https://i.imgur.com/w95QeAF.png) | [![Placed Offline Jet Gemspark Block]()](https://i.imgur.com/BKS6eGU.png) | **Jet Gemspark Block** |
+| ![]() | [![Placed Pyrope Gemspark Block](https://i.imgur.com/24V3tpd.png)](https://i.imgur.com/s7aZJ3E.png) | [![Placed Offline Pyrope Gemspark Block]()](https://i.imgur.com/HnNI10f.png) | **Pyrope Gemspark Block** |
+| ![]() | [![Placed Kyanite Gemspark Block](https://i.imgur.com/gUg8cw2.png)](https://i.imgur.com/XsSpwkk.png) | [![Placed Offline Kyanite Gemspark Block]()](https://i.imgur.com/eu3bV0F.png) | **Kyanite Gemspark Block** |
+| ![]() | [![Placed Grandidierite Gemspark Block](https://i.imgur.com/98AMdcD.png)](https://i.imgur.com/6gFmsro.png) | [![Placed Offline Grandidierite Gemspark Block]()](https://i.imgur.com/hAF7XtX.png) | **Grandidierite Gemspark Block** |
+| ![]() | [![Placed Tsavorite Gemspark Block](https://i.imgur.com/Jn9P18v.png)](https://i.imgur.com/OfI30wc.png) | [![Placed Offline Tsavorite Gemspark Block]()](https://i.imgur.com/Boc52vO.png) | **Tsavorite Gemspark Block** |
+| ![]() | [![Placed Aquamarine Gemspark Block](https://i.imgur.com/JPReMy3.png)](https://i.imgur.com/2LKedRt.png) | [![Placed Offline Aquamarine Gemspark Block]()](https://i.imgur.com/EVdc6pH.png) | **Aquamarine Gemspark Block** |
+| ![]() | [![Placed Spinel Gemspark Block](https://i.imgur.com/iOHHO5y.png)](https://i.imgur.com/QPttPZk.png) | [![Placed Offline Spinel Gemspark Block]()](https://i.imgur.com/vSGBDfJ.png) | **Spinel Gemspark Block** |
+| ![]() | [![Placed Citrine Gemspark Block](https://i.imgur.com/qFWqHwA.png)](https://i.imgur.com/pF8xseU.png) | [![Placed Offline Citrine Gemspark Block]()](https://i.imgur.com/Dxx1bLW.png) | **Citrine Gemspark Block** |
+| ![]() | [![Placed Larimar Gemspark Block](https://i.imgur.com/AnuWqqD.png)](https://i.imgur.com/ZgdI3nE.png) | [![Placed Offline Larimar Gemspark Block]()](https://i.imgur.com/yfrGOKw.png) | **Larimar Gemspark Block** |
+| ![]() | [![Placed Jet Gemspark Block](https://i.imgur.com/QgU04tE.png)](https://i.imgur.com/w95QeAF.png) | [![Placed Offline Jet Gemspark Block]()](https://i.imgur.com/BKS6eGU.png) | **Jet Gemspark Block** |
 </details>
 
 ## Other Blocks
