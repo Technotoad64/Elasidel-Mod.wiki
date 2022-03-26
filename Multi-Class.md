@@ -11,7 +11,15 @@
 
 | Image | Name | Obtaining | 
 | :---: | :--: | --------- | 
-| ![]() | Aquamarine Hook | 15 Aquamarine at a [Pre-Hardmode Anvil](https://terraria.fandom.com/wiki/Pre-Hardmode_Anvils) | 
+| ![]() | **Pyrope Hook** | 15 Pyrope at a [Pre-Hardmode Anvil](https://terraria.fandom.com/wiki/Pre-Hardmode_Anvils) | 
+| ![]() | **Kyanite Hook** | 15 Kyanite at a [Pre-Hardmode Anvil](https://terraria.fandom.com/wiki/Pre-Hardmode_Anvils) | 
+| ![]() | **Grandidierite Hook** | 15 Grandidierite at a [Pre-Hardmode Anvil](https://terraria.fandom.com/wiki/Pre-Hardmode_Anvils) | 
+| ![]() | **Tsavorite Hook** | 15 Tsavorite at a [Pre-Hardmode Anvil](https://terraria.fandom.com/wiki/Pre-Hardmode_Anvils) | 
+| ![](https://i.imgur.com/B4WqFxa.png) | **Aquamarine Hook** | 15 Aquamarine at a [Pre-Hardmode Anvil](https://terraria.fandom.com/wiki/Pre-Hardmode_Anvils) | 
+| ![]() | **Spinel Hook** | 15 Spinel at a [Pre-Hardmode Anvil](https://terraria.fandom.com/wiki/Pre-Hardmode_Anvils) | 
+| ![]() | **Citrine Hook** | 15 Citrine at a [Pre-Hardmode Anvil](https://terraria.fandom.com/wiki/Pre-Hardmode_Anvils) | 
+| ![]() | **Larimar Hook** | 15 Larimar at a [Pre-Hardmode Anvil](https://terraria.fandom.com/wiki/Pre-Hardmode_Anvils) | 
+| ![]() | **Jet Hook** | 15 Jet at a [Pre-Hardmode Anvil](https://terraria.fandom.com/wiki/Pre-Hardmode_Anvils) | 
 </details>
 
 ## Accessories
