@@ -76,21 +76,29 @@ Elasidel adds a few new types of furniture.
 </details>
 </details>
 
-## Blocks
+## Gemspark Blocks
+<details>
+
+All Gemspark Blocks are made with 20 [Glass](https://terraria.gamepedia.com/Glass) and 1 of the corresponding gem at a [Work Bench](https://terraria.gamepedia.com/Work_Bench), yielding 20.
+
+| Icon | Online | Offline | Name | 
+| :--: | :----: | :-----: | :--: | 
+| ![]() | [![Placed Pyrope Gemspark Block]()](https://i.imgur.com/s7aZJ3E.png) | [![Placed Offline Pyrope Gemspark Block]()](https://i.imgur.com/HnNI10f.png) | **Pyrope Gemspark Block** |
+| ![]() | [![Placed Kyanite Gemspark Block]()](https://i.imgur.com/XsSpwkk.png) | [![Placed Offline Kyanite Gemspark Block]()](https://i.imgur.com/eu3bV0F.png) | **Kyanite Gemspark Block** |
+| ![]() | [![Placed Grandidierite Gemspark Block]()](https://i.imgur.com/6gFmsro.png) | [![Placed Offline Grandidierite Gemspark Block]()](https://i.imgur.com/hAF7XtX.png) | **Grandidierite Gemspark Block** |
+| ![]() | [![Placed Tsavorite Gemspark Block]()](https://i.imgur.com/OfI30wc.png) | [![Placed Offline Tsavorite Gemspark Block]()](https://i.imgur.com/Boc52vO.png) | **Tsavorite Gemspark Block** |
+| ![]() | [![Placed Aquamarine Gemspark Block]()](https://i.imgur.com/2LKedRt.png) | [![Placed Offline Aquamarine Gemspark Block]()](https://i.imgur.com/EVdc6pH.png) | **Aquamarine Gemspark Block** |
+| ![]() | [![Placed Spinel Gemspark Block]()](https://i.imgur.com/QPttPZk.png) | [![Placed Offline Spinel Gemspark Block]()](https://i.imgur.com/vSGBDfJ.png) | **Spinel Gemspark Block** |
+| ![]() | [![Placed Citrine Gemspark Block]()](https://i.imgur.com/pF8xseU.png) | [![Placed Offline Citrine Gemspark Block]()](https://i.imgur.com/Dxx1bLW.png) | **Citrine Gemspark Block** |
+| ![]() | [![Placed Larimar Gemspark Block]()](https://i.imgur.com/ZgdI3nE.png) | [![Placed Offline Larimar Gemspark Block]()](https://i.imgur.com/yfrGOKw.png) | **Larimar Gemspark Block** |
+| ![]() | [![Placed Jet Gemspark Block]()](https://i.imgur.com/w95QeAF.png) | [![Placed Offline Jet Gemspark Block]()](https://i.imgur.com/BKS6eGU.png) | **Jet Gemspark Block** |
+</details>
+
+## Other Blocks
 <details>
 
 | Icon | Placed | Name | Obtaining | Other |
 | :--: | :----: | :--: | --------- | ----- |
-| ![](https://i.imgur.com/SToWFIE.png) | [![](https://i.imgur.com/N5jgrry.png)](https://i.imgur.com/x5WeANE.png) | **Aquamarine Gemspark Block** | An [Aquamarine](https://github.com/Technotoad64/Elasidel-Mod/wiki/Crafting-Materials#pre-boss-underground) and 20 [Glass](https://terraria.gamepedia.com/Glass) at a [Work Bench](https://terraria.gamepedia.com/Work_Bench) |
-| N/A | [![](https://i.imgur.com/Dyy9Bkw.png)](https://i.imgur.com/m7gFCp7.png) | **Offline Aquamarine Gemspark Block** | Aquamarine Gemspark Block when powered by wiring |
-| ![](https://i.imgur.com/l6o24WM.png) | [![](https://i.imgur.com/j5uLuRx.png)](https://i.imgur.com/GRtFxBF.png) | **Limestone Gemspark Block** | A [Limestone](https://github.com/Technotoad64/Elasidel-Mod/wiki/Crafting-Materials#pre-boss-underground) and 20 [Glass](https://terraria.gamepedia.com/Glass) at a [Work Bench](https://terraria.gamepedia.com/Work_Bench) |
-| N/A | [![](https://i.imgur.com/Vd8KG5W.png)](https://i.imgur.com/reL2qRQ.png) | **Offline Limestone Gemspark Block** | Limestone Gemspark Block when powered by wiring |
-| ![](https://i.imgur.com/A05A4U5.png) | [![](https://i.imgur.com/wXXU4ER.png)](https://i.imgur.com/MIKVKlp.png) | **Citrine Gemspark Block** | A [Citrine](https://github.com/Technotoad64/Elasidel-Mod/wiki/Crafting-Materials#pre-boss-underground) and 20 [Glass](https://terraria.gamepedia.com/Glass) at a [Work Bench](https://terraria.gamepedia.com/Work_Bench) |
-| N/A | [![](https://i.imgur.com/joAmC2N.png)](https://i.imgur.com/rQ5p7Ts.png) | **Offline Citrine Gemspark Block** | Citrine Gemspark Block when powered by wiring |
-| ![](https://i.imgur.com/M98XYSG.png) | [![](https://i.imgur.com/9H9BMEG.png)](https://i.imgur.com/CRagkGc.png) | **Pyrope Gemspark Block** | A [Pyrope](https://github.com/Technotoad64/Elasidel-Mod/wiki/Crafting-Materials#pre-boss-underground) and 20 [Glass](https://terraria.gamepedia.com/Glass) at a [Work Bench](https://terraria.gamepedia.com/Work_Bench) |
-| N/A | [![](https://i.imgur.com/erDm3Qq.png)](https://i.imgur.com/oiYqWLm.png) | **Offline Pyrope Gemspark Block** | Pyrope Gemspark Block when powered by wiring |
-| ![](https://i.imgur.com/ru2wlZ2.png) | [![](https://i.imgur.com/moLzxGX.png)](https://i.imgur.com/xFcl37V.png) | **Graphite Gemspark Block** | A [Graphite](https://github.com/Technotoad64/Elasidel-Mod/wiki/Crafting-Materials#pre-boss-underground) and 20 [Glass](https://terraria.gamepedia.com/Glass) at a [Work Bench](https://terraria.gamepedia.com/Work_Bench) |
-| N/A | [![](https://i.imgur.com/IBIEaay.png)](https://i.imgur.com/bZarM3p.png) | **Offline Graphite Gemspark Block** | Graphite Gemspark Block when powered by wiring |
 | ![](https://i.imgur.com/oKK9rIa.png) | [![](https://i.imgur.com/B4k3Rf7.png)](https://i.imgur.com/DKFR8HY.png) | **Taupesand** | Found in [Wither](https://github.com/Technotoad64/Elasidel-Mod/wiki/Wither#terrain) |
 | ![](https://i.imgur.com/RHDzVTA.png) | ![](https://i.imgur.com/s8rd4OR.png) | Taupe Brick | 2 [Taupestone](https://github.com/Technotoad64/Elasidel-Mod/wiki/Wither#terrain) or [Taupesand](https://github.com/Technotoad64/Elasidel-Mod/wiki/Wither#terrain) at a [Furnace](https://terraria.gamepedia.com/Furnace)
 | ![](https://i.imgur.com/745QHMO.png) | [![](https://i.imgur.com/5R806l6.png)](https://i.imgur.com/ni48QFa.png) | **Taupewood** | Harvested from [Withertrees](https://github.com/Technotoad64/Elasidel-Mod/wiki/Border-Biomes#terrain-2) |
