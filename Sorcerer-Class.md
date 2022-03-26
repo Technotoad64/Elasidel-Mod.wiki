@@ -6,15 +6,15 @@
 
 | Image  | Name | Obtaining | 
 | :----: | :--: | --------- | 
-| ![]() | **Pyrope Staff** | 8 [Pyrope](https://github.com/Technotoad64/Elasidel-Mod/wiki/Crafting-Materials) and 10 [Copper Bars](https://terraria.fandom.com/wiki/Copper_Bar) at a [pre-hardmode anvil](https://terraria.fandom.com/wiki/Pre-Hardmode_Anvils) |
-| ![]() | **Kyanite Staff** | 8 [Kyanite](https://github.com/Technotoad64/Elasidel-Mod/wiki/Crafting-Materials) and 10 [Tin Bars](https://terraria.gamepedia.com/Tin_Bar) at a [pre-hardmode anvil](https://terraria.fandom.com/wiki/Pre-Hardmode_Anvils) |
+| ![](https://i.imgur.com/em6xk6Z.png) | **Pyrope Staff** | 8 [Pyrope](https://github.com/Technotoad64/Elasidel-Mod/wiki/Crafting-Materials) and 10 [Copper Bars](https://terraria.fandom.com/wiki/Copper_Bar) at a [pre-hardmode anvil](https://terraria.fandom.com/wiki/Pre-Hardmode_Anvils) |
+| ![](https://i.imgur.com/5Dpxiwm.png) | **Kyanite Staff** | 8 [Kyanite](https://github.com/Technotoad64/Elasidel-Mod/wiki/Crafting-Materials) and 10 [Tin Bars](https://terraria.gamepedia.com/Tin_Bar) at a [pre-hardmode anvil](https://terraria.fandom.com/wiki/Pre-Hardmode_Anvils) |
 | ![]() | **Grandidierite Staff** | 8 [Grandidierite](https://github.com/Technotoad64/Elasidel-Mod/wiki/Crafting-Materials) and 10 [Iron Bars](https://terraria.gamepedia.com/Iron_Bar) at a [pre-hardmode anvil](https://terraria.fandom.com/wiki/Pre-Hardmode_Anvils) |
 | ![]() | **Tsavorite Staff** | 8 [Tsavorite](https://github.com/Technotoad64/Elasidel-Mod/wiki/Crafting-Materials) and 10 [Lead Bars](https://terraria.gamepedia.com/Lead_Bar) at a [pre-hardmode anvil](https://terraria.fandom.com/wiki/Pre-Hardmode_Anvils) |
 | ![](https://i.imgur.com/bTLBjRv.png) | **Aquamarine Staff** | 8 [Aquamarine](https://github.com/Technotoad64/Elasidel-Mod/wiki/Crafting-Materials) and 10 [Silver Bars](https://terraria.gamepedia.com/Silver_Bar) at a [pre-hardmode anvil](https://terraria.fandom.com/wiki/Pre-Hardmode_Anvils) |
-| ![]() | **Spinel Staff** | 8 [Spinel](https://github.com/Technotoad64/Elasidel-Mod/wiki/Crafting-Materials) and 10 [Tungsten Bars](https://terraria.gamepedia.com/Tungsten_Bar) at a [pre-hardmode anvil](https://terraria.fandom.com/wiki/Pre-Hardmode_Anvils) |
-| ![]() | **Citrine Staff** | 8 [Citrine](https://github.com/Technotoad64/Elasidel-Mod/wiki/Crafting-Materials) and 10 [Gold Bars](https://terraria.gamepedia.com/Gold_Bar) at a [pre-hardmode anvil](https://terraria.fandom.com/wiki/Pre-Hardmode_Anvils) |
-| ![]() | **Jet Staff** | 8 [Jet](https://github.com/Technotoad64/Elasidel-Mod/wiki/Crafting-Materials) and 10 [Platinum Bars](https://terraria.gamepedia.com/Platinum_Bar) at a [pre-hardmode anvil](https://terraria.fandom.com/wiki/Pre-Hardmode_Anvils) |
-| ![]() | **Larimar Staff** | 8 [Larimar](https://github.com/Technotoad64/Elasidel-Mod/wiki/Crafting-Materials) and 15 [Sturdy Fossil](https://terraria.fandom.com/wiki/Sturdy_Fossil) at a [pre-hardmode anvil](https://terraria.fandom.com/wiki/Pre-Hardmode_Anvils) |
+| ![](https://i.imgur.com/M9V1Hwn.png) | **Spinel Staff** | 8 [Spinel](https://github.com/Technotoad64/Elasidel-Mod/wiki/Crafting-Materials) and 10 [Tungsten Bars](https://terraria.gamepedia.com/Tungsten_Bar) at a [pre-hardmode anvil](https://terraria.fandom.com/wiki/Pre-Hardmode_Anvils) |
+| ![](https://i.imgur.com/iU3dGDU.png) | **Citrine Staff** | 8 [Citrine](https://github.com/Technotoad64/Elasidel-Mod/wiki/Crafting-Materials) and 10 [Gold Bars](https://terraria.gamepedia.com/Gold_Bar) at a [pre-hardmode anvil](https://terraria.fandom.com/wiki/Pre-Hardmode_Anvils) |
+| ![](https://i.imgur.com/XaidFJc.png) | **Jet Staff** | 8 [Jet](https://github.com/Technotoad64/Elasidel-Mod/wiki/Crafting-Materials) and 10 [Platinum Bars](https://terraria.gamepedia.com/Platinum_Bar) at a [pre-hardmode anvil](https://terraria.fandom.com/wiki/Pre-Hardmode_Anvils) |
+| ![](https://i.imgur.com/08RByE9.png) | **Larimar Staff** | 8 [Larimar](https://github.com/Technotoad64/Elasidel-Mod/wiki/Crafting-Materials) and 15 [Sturdy Fossil](https://terraria.fandom.com/wiki/Sturdy_Fossil) at a [pre-hardmode anvil](https://terraria.fandom.com/wiki/Pre-Hardmode_Anvils) |
 </details>
 
 ### Other Weapons
