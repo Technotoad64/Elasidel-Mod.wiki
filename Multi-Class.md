@@ -11,8 +11,8 @@
 
 | Image | Name | Obtaining | 
 | :---: | :--: | --------- | 
-| ![]() | **Pyrope Hook** | 15 Pyrope at a [Pre-Hardmode Anvil](https://terraria.fandom.com/wiki/Pre-Hardmode_Anvils) | 
-| ![]() | **Kyanite Hook** | 15 Kyanite at a [Pre-Hardmode Anvil](https://terraria.fandom.com/wiki/Pre-Hardmode_Anvils) | 
+| ![](https://i.imgur.com/YtXRU5T.png) | **Pyrope Hook** | 15 Pyrope at a [Pre-Hardmode Anvil](https://terraria.fandom.com/wiki/Pre-Hardmode_Anvils) | 
+| ![](https://i.imgur.com/347IgLW.png) | **Kyanite Hook** | 15 Kyanite at a [Pre-Hardmode Anvil](https://terraria.fandom.com/wiki/Pre-Hardmode_Anvils) | 
 | ![]() | **Grandidierite Hook** | 15 Grandidierite at a [Pre-Hardmode Anvil](https://terraria.fandom.com/wiki/Pre-Hardmode_Anvils) | 
 | ![]() | **Tsavorite Hook** | 15 Tsavorite at a [Pre-Hardmode Anvil](https://terraria.fandom.com/wiki/Pre-Hardmode_Anvils) | 
 | ![](https://i.imgur.com/B4WqFxa.png) | **Aquamarine Hook** | 15 Aquamarine at a [Pre-Hardmode Anvil](https://terraria.fandom.com/wiki/Pre-Hardmode_Anvils) | 
