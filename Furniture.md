@@ -228,9 +228,9 @@ Platforms are 1 tile wide × 1 tile tall. Platforms can be placed anywhere, can 
 
 Trap Doors are 2 tiles wide × 1 tile tall when closed and 2 tiles wide × 2 tiles tall when open. Trap Doors can only be placed with solid blocks on either side of them.
 
-| Dropped | Placed | Name | Obtaining | Notes |
-| :-----: | :----: | :--: | --------- | ----- |
-| ![](https://i.imgur.com/QwbnnLN.png) | [![](https://i.imgur.com/XlsB1bb.png)](https://i.imgur.com/KE5Ybus.png) | **Taupewood Trap Door** | 4 Taupewood at a [Work Bench](https://terraria.gamepedia.com/Work_Bench)
+| Image | Name | Obtaining | Notes |
+| :---: | :--: | --------- | ----- |
+| [![](https://i.imgur.com/SiFiBfZ.png)](https://i.imgur.com/FpXr3Uj.png) | **Taupewood Trap Door** | 4 Taupewood at a [Work Bench](https://terraria.gamepedia.com/Work_Bench)
 </details>
 </details>
 
