@@ -6,61 +6,74 @@ Elasidel adds a few new types of furniture.
 The following furniture gives off light when placed and satisfies the housing requirement for a light source.
 
 ### Torches
+<details>
 
 Torches are 1 tile wide × 1 tile tall and can be placed on top of a flat surface, on the side of a block, or on a wall. Torches also give off light when dropped or held.
 
 | Image | Name | Obtaining | Notes |
 | :---: | :--: | --------- | ----- |
 | ![]() | **Gem Torches** <br> (Auburn, Indigo, Teal, Lime, Cyan, Pink, Ochre, Black, and Azure Torch) | 10 from 10 [Torches](https://terraria.fandom.com/wiki/Torches#Standard_Torch) and 1 of the corresponding [Gem](https://github.com/Technotoad64/Elasidel-Mod/wiki/Crafting-Materials#pre-boss) [by hand](https://terraria.fandom.com/wiki/By_Hand) |
+</details>
 
 ### Candelabras
+<details>
 
 Candelabras are 2 tiles wide × 2 tiles tall and can be placed on top of a flat surface.
 
 | Image | Name | Obtaining | Notes |
 | :---: | :--: | --------- | ----- |
 | [![](https://i.imgur.com/d7nUczq.png)](https://i.imgur.com/aqQzYKy.png) | **Taupewood Candelabra** | 5 Taupewood and 3 Torches at a [Work Bench](https://terraria.gamepedia.com/Work_Bench) |
+</details>
 
 ### Candles
+<details>
 
 Candles are 1 tile wide × 1 tile tall and can be placed on top of flat furniture such as Tables, Platforms, Crates or Work Benches. Candles also give off light when held.
 
 | Image | Name | Obtaining | Notes |
 | :---: | :--: | --------- | ----- |
 | [![](https://i.imgur.com/RO4PKds.png)](https://i.imgur.com/tLfOmSn.png) | **Taupewood Candle** | 4 Taupewood and 1 Torch at a [Work Bench](https://terraria.gamepedia.com/Work_Bench) |
+</details>
 
 ### Chandeliers
+<details>
 
 Chandeliers are 3 tiles wide × 3 tiles tall and can be placed hanging from the bottom of blocks.
 
 | Dropped | Placed | Name | Obtaining | Notes |
 | :-----: | :----: | :--: | --------- | ----- |
 | ![](https://i.imgur.com/uBIUiDZ.png) | [![](https://i.imgur.com/pj32x3A.png)](https://i.imgur.com/Ldtr4LN.png) | **Taupewood Chandelier** | 4 Taupewood, 4 Torches, and 1 [Chain](https://terraria.gamepedia.com/Chain) at a [Pre-Hardmode Anvil](https://terraria.gamepedia.com/Pre-Hardmode_Anvils) |
+</details>
 
 ### Lamps
+<details>
 
 Lamps are 1 tile wide × 3 tiles tall and can be placed on top of a flat surface.
 
 | Dropped | Placed | Name | Obtaining | Notes |
 | :-----: | :----: | :--: | --------- | ----- |
 | ![](https://i.imgur.com/KbDEgu9.png) | [![](https://i.imgur.com/JiMIvdP.png)](https://i.imgur.com/Q3lP8sR.png) | **Taupewood Lamp** | 3 Taupewood and 1 Torch at a [Work Bench](https://terraria.gamepedia.com/Work_Bench) | 
+</details>
 
 ### Lanterns
+<details>
 
 Lanterns are 1 tile wide × 2 tiles tall and can be placed hanging from the bottom of blocks.
 
 | Image | Name | Obtaining | Notes |
 | :---: | :--: | --------- | ----- |
 | [![](https://i.imgur.com/0RgwHft.png)](https://i.imgur.com/ziPO2OG.png) | **Taupewood Lantern** | 6 Taupewood and 1 Torch at a [Work Bench](https://terraria.gamepedia.com/Work_Bench) |
+</details>
 
 ### Sconces
+<details>
 
-Lanterns are 1 tile wide × 2 tiles tall and can be placed on a wall.
+Sconces are 1 tile wide × 2 tiles tall and can be placed on a wall.
 
 | Image | Name | Obtaining | Notes |
 | :---: | :--: | --------- | ----- |
 | [![](https://i.imgur.com/ajTLaR8.png)](https://i.imgur.com/Y9h3UZ5.png) | Taupewood Sconce | 1 wide × 2 high | 2 Taupewood and 1 Torch at a [Work Bench](https://terraria.gamepedia.com/Work_Bench)
-
+</details>
 </details>
 
 ## Flat Surfaces
@@ -70,53 +83,64 @@ The following furniture satisfies the housing requirement for a flat surface.
 
 
 ### Bathtubs
+<details>
 
 Bathtubs are 4 tiles wide × 2 tiles tall.
 
 | Dropped | Placed | Name | Obtaining | Notes |
 | :-----: | :----: | :--: | --------- | ----- |
 | ![](https://i.imgur.com/0DyNZ9B.png) | [![](https://i.imgur.com/VmmBchr.png)](https://i.imgur.com/RNpUWfL.png) | **Taupewood Bathtub** | 14 Taupewood at a [Sawmill](https://terraria.fandom.com/wiki/Sawmill)
+</details>
 
 ### Bookcases
+<details>
 
 Bookcases are 3 tiles wide × 4 tiles tall and have a top surface that works as a platform.
 
 | Dropped | Placed | Name | Obtaining | Notes |
 | :-----: | :----: | :--: | --------- | ----- |
 | ![](https://i.imgur.com/Se55WfN.png) | [![](https://i.imgur.com/3FZDP7F.png)](https://i.imgur.com/2d5AkUZ.png) | **Taupewood Bookcase** | 20 Taupewood and 10 [Books](https://terraria.gamepedia.com/Book) at a [Sawmill](https://terraria.fandom.com/wiki/Sawmill)
+</details>
 
 ### Dresser
+<details>
 
 Dressers are 3 tiles wide × 2 tiles tall and have a top surface that works as a platform. Dressers can be used as [storage](https://terraria.fandom.com/wiki/Storage_items) or to change [style](https://terraria.fandom.com/wiki/Character_styles).
 
 | Dropped | Placed | Name | Obtaining | Notes |
 | :-----: | :----: | :--: | --------- | ----- |
 | ![](https://i.imgur.com/6vFO7n4.png) | [![](https://i.imgur.com/bxsWlNs.png)](https://i.imgur.com/qzwuytJ.png) | **Taupewood Dresser** | 16 Taupewood at a [Sawmill](https://terraria.fandom.com/wiki/Sawmill) |
+</details>
 
 ### Pianos
+<details>
 
 Pianos are 3 tiles wide × 2 tiles tall and have a top surface that works as a platform.
 
 | Dropped | Placed | Name | Obtaining | Notes |
 | :-----: | :----: | :--: | --------- | ----- |
 | ![](https://i.imgur.com/5eQubQt.png) | [![](https://i.imgur.com/070zhuh.png)](https://i.imgur.com/LSDdWvq.png) | **Taupewood Piano** | 15 Taupewood, 1 [Book](https://terraria.gamepedia.com/Book), and 4 [Bones](https://terraria.gamepedia.com/Bone) at a [Sawmill](https://terraria.fandom.com/wiki/Sawmill)
+</details>
 
 ### Tables
+<details>
 
 Tables are 3 tiles wide × 2 tiles tall and have a top surface that works as a platform.
 
 | Dropped | Placed | Name | Obtaining | Notes |
 | :-----: | :----: | :--: | --------- | ----- |
 | ![](https://i.imgur.com/gnfeO7v.png) | [![](https://i.imgur.com/UWjqMZJ.png)](https://i.imgur.com/5GTNmDD.png) | **Taupewood Table** | 8 Taupewood at a [Work Bench](https://terraria.gamepedia.com/Work_Bench)
+</details>
 
 ### Work Benches
+<details>
 
 Work Benches are 2 tiles wide × 1 tile tall and have a top surface that works as a platform.
 
 | Image | Name | Obtaining | Notes |
 | :---: | :--: | --------- | ----- |
 | [![](https://i.imgur.com/Nn1D7PL.png)](https://i.imgur.com/90s3y6W.png) | **Taupewood Work Bench** | 10 Taupewood [by hand](https://terraria.gamepedia.com/By_Hand)
-
+</details>
 </details>
 
 | Examples | Name | Dimensions | Obtaining | Notes |
