@@ -84,11 +84,13 @@ Light Flower is a plant that grows natively on [Stone](https://terraria.fandom.c
 #### Corrupted Moss
 <details>
 
-| Drops | Image | Name | 
-| :---: | :---: | :--: | 
-| ![](https://i.imgur.com/4zz2b99.png) | ![](https://i.imgur.com/KO9qwmq.png) | **Mildew** |
-| ![](https://i.imgur.com/F0p3wjQ.png) | ![](https://i.imgur.com/KdLSwiG.png) | **Illdew** | 
-| ![](https://i.imgur.com/sCyJtAl.png) | ![](https://i.imgur.com/0xycht6.png) | **Liverwort** |
-| ![](https://i.imgur.com/nNLItGN.png) | ![](https://i.imgur.com/8pbclqb.png) | **Ichorwort** |
-| ![](https://i.imgur.com/wKQGfqC.png) | ![](https://i.imgur.com/64i5grd.png) | **Crystal Frostwork** | 
+Corrupted moss grows on impure stone and brick like corrupted grasses grow on dirt, and at the same speed. Illdew and Ichorwort only grow in the [Cavern](https://terraria.fandom.com/wiki/Cavern) layer. Illdew, Ichorwort, and Frostwork glow. Like other moss, corrupted moss can be harvested with a [Paint Scraper](https://terraria.fandom.com/wiki/Paint_Scraper) at a 1/9 (~11%) drop rate.
+
+| Where | Drops | Image | Name |
+| :---: | :---: | :---: | :--: |
+| ![](https://static.wikia.nocookie.net/terraria_gamepedia/images/6/64/Ebonstone_Block.png) ![](https://static.wikia.nocookie.net/terraria_gamepedia/images/8/89/Ebonstone_Brick.png) | ![](https://i.imgur.com/4zz2b99.png) | ![](https://i.imgur.com/KO9qwmq.png) | **Mildew** |
+| ![](https://static.wikia.nocookie.net/terraria_gamepedia/images/6/64/Ebonstone_Block.png) ![](https://static.wikia.nocookie.net/terraria_gamepedia/images/8/89/Ebonstone_Brick.png) | ![](https://i.imgur.com/F0p3wjQ.png) | ![](https://i.imgur.com/KdLSwiG.png) | **Illdew** | 
+| ![](https://static.wikia.nocookie.net/terraria_gamepedia/images/b/b0/Crimstone_Block.png) ![](https://static.wikia.nocookie.net/terraria_gamepedia/images/c/c4/Crimstone_Brick.png) | ![](https://i.imgur.com/sCyJtAl.png) | ![](https://i.imgur.com/0xycht6.png) | **Liverwort** |
+| ![](https://static.wikia.nocookie.net/terraria_gamepedia/images/b/b0/Crimstone_Block.png) | ![](https://i.imgur.com/nNLItGN.png) | ![](https://i.imgur.com/8pbclqb.png) ![](https://static.wikia.nocookie.net/terraria_gamepedia/images/c/c4/Crimstone_Brick.png) | **Ichorwort** |
+| ![](https://static.wikia.nocookie.net/terraria_gamepedia/images/6/67/Pearlstone_Block.png) ![](https://static.wikia.nocookie.net/terraria_gamepedia/images/9/91/Pearlstone_Brick.png) | ![](https://i.imgur.com/wKQGfqC.png) | ![](https://i.imgur.com/64i5grd.png) | **Frostwork** | 
 </details>
