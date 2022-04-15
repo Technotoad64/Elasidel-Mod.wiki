@@ -290,9 +290,9 @@ Grandfather clocks are 2 tiles wide × 5 tiles tall and tell the time.
 
 Cups are 1 tile wide × 1 tiles tall and can be [used as a crafting station](https://terraria.fandom.com/wiki/Bottle_(crafting_station)) when placed on flat furniture.
 
-| Image| Name | Dimensions | Obtaining |
-| :--: | :--: | :--------: | --------- |
-| ![](https://i.imgur.com/9Qql1HL.png) | [![](https://i.imgur.com/9Qql1HL.png)](https://i.imgur.com/9Qql1HL.png) | **Taupewood Cup** | 2 Taupewood at a [Work Bench](https://terraria.gamepedia.com/Work_Bench)
+| Image | Name | Dimensions | Obtaining |
+| :---: | :--: | :--------: | --------- |
+| [![](https://i.imgur.com/9Qql1HL.png)](https://i.imgur.com/9Qql1HL.png) | **Taupewood Cup** | 2 Taupewood at a [Work Bench](https://terraria.gamepedia.com/Work_Bench)
 </details>
 
 ### Kegs
@@ -310,8 +310,8 @@ Kegs are 3 tiles wide × 2 tiles tall and can be [used as a crafting station](ht
 
 Kegs are 2 tiles wide × 2 tiles tall and can be [used as a crafting station](https://terraria.fandom.com/wiki/Water#Crafting) when placed on any flat surface.
 
-| Icon | Placed | Name | Dimensions | Obtaining |
-| :--: | :----: | :--: | :--------: | --------- |
-| ![](https://i.imgur.com/tqTQs1L.png) | [![](https://i.imgur.com/tqTQs1L.png)](https://i.imgur.com/0xWJuQW.png) | **Taupewood Sink** | 6 Taupewood and 1 [Water Bucket](https://terraria.gamepedia.com/Water_Bucket) at a [Work Bench](https://terraria.gamepedia.com/Work_Bench)
+| Image | Name | Dimensions | Obtaining |
+| :---: | :--: | :--------: | --------- |
+| [![](https://i.imgur.com/tqTQs1L.png)](https://i.imgur.com/0xWJuQW.png) | **Taupewood Sink** | 6 Taupewood and 1 [Water Bucket](https://terraria.gamepedia.com/Water_Bucket) at a [Work Bench](https://terraria.gamepedia.com/Work_Bench)
 </details>
 </details>
