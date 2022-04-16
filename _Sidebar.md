@@ -12,6 +12,7 @@
 **Biomes:**
 * [**Border Biomes**](https://github.com/Technotoad64/Elasidel-Mod/wiki/Border-Biomes)
 * [**Underground**](https://github.com/Technotoad64/Elasidel-Mod/wiki/Underground)
+* [**Inverse**](https://github.com/Technotoad64/Elasidel-Mod/wiki/Inverse)
 * [**Celestial Colony**](https://github.com/Technotoad64/Elasidel-Mod/wiki/Celestial-Colony)
 
 [**Celestial Pillars**](https://github.com/Technotoad64/Elasidel-Mod/wiki/Pillars)
