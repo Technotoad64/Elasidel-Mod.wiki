@@ -2,4 +2,4 @@ The Inverse is a biome that generates in the leftmost 1/4 of the [underworld lay
 
 When the Inverse generates, the leftmost 1/4 of the underworld has its Ash blocks converted to Dirt blocks, and Dirt blocks exposed to air grow Podzol and Pine Trees on them. Lava is converted to Water, and the underworld's usual effect of evaporating water is overridden. 
 
-While in the Inverse, all players, enemies, and NPCs receive the Inverted debuff, reversing their gravity as if using the Gravity Globe.
+While in the Inverse, all players, enemies, and NPCs receive the Inverted debuff, reversing their gravity as if using the Gravity Globe, and also causing them to glow bluish-white.
