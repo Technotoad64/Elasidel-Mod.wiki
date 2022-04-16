@@ -13,7 +13,7 @@ The Savanna biome is a border area between a forest and a desert. Dirt with Gras
 
 ## Taiga
 
-The Taiga biome is a border area between a Forest biome and a Snow biome. Dirt with Grass or Podzol spreads Podzol to Snow within 30 tiles of it. Snow with Podzol on it converts Grass to Podzol within 30 tiles of it. Taiga tiles are valid terrain to spawn both Snow biome and forest enemies. Taiga tiles are valid terrain to spawn both Forest and Snow enemies.
+The Taiga biome is a border area between a Forest biome and a Snow biome. Dirt with Grass spreads Podzol to Snow within 30 tiles of it. Bare Snow converts Grass to Podzol within 30 tiles of it. Taiga tiles are valid terrain to spawn both Snow biome and forest enemies. Taiga tiles are valid terrain to spawn both Forest and Snow enemies.
 
 ### Terrain
 <details>
