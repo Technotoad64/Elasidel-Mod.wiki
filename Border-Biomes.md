@@ -1,6 +1,6 @@
 ## Savanna 
 
-The Savanna biome is a border area between a forest and a desert. Dirt with Grass or Esparto Grass spreads Esparto Grass to Sand within 30 tiles of it. Sand with Esparto Grass on it converts Grass to Esparto Grass within 30 tiles of it. Sand with Esparto Grass on it is no longer affected by gravity until the Esparto Grass is removed. Savanna tiles are valid terrain to spawn both desert and forest enemies.
+The Savanna biome is a border area between a forest and a desert. Dirt with Grass spreads Esparto Grass to Sand within 30 tiles of it. Bare Sand converts Grass to Esparto Grass within 30 tiles of it. Sand with Esparto Grass on it is no longer affected by gravity until the Esparto Grass is removed. Savanna tiles are valid terrain to spawn both desert and forest enemies.
 
 ### Terrain
 <details>
