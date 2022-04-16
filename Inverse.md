@@ -1,1 +1,1 @@
-okay let's just go ahead and make this one already
+The Inverse is a biome that generates in the leftmost 1/4 of the [underworld layer](https://terraria.fandom.com/wiki/Layers#Underworld) after [Plantera](https://terraria.fandom.com/wiki/Plantera) is defeated. Inverse doesn't suppress the spawn of underground and cavern enemies, but it does suppress the spawn of underworld enemies. While in the Inverse, all players, enemies, and NPCs receive the Inverted debuff, reversing their gravity as if using the Gravity Globe.
