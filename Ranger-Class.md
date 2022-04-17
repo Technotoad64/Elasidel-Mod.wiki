@@ -13,10 +13,9 @@ Bows fire arrows as ammunition. Elasidel bows are capable of auto-fire.
 </details>
 
 ### Flamethrowers
+<details>
 
 Flamethrowers burn [Gel](https://terraria.gamepedia.com/Gel) as ammunition. Each use consumes one Gel and generates five "lines" of fire in quick succession that inflict the On Fire! debuff for 20 seconds.
-
-<details>
 
 | Image | Name | Obtaining | Damage | KB  | Use<br>Time | Velocity | Sell | Notes |
 | :---: | :--: | --------- | :----: | :-: | :---------: | :------: | :--: | ----- |
