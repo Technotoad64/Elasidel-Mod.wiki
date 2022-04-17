@@ -1,7 +1,7 @@
 ## Weapons
 <details>
-| Image | Name | Obtaining | Ammo | Damage | KB | Use<br>Time | Velocity | Sell |
-| :---: | :--: | --------- | :--: | :----: | :: | :---------: | :------: | :--: |
+| Image | Name | Obtaining | Ammo | Damage | KB  | Use<br>Time | Velocity | Sell |
+| :---: | :--: | --------- | :--: | :----: | :-: | :---------: | :------: | :--: |
 | ![](https://i.imgur.com/Zp7B0ih.png) | **Taupewood Bow** | 10 [Taupewood](https://github.com/Technotoad64/Elasidel-Mod/wiki/Crafting-Materials#pre-boss) at a Work Bench  | Arrows | 6 | 0 | 29 | 6.3 | 20 ![](https://static.wikia.nocookie.net/terraria_gamepedia/images/4/43/Copper_Coin.png) |
 | ![](https://i.imgur.com/CoeOmmL.png) | **Carnalwood Bow** | 10 [Carnalwood](https://github.com/Technotoad64/Elasidel-Mod/wiki/Crafting-Materials#pre-boss) at a Work Bench |  Arrows | 6 | 0 | 29 | 6.3 | 20 ![](https://static.wikia.nocookie.net/terraria_gamepedia/images/4/43/Copper_Coin.png) |
 | ![](https://i.imgur.com/lSTZWzl.png) | **Weed Burner** | Dropped by [King Slime](https://terraria.gamepedia.com/King_Slime) (33% chance) | [Gel](https://terraria.gamepedia.com/Gel) | |||||||| Inflicts On Fire! |
