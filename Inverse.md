@@ -10,7 +10,7 @@ While in the Inverse, all players, enemies, and NPCs receive the Inverted debuff
 
 | Image | Name | Image | Name | Image | Name |
 | :---: | :--: | :---: | :--: | :---: | :--: |
-| ![]() | **Jersey Devil** | ![]() | **Jersey Devil?** | ![]() | **Mothman** |
+| ![]() | **Jersey Devil** | ![](https://i.imgur.com/9mApY9T.png) | **Jersey Devil?** | ![]() | **Mothman** |
 | ![]() | **Chupacabra** | ![]() | **Dynasty Death Worm** | ![]() | **Sasquatch** | 
 | ![]() | **Big Foot?** | ![]() | **Bunyip** |
 | ![]() | **Wolpertinger** | ![]() | **Jackalope** |
