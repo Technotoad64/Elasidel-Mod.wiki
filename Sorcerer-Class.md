@@ -6,7 +6,7 @@
 
 Gem staves fire a brightly glowing projectile traveling at medium speed. All gem staves are crafted at a [pre-hardmode anvil](https://terraria.fandom.com/wiki/Pre-Hardmode_Anvils). All Elasidel gem staves have autofire and have a rarity of 1 (Blue).
 
-| Image | Name | Obtaining | Damage | Mana | Pierces | Velocity | Use Time | KB | Sell |
+| Image | Name | Obtaining | Damage | Mana | Pierces | Velocity | Use<br>Time | KB | Sell |
 | :---: | :--: | --------- | :----: | :--: | :-----: | :------: | :------: | :-: | :--: |
 | ![](https://i.imgur.com/em6xk6Z.png) | **Pyrope Staff** | • 8 [Pyrope](https://github.com/Technotoad64/Elasidel-Mod/wiki/Crafting-Materials) <br> • 10 [Copper Bars](https://terraria.fandom.com/wiki/Copper_Bar) | 14 | 3 | 0 | 6 | 40 | 3.25 | 4 ![](https://static.wikia.nocookie.net/terraria_gamepedia/images/4/4e/Silver_Coin.png) |
 | ![](https://i.imgur.com/5Dpxiwm.png) | **Kyanite Staff** | • 8 [Kyanite](https://github.com/Technotoad64/Elasidel-Mod/wiki/Crafting-Materials) <br> • 10 [Tin Bars](https://terraria.gamepedia.com/Tin_Bar) | 15 | 4 | 0 | 6.5 | 38 | 3.5 | 6 ![](https://static.wikia.nocookie.net/terraria_gamepedia/images/4/4e/Silver_Coin.png) |
