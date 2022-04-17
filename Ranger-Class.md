@@ -17,8 +17,8 @@ Bows fire arrows as ammunition. Elasidel bows are capable of auto-fire.
 
 Flamethrowers burn [Gel](https://terraria.gamepedia.com/Gel) as ammunition. Each use consumes one Gel and generates five "lines" of fire in quick succession that inflict the On Fire! debuff for 20 seconds.
 
-| Image | Name | Obtaining | Damage | KB  | Use<br>Time | Velocity | Sell | Notes |
-| :---: | :--: | --------- | :----: | :-: | :---------: | :------: | :--: | ----- |
+| Image | Name | Obtaining | Damage | KB  | Use<br>Time | Velocity | Sell |
+| :---: | :--: | --------- | :----: | :-: | :---------: | :------: | :--: |
 | ![](https://i.imgur.com/lSTZWzl.png) | **Weed Burner** | • [Illegal Gun Parts](https://terraria.gamepedia.com/Illegal_Gun_Parts)<br> • 5 [Iron](https://terraria.fandom.com/wiki/Iron_Bar)/[Lead](https://terraria.fandom.com/wiki/Lead_Bar) Bars<br> @ [Anvil](https://terraria.gamepedia.com/Pre-Hardmode_Anvils) | # | # | # | # | 21 ![](https://static.wikia.nocookie.net/terraria_gamepedia/images/1/1f/Gold_Coin.png/revision/latest/scale-to-width-down/12?cb=20200516213029&format=original) |
 </details>
 
@@ -27,8 +27,8 @@ Flamethrowers burn [Gel](https://terraria.gamepedia.com/Gel) as ammunition. Each
 
 Ducks launched by the Duck Launcher bob up and down randomly in flight and aren't slowed by liquid. Exploding Ducks' explosion hurts the player that fired it if caught in it.
 
-| Image | Name | Obtaining | Ammo | Damage | KB  | Use<br>Time | Velocity | Sell | Notes |
-| :---: | :--: | --------- | :--: | :----: | :-: | :---------: | :------: | :--: | ----- |
+| Image | Name | Obtaining | Ammo | Damage | KB  | Use<br>Time | Velocity | Sell |
+| :---: | :--: | --------- | :--: | :----: | :-: | :---------: | :------: | :--: |
 | ![]() | **Duck Launcher** | • [Illegal Gun Parts](https://terraria.gamepedia.com/Illegal_Gun_Parts)<br> • 25 [Feathers](https://terraria.gamepedia.com/Feather)<br> • 5 [Souls of Flight](https://terraria.gamepedia.com/Soul_of_Flight)<br> @ [Hardmode Anvil](https://terraria.gamepedia.com/Hardmode_Anvils) | Explosive<br>Ducks  | # | # | # | # | # ![](https://static.wikia.nocookie.net/terraria_gamepedia/images/4/43/Copper_Coin.png) |
 </details>
 </details>
