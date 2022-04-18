@@ -29,6 +29,8 @@
 
 [**Placeables**](https://github.com/Technotoad64/Elasidel-Mod/wiki/Placeables)
 
+* **[Blocks](https://github.com/Technotoad64/Elasidel-Mod/wiki/Blocks)**
+
 * **[Furniture](https://github.com/Technotoad64/Elasidel-Mod/wiki/Furniture)**
 
 * **[Plants](https://github.com/Technotoad64/Elasidel-Mod/wiki/Plants)**
