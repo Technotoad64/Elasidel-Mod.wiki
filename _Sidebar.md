@@ -23,6 +23,8 @@
 
 * **[Plants](https://github.com/Technotoad64/Elasidel-Mod/wiki/Plants)**
 
+* **[Walls](https://github.com/Technotoad64/Elasidel-Mod/wiki/Walls)**
+
 [**Celestial Pillars**](https://github.com/Technotoad64/Elasidel-Mod/wiki/Pillars)
 
 [**Bosses**](https://github.com/Technotoad64/Elasidel-Mod/wiki/Bosses)
