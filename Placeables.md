@@ -1,6 +1,9 @@
 Below is a list of all placeable objects added by the Elasidel mod.
 
-## Gemspark Blocks
+## Blocks
+<details>
+
+### Gemspark Blocks
 <details>
 
 All Gemspark Blocks are made with 20 [Glass](https://terraria.gamepedia.com/Glass) and 1 of the corresponding gem at a [Work Bench](https://terraria.gamepedia.com/Work_Bench), yielding 20.
@@ -18,7 +21,7 @@ All Gemspark Blocks are made with 20 [Glass](https://terraria.gamepedia.com/Glas
 | ![]() | [![Placed Jet Gemspark Block](https://i.imgur.com/QgU04tE.png)](https://i.imgur.com/w95QeAF.png) | [![Placed Offline Jet Gemspark Block](https://i.imgur.com/1bXoTiL.png)](https://i.imgur.com/2Hm3Gz6.png) | **Jet Gemspark Block** |
 </details>
 
-## Other Blocks
+### Other Blocks
 <details>
 
 | Icon | Placed | Name | Obtaining | Other |
@@ -30,6 +33,7 @@ All Gemspark Blocks are made with 20 [Glass](https://terraria.gamepedia.com/Glas
 | ![](https://i.imgur.com/rLYJCb4.png) | [![](https://i.imgur.com/COXLEr7.png)](https://i.imgur.com/bITykRO.png) | **Carnalstone** | Found in [Carnage](https://github.com/Technotoad64/Elasidel-Mod/wiki/Carnage#terrain) |
 | ![](https://i.imgur.com/rYpP4vx.png) | ![](https://i.imgur.com/TcuVunr.png) | Carnal Brick | 2 [Carnalstone](https://github.com/Technotoad64/Elasidel-Mod/wiki/Carnage#terrain) or [Carnalsand](https://github.com/Technotoad64/Elasidel-Mod/wiki/Carnage#terrain) at a [Furnace](https://terraria.gamepedia.com/Furnace)
 | ![]() | [![]()]() | **Carnalwood** | Harvested from [Carnagetrees](https://github.com/Technotoad64/Elasidel-Mod/wiki/Carnage#vegetation) | [Material](https://github.com/Technotoad64/Elasidel-Mod/wiki/Crafting-Materials#pre-boss)
+</details>
 </details>
 
 ## Banners
