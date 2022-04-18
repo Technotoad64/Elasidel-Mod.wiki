@@ -49,8 +49,8 @@ While held, pencils spawn a projectile that follows the cursor at high speed, de
 | ![]() | **Duskwood Pencil²**  | Crafted with 12 [Duskwood](https://spiritmod.gamepedia.com/Duskwood) and 12 [Coal](https://terraria.fandom.com/wiki/Coal) | _For spirited language_ | ![]()
 | ![]() | **Flame Wood Pencil³**  | Crafted with 12 [Emberbark](https://shadowsofabaddon.miraheze.org/wiki/Emberbark) and 12 [Coal](https://terraria.fandom.com/wiki/Coal) | _For fiery language_ | ![]()
 | ![]() | **Feather Pencil**  | Dropped by Deerclops (33% chance) | _"Yes, the feather IS necessary"_ | ![]() ![]() |
-| ![]() | **Faber-Castell Pencil**  | Dropped by [Van Ghost](https://github.com/Technotoad64/Jon-gedel-Nu-telkoltak-Mod/wiki/Bosses#van-ghost) | Projectile passes through solid blocks | _"A capital black and most agreeable"_ |
-| ![]() | **Blackwing**  | TBA |  | _"Half the Pressure, Twice the Speed"_ |
+| ![]() | **Faber-Castell Pencil**  | Dropped by [Van Ghost](https://github.com/Technotoad64/Jon-gedel-Nu-telkoltak-Mod/wiki/Bosses#van-ghost) | Projectile passes through solid blocks <br> _"A capital black and most agreeable"_ |
+| ![]() | **Blackwing 602**  | TBA | _"Half the Pressure, Twice the Speed"_ |
 | ![]() | **Wax Pencil**  | TBA | |
 | ![]() | **Liquid Pencil**  | TBA | |
 | ![]() | **Lamp-Black Pencil**  | TBA | |
