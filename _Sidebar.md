@@ -15,6 +15,14 @@
 * [**Inverse**](https://github.com/Technotoad64/Elasidel-Mod/wiki/Inverse)
 * [**Celestial Colony**](https://github.com/Technotoad64/Elasidel-Mod/wiki/Celestial-Colony)
 
+[**Placeables**](https://github.com/Technotoad64/Elasidel-Mod/wiki/Placeables)
+
+* **[Blocks](https://github.com/Technotoad64/Elasidel-Mod/wiki/Blocks)**
+
+* **[Furniture](https://github.com/Technotoad64/Elasidel-Mod/wiki/Furniture)**
+
+* **[Plants](https://github.com/Technotoad64/Elasidel-Mod/wiki/Plants)**
+
 [**Celestial Pillars**](https://github.com/Technotoad64/Elasidel-Mod/wiki/Pillars)
 
 [**Bosses**](https://github.com/Technotoad64/Elasidel-Mod/wiki/Bosses)
@@ -26,14 +34,6 @@
 [**Crafting Materials**](https://github.com/Technotoad64/Elasidel-Mod/wiki/Crafting-Materials)
 
 [**Heart of the Crypt**](https://github.com/Technotoad64/Elasidel-Mod/wiki/Heart-of-the-Crypt)
-
-[**Placeables**](https://github.com/Technotoad64/Elasidel-Mod/wiki/Placeables)
-
-* **[Blocks](https://github.com/Technotoad64/Elasidel-Mod/wiki/Blocks)**
-
-* **[Furniture](https://github.com/Technotoad64/Elasidel-Mod/wiki/Furniture)**
-
-* **[Plants](https://github.com/Technotoad64/Elasidel-Mod/wiki/Plants)**
 
 [**Vanilla Changes**](https://github.com/Technotoad64/Elasidel-Mod/wiki/Vanilla-changes)
 
