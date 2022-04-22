@@ -205,12 +205,12 @@ While held, pens spawn a projectile that follows the cursor at high speed, deali
 
 | Image  | Name | Effect | Obtaining | Notes |
 | :----: | :--: | ------ | --------- | ----- |
-| ![](https://i.imgur.com/8QQvzJE.png) | **Smudging Stump** | Pencils' and Styli's projectiles "overshoot" the cursor, as if by momentum | 20 [Paper](https://github.com/Technotoad64/Elasidel-Mod/wiki/Crafting-Materials#pre-hardmode) and 10 [Tallow](https://github.com/Technotoad64/Elasidel-Mod/wiki/Crafting-Materials#pre-hardmode) at a Work Bench |  |
-| ![]() | **Inkwell Siphon** | Brushes' trails randomly "drip" ink projectiles | TBD |  |
-| ![]() | **Blotting Roll** | Brushes' lines are horizontally "mirrored" (ЯR) in relation to the player, consuming a total of two times as much ink | 40 [Paper](https://github.com/Technotoad64/Elasidel-Mod/wiki/Crafting-Materials#pre-hardmode) | "Mirrored" projectiles imitate the primary projectiles regardless of line-of-sight, homing properties, or tile collision |
+| ![](https://i.imgur.com/8QQvzJE.png) | **Smudging Stump** | | 20 [Paper](https://github.com/Technotoad64/Elasidel-Mod/wiki/Crafting-Materials#pre-hardmode) at a Work Bench |  |
+| ![]() | **Inkwell** | | TBD |  |
+| ![]() | **Blotting Roll** | Brushes' lines are horizontally "mirrored" (Я\|R) in relation to the player, consuming a total of two times as much ink | 40 [Paper](https://github.com/Technotoad64/Elasidel-Mod/wiki/Crafting-Materials#pre-hardmode) | "Mirrored" projectiles imitate the primary projectiles regardless of line-of-sight, homing properties, or tile collision |
 | ![]() | **Pounce Pot** | TBD | 15 [Coral](https://terraria.gamepedia.com/Coral) |  |
-| ![]() | **Folding-Bone** | Brushes' lines are vertically "reflected" (ⴻ) in relation to the player, consuming a total of two times as much ink | 30 [Bones](https://terraria.gamepedia.com/Bone) | "Reflected" projectiles imitate the primary projectiles regardless of line-of-sight, homing properties, or tile collision |
-| ![]() | **Quarterfold Slip** | Brushes' lines are "reflected and mirrored" (+) in relation to the player, consuming a total of four times as much ink | A Blotting Roll and a Bonefolder at a Tinkerer's Workshop | |
+| ![]() | **Folding-Bone** | Brushes' lines are vertically "reflected" (ⴻ) in relation to the player | 30 [Bones](https://terraria.gamepedia.com/Bone) | "Reflected" projectiles imitate the primary projectiles regardless of line-of-sight, homing properties, or tile collision |
+| ![]() | **Quarterfold Slip** | Brushes' lines are "reflected and mirrored" (⁜) in relation to the player | A Blotting Roll and a Bonefolder at a Tinkerer's Workshop | |
 </details>
 
 ## Armor
