@@ -206,6 +206,7 @@ Unless otherwise stated, crafted inks are made at a [Dye Vat](https://terraria.f
 
 | Image  | Name | Effect | Obtaining | Notes |
 | :----: | :--: | ------ | --------- | ----- |
+| ![]()
 | ![](https://i.imgur.com/8QQvzJE.png) | **Smudging Stump** | | 20 [Paper](https://github.com/Technotoad64/Elasidel-Mod/wiki/Crafting-Materials#pre-hardmode) at a Work Bench |  |
 | ![]() | **Inkwell** | | TBD |  |
 | ![]() | **Blotting Roll** | Brushes' lines are horizontally "mirrored" (Я\|R) in relation to the player, consuming a total of two times as much ink | 40 [Paper](https://github.com/Technotoad64/Elasidel-Mod/wiki/Crafting-Materials#pre-hardmode) | "Mirrored" projectiles imitate the primary projectiles regardless of line-of-sight, homing properties, or tile collision |
