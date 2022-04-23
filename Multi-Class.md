@@ -6,22 +6,6 @@
 | ![]() | **Cool Potion** | Reduces damage from heat-themed enemies (anything that can inflict [On Fire!](https://terraria.gamepedia.com/On_Fire!), as well as [Hellbats](https://terraria.gamepedia.com/Hellbat), [Lava Slimes](https://terraria.gamepedia.com/Lava_Slime), and [Lava Bats](https://terraria.gamepedia.com/Lava_Bat)) by 30% | A [Bottled Water](https://terraria.gamepedia.com/Bottled_Water), a [Waterleaf](https://terraria.gamepedia.com/Waterleaf), and a [Cactus](https://terraria.gamepedia.com/Cactus#Cactus_item) at a [Placed Bottle](https://terraria.gamepedia.com/Placed_Bottle) or [Alchemy Table](https://terraria.gamepedia.com/Alchemy_Table) | [Cool](https://github.com/Technotoad64/Elasidel-Mod/wiki/Buffs-and-Debuffs#buffs-from-potions) |
 </details>
 
-## Grappling Hooks
-<details>
-
-| Image | Name | Obtaining | 
-| :---: | :--: | --------- | 
-| ![](https://i.imgur.com/1osq7dU.png) | **Pyrope Hook** | 15 Pyrope at a [Pre-Hardmode Anvil](https://terraria.fandom.com/wiki/Pre-Hardmode_Anvils) | 
-| ![](https://i.imgur.com/347IgLW.png) | **Kyanite Hook** | 15 Kyanite at a [Pre-Hardmode Anvil](https://terraria.fandom.com/wiki/Pre-Hardmode_Anvils) | 
-| ![](https://i.imgur.com/qoSMf4r.png) | **Grandidierite Hook** | 15 Grandidierite at a [Pre-Hardmode Anvil](https://terraria.fandom.com/wiki/Pre-Hardmode_Anvils) | 
-| ![](https://i.imgur.com/7QdAtp3.png) | **Tsavorite Hook** | 15 Tsavorite at a [Pre-Hardmode Anvil](https://terraria.fandom.com/wiki/Pre-Hardmode_Anvils) | 
-| ![](https://i.imgur.com/B4WqFxa.png) | **Aquamarine Hook** | 15 Aquamarine at a [Pre-Hardmode Anvil](https://terraria.fandom.com/wiki/Pre-Hardmode_Anvils) | 
-| ![](https://i.imgur.com/L2xylpl.png) | **Spinel Hook** | 15 Spinel at a [Pre-Hardmode Anvil](https://terraria.fandom.com/wiki/Pre-Hardmode_Anvils) | 
-| ![](https://i.imgur.com/5raUnYv.png) | **Citrine Hook** | 15 Citrine at a [Pre-Hardmode Anvil](https://terraria.fandom.com/wiki/Pre-Hardmode_Anvils) | 
-| ![](https://i.imgur.com/lB9fsMG.png) | **Larimar Hook** | 15 Larimar at a [Pre-Hardmode Anvil](https://terraria.fandom.com/wiki/Pre-Hardmode_Anvils) | 
-| ![](https://i.imgur.com/vvFk0io.png) | **Jet Hook** | 15 Jet at a [Pre-Hardmode Anvil](https://terraria.fandom.com/wiki/Pre-Hardmode_Anvils) | 
-</details>
-
 ## Accessories
 <details>
 
@@ -30,6 +14,7 @@
 
 | Image  | Worn | Name | Obtaining | Effects | Notes |
 | :----: | :--: | :--: | --------- | ------- | ----- |
+| ![](https://i.imgur.com/1osq7dU.png) ![](https://i.imgur.com/347IgLW.png) ![](https://i.imgur.com/qoSMf4r.png) ![](https://i.imgur.com/7QdAtp3.png) ![](https://i.imgur.com/B4WqFxa.png) ![](https://i.imgur.com/L2xylpl.png) ![](https://i.imgur.com/5raUnYv.png) ![](https://i.imgur.com/lB9fsMG.png) ![](https://i.imgur.com/vvFk0io.png) | **Pyrope Hook** | 15 of the matching gem at an [Anvil](https://terraria.fandom.com/wiki/Pre-Hardmode_Anvils) | 
 | ![Amethyst Band](https://i.imgur.com/1ifLwlQ.png) ![Pyrope Band](https://i.imgur.com/1maQXSX.png) ![Topaz Band](https://i.imgur.com/PnqbyoS.png) ![Kyanite Band](https://i.imgur.com/o8lW7EW.png) ![Grandidierite Band](https://i.imgur.com/PWt1QzU.png) ![Tsavorite Band](https://i.imgur.com/OBtTeW4.png) ![Sapphire Band](https://i.imgur.com/zuPYgb2.png) ![Aquamarine Band](https://i.imgur.com/wJR5uyT.png) ![Emerald Band](https://i.imgur.com/985VZcP.png) ![Spinel Band](https://i.imgur.com/lezzDGC.png) ![Ruby Band](https://i.imgur.com/vjVZrGa.png) ![Citrine Band](https://i.imgur.com/8LUHpao.png) ![Diamond Band](https://i.imgur.com/A2jFGwA.png) ![Jet Band](https://i.imgur.com/E2WTH7c.png) ![Amber Band](https://i.imgur.com/SvJlS0r.png) ![Larimar Band](https://i.imgur.com/igxdUIt.png) | (not visible) | **Gem Bands** | • 2 Defense <br> • +2 Damage <br> • +20 Mana | 1 each of the matching gem and metal bar at an Anvil | |
 | ![]() | ![]() | **Heavy Horseshoe** | • 2 Defense <br> • Negates fall damage <br> • Grants immunity to fire blocks <br> • Provides normal movement underwater and in Space | [Obsidian Horseshoe](https://terraria.gamepedia.com/Obsidian_Horseshoe) and 5 [Iron](https://terraria.gamepedia.com/Iron_Bar)/[Lead](https://terraria.gamepedia.com/Lead_Bar) Bars at a Tinkerer's Workshop | |
 | ![]() | ![]() | **Spiked Choker** | • Increases armor penetration by 5 <br> • Allows the ability to climb walls | [Shark Tooth Necklace](https://terraria.gamepedia.com/Shark_Tooth_Necklace), and [Tiger Climbing Gear](https://terraria.gamepedia.com/Tiger_Climbing_Gear) at a Tinkerer's Workshop | |
