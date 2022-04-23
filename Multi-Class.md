@@ -44,11 +44,21 @@
 ## Armor
 <details>
 
-| Image | Name | Obtaining | Effects |
-| :---: | :--: | :-------- | :------ |
+### Single-Piece
+<details>
+
+| Image  | Worn | Name | Obtaining | Effects |
+| :----: | :--: | :--: | --------- | ------- |
 | ![]() | ![]() | **Magnifying Goggles** | • [Goggles](https://terraria.gamepedia.com/Goggles) <br> • [Binoculars](https://terraria.gamepedia.com/Binoculars) <br> at a Tinkerer's Workshop | • 1 Defense <br> • Increase view range by holding right-click |
 | ![]() | ![]() | **Recon Helmet** | Magnifying Goggles and [Ultrabright Helmet](https://terraria.fandom.com/wiki/Ultrabright_Helmet) at a Tinkerer's Workshop | • 5 Defense <br> • Increase view range by holding right-click <br> • Increased night vision |
-| ![Mushroom Princess Crown](https://i.imgur.com/3gjY518.png) | ![]() | **Mushroom Princess Crown** | [Mushroom Cap](https://terraria.gamepedia.com/Mushroom_Cap) and [Gold Crown](https://terraria.gamepedia.com/Gold_Crown)/[Platinum Crown](https://terraria.gamepedia.com/Platinum_Crown) at a [Pre-Hardmode Anvil](https://terraria.gamepedia.com/Pre-Hardmode_Anvils) | Sets gender to female (works in vanity slot, reverts when removed) |
+| ![Mushroom Princess Crown](https://i.imgur.com/3gjY518.png) | ![]() | **Mushroom Princess Crown** | [Mushroom Cap](https://terraria.gamepedia.com/Mushroom_Cap) and [Gold Crown](https://terraria.gamepedia.com/Gold_Crown)/[Platinum Crown](https://terraria.gamepedia.com/Platinum_Crown) at a [Pre-Hardmode Anvil](https://terraria.gamepedia.com/Pre-Hardmode_Anvils) | • Reverses gender <br> • -10% shop prices |
+</details>
+
+### Sets
+<details>
+
+| Image | Name | Obtaining | Effects |
+| :---: | :--: | :-------- | :------ |
 | ![](https://i.imgur.com/kjXurbK.png) ![](https://i.imgur.com/WuhCfAX.png) | **Taupewood Armor** <br> (Set Bonus) | 75 total [Taupewood](https://github.com/Technotoad64/Elasidel-Mod/wiki/Crafting-Materials#pre-boss) at a [Work Bench](https://terraria.gamepedia.com/Work_Benches) | 1 Defense |
 | ![](https://i.imgur.com/St4F3Kv.png) | **Taupewood Helmet** | 20 [Taupewood](https://github.com/Technotoad64/Elasidel-Mod/wiki/Crafting-Materials#pre-boss) at a [Work Bench](https://terraria.gamepedia.com/Work_Benches) | 1 Defense |
 | ![](https://i.imgur.com/4CnggOh.png) | **Taupewood Breastplate** | 30 [Taupewood](https://github.com/Technotoad64/Elasidel-Mod/wiki/Crafting-Materials#pre-boss) at a [Work Bench](https://terraria.gamepedia.com/Work_Benches) | 2 Defense |
