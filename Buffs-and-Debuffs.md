@@ -13,99 +13,33 @@ Below is the list of all buffs and debuffs added in the Elasidel mod.
 | ![]()  | **Marksmanship** | Projectile velocity and damage from bullet-consuming ranged weapons is increased by 20% | _20% increased bullet speed and damage_ | [Marksmanship Potion](https://github.com/Technotoad64/Elasidel-Mod/wiki/Other-Classes#potions)
 </details>
 
-### From [Flasks](https://github.com/Technotoad64/Elasidel-Mod/wiki/Other-Classes#flasks)
-<details>
-
-| Icon | Name | Debuff Applied | Tooltip | Flask Name |
-| :--: | :--: | -------------- | :-----: | ----------- |
-| ![](https://i.imgur.com/JJslCnE.png)  | **Weapon Imbue Distilled Water** | Bane of the Dry | _Melee attacks apply Bane of the Dry_ | Flask of Distilled Water |
-| ![](https://i.imgur.com/OV0sT87.png)  | **Weapon Imbue Desiccant** | Bane of Moisture | _Melee attacks apply Bane of Moisture_ | Flask of Desiccant |
-| ![](https://i.imgur.com/OYIKjsw.png)  | **Weapon Imbue Thermite** | Bane of Cold | _Melee attacks apply Bane of Cold_ | Flask of Thermite |
-| ![](https://i.imgur.com/q3XZg5U.png)  | **Weapon Imbue Allicin** | Bane of Disease | _Melee attacks apply Bane of Disease_ | Flask of Allicin |
-| ![](https://i.imgur.com/CzuIcFM.png)  | **Weapon Imbue Ferrous Sulfate** | Bane of Blood | _Melee attacks apply Bane of Blood_ | Flask of Ferrous Sulfate |
-| ![](https://i.imgur.com/Srca70A.png)  | **Weapon Imbue Diatoms** | Bane of Arthropods | _Melee attacks apply Bane of Arthropods_ | Flask of Diatoms |
-| ![](https://i.imgur.com/2QVb4LM.png)  | **Weapon Imbue Liquid Air** | Bane of Heat | _Melee attacks apply Bane of Heat_ | Flask of Liquid Air |
-| ![](https://i.imgur.com/1wltdYf.png)  | **Weapon Imbue Hydrochloric Acid** | Bane of Ancients | _Melee attacks apply Bane of Ancients_ | Flask of Hydrochloric Acid |
-| ![](https://i.imgur.com/9JTIYx3.png)  | **Weapon Imbue Himalayan Salt** | Bane of the Otherworldly | _Melee attacks apply Bane of the Otherworldly_| Flask of Himalayan Salt |
-</details>
-
 ### From Hermeticist [Wands](https://github.com/Technotoad64/Elasidel-Mod/wiki/Hermeticist-class#wands)
 <details>
 
 | Icon | Name | Description | Tooltip | Wand Name |
 | :--: | :--: | ----------- | :-----: | :-------: |
 | ![](https://i.imgur.com/2qS3bzA.png)  | **Arbor** | Defense increased by 4 | _Wooden fibers protect you a bit_ | Woodland Wand
-| ![](https://i.imgur.com/cQDvBqa.png)  | **Lesser Skin Seal**  | Immune to [Bleeding](https://terraria.gamepedia.com/Bleeding), Sickly, and [On Fire!](https://terraria.gamepedia.com/On_Fire!) | _Your integumentary system is somewhat protected_ | Violet Tallow Wand
-| ![](https://i.imgur.com/k6RGzbE.png)  | **Lesser Blood Seal**  | Immune to [Bleeding](https://terraria.gamepedia.com/Bleeding), Sickly, and [Poisoned](https://terraria.gamepedia.com/Poisoned) | _Your circulatory system is somewhat protected_ | Scarlet Tallow Wand
-| ![](https://i.imgur.com/f2SEGS6.png)  | **Greater Skin Seal**  | Immune to [Bleeding](https://terraria.gamepedia.com/Bleeding), Sickly, [On Fire!](https://terraria.gamepedia.com/On_Fire!), [Burning](https://terraria.gamepedia.com/Burning), [Cursed Inferno](https://terraria.gamepedia.com/Cursed_Inferno), [Chilled](https://terraria.gamepedia.com/Chilled) and [Frozen](https://terraria.gamepedia.com/Frozen) | _Your integumentary system is totally protected_ | Violet Ivory Wand
-| ![](https://i.imgur.com/1CV07Ri.png)  | **Greater Blood Seal**  | Immune to [Bleeding](https://terraria.gamepedia.com/Bleeding), Sickly, [Poisoned](https://terraria.gamepedia.com/Poisoned), [Venom](https://terraria.gamepedia.com/Venom), [Ichor](https://terraria.gamepedia.com/Ichor_(debuff)), Magnetized, and Mercury Sickness | _Your circulatory system is totally protected_ | Scarlet Ivory Wand
+| ![](https://i.imgur.com/cQDvBqa.png)  | **Lesser Skin Seal**  | Immune to [Bleeding](https://terraria.gamepedia.com/Bleeding) and [On Fire!](https://terraria.gamepedia.com/On_Fire!) | _Your skin is somewhat protected_ | Violet Tallow Wand
+| ![](https://i.imgur.com/k6RGzbE.png)  | **Lesser Blood Seal**  | Immune to [Bleeding](https://terraria.gamepedia.com/Bleeding) and [Poisoned](https://terraria.gamepedia.com/Poisoned) | _Your blood is somewhat protected_ | Scarlet Tallow Wand
+| ![](https://i.imgur.com/f2SEGS6.png)  | **Greater Skin Seal**  | Immune to [Bleeding](https://terraria.gamepedia.com/Bleeding), [On Fire!](https://terraria.gamepedia.com/On_Fire!), [Burning](https://terraria.gamepedia.com/Burning), [Cursed Inferno](https://terraria.gamepedia.com/Cursed_Inferno), [Chilled](https://terraria.gamepedia.com/Chilled) and [Frozen](https://terraria.gamepedia.com/Frozen) | _Your flesh is protected_ | Violet Ivory Wand
+| ![](https://i.imgur.com/1CV07Ri.png)  | **Greater Blood Seal**  | Immune to [Bleeding](https://terraria.gamepedia.com/Bleeding), [Poisoned](https://terraria.gamepedia.com/Poisoned), [Venom](https://terraria.gamepedia.com/Venom) and [Ichor](https://terraria.gamepedia.com/Ichor_(debuff)) | _Your blood is protected_ | Scarlet Ivory Wand
 | ![](https://i.imgur.com/IvMVXJG.png)  | **Solomon's Seal**  | Immune to [Darkness](https://terraria.gamepedia.com/Darkness), [Silenced](https://terraria.gamepedia.com/Silenced), [Cursed](https://terraria.gamepedia.com/Cursed), [Confused](https://terraria.gamepedia.com/Confused), and [Horrified](https://terraria.gamepedia.com/Wall_of_Flesh#Horrified) | _Your mind is protected_ | White Ivory Wand
-| ![](https://i.imgur.com/nFrmyqv.png) | **Yin Current** | 9% reduced damage taken, enemy spawn rate reduced by 9% | _Cool, dark, passive, sustaining..._ | Night's Calm and True Night's Calm
-| ![](https://i.imgur.com/lC8kkpO.png) | **Yang Current** | 9% increased damage dealt, enemy spawn rate increased by 9% | _Warm, bright, active, creative..._ | Day's Ferocity and True Day's Ferocity
-| ![](https://i.imgur.com/C9FzHi8.png) | **Dragon Current** | 9% reduced damage taken, 9% increased damage dealt, [Thorns](https://terraria.gamepedia.com/Thorns_Potion) effect, 3HP/s additional regen | _You are at one with the world..._ | Lung Mei
-| ![]() | **Fishron Scales** | Immune to Salty | _You're beginning to feel just like a Fishron_ | Tidal Wand
-| ![]() | **Fishron Strength** | 8% increased damage dealt and 33% increased movement speed | _The Fishron becomes you!_ | From having Fishron Scales when [Wet](), submerged in liquid, or below 50% max health
-
-</details>
-
-### From Summoner [Staves](https://github.com/Technotoad64/Elasidel-Mod/wiki/Summoner-Class-Expanded#weapons)
-<details>
-
-| Icon | Name | Tooltip | Staff Name |
-| :--: | :--: | :-----: | :--------: |
-| ![]() | **Purple People** |  _The Purple People will fight for you_ | Purple-Noise Populace
-| ![]() | **Demonite Goat** |  _The Demonite Goat will fight for you_ | Unholy Goat Staff
-| ![](https://i.imgur.com/osHzcKr.png) | **Crimtane Goat** |  _The Crimtane Goat will fight for you_ | Bloody Goat Staff
-| ![](https://i.imgur.com/oGjkcC8.png) | **Mahogany Snake** |  _The Mahogany Snake will fight for you_ | Serpent Staff
-| ![]() | ** Lion** |  _The  Lion will fight for you_ | Lion Staff
-| ![]() | **Chimera** |  _The Chimera will fight for you_ | Night's Beast
-| ![](https://i.imgur.com/KmxjP6u.png) | **Shadowflame Apparition** |  _It's spelled correctly!_ | Shadowflame Staff
-| ![](https://i.imgur.com/e6udgQ6.png) | **Unicorn** | _The Unicorn will fight for you_ | Light's Steed
-| ![](https://i.imgur.com/t08MneX.png) | **Winged Unicorn** | _The Unicorn will fight-or-fly for you_ | True Light's Steed
-| ![]() | **Winged Chimera** |  _The Chimera will fight-or-fly for you_ | True Night's Beast
-</details>
-
-### From other sources
-<details>
-
-| Icon | Name | Description | Tooltip | Sources |
-| :--: | :--: | ----------- | :-----: | ------- |
-| ![](https://i.imgur.com/6soi6u0.png)![](https://i.imgur.com/riuTWAy.png)![](https://i.imgur.com/ns5b0b9.png)![](https://i.imgur.com/fSxDMRM.png)![](https://i.imgur.com/nKmiBta.png) | **Divine Escalation** | Increases hermetic damage by 5%, stacking up to 5 times | _Building up divine power_ | From using a Hermetic Wand to attack |
+| ![](https://i.imgur.com/nFrmyqv.png) | **Yin Current** | 9% reduced damage taken, enemy spawn rate reduced by 9% | _Cool, dark, passive, sustaining..._ | Night's Calm 
+| ![](https://i.imgur.com/lC8kkpO.png) | **Yang Current** | 9% increased damage dealt, enemy spawn rate increased by 9% | _Warm, bright, active, creative..._ | Day's Ferocity 
+| ![](https://i.imgur.com/C9FzHi8.png) | **Dragon Current** | 9% reduced damage taken, 9% increased damage dealt, [Thorns](https://terraria.gamepedia.com/Thorns_Potion) effect, 3HP/s additional regen | _At one with the world_ | Lung Mei
+| ![]() | **Fishron Scales** | 8% increased damage dealt <br> 33% increased movement speed <br> can move normally in water | _"I'm beginning to feel like a Fish-ron, Fish-ron"_ | Tidal Wand
 </details>
 </details>
 
 ## Debuffs
 <details>
 
-### Damaging
-<details>
-
-| Icon | Name | Description | Tooltip | Sources | Affects bosses as if |
-| :--: | :--: | ----------- | :-----: | ------- | :------------------: |
-| ![]() | **Caustic Burn** | -2 hp per second, cannot regen hp; -8 additional hp per second if also afflicted with [Bleeding](https://terraria.gamepedia.com/Bleeding) | _Slowly losing life_ | [Snottite](https://github.com/Technotoad64/Elasidel-Mod/wiki/Cavern-Expansion#drapery) | Caustic Burn
-| ![](https://i.imgur.com/dEhSNVH.png) | **Mercury Sickness** | Inflicts 4 damage per second and can stack up to 5 times per enemy (only stacks on player in expert mode) | _Mercury spreads through your veins_ | (Mercurial Pillar enemy, TBA) | Mercury Sickness
-| ![]() | **Bane of Terrarians** | Combination of [Cursed Inferno](https://terraria.gamepedia.com/Cursed_Inferno) and [Cursed](https://terraria.gamepedia.com/Cursed) | _You're coming apart_ | (Fusion Pillar enemy, TBA) | Cursed Inferno
+| Icon | Name | Description | Tooltip | Sources | 
+| :--: | :--: | ----------- | :-----: | ------- | 
+| ![](https://i.imgur.com/RhZH6WJ.png) | **Inverted** | Similar to [Gravitation](https://terraria.gamepedia.com/Gravitation), but gravity stays inverted and can't return to normal until the debuff runs out | _Falling towards the sky_ | [Inverse biome](https://github.com/Technotoad64/Elasidel-Mod/wiki/Inverse) | 
+| ![](https://forums.terraria.org/index.php?attachments/magnetized-png.193705) | **Magnetized** | Combination of [Electrified](https://terraria.gamepedia.com/Electrified) and [Slow](https://terraria.gamepedia.com/Slow) | _Iron is being pulled from your blood_ | (Pulsar Pillar enemy, TBA) | 
 </details>
-
-### Movement
-<details>
-
-| Icon | Name | Description | Tooltip | Sources | Affects bosses as if: |
-| :--: | :--: | ----------- | :-----: | ------- | :-------------------: |
-| ![](https://i.imgur.com/RhZH6WJ.png) | **Inverted** | Similar to [Gravitation](https://terraria.gamepedia.com/Gravitation), but gravity stays inverted and can't return to normal until the debuff runs out | _Falling towards the sky_ | Negative Pen, Van Ghost (expert only) | Nothing
-| ![]()  | **Obsidified** | Combination of [Stoned](https://terraria.gamepedia.com/Stoned) and [On Fire!](https://terraria.gamepedia.com/On_Fire!) | _Enveloped by obsidian_ | Reflective Obsidian Pen | On Fire
-| ![](https://i.imgur.com/OEGeEYD.png)  | **Blinding Blizzard** | Combination of [Chilled](https://terraria.gamepedia.com/Chilled) and [Frostburn](https://terraria.gamepedia.com/Frostburn) | _Enveloped by frost_ | Whiteout | Frostburn
-| ![](https://forums.terraria.org/index.php?attachments/magnetized-png.193705) | **Magnetized** | Combination of [Electrified](https://terraria.gamepedia.com/Electrified) and [Slow](https://terraria.gamepedia.com/Slow) | _Iron is being pulled from your blood_ | (Pulsar Pillar enemy, TBA) | Electrified
-</details>
-
-### Others
-<details>
-
-| Icon | Name | Description | Tooltip | Sources | Affects bosses |
-| :--: | :--: | ----------- | :-----: | ------- | :------------: |
-| ![](https://i.imgur.com/OZSSsPw.png) | **Divine Limitation** | Cannot use hermetic wands to buff players | _Blessings are on cooldown_ | Using a Hermeticist wand to buff a player | No
-| ![](https://i.imgur.com/JXlXKDL.png) | **Bees!** | Any enemy or player that dies with this debuff active will release Bee projectiles | _Infested with Bees!_ | Saccharine Rod | Yes
-| ![](https://i.imgur.com/WIlvjNl.png)  | **Primer**  | Enemies affected take 15% increased damage from Artist weapons | _Vulnerable to Artistic damage_ | Skeletron Primer | Yes
-| ![]()  | **Salty**  | Bane potency reduced to 0 seconds | _Hermeticist weapons can't apply banes_ | Duke Fishron (contact) | No
+| ![](https://i.imgur.com/JXlXKDL.png) | **Bees!** | Any enemy or player that dies with this debuff active will release Bee projectiles | _Infested with Bees!_ | Saccharine Rod | 
+| ![](https://i.imgur.com/WIlvjNl.png)  | **Primer**  | Enemies affected take 15% increased damage from Artist weapons | _Vulnerable to Artistic damage_ | Skeletron Primer | 
 </details>
 </details>
