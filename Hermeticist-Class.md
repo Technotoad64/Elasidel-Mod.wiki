@@ -56,7 +56,7 @@ Candlesticks release damaging particles of fire up from the player. They also su
 
 ### Tokens
 
-Tokens make one enormous attack, centered on the enemy with the highest current health currently alive in the world, doing damage and applying a debuff in the area. Each use of a token costs 100 mana.
+Tokens make one enormous explosion, centered on the enemy with the most health onscreen, doing damage and applying a debuff in the area. Each use of a token costs 100 mana.
 
 <details>
 
