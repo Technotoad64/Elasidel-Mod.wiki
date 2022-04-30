@@ -42,13 +42,14 @@ Candlesticks release damaging particles of fire up from the player. They also su
 
 | Image | Name | Obtaining | Buff | 
 | :---: | :--: | --------- | :--: | 
+| ![]() | **Rushlight** | • 10 of any wood <br> at a [Work Bench](https://terraria.gamepedia.com/Work_Bench) | [Cozy Campfire](https://terraria.fandom.com/wiki/Campfires)
 | ![]() | **Purple Taper** | • 7 [Demonite Bars](https://terraria.gamepedia.com/Demonite_Bar) <br> at an [Anvil](https://terraria.gamepedia.com/Pre-Hardmode_Anvils) | [Skin Seal](https://github.com/Technotoad64/Elasidel-Mod/wiki/Buffs-and-Debuffs#buffs-from-hermeticist-wands)
 | ![]() | **Red Taper** | • 7 [Crimtane Bars](https://terraria.gamepedia.com/Crimtane_Bar) <br> at an [Anvil](https://terraria.gamepedia.com/Pre-Hardmode_Anvils) | [Blood Seal](https://github.com/Technotoad64/Elasidel-Mod/wiki/Buffs-and-Debuffs#buffs-from-hermeticist-wands)
 | ![](https://i.imgur.com/Y7LXZn7.png) | **Agni's Agony** | • 7 [Hellstone Bars](https://terraria.gamepedia.com/Hellstone_Bar) <br> at an Anvil | [Inferno](https://terraria.gamepedia.com/Inferno_Potion) |
 | ![]() | **Violet Taper** | Made with [Shadow Scales](https://terraria.gamepedia.com/Shadow_Scale) at an Anvil | [Skin Seal](https://github.com/Technotoad64/Elasidel-Mod/wiki/Buffs-and-Debuffs#buffs-from-hermeticist-wands)
 | ![]() | **Scarlet Taper** | Made with [Tissue Samples](https://terraria.gamepedia.com/Crimtane_Bar) Anvil | [Blood Seal](https://github.com/Technotoad64/Elasidel-Mod/wiki/Buffs-and-Debuffs#buffs-from-hermeticist-wands)
 | ![]() | **Beeswax Taper** | • 14 [Bee Wax](https://terraria.gamepedia.com/Bee_Wax) <br> at an Anvil | [Honey](https://terraria.fandom.com/wiki/Honey_(buff))
-| ![]() | **Sealing Trikirion** | • Violet Paraffin Taper <br> • Scarlet Paraffin Taper <br> • Ivory Wax Taper <br> • 5 [Souls of Might](https://terraria.gamepedia.com/Soul_of_Might) <br> • 5 [Souls of Sight](https://terraria.gamepedia.com/Soul_of_Sight) • <br> 5 [Souls of Fright](https://terraria.gamepedia.com/Soul_of_Fright) <br> at a Hardmode Anvil | [Greater Skin Seal](https://github.com/Technotoad64/Elasidel-Mod/wiki/Buffs-and-Debuffs#buffs-from-hermeticist-wands) <br> [Greater Blood Seal](https://github.com/Technotoad64/Elasidel-Mod/wiki/Buffs-and-Debuffs#buffs-from-hermeticist-wands) <br> [Solomon's Seal](https://github.com/Technotoad64/Elasidel-Mod/wiki/Buffs-and-Debuffs#buffs-from-hermeticist-wands) |
+| ![]() | **Sealing Trikirion** | • Violet Taper <br> • Scarlet Taper <br> • 5 [Souls of Might](https://terraria.gamepedia.com/Soul_of_Might) <br> • 5 [Souls of Sight](https://terraria.gamepedia.com/Soul_of_Sight) • <br> 5 [Souls of Fright](https://terraria.gamepedia.com/Soul_of_Fright) <br> at a Hardmode Anvil | [Greater Skin Seal](https://github.com/Technotoad64/Elasidel-Mod/wiki/Buffs-and-Debuffs#buffs-from-hermeticist-wands) <br> [Greater Blood Seal](https://github.com/Technotoad64/Elasidel-Mod/wiki/Buffs-and-Debuffs#buffs-from-hermeticist-wands) <br> [Solomon's Seal](https://github.com/Technotoad64/Elasidel-Mod/wiki/Buffs-and-Debuffs#buffs-from-hermeticist-wands) |
 | ![]() | **Night's Calm** | 3 [Titanium Bars](https://terraria.fandom.com/wiki/Titanium_Bar)/[Adamantite Bars](https://terraria.fandom.com/wiki/Adamantite_Bar) <br> 1 [Dark Shard](https://terraria.fandom.com/wiki/Dark_Shard) <br> 1 [Frost Core](https://terraria.fandom.com/wiki/Frost_Core) <br> 1 [Putrid Scent](https://terraria.fandom.com/wiki/Putrid_Scent) at a [Hardmode Anvil](https://terraria.gamepedia.com/Hardmode_Anvils) | [Yin Current](https://github.com/Technotoad64/Elasidel-Mod/wiki/Buffs-and-Debuffs#buffs-from-hermeticist-wands)
 | ![]() | **Day's Fury** | 3 [Hallowed Bars](https://terraria.gamepedia.com/Hallowed_Bar) <br> 1 [Light Shard](https://terraria.gamepedia.com/Light_Shard) <br> [Forbidden Fragment](https://terraria.fandom.com/wiki/Forbidden_Fragment) <br> 1 [Frost Core](https://terraria.fandom.com/wiki/Frost_Core) <br> 1 [Flesh Knuckles](https://terraria.fandom.com/wiki/Flesh_Knuckles) <br> at a [Hardmode Anvil](https://terraria.gamepedia.com/Hardmode_Anvils) | [Yang Current](https://github.com/Technotoad64/Elasidel-Mod/wiki/Buffs-and-Debuffs#buffs-from-hermeticist-wands)
 | ![](https://i.imgur.com/tOVQCiH.png) | **Mei Lung** | • Night's Calm <br> • Day's Ferocity <br> at a [Hardmode Anvil](https://terraria.gamepedia.com/Hardmode_Anvils) | [Dragon Current](https://github.com/Technotoad64/Elasidel-Mod/wiki/Buffs-and-Debuffs#buffs-from-hermeticist-wands) | 
@@ -100,6 +101,18 @@ Tokens make one enormous explosion, centered on the enemy with the most health o
 | ![](https://i.imgur.com/L8yM83g.png) | **Himalayan Payload** | 15 Himalayan Salt |
 | ![](https://i.imgur.com/oz9ojDi.png) | **Somniferum Payload** | 15 Incense of Somniferum |
 </details>
+
+## Accessories
+
+| Image | Name | Obtaining | Effects | 
+| :---: | :--: | --------- | ------- | 
+| ![]() | **Bobèche** | • TBA <br> at an [Anvil](https://terraria.gamepedia.com/Pre-Hardmode_Anvils) | TBA
+| ![]() | **Snuffer** | • TBA <br> at an [Anvil](https://terraria.gamepedia.com/Pre-Hardmode_Anvils) | TBA
+| ![]() | **Candle Cap (Follower)** | • TBA <br> at an [Anvil](https://terraria.gamepedia.com/Pre-Hardmode_Anvils) | TBA
+| ![]() | **Votive Glass** | • TBA <br> at an [Anvil](https://terraria.gamepedia.com/Pre-Hardmode_Anvils) | TBA
+| ![]() | **Wick Trimmer** | • TBA <br> at an [Anvil](https://terraria.gamepedia.com/Pre-Hardmode_Anvils) | TBA
+| ![]() | **Julleuchter** | • TBA <br> at an [Anvil](https://terraria.gamepedia.com/Pre-Hardmode_Anvils) | TBA
+| ![]() | **Hogscraper** | • TBA <br> at an [Anvil](https://terraria.gamepedia.com/Pre-Hardmode_Anvils) | TBA
 
 ## Potions
 <details>
