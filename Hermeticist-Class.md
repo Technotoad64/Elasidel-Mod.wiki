@@ -15,8 +15,8 @@ Sprinklers flick damaging water at enemies. If the user has [Ink](https://github
 
 | Image | Name | Obtaining | Buff | Notes |
 | :---: | :--: | --------- | :--: | ----- |
-| ![](https://i.imgur.com/4UjYpiX.png) | **Starry Sprinkler** | . 20 [Meteorite Bars](https://terraria.gamepedia.com/Meteorite_Bar) <br> . 5 [Fallen Star](https://terraria.gamepedia.com/Fallen_Star) <br> at an [Anvil](https://terraria.gamepedia.com/Pre-Hardmode_Anvils) | [Gravitation](https://terraria.gamepedia.com/Gravitation_Potion) |
-| ![](https://i.imgur.com/wY5GVyY.png) | **Sunny Sprinkler** | . 10 [Feathers](https://terraria.gamepedia.com/Feather) <br> . 5 [Fallen Stars](https://terraria.gamepedia.com/Fallen_Star) <br> at an [Anvil](https://terraria.gamepedia.com/Pre-Hardmode_Anvils) | [Featherfall](https://terraria.gamepedia.com/Featherfall)
+| ![](https://i.imgur.com/4UjYpiX.png) | **Starry Sprinkler** | • 20 [Meteorite Bars](https://terraria.gamepedia.com/Meteorite_Bar) <br> • 5 [Fallen Star](https://terraria.gamepedia.com/Fallen_Star) <br> at an [Anvil](https://terraria.gamepedia.com/Pre-Hardmode_Anvils) | [Gravitation](https://terraria.gamepedia.com/Gravitation_Potion) |
+| ![](https://i.imgur.com/wY5GVyY.png) | **Sunny Sprinkler** | • 10 [Feathers](https://terraria.gamepedia.com/Feather) <br> • 5 [Fallen Stars](https://terraria.gamepedia.com/Fallen_Star) <br> at an [Anvil](https://terraria.gamepedia.com/Pre-Hardmode_Anvils) | [Featherfall](https://terraria.gamepedia.com/Featherfall)
 </details>
 
 ### Fans
@@ -66,12 +66,14 @@ Candlesticks' blessings are miscellaneous buffs, usually curing and preventing d
 </details>
 
 ### Tokens
+
+Tokens make one enormous attack, centered on the enemy with the highest current health currently alive in the world, doing damage and applying a debuff in the area. Each use of a token costs 100 mana.
+
 <details>
 
 | Image | Name | Obtaining | Debuff | 
 | :---: | :--: | --------- | :----: | 
-| ![](https://i.imgur.com/4sbU43X.png) | **Charred Chip** | Made with 2 [Coal](https://terraria.gamepedia.com/Coal) at an [Iron](https://terraria.gamepedia.com/Pre-Hardmode_Anvils)/[Lead](https://terraria.gamepedia.com/Pre-Hardmode_Anvils) [Anvil](https://terraria.gamepedia.com/Pre-Hardmode_Anvils) | [Smoky](https://github.com/Technotoad64/Elasidel-Mod/wiki/Buffs-and-Debuffs#debuffs)
-| ![](https://i.imgur.com/iwbcBqp.png) | **Eggshell Chip** | Made with 100 [Rotten Eggs](https://terraria.gamepedia.com/Rotten_Egg) at an [Iron](https://terraria.gamepedia.com/Pre-Hardmode_Anvils)/[Lead](https://terraria.gamepedia.com/Pre-Hardmode_Anvils) [Anvil](https://terraria.gamepedia.com/Pre-Hardmode_Anvils) | [Stinky](https://terraria.gamepedia.com/Stinky)
+| ![](https://i.imgur.com/4sbU43X.png) | **Charred Chip** | Made with 12 [Coal](https://terraria.gamepedia.com/Coal) at an [Anvil](https://terraria.gamepedia.com/Pre-Hardmode_Anvils) | [On Fire!](https://terraria.gamepedia.com/On_Fire!)
 | ![](https://i.imgur.com/mPguMUg.png) | **Dark Daeva Disk** | Dropped by Shadow Orbs | [Poisoned](https://terraria.gamepedia.com/Poisoned)
 | ![](https://i.imgur.com/tkkGvOa.png) | **Red Daeva Disk** | Dropped by Crimson Hearts | Poisoned](https://terraria.gamepedia.com/Poisoned)
 | ![]() | **Geothermal Token** | Made with 1 [Geyser](https://terraria.gamepedia.com/Geyser) at an [Iron](https://terraria.gamepedia.com/Pre-Hardmode_Anvils)/[Lead](https://terraria.gamepedia.com/Pre-Hardmode_Anvils) [Anvil](https://terraria.gamepedia.com/Pre-Hardmode_Anvils) | [Slow](https://terraria.gamepedia.com/Slow)
@@ -81,8 +83,7 @@ Candlesticks' blessings are miscellaneous buffs, usually curing and preventing d
 | ![]() | **Dark Angra-Mainyu Disk** | Made with a Dark Daeva Rod, 12 [Souls of Night](https://terraria.gamepedia.com/Soul_of_Night), and 16 [Cursed Flames](https://terraria.gamepedia.com/Cursed_Flame) | [Cursed Inferno](https://terraria.gamepedia.com/Cursed_Inferno)
 | ![]() | **Red Angra-Mainyu Disk** | Made with a Dark Daeva Rod, 12 [Souls of Night](https://terraria.gamepedia.com/Soul_of_Night), and 16 [Ichor](https://terraria.gamepedia.com/Ichor) | [Ichor](https://terraria.gamepedia.com/Ichor_(debuff))
 | ![]() | **Amesha-Spenta Disk** | Made with 12 [Souls of Light](https://terraria.gamepedia.com/Soul_of_Light) and 16 [Crystal Shards](https://terraria.gamepedia.com/Crystal_Shards) | [Confused](https://terraria.gamepedia.com/Confused)
-| ![]() | **GOLB Rod** | Made from a Dark/Red Angra-Mainyu Rod and an Undead Rod | [Broken Armor](https://terraria.gamepedia.com/Broken_Armor) |  |
-| ![]() | **Fuel Rod** | Found in Space biome chest in the Dungeon | [Cosmic Rays](https://github.com/Technotoad64/Elasidel-Mod/wiki/Buffs-and-Debuffs#debuffs)
+| ![]() | **Fuel Rod** | Found in Space biome chest in the Dungeon | [Daybroken](https://terraria.fandom.com/wiki/Daybroken)
 </details>
 </details>
 
