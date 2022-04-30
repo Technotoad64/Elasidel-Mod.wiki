@@ -9,7 +9,7 @@ The hermeticist is a multiplayer-oriented support class that focuses on applying
 
 ### Sprinklers
 
-Sprinklers flick damaging water at enemies. If the user has [Ink](https://github.com/Technotoad64/Elasidel-Mod/wiki/Artist-Class) available, they will flick ink instead, consuming ink and applying the user's Artistic damage bonuses in addition to Hermetic damage bonuses.
+Sprinklers flick damaging water from the player to the cursor, arcing heavily down. Sprinklers also summon damaging projectiles from the top of the screen down to cursor. They ignore collision with tiles until they reach the player's height. If the user has [Ink](https://github.com/Technotoad64/Elasidel-Mod/wiki/Artist-Class) available, they will flick ink instead, consuming ink and applying the user's Artistic damage bonuses in addition to Hermetic damage bonuses.
 
 <details>
 
@@ -23,7 +23,7 @@ Sprinklers flick damaging water at enemies. If the user has [Ink](https://github
 
 ### Batons
 
-Batons .
+Batons summon damaging projectiles from end-to-end of the screen, passing through the cursor and the player. They ignore collision with tiles until they reach the player.
 
 <details>
 
@@ -37,7 +37,7 @@ Batons .
 
 ### Candlesticks
 
-Candlesticks' blessings are miscellaneous buffs, usually curing and preventing debuffs or allowing players to apply debuffs.
+Candlesticks release damaging particles of fire up from the player. They also summon damaging projectiles up from the bottom of the screen passing through the cursor. They ignore collision with tiles until they reach the player's height.
 
 <details>
 
