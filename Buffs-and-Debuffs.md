@@ -37,9 +37,6 @@ Below is the list of all buffs and debuffs added in the Elasidel mod.
 | Icon | Name | Description | Tooltip | Sources | 
 | :--: | :--: | ----------- | :-----: | ------- | 
 | ![](https://i.imgur.com/RhZH6WJ.png) | **Inverted** | Similar to [Gravitation](https://terraria.gamepedia.com/Gravitation), but gravity stays inverted and can't return to normal until the debuff runs out | _Falling towards the sky_ | [Inverse biome](https://github.com/Technotoad64/Elasidel-Mod/wiki/Inverse) | 
-| ![](https://forums.terraria.org/index.php?attachments/magnetized-png.193705) | **Magnetized** | Combination of [Electrified](https://terraria.gamepedia.com/Electrified) and [Slow](https://terraria.gamepedia.com/Slow) | _Iron is being pulled from your blood_ | (Pulsar Pillar enemy, TBA) | 
-</details>
 | ![](https://i.imgur.com/JXlXKDL.png) | **Bees!** | Any enemy or player that dies with this debuff active will release Bee projectiles | _Infested with Bees!_ | Saccharine Rod | 
 | ![](https://i.imgur.com/WIlvjNl.png)  | **Primer**  | Enemies affected take 15% increased damage from Artist weapons | _Vulnerable to Artistic damage_ | Skeletron Primer | 
-</details>
 </details>
