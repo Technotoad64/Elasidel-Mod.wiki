@@ -43,4 +43,17 @@
 | Image  | Name | Effect | Obtaining | Buff Name |
 | :----: | :--: | ------ | --------- | :-------: |
 | ![]() | **Flask of Lye** | Melee attacks inflict | A [Bottled Water](https://terraria.gamepedia.com/Bottled_Water) and 1 [Lye](https://github.com/Technotoad64/Elasidel-Mod/wiki/Crafting-Materials#pre-boss-surface) at an [Imbuing Station](https://terraria.gamepedia.com/Imbuing_Station) | [Weapon Imbue Lye](https://github.com/Technotoad64/Elasidel-Mod/wiki/Buffs-and-Debuffs#buffs-from-potions) |
+
+| Icon | Name | Debuff Applied | Tooltip | Flask Name |
+| :--: | :--: | -------------- | :-----: | ----------- |
+| ![](https://i.imgur.com/JJslCnE.png)  | **Weapon Imbue Distilled Water** | Bane of the Dry | _Melee attacks apply Bane of the Dry_ | Flask of Distilled Water |
+| ![](https://i.imgur.com/OV0sT87.png)  | **Weapon Imbue Desiccant** | Bane of Moisture | _Melee attacks apply Bane of Moisture_ | Flask of Desiccant |
+| ![](https://i.imgur.com/OYIKjsw.png)  | **Weapon Imbue Thermite** | Bane of Cold | _Melee attacks apply Bane of Cold_ | Flask of Thermite |
+| ![](https://i.imgur.com/q3XZg5U.png)  | **Weapon Imbue Allicin** | Bane of Disease | _Melee attacks apply Bane of Disease_ | Flask of Allicin |
+| ![](https://i.imgur.com/CzuIcFM.png)  | **Weapon Imbue Ferrous Sulfate** | Bane of Blood | _Melee attacks apply Bane of Blood_ | Flask of Ferrous Sulfate |
+| ![](https://i.imgur.com/Srca70A.png)  | **Weapon Imbue Diatoms** | Bane of Arthropods | _Melee attacks apply Bane of Arthropods_ | Flask of Diatoms |
+| ![](https://i.imgur.com/2QVb4LM.png)  | **Weapon Imbue Liquid Air** | Bane of Heat | _Melee attacks apply Bane of Heat_ | Flask of Liquid Air |
+| ![](https://i.imgur.com/1wltdYf.png)  | **Weapon Imbue Hydrochloric Acid** | Bane of Ancients | _Melee attacks apply Bane of Ancients_ | Flask of Hydrochloric Acid |
+| ![](https://i.imgur.com/9JTIYx3.png)  | **Weapon Imbue Himalayan Salt** | Bane of the Otherworldly | _Melee attacks apply Bane of the Otherworldly_| Flask of Himalayan Salt |
+</details>
 </details>
