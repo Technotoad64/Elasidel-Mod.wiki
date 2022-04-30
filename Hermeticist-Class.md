@@ -18,7 +18,6 @@ Sprinklers flick damaging water at enemies. If the user has [Ink](https://github
 | ![](https://i.imgur.com/4UjYpiX.png) | **Starry Sprinkler** | • 20 [Meteorite Bars](https://terraria.gamepedia.com/Meteorite_Bar) <br> • 5 [Fallen Star](https://terraria.gamepedia.com/Fallen_Star) <br> at an [Anvil](https://terraria.gamepedia.com/Pre-Hardmode_Anvils) | [Gravitation](https://terraria.gamepedia.com/Gravitation_Potion) |
 | ![](https://i.imgur.com/wY5GVyY.png) | **Sunny Sprinkler** | • 10 [Feathers](https://terraria.gamepedia.com/Feather) <br> • 5 [Fallen Stars](https://terraria.gamepedia.com/Fallen_Star) <br> at an [Anvil](https://terraria.gamepedia.com/Pre-Hardmode_Anvils) | [Featherfall](https://terraria.gamepedia.com/Featherfall)
 | ![]() | **Gohei Wand** | Made with [Paper](https://github.com/Technotoad64/Elasidel-Mod/wiki/Crafting-Materials) at a [Work Bench](https://terraria.gamepedia.com/Work_Bench) | [Sharpened](https://terraria.fandom.com/wiki/Sharpening_Station) |
-| ![](https://i.imgur.com/UDgZdzC.png) | **Heraldic Wand** | Obtained from [Dungeon Chests](https://terraria.gamepedia.com/Dungeon_Chest) | [Ammo Reservation](https://terraria.gamepedia.com/Ammo_Reservation_Potion)
 | ![]() | **Tidal Aspergillum** | Dropped by Duke Fishron | [Fishron Scales](https://github.com/Technotoad64/Elasidel-Mod/wiki/Buffs-and-Debuffs#buffs-from-hermeticist-wands)
 </details>
 
@@ -31,6 +30,7 @@ Batons .
 | Image | Name | Obtaining | Buff | Notes | 
 | :---: | :--: | --------- | :--: | ----- | 
 | ![](https://i.imgur.com/RbUjkDc.png) | **Woodland Wand** | 10 of any wood at an [Anvil](https://terraria.gamepedia.com/Pre-Hardmode_Anvils) | [Arbor](https://github.com/Technotoad64/Elasidel-Mod/wiki/Buffs-and-Debuffs#buffs-from-hermeticist-wands) |
+| ![](https://i.imgur.com/UDgZdzC.png) | **Heraldic Wand** | Obtained from [Dungeon Chests](https://terraria.gamepedia.com/Dungeon_Chest) | [Ammo Reservation](https://terraria.gamepedia.com/Ammo_Reservation_Potion)
 | ![]() | **Growing Wand** | Made with [Jungle Spores](https://terraria.gamepedia.com/Jungle_Spores) and [Vines](https://terraria.gamepedia.com/Vine) at an [Anvil](https://terraria.gamepedia.com/Pre-Hardmode_Anvils) | [Magic Power](https://terraria.gamepedia.com/Magic_Power_Potion) | 
 | ![]() | **Night's Calm** | TBA | [Yin Current](https://github.com/Technotoad64/Elasidel-Mod/wiki/Buffs-and-Debuffs#buffs-from-hermeticist-wands)
 </details>
