@@ -1,71 +1,53 @@
-**Rods**: 
+## Overview
 
-* Ritual: click and hold anywhere to perform a continuous attack, releasing projectiles that move away from the player. During this, the user receives a stack of [Divine Escalation](https://github.com/Technotoad64/Elasidel-Mod/wiki/Buffs-and-Debuffs#buffs) every second, increasing hermetic damage by 5%, stacking up to 5 times. 
-
-* Blessing: right click to spawn a projectile at the cursor's location. This projectile homes in on the nearest player (including the one that fired it), ignoring tiles, and applies a buff. This gives the user [Divine Limitation](https://github.com/Technotoad64/Elasidel-Mod/wiki/Buffs-and-Debuffs#debuffs), a debuff that prevents them from blessing any players until it runs out, effectively putting all blessings on cooldown.
-
-The bane that hermetic weapons apply depends on which payload the player is using, prioritized like [ammunition](https://terraria.gamepedia.com/Ammunition). Payloads aren't consumed, but hermetic weapons don't work without at least one compatible one in the inventory.
-
-### Stats
-
-* Potency: how long an applied effect lasts, in seconds. Some weapons' potency is negative, meaning that the effect cannot be applied without a high enough potency bonus.
-
-* Impurity: how long you are afflicted with Divine Limitation upon spawning a Blessing, in seconds. 
+**Blessing:** Right click with any Hermetic weapon to spawn a projectile at the cursor's location. This projectile homes in on the nearest player (including the one that fired it), ignoring tiles, and applies a buff on contact.
 
 ## Weapons
 <details>
 
-### Wands
-<details>
+### Sprinklers
 
-#### Aspergillums
-
-Aspergillums' Blessings are usually mobility-based buffs.
+Sprinklers flick damaging water at enemies. If the user has [Ink](https://github.com/Technotoad64/Elasidel-Mod/wiki/Artist-Class) available, they will flick ink instead, consuming ink, but applying the user's Artistic damage bonuses in addition to Hermetic damage bonuses.
 
 <details>
 
-| Image | Name | Obtaining | Buff | Notes | Ritual | Projectile | Potency | Impurity |
-| :---: | :--: | --------- | :--: | ----- | :----: | :--------: | :-----: | :------: |
-| ![](https://i.imgur.com/4UjYpiX.png) | **Starry Sky Wand** | Made with 20 [Meteorite Bars](https://terraria.gamepedia.com/Meteorite_Bar) and 5 [Fallen Star](https://terraria.gamepedia.com/Fallen_Star)s at an [Iron](https://terraria.gamepedia.com/Pre-Hardmode_Anvils)/[Lead](https://terraria.gamepedia.com/Pre-Hardmode_Anvils) [Anvil](https://terraria.gamepedia.com/Pre-Hardmode_Anvils) | [Gravitation](https://terraria.gamepedia.com/Gravitation_Potion) |  | ![](https://i.imgur.com/C3ZNeDM.gif)
-| ![](https://i.imgur.com/wY5GVyY.png) | **Sunny Sky Wand** | Made with 10 [Feathers](https://terraria.gamepedia.com/Feather) and 5 [Fallen Stars](https://terraria.gamepedia.com/Fallen_Star) at an [Iron](https://terraria.gamepedia.com/Pre-Hardmode_Anvils)/[Lead](https://terraria.gamepedia.com/Pre-Hardmode_Anvils) [Anvil](https://terraria.gamepedia.com/Pre-Hardmode_Anvils) | [Featherfall](https://terraria.gamepedia.com/Featherfall)
-| ![](https://i.imgur.com/UDgZdzC.png) | **Heraldic Wand** | Obtained from [Dungeon Chests](https://terraria.gamepedia.com/Dungeon_Chest) | [Ammo Reservation](https://terraria.gamepedia.com/Ammo_Reservation_Potion)
-| ![]() | **Night's Calm** | An Evil-/Blood-Sealing Wand, Growing Wand, Heraldic Wand, and Agnian Wand at a Demon/Crimson Altar | [Yin Current](https://github.com/Technotoad64/Elasidel-Mod/wiki/Buffs-and-Debuffs#buffs-from-hermeticist-wands)
-| ![]() | **True Night's Calm** | A Night's Calm and a Broken Hero Sword at a [Mythril](https://terraria.gamepedia.com/Hardmode_Anvils)/[Orichalcum](https://terraria.gamepedia.com/Hardmode_Anvils) Anvil | [Yin Current](https://github.com/Technotoad64/Elasidel-Mod/wiki/Buffs-and-Debuffs#buffs-from-hermeticist-wands) | Projectiles home in on enemies
-| ![]() | **Tidal Wand** | Dropped by Duke Fishron | [Fishron Scales](https://github.com/Technotoad64/Elasidel-Mod/wiki/Buffs-and-Debuffs#buffs-from-hermeticist-wands)
+| Image | Name | Obtaining | Buff | Notes |
+| :---: | :--: | --------- | :--: | ----- |
+| ![](https://i.imgur.com/4UjYpiX.png) | **Starry Sprinkler** | . 20 [Meteorite Bars](https://terraria.gamepedia.com/Meteorite_Bar) <br> . 5 [Fallen Star](https://terraria.gamepedia.com/Fallen_Star) <br> at an [Anvil](https://terraria.gamepedia.com/Pre-Hardmode_Anvils) | [Gravitation](https://terraria.gamepedia.com/Gravitation_Potion) |
+| ![](https://i.imgur.com/wY5GVyY.png) | **Sunny Sprinkler** | . 10 [Feathers](https://terraria.gamepedia.com/Feather) <br> . 5 [Fallen Stars](https://terraria.gamepedia.com/Fallen_Star) <br> at an [Anvil](https://terraria.gamepedia.com/Pre-Hardmode_Anvils) | [Featherfall](https://terraria.gamepedia.com/Featherfall)
 </details>
 
-#### Fans
+### Fans
 
 Fans' blessings are offensive buffs.
 
 <details>
 
-| Image | Name | Obtaining | Buff | Notes | Ritual | Projectile | Potency | Impurity |
-| :---: | :--: | --------- | :--: | ----- | :----: | :--------: | :-----: | :------: |
-| ![]() | **Gohei Wand** | Made with [Paper](https://github.com/Technotoad64/Elasidel-Mod/wiki/Crafting-Materials) at a [Work Bench](https://terraria.gamepedia.com/Work_Bench) | [Purity](https://github.com/Technotoad64/Elasidel-Mod/wiki/Buffs-and-Debuffs#buffs-from-potions) | Projectiles apply [Bleeding](https://terraria.gamepedia.com/Bleeding) |
-| ![]() | **Brown Baton** | Sold by Traveling Artist | Focus |
-| ![]() | **L1 XM Refactor** | XX L1 XM Cubes at an [Iron](https://terraria.gamepedia.com/Pre-Hardmode_Anvils)/[Lead](https://terraria.gamepedia.com/Pre-Hardmode_Anvils) [Anvil](https://terraria.gamepedia.com/Pre-Hardmode_Anvils) | 
-| ![]() | **Wind-Waking Wand** | [Forbidden Fragment](https://terraria.gamepedia.com/Forbidden_Fragment), and 8 [Amber](https://terraria.gamepedia.com/Amber)/[Limestone](https://github.com/Technotoad64/Elasidel-Mod/wiki/Crafting-Materials) at a [Mythril](https://terraria.gamepedia.com/Hardmode_Anvils)/[Orichalcum](https://terraria.gamepedia.com/Hardmode_Anvils) Anvil | [Prepare The Woosh!](https://github.com/Technotoad64/Elasidel-Mod/wiki/Buffs-and-Debuffs#buffs-from-other-sources) | | ![](https://i.imgur.com/cqypKjm.gif) |
-| ![](https://i.imgur.com/B2WzrKQ.png) | **Éven-tail** | XX [Runecarved Granite](https://github.com/Technotoad64/Elasidel-Mod/wiki/Crafting-Materials#post-plantera) at a [Hardmode Anvil](https://terraria.gamepedia.com/Hardmode_Anvils) |
-| ![]() | **Abanico Llameante** | XX [Scorching Memorium Bars](https://github.com/Technotoad64/Elasidel-Mod/wiki/Crafting-Materials#post-plantera) at a [Hardmode Anvil](https://terraria.gamepedia.com/Hardmode_Anvils) |
+| Image | Name | Obtaining | Buff | Notes |
+| :---: | :--: | --------- | :--: | ----- |
+| ![]() | **Gohei Wand** | Made with [Paper](https://github.com/Technotoad64/Elasidel-Mod/wiki/Crafting-Materials) at a [Work Bench](https://terraria.gamepedia.com/Work_Bench) | [Sharpened](https://terraria.fandom.com/wiki/Sharpening_Station) | Projectiles apply [Bleeding](https://terraria.gamepedia.com/Bleeding) |
+| ![](https://i.imgur.com/UDgZdzC.png) | **Heraldic Wand** | Obtained from [Dungeon Chests](https://terraria.gamepedia.com/Dungeon_Chest) | [Ammo Reservation](https://terraria.gamepedia.com/Ammo_Reservation_Potion)
+| ![]() | **Night's Calm** | TBA | [Yin Current](https://github.com/Technotoad64/Elasidel-Mod/wiki/Buffs-and-Debuffs#buffs-from-hermeticist-wands)
+| ![]() | **Tidal Aspergillum** | Dropped by Duke Fishron | [Fishron Scales](https://github.com/Technotoad64/Elasidel-Mod/wiki/Buffs-and-Debuffs#buffs-from-hermeticist-wands)
+
 </details>
 
-#### Crystals
+### Batons
 
-Crystals' blessings are defensive buffs.
+Batons' blessings are defensive buffs.
 
 <details>
 
-| Image | Name | Obtaining | Buff | Notes | Ritual | Projectile | Potency | Impurity |
-| :---: | :--: | --------- | :--: | ----- | :----: | :--------: | :-----: | :------: |
-| ![](https://i.imgur.com/RbUjkDc.png) | **Woodland Wand** | Made with [Ligninium Bars](https://github.com/Technotoad64/Elasidel-Mod/wiki/Crafting-Materials) at an [Iron](https://terraria.gamepedia.com/Pre-Hardmode_Anvils)/[Lead](https://terraria.gamepedia.com/Pre-Hardmode_Anvils) [Anvil](https://terraria.gamepedia.com/Pre-Hardmode_Anvils) | [Arbor](https://github.com/Technotoad64/Elasidel-Mod/wiki/Buffs-and-Debuffs#buffs-from-hermeticist-wands)
+| Image | Name | Obtaining | Buff | Notes | 
+| :---: | :--: | --------- | :--: | ----- | 
+| ![](https://i.imgur.com/RbUjkDc.png) | **Woodland Wand** | 10 of any wood at an [Anvil](https://terraria.gamepedia.com/Pre-Hardmode_Anvils) | [Arbor](https://github.com/Technotoad64/Elasidel-Mod/wiki/Buffs-and-Debuffs#buffs-from-hermeticist-wands) |
 | ![]() | **Growing Wand** | Made with [Jungle Spores](https://terraria.gamepedia.com/Jungle_Spores) and [Vines](https://terraria.gamepedia.com/Vine) at an [Iron](https://terraria.gamepedia.com/Pre-Hardmode_Anvils)/[Lead](https://terraria.gamepedia.com/Pre-Hardmode_Anvils) [Anvil](https://terraria.gamepedia.com/Pre-Hardmode_Anvils) | [Magic Power](https://terraria.gamepedia.com/Magic_Power_Potion) | 
-| ![](https://i.imgur.com/tOVQCiH.png) | **Lung Mei** | A True Night's Calm and a True Day's Ferocity at a [Mythril](https://terraria.gamepedia.com/Hardmode_Anvils)/[Orichalcum](https://terraria.gamepedia.com/Hardmode_Anvils) Anvil | [Dragon Current](https://github.com/Technotoad64/Elasidel-Mod/wiki/Buffs-and-Debuffs#buffs-from-hermeticist-wands) | Projectiles home in on enemies
+| ![](https://i.imgur.com/tOVQCiH.png) | **Mei Lung** | A True Night's Calm and a True Day's Ferocity at a [Mythril](https://terraria.gamepedia.com/Hardmode_Anvils)/[Orichalcum](https://terraria.gamepedia.com/Hardmode_Anvils) Anvil | [Dragon Current](https://github.com/Technotoad64/Elasidel-Mod/wiki/Buffs-and-Debuffs#buffs-from-hermeticist-wands) | Projectiles home in on enemies
 </details>
 
-#### Candles
+### Candlesticks
 
-Candles' blessings are miscellaneous buffs, usually curing and preventing debuffs or allowing players to apply debuffs.
+Candlesticks' blessings are miscellaneous buffs, usually curing and preventing debuffs or allowing players to apply debuffs.
 
 <details>
 
@@ -78,9 +60,7 @@ Candles' blessings are miscellaneous buffs, usually curing and preventing debuff
 | ![]() | **Scarlet Paraffin Taper** | Made with [Tissue Samples](https://terraria.gamepedia.com/Crimtane_Bar) and [Paraffin](https://github.com/Technotoad64/Elasidel-Mod/wiki/Crafting-Materials#post-boss) at an [Iron](https://terraria.gamepedia.com/Pre-Hardmode_Anvils)/[Lead](https://terraria.gamepedia.com/Pre-Hardmode_Anvils) Anvil | [Greater Blood Seal](https://github.com/Technotoad64/Elasidel-Mod/wiki/Buffs-and-Debuffs#buffs-from-hermeticist-wands)
 | ![]() | **Ivory Wax Taper** | Made with [Eldritch Ivory](https://github.com/Technotoad64/Elasidel-Mod/wiki/Crafting-Materials) and [Bee Wax](https://terraria.gamepedia.com/Bee_Wax) at an [Iron](https://terraria.gamepedia.com/Pre-Hardmode_Anvils)/[Lead](https://terraria.gamepedia.com/Pre-Hardmode_Anvils) Anvil | [Solomon's Seal](https://github.com/Technotoad64/Elasidel-Mod/wiki/Buffs-and-Debuffs#buffs-from-hermeticist-wands)
 | ![]() | **Sealing Trikirion** | Made with a Violet Paraffin Taper, Scarlet Paraffin Taper, Ivory Wax Taper, 5 [Souls of Might](https://terraria.gamepedia.com/Soul_of_Might), 5 [Souls of Sight](https://terraria.gamepedia.com/Soul_of_Sight), and 5 [Souls of Fright](https://terraria.gamepedia.com/Soul_of_Fright) | [Greater Skin Seal](https://github.com/Technotoad64/Elasidel-Mod/wiki/Buffs-and-Debuffs#buffs-from-hermeticist-wands), [Greater Blood Seal](https://github.com/Technotoad64/Elasidel-Mod/wiki/Buffs-and-Debuffs#buffs-from-hermeticist-wands), or [Solomon's Seal](https://github.com/Technotoad64/Elasidel-Mod/wiki/Buffs-and-Debuffs#buffs-from-hermeticist-wands) | Press [F] (can be rebound) to switch between which of the three will be applied |
-| ![]() | **Day's Ferocity** | 11 [Hallowed Bars](https://terraria.gamepedia.com/Hallowed_Bar) at a [Mythril](https://terraria.gamepedia.com/Hardmode_Anvils)/[Orichalcum](https://terraria.gamepedia.com/Hardmode_Anvils) Anvil | [Yang Current](https://github.com/Technotoad64/Elasidel-Mod/wiki/Buffs-and-Debuffs#buffs-from-hermeticist-wands)
-| ![]() | **Hearthfire Wand** | Dropped by [Hestia](https://github.com/Technotoad64/Elasidel-Mod/wiki/Olympian-Invasion) | Cozy Hearth |
-| ![]() | **True Day's Ferocity** | A Day's Ferocity and a Broken Hero Sword at a [Mythril](https://terraria.gamepedia.com/Hardmode_Anvils)/[Orichalcum](https://terraria.gamepedia.com/Hardmode_Anvils) Anvil | [Yang Current](https://github.com/Technotoad64/Elasidel-Mod/wiki/Buffs-and-Debuffs#buffs-from-hermeticist-wands) | Projectiles home in on enemies
+| ![]() | **Day's Fury** | 11 [Hallowed Bars](https://terraria.gamepedia.com/Hallowed_Bar) at a [Mythril](https://terraria.gamepedia.com/Hardmode_Anvils)/[Orichalcum](https://terraria.gamepedia.com/Hardmode_Anvils) Anvil | [Yang Current](https://github.com/Technotoad64/Elasidel-Mod/wiki/Buffs-and-Debuffs#buffs-from-hermeticist-wands)
 </details>
 </details>
 
@@ -102,7 +82,7 @@ Candles' blessings are miscellaneous buffs, usually curing and preventing debuff
 | ![]() | **Red Angra-Mainyu Disk** | Made with a Dark Daeva Rod, 12 [Souls of Night](https://terraria.gamepedia.com/Soul_of_Night), and 16 [Ichor](https://terraria.gamepedia.com/Ichor) | [Ichor](https://terraria.gamepedia.com/Ichor_(debuff))
 | ![]() | **Amesha-Spenta Disk** | Made with 12 [Souls of Light](https://terraria.gamepedia.com/Soul_of_Light) and 16 [Crystal Shards](https://terraria.gamepedia.com/Crystal_Shards) | [Confused](https://terraria.gamepedia.com/Confused)
 | ![]() | **GOLB Rod** | Made from a Dark/Red Angra-Mainyu Rod and an Undead Rod | [Broken Armor](https://terraria.gamepedia.com/Broken_Armor) |  |
-| ![]() | **Nuclear Rod** | Found in Space biome chest in the Dungeon | [Cosmic Rays](https://github.com/Technotoad64/Elasidel-Mod/wiki/Buffs-and-Debuffs#debuffs)
+| ![]() | **Fuel Rod** | Found in Space biome chest in the Dungeon | [Cosmic Rays](https://github.com/Technotoad64/Elasidel-Mod/wiki/Buffs-and-Debuffs#debuffs)
 </details>
 </details>
 
