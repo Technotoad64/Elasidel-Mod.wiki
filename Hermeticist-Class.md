@@ -1,5 +1,7 @@
 ## Overview
 
+The hermeticist is a multiplayer-oriented support class that focuses on applying buffs and debuffs, but it can still function on its own by buffing itself to make up for its frailty and low damage. Damage dealt by the hermeticist class's weapons is called "hermetic damage".
+
 **Blessing:** Right click with any Hermetic weapon to spawn a projectile at the cursor's location. This projectile homes in on the nearest player (including the one that fired it), ignoring tiles, and applies a buff on contact.
 
 ## Weapons
@@ -61,7 +63,6 @@ Candlesticks' blessings are miscellaneous buffs, usually curing and preventing d
 | ![]() | **Ivory Wax Taper** | Made with [Eldritch Ivory](https://github.com/Technotoad64/Elasidel-Mod/wiki/Crafting-Materials) and [Bee Wax](https://terraria.gamepedia.com/Bee_Wax) at an [Iron](https://terraria.gamepedia.com/Pre-Hardmode_Anvils)/[Lead](https://terraria.gamepedia.com/Pre-Hardmode_Anvils) Anvil | [Solomon's Seal](https://github.com/Technotoad64/Elasidel-Mod/wiki/Buffs-and-Debuffs#buffs-from-hermeticist-wands)
 | ![]() | **Sealing Trikirion** | Made with a Violet Paraffin Taper, Scarlet Paraffin Taper, Ivory Wax Taper, 5 [Souls of Might](https://terraria.gamepedia.com/Soul_of_Might), 5 [Souls of Sight](https://terraria.gamepedia.com/Soul_of_Sight), and 5 [Souls of Fright](https://terraria.gamepedia.com/Soul_of_Fright) | [Greater Skin Seal](https://github.com/Technotoad64/Elasidel-Mod/wiki/Buffs-and-Debuffs#buffs-from-hermeticist-wands), [Greater Blood Seal](https://github.com/Technotoad64/Elasidel-Mod/wiki/Buffs-and-Debuffs#buffs-from-hermeticist-wands), or [Solomon's Seal](https://github.com/Technotoad64/Elasidel-Mod/wiki/Buffs-and-Debuffs#buffs-from-hermeticist-wands) | Press [F] (can be rebound) to switch between which of the three will be applied |
 | ![]() | **Day's Fury** | 11 [Hallowed Bars](https://terraria.gamepedia.com/Hallowed_Bar) at a [Mythril](https://terraria.gamepedia.com/Hardmode_Anvils)/[Orichalcum](https://terraria.gamepedia.com/Hardmode_Anvils) Anvil | [Yang Current](https://github.com/Technotoad64/Elasidel-Mod/wiki/Buffs-and-Debuffs#buffs-from-hermeticist-wands)
-</details>
 </details>
 
 ### Tokens
