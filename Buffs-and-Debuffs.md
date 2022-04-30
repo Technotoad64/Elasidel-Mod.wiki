@@ -7,7 +7,7 @@ Below is the list of all buffs and debuffs added in the Elasidel mod.
 <details>
 
 | Icon | Name | Description | Tooltip | Potion Name |
-| :--: | :--: | ----------- | :-----: | ----------- |
+| :--: | :--: | ----------- | ------- | ----------- |
 | ![]()  | **Caffeinated** | Increases critical strike chance by 2% and movement speed by 10%, but reduces defense by 4 | _Increased speed and crit chance, lowered defense_ | [Coffee](https://github.com/Technotoad64/Elasidel-Mod/wiki/Other-Classes#potions)
 | ![]()  | **Cool** | Reduces damage from heat-themed enemies (anything that can inflict [On Fire!](https://terraria.gamepedia.com/On_Fire!), as well as [Hellbats](https://terraria.gamepedia.com/Hellbat), [Lava Slimes](https://terraria.gamepedia.com/Lava_Slime), and [Lava Bats](https://terraria.gamepedia.com/Lava_Bat)) by 30% | _Reduced damage from heat sources_ | [Cool Potion](https://github.com/Technotoad64/Elasidel-Mod/wiki/Other-Classes#potions)
 | ![]()  | **Marksmanship** | Projectile velocity and damage from bullet-consuming ranged weapons is increased by 20% | _20% increased bullet speed and damage_ | [Marksmanship Potion](https://github.com/Technotoad64/Elasidel-Mod/wiki/Other-Classes#potions)
@@ -17,7 +17,7 @@ Below is the list of all buffs and debuffs added in the Elasidel mod.
 <details>
 
 | Icon | Name | Description | Tooltip | Wand Name |
-| :--: | :--: | ----------- | :-----: | :-------: |
+| :--: | :--: | ----------- | ------- | --------- |
 | ![](https://i.imgur.com/2qS3bzA.png)  | **Arbor** | Defense increased by 4 | _Wooden fibers protect you a bit_ | Woodland Wand
 | ![](https://i.imgur.com/f2SEGS6.png)  | **Skin Seal**  | Immune to [Bleeding](https://terraria.gamepedia.com/Bleeding), [On Fire!](https://terraria.gamepedia.com/On_Fire!), [Burning](https://terraria.gamepedia.com/Burning), [Cursed Inferno](https://terraria.gamepedia.com/Cursed_Inferno), [Chilled](https://terraria.gamepedia.com/Chilled) and [Frozen](https://terraria.gamepedia.com/Frozen) | _Your flesh is protected_ | Violet Ivory Wand
 | ![](https://i.imgur.com/1CV07Ri.png)  | **Blood Seal**  | Immune to [Bleeding](https://terraria.gamepedia.com/Bleeding), [Poisoned](https://terraria.gamepedia.com/Poisoned), [Venom](https://terraria.gamepedia.com/Venom) and [Ichor](https://terraria.gamepedia.com/Ichor_(debuff)) | _Your blood is protected_ | Scarlet Ivory Wand
@@ -33,7 +33,7 @@ Below is the list of all buffs and debuffs added in the Elasidel mod.
 <details>
 
 | Icon | Name | Description | Tooltip | Sources | 
-| :--: | :--: | ----------- | :-----: | ------- | 
+| :--: | :--: | ----------- | ------- | ------- | 
 | ![](https://i.imgur.com/RhZH6WJ.png) | **Inverted** | Similar to [Gravitation](https://terraria.gamepedia.com/Gravitation), but gravity stays inverted and can't return to normal until the debuff runs out | _Falling towards the sky_ | [Inverse biome](https://github.com/Technotoad64/Elasidel-Mod/wiki/Inverse) | 
 | ![](https://i.imgur.com/JXlXKDL.png) | **Bees!** | Any enemy or player that dies with this debuff active will release Bee projectiles | _Infested with Bees!_ | Saccharine Rod | 
 | ![](https://i.imgur.com/WIlvjNl.png)  | **Primer**  | Enemies affected take 15% increased damage from Artist weapons | _Vulnerable to Artistic damage_ | Skeletron Primer | 
