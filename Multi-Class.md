@@ -14,6 +14,9 @@
 
 | Image  | Worn | Name | Effects | Obtaining |
 | :----: | :--: | :--: | ------- | --------- | 
+| ![]() | ![]() | **Magnifying Goggles** | • [Goggles](https://terraria.gamepedia.com/Goggles) <br> • [Binoculars](https://terraria.gamepedia.com/Binoculars) <br> at a Tinkerer's Workshop | • 1 Defense <br> • Increase view range by holding right-click |
+| ![]() | ![]() | **Recon Helmet** | Magnifying Goggles and [Ultrabright Helmet](https://terraria.fandom.com/wiki/Ultrabright_Helmet) at a Tinkerer's Workshop | • 5 Defense <br> • Increase view range by holding right-click <br> • Increased night vision |
+| ![Mushroom Princess Crown](https://i.imgur.com/3gjY518.png) | ![]() | **Mushroom Princess Crown** | [Mushroom Cap](https://terraria.gamepedia.com/Mushroom_Cap) and [Gold Crown](https://terraria.gamepedia.com/Gold_Crown)/[Platinum Crown](https://terraria.gamepedia.com/Platinum_Crown) at a [Pre-Hardmode Anvil](https://terraria.gamepedia.com/Pre-Hardmode_Anvils) | • Reverses gender <br> • -10% shop prices |
 | ![](https://i.imgur.com/1osq7dU.png) ![](https://i.imgur.com/347IgLW.png) ![](https://i.imgur.com/qoSMf4r.png) <br> ![](https://i.imgur.com/7QdAtp3.png) ![](https://i.imgur.com/B4WqFxa.png) ![](https://i.imgur.com/L2xylpl.png) <br> ![](https://i.imgur.com/5raUnYv.png) ![](https://i.imgur.com/lB9fsMG.png) ![](https://i.imgur.com/vvFk0io.png) | ✕ | **Gem <br> Hooks** | • 25-tile reach <br> • 12 velocity <br> • Single-hook latching | 15 gem <br> at an [Anvil](https://terraria.fandom.com/wiki/Pre-Hardmode_Anvils) | 
 | ![Amethyst Band](https://i.imgur.com/1ifLwlQ.png) ![Pyrope Band](https://i.imgur.com/1maQXSX.png) ![Topaz Band](https://i.imgur.com/PnqbyoS.png) ![Kyanite Band](https://i.imgur.com/o8lW7EW.png) <br> ![Grandidierite Band](https://i.imgur.com/PWt1QzU.png) ![Tsavorite Band](https://i.imgur.com/OBtTeW4.png) ![Sapphire Band](https://i.imgur.com/zuPYgb2.png) ![Aquamarine Band](https://i.imgur.com/wJR5uyT.png) <br> ![Emerald Band](https://i.imgur.com/985VZcP.png) ![Spinel Band](https://i.imgur.com/lezzDGC.png) ![Ruby Band](https://i.imgur.com/vjVZrGa.png) ![Citrine Band](https://i.imgur.com/8LUHpao.png) <br> ![Diamond Band](https://i.imgur.com/A2jFGwA.png) ![Jet Band](https://i.imgur.com/E2WTH7c.png) ![Amber Band](https://i.imgur.com/SvJlS0r.png) ![Larimar Band](https://i.imgur.com/igxdUIt.png) | ✕ | **Gem <br> Bands** | • +2 Defense <br> • +2 Damage <br> • +20 Mana | • 1 gem <br> • 1 metal bar <br> at an Anvil | |
 | ![]() | ✕ | **Heavy <br> Horseshoe** | • +2 Defense <br> • No fall damage <br> • Immune to [Burning](https://terraria.fandom.com/wiki/Burning) <br> • Move normally in water and Space | • [Obsidian Horseshoe](https://terraria.gamepedia.com/Obsidian_Horseshoe) <br> • 5 [Iron](https://terraria.gamepedia.com/Iron_Bar)/[Lead](https://terraria.gamepedia.com/Lead_Bar) Bars <br> at a Tinkerer's Workshop | |
@@ -42,19 +45,6 @@
 </details>
 
 ## Armor
-<details>
-
-### Single-Piece
-<details>
-
-| Image  | Worn | Name | Obtaining | Effects |
-| :----: | :--: | :--: | --------- | ------- |
-| ![]() | ![]() | **Magnifying Goggles** | • [Goggles](https://terraria.gamepedia.com/Goggles) <br> • [Binoculars](https://terraria.gamepedia.com/Binoculars) <br> at a Tinkerer's Workshop | • 1 Defense <br> • Increase view range by holding right-click |
-| ![]() | ![]() | **Recon Helmet** | Magnifying Goggles and [Ultrabright Helmet](https://terraria.fandom.com/wiki/Ultrabright_Helmet) at a Tinkerer's Workshop | • 5 Defense <br> • Increase view range by holding right-click <br> • Increased night vision |
-| ![Mushroom Princess Crown](https://i.imgur.com/3gjY518.png) | ![]() | **Mushroom Princess Crown** | [Mushroom Cap](https://terraria.gamepedia.com/Mushroom_Cap) and [Gold Crown](https://terraria.gamepedia.com/Gold_Crown)/[Platinum Crown](https://terraria.gamepedia.com/Platinum_Crown) at a [Pre-Hardmode Anvil](https://terraria.gamepedia.com/Pre-Hardmode_Anvils) | • Reverses gender <br> • -10% shop prices |
-</details>
-
-### Sets
 <details>
 
 | Image | Name | Obtaining | Effects |
@@ -87,5 +77,4 @@
 | ![](https://i.imgur.com/6I7oclv.png) | **Hallowed Visor** | 12 [Hallowed Bars](https://terraria.gamepedia.com/Hallowed_Bar) at a [Hardmode Anvil](https://terraria.gamepedia.com/Hardmode_Anvils) | 
 | ![](https://i.imgur.com/WQZctfC.png) | **Chlorophyte Armor** <br> (Set Bonus with Visor) | ## [Chlorophyte Bars](https://terraria.gamepedia.com/Chlorophyte_Bar) at a [Hardmode Anvil](https://terraria.gamepedia.com/Hardmode_Anvils) | Summons a powerful leaf crystal to shoot at nearby enemies
 | ![](https://i.imgur.com/3de4Pxa.png) | **Chlorophyte Visor** | 12 [Chlorophyte Bars](https://terraria.gamepedia.com/Chlorophyte_Bar) at a [Hardmode Anvil](https://terraria.gamepedia.com/Hardmode_Anvils) |
-</details>
 </details>
