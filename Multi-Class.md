@@ -3,7 +3,7 @@
 
 | Image  | Name | Effect | Obtaining | Buff Name |
 | :----: | :--: | ------ | --------- | :-------: |
-| ![]() | **Cool Potion** | Reduces damage from heat-themed enemies (anything that can inflict [On Fire!](https://terraria.gamepedia.com/On_Fire!), as well as [Hellbats](https://terraria.gamepedia.com/Hellbat), [Lava Slimes](https://terraria.gamepedia.com/Lava_Slime), and [Lava Bats](https://terraria.gamepedia.com/Lava_Bat)) by 30% | A [Bottled Water](https://terraria.gamepedia.com/Bottled_Water), a [Waterleaf](https://terraria.gamepedia.com/Waterleaf), and a [Cactus](https://terraria.gamepedia.com/Cactus#Cactus_item) at a [Placed Bottle](https://terraria.gamepedia.com/Placed_Bottle) or [Alchemy Table](https://terraria.gamepedia.com/Alchemy_Table) | [Cool](https://github.com/Technotoad64/Elasidel-Mod/wiki/Buffs-and-Debuffs#buffs-from-potions) |
+| ![]() | **Cool Potion** | Reduces damage from heat-themed enemies (anything that can inflict [On Fire!](https://terraria.gamepedia.com/On_Fire!), and also [Hellbats](https://terraria.gamepedia.com/Hellbat), [Lava Slimes](https://terraria.gamepedia.com/Lava_Slime), and [Lava Bats](https://terraria.gamepedia.com/Lava_Bat)) by 30% | • [Bottled Water](https://terraria.gamepedia.com/Bottled_Water) <br> • [Waterleaf](https://terraria.gamepedia.com/Waterleaf) <br> • [Shiverthorn](https://terraria.gamepedia.com/Shiverthorn) <br> at a [Placed Bottle](https://terraria.gamepedia.com/Placed_Bottle) or [Alchemy Table](https://terraria.gamepedia.com/Alchemy_Table) | [Cool](https://github.com/Technotoad64/Elasidel-Mod/wiki/Buffs-and-Debuffs#buffs-from-potions) |
 </details>
 
 ## Accessories
