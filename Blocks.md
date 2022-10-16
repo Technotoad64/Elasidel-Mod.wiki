@@ -15,6 +15,7 @@
 
 | Dropped | Placed | Name | Obtaining | Other |
 | :-----: | :----: | :--: | --------- | ----- |
+| ![]() | ![]() | **Brimstone** | Lowest 1/8 of Caverns, near Underworld | Material |
 </details>
 
 ### Woods
@@ -61,14 +62,10 @@ All Gemspark Blocks are made with 20 [Glass](https://terraria.gamepedia.com/Glas
 | ![]() | [![Placed Jet Gemspark Block](https://i.imgur.com/QgU04tE.png)](https://i.imgur.com/w95QeAF.png) | [![Placed Offline Jet Gemspark Block](https://i.imgur.com/1bXoTiL.png)](https://i.imgur.com/2Hm3Gz6.png) | **Jet Gemspark Block** |
 </details>
 
-### Reagents
-<details>
-
-| Icon | Placed | Name | Obtaining | Other |
-| :--: | :----: | :--: | --------- | ----- |
-| ![](https://i.imgur.com/Jd57zg1.png) | [![](https://i.imgur.com/yji9E2U.png)](https://i.imgur.com/Fcdbvst.png) | **Tallow** | 1 of any critter <br> at a Furnace | • Obeys gravity <br> ![](https://i.imgur.com/sGywgyX.png) <br> • Slippery <br> • Material |
-| ![](https://i.imgur.com/PECFcQj.png) | [![](https://i.imgur.com/Fd8I7BM.png)](https://i.imgur.com/yxeqPat.png) | **Pearl Ash** | • 5 Coal <br> at a water source | • Obeys gravity <br> ![](https://i.imgur.com/QOIs0Oh.png) <br> • Material <br> • Right-click on a sapling to grow it into a tree instantly <br> • *"Fertilizer and precursor to potash lye"* |
+| Dropped | Placed | Name | Obtaining | Other |
+| :-----: | :----: | :--: | --------- | ----- |
+| ![](https://i.imgur.com/9Nkq5sd.png) | [![](https://i.imgur.com/yji9E2U.png)](https://i.imgur.com/Fcdbvst.png) | **Tallow** | 1 of any critter <br> at a Furnace | • Obeys gravity <br> ![](https://i.imgur.com/sGywgyX.png) <br> • Slippery <br> • Material |
+| ![](https://i.imgur.com/o5wCamM.png) | [![](https://i.imgur.com/Fd8I7BM.png)](https://i.imgur.com/yxeqPat.png) | **Pearl Ash** | • 5 Coal <br> at a water source | • Obeys gravity <br> ![](https://i.imgur.com/QOIs0Oh.png) <br> • Material <br> • Right-click on a sapling to grow it into a tree instantly <br> • *"Fertilizer and precursor to potash lye"* |
 | ![](https://i.imgur.com/unLUlNr.png) | [![](https://i.imgur.com/eQVeIuu.png)](https://i.imgur.com/SNxSHrV.png) | **Nitrammite** | • 1 Aqua Fortis <br> • 1 Azane <br> at a bottle <br> Dropped by all bats | • Obeys gravity <br> ![](https://i.imgur.com/f3k2Pvi.png) <br> • Material <br> • Right-click on a sapling to grow it into a tree instantly <br> • *"Fertilizer and precursor to saltpetre"* |
-| ![](https://i.imgur.com/NuyrIKL.png) | [![](https://i.imgur.com/A8JnRKG.png)](https://i.imgur.com/f9Zcpit.png) | **Tar** | 1 Coal at a furnace | • Obeys gravity <br> ![](https://i.imgur.com/tI31hKm.png) <br> • Material <br> • Sticky like honey block <br> Converts to Asphalt after 30 seconds
-</details>
+| ![](https://i.imgur.com/HYn8JWy.png) | [![](https://i.imgur.com/A8JnRKG.png)](https://i.imgur.com/f9Zcpit.png) | **Tar** | 1 Coal at a furnace | • Obeys gravity <br> ![](https://i.imgur.com/tI31hKm.png) <br> • Material <br> • Sticky like honey block <br> Converts to Asphalt after 30 seconds
 </details>
