@@ -6,8 +6,8 @@
 ### Soils
 <details>
 
-| Icon | Placed | Name | Obtaining | Other |
-| :--: | :----: | :--: | --------- | ----- |
+| Dropped | Placed | Name | Obtaining | Other |
+| :-----: | :----: | :--: | --------- | ----- |
 | ![](https://i.imgur.com/oKK9rIa.png) | [![](https://i.imgur.com/B4k3Rf7.png)](https://i.imgur.com/DKFR8HY.png) | **Taupesand** | Found in [Wither](https://github.com/Technotoad64/Elasidel-Mod/wiki/Wither#terrain) |
 | ![](https://i.imgur.com/rLYJCb4.png) | [![](https://i.imgur.com/COXLEr7.png)](https://i.imgur.com/bITykRO.png) | **Carnalstone** | Found in [Carnage](https://github.com/Technotoad64/Elasidel-Mod/wiki/Carnage#terrain) |
 </details>
@@ -15,17 +15,18 @@
 ### Ores
 <details>
 
-| Icon | Placed | Name | Obtaining | Other |
-| :--: | :----: | :--: | --------- | ----- |
+| Dropped | Placed | Name | Obtaining | Other |
+| :-----: | :----: | :--: | --------- | ----- |
 </details>
 
 ### Woods
 <details>
 
-| Icon | Placed | Name | Obtaining | Other |
-| :--: | :----: | :--: | --------- | ----- |
+| Dropped | Placed | Name | Obtaining | Other |
+| :-----: | :----: | :--: | --------- | ----- |
 | ![](https://i.imgur.com/745QHMO.png) | [![](https://i.imgur.com/5R806l6.png)](https://i.imgur.com/ni48QFa.png) | **Taupewood** | Harvested from [Withertrees](https://github.com/Technotoad64/Elasidel-Mod/wiki/Border-Biomes#terrain-2) |
 | ![]() | [![]()]() | **Carnalwood** | Harvested from [Carnagetrees](https://github.com/Technotoad64/Elasidel-Mod/wiki/Carnage#vegetation) | [Material](https://github.com/Technotoad64/Elasidel-Mod/wiki/Crafting-Materials#pre-boss)
+| ![](https://i.imgur.com/hayvAau.png) | [![]()]() | **Pinewood** | Harvested from [Pine trees](https://github.com/Technotoad64/Elasidel-Mod/wiki/Border-Biomes#taiga) | [Material](https://github.com/Technotoad64/Elasidel-Mod/wiki/Crafting-Materials#pre-boss)
 </details>
 </details>
 
