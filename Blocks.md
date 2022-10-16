@@ -57,4 +57,14 @@ All Gemspark Blocks are made with 20 [Glass](https://terraria.gamepedia.com/Glas
 | ![]() | [![Placed Larimar Gemspark Block](https://i.imgur.com/AnuWqqD.png)](https://i.imgur.com/ZgdI3nE.png) | [![Placed Offline Larimar Gemspark Block](https://i.imgur.com/glm3cp0.png)](https://i.imgur.com/ZTrb9iK.png) | **Larimar Gemspark Block** |
 | ![]() | [![Placed Jet Gemspark Block](https://i.imgur.com/QgU04tE.png)](https://i.imgur.com/w95QeAF.png) | [![Placed Offline Jet Gemspark Block](https://i.imgur.com/1bXoTiL.png)](https://i.imgur.com/2Hm3Gz6.png) | **Jet Gemspark Block** |
 </details>
+
+### Reagents
+<details>
+
+| Icon | Placed | Name | Obtaining | Other |
+| :--: | :----: | :--: | --------- | ----- |
+| ![](https://i.imgur.com/Jd57zg1.png) | [![](https://i.imgur.com/yji9E2U.png)](https://i.imgur.com/Fcdbvst.png) | **Tallow** | 1 of any critter <br> at a Furnace | • Obeys gravity <br> ![](https://i.imgur.com/sGywgyX.png) <br> • Slippery <br> • Material |
+| ![](https://i.imgur.com/PECFcQj.png) | [![](https://i.imgur.com/Fd8I7BM.png)](https://i.imgur.com/yxeqPat.png) | **Pearl Ash** | • 5 Coal <br> at a water source | • Obeys gravity <br> ![](https://i.imgur.com/QOIs0Oh.png) <br> • Material <br> • Right-click on a sapling to grow it into a tree instantly <br> • *"Fertilizer and precursor to potash lye"* |
+| ![](https://i.imgur.com/unLUlNr.png) | [![](https://i.imgur.com/eQVeIuu.png)](https://i.imgur.com/SNxSHrV.png) | **Nitrammite** | • 1 Aqua Fortis <br> • 1 Azane <br> at a bottle <br> Dropped by all bats | • Obeys gravity <br> ![](https://i.imgur.com/f3k2Pvi.png) <br> • Material <br> • Right-click on a sapling to grow it into a tree instantly <br> • *"Fertilizer and precursor to saltpetre"* |
+</details>
 </details>
