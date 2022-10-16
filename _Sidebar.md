@@ -15,7 +15,7 @@
 * [**Inverse**](https://github.com/Technotoad64/Elasidel-Mod/wiki/Inverse)
 * [**Celestial Colony**](https://github.com/Technotoad64/Elasidel-Mod/wiki/Celestial-Colony)
 
-[**Placeables**](https://github.com/Technotoad64/Elasidel-Mod/wiki/Placeables)
+**Placeables**
 * **[Blocks](https://github.com/Technotoad64/Elasidel-Mod/wiki/Blocks)**
 * **[Furniture](https://github.com/Technotoad64/Elasidel-Mod/wiki/Furniture)**
 * **[Plants](https://github.com/Technotoad64/Elasidel-Mod/wiki/Plants)**
