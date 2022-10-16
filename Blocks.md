@@ -1,5 +1,3 @@
-## Soils
-
 ## Naturally Found
 <details>
 
@@ -25,8 +23,8 @@
 | Dropped | Placed | Name | Obtaining | Other |
 | :-----: | :----: | :--: | --------- | ----- |
 | ![](https://i.imgur.com/745QHMO.png) | [![](https://i.imgur.com/5R806l6.png)](https://i.imgur.com/ni48QFa.png) | **Taupewood** | Harvested from [Withertrees](https://github.com/Technotoad64/Elasidel-Mod/wiki/Border-Biomes#terrain-2) |
-| ![]() | [![]()]() | **Carnalwood** | Harvested from [Carnagetrees](https://github.com/Technotoad64/Elasidel-Mod/wiki/Carnage#vegetation) | [Material](https://github.com/Technotoad64/Elasidel-Mod/wiki/Crafting-Materials#pre-boss)
-| ![](https://i.imgur.com/hayvAau.png) | [![]()]() | **Pinewood** | Harvested from [Pine trees](https://github.com/Technotoad64/Elasidel-Mod/wiki/Border-Biomes#taiga) | [Material](https://github.com/Technotoad64/Elasidel-Mod/wiki/Crafting-Materials#pre-boss)
+| ![](https://i.imgur.com/cDKaFnb.png) | [![](https://i.imgur.com/kq2BCkz.png)](https://i.imgur.com/WZ9tvsl.png) | **Carnalwood** | Harvested from [Carnagetrees](https://github.com/Technotoad64/Elasidel-Mod/wiki/Carnage#vegetation) | [Material](https://github.com/Technotoad64/Elasidel-Mod/wiki/Crafting-Materials#pre-boss)
+| ![](https://i.imgur.com/hayvAau.png) | [![](https://i.imgur.com/SrIZzq1.png)](https://i.imgur.com/REuvFtj.png) | **Pinewood** | Harvested from [Pine trees](https://github.com/Technotoad64/Elasidel-Mod/wiki/Border-Biomes#taiga) | [Material](https://github.com/Technotoad64/Elasidel-Mod/wiki/Crafting-Materials#pre-boss)
 </details>
 </details>
 
