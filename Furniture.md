@@ -220,7 +220,7 @@ Platforms are 1 tile wide × 1 tile tall. Platforms can be placed anywhere, can 
 
 | Dropped | Placed | Name | Obtaining | Notes |
 | :-----: | :----: | :--: | --------- | ----- |
-| ![](https://i.imgur.com/x7KFPzQ.png) | [![](https://i.imgur.com/EZKGev5.png)](https://i.imgur.com/aXjv8fa.png) | Taupewood Platform | 1 wide × 1 high | 2 from 1 Taupewood [by hand](https://terraria.gamepedia.com/By_Hand)
+| ![](https://i.imgur.com/x7KFPzQ.png) | [![](https://i.imgur.com/EZKGev5.png)](https://i.imgur.com/aXjv8fa.png) | Taupewood Platform | 2 from 1 Taupewood [by hand](https://terraria.gamepedia.com/By_Hand)
 </details>
 
 ### Trap Doors
@@ -280,8 +280,8 @@ The following furniture doesn't fit into any of the previous categories.
 
 Grandfather clocks are 2 tiles wide × 5 tiles tall and tell the time.
 
-| Icon | Placed | Name | Dimensions | Obtaining |
-| :--: | :----: | :--: | :--------: | --------- |
+| Icon | Placed | Name | Obtaining |
+| :--: | :----: | :--: | --------- |
 | ![](https://i.imgur.com/RrKT6Qo.png) | [![](https://i.imgur.com/z5AmY2t.png)](https://i.imgur.com/oiWbc8s.png) | **Taupewood Clock** | 10 Taupewood, 6 [Glass](https://terraria.gamepedia.com/Glass), and 3 [Iron](https://terraria.gamepedia.com/Iron_Bar)/[Lead](https://terraria.gamepedia.com/Lead_Bar) Bars at a [Sawmill](https://terraria.fandom.com/wiki/Sawmill)
 </details>
 
@@ -290,8 +290,8 @@ Grandfather clocks are 2 tiles wide × 5 tiles tall and tell the time.
 
 Cups are 1 tile wide × 1 tiles tall and can be [used as a crafting station](https://terraria.fandom.com/wiki/Bottle_(crafting_station)) when placed on flat furniture.
 
-| Image | Name | Dimensions | Obtaining |
-| :---: | :--: | :--------: | --------- |
+| Image | Name | Obtaining |
+| :---: | :--: | --------- |
 | [![](https://i.imgur.com/9Qql1HL.png)](https://i.imgur.com/9Qql1HL.png) | **Taupewood Cup** | 2 Taupewood at a [Work Bench](https://terraria.gamepedia.com/Work_Bench)
 </details>
 
@@ -300,8 +300,8 @@ Cups are 1 tile wide × 1 tiles tall and can be [used as a crafting station](htt
 
 Kegs are 3 tiles wide × 2 tiles tall and can be [used as a crafting station](https://terraria.fandom.com/wiki/Keg) when placed on any flat surface.
 
-| Icon | Placed | Name | Dimensions | Obtaining |
-| :--: | :----: | :--: | :--------: | --------- |
+| Icon | Placed | Name | Obtaining |
+| :--: | :----: | :--: | --------- |
 | ![](https://i.imgur.com/dbU10Gc.png) | [![](https://i.imgur.com/I1hXzPu.png)](https://i.imgur.com/JMxqw3y.png) | **Taupewood Keg** | 14 Taupewood at a [Sawmill](https://terraria.fandom.com/wiki/Sawmill)
 </details>
 
@@ -310,8 +310,8 @@ Kegs are 3 tiles wide × 2 tiles tall and can be [used as a crafting station](ht
 
 Kegs are 2 tiles wide × 2 tiles tall and can be [used as a crafting station](https://terraria.fandom.com/wiki/Water#Crafting) when placed on any flat surface.
 
-| Image | Name | Dimensions | Obtaining |
-| :---: | :--: | :--------: | --------- |
+| Image | Name | Obtaining |
+| :---: | :--: | --------- |
 | [![](https://i.imgur.com/tqTQs1L.png)](https://i.imgur.com/0xWJuQW.png) | **Taupewood Sink** | 6 Taupewood and 1 [Water Bucket](https://terraria.gamepedia.com/Water_Bucket) at a [Work Bench](https://terraria.gamepedia.com/Work_Bench)
 </details>
 </details>
