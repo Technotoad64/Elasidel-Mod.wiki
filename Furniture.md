@@ -72,7 +72,7 @@ Sconces are 1 tile wide × 2 tiles tall and can be placed on a wall.
 
 | Image | Name | Obtaining | Notes |
 | :---: | :--: | --------- | ----- |
-| [![](https://i.imgur.com/ajTLaR8.png)](https://i.imgur.com/Y9h3UZ5.png) | Taupewood Sconce | 1 wide × 2 high | 2 Taupewood and 1 Torch at a [Work Bench](https://terraria.gamepedia.com/Work_Bench)
+| [![](https://i.imgur.com/ajTLaR8.png)](https://i.imgur.com/Y9h3UZ5.png) | Taupewood Sconce | 2 Taupewood and 1 Torch at a [Work Bench](https://terraria.gamepedia.com/Work_Bench)
 </details>
 </details>
 
