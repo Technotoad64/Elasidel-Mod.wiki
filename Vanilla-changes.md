@@ -1,24 +1,13 @@
 This is a list of changes the Elasidel mod makes to vanilla content.
 
-
-## Shortswords
-<details>
-
-All shortswords now have auto-swing. Right-clicking with a shortsword throws it. A thrown shortsword flies in a direct line in the direction they are aimed for the first 16 tiles of distance, then suddenly start being affected by gravity and losing forward momentum.
-
-| Image | Name | Pierce |
-| :---: | :--: | :----: |
-| ![](https://d1u5p3l4wpay3k.cloudfront.net/terraria_gamepedia/8/8b/Copper_Shortsword.png?version=8cedeb2021a67cb7f57536b07b622f47) | **[Copper Shortsword](https://terraria.gamepedia.com/Copper_Shortsword)** | 0 |
-| ![](https://d1u5p3l4wpay3k.cloudfront.net/terraria_gamepedia/8/85/Tin_Shortsword.png?version=26dd8b4b7287f89dc1115894df402670) | **[Tin Shortsword](https://terraria.gamepedia.com/Tin_Shortsword)** | 0 |
-| ![](https://d1u5p3l4wpay3k.cloudfront.net/terraria_gamepedia/c/c8/Iron_Shortsword.png?version=efbfafbb511182048d7d034c5adf452d) | **[Iron Shortsword](https://terraria.gamepedia.com/Iron_Shortsword)** | 1 |
-| ![](https://d1u5p3l4wpay3k.cloudfront.net/terraria_gamepedia/3/35/Lead_Shortsword.png?version=34e3b774397f6ba24e1881441d55eb6e) | **[Lead Shortsword](https://terraria.gamepedia.com/Lead_Shortsword)** | 1 |
-| ![](https://d1u5p3l4wpay3k.cloudfront.net/terraria_gamepedia/6/61/Silver_Shortsword.png?version=7bc860c2ab3cfe87bbc9a14da599107f) | **[Silver Shortsword](https://terraria.gamepedia.com/Silver_Shortsword)** | 2 |
-| ![](https://d1u5p3l4wpay3k.cloudfront.net/terraria_gamepedia/7/75/Tungsten_Shortsword.png?version=ae96ed6bd79d87b384e1a3f194772bc3) | **[Tungsten Shortsword](https://terraria.gamepedia.com/Tungsten_Shortsword)** | 2 |
-| ![](https://d1u5p3l4wpay3k.cloudfront.net/terraria_gamepedia/0/07/Gold_Shortsword.png?version=9999a2fc92594ce015c58491a2032f56) | **[Gold Shortsword](https://terraria.gamepedia.com/Gold_Shortsword)** | 3 |
-| ![](https://d1u5p3l4wpay3k.cloudfront.net/terraria_gamepedia/5/54/Platinum_Shortsword.png?version=1af58c1c3cee3c4c088f70a4cfa4120b) | **[Platinum Shortsword](https://terraria.gamepedia.com/Platinum_Shortsword)** | 3 |
+* All [bats](https://terraria.wiki.gg/wiki/Bats) drop 1-3 [Poo](https://terraria.wiki.gg/wiki/Poo)
+* Right-clicking with a shortsword throws it like a knife at triple damage.
+* [King Slime](https://terraria.gamepedia.com/King_Slime) spawns a [Pinky](https://terraria.gamepedia.com/Pinky) on death, and also a [Rainbow Slime](https://terraria.gamepedia.com/Rainbow_Slime) if defeated in the [Hallow](https://terraria.gamepedia.com/The_Hallow)
+* King Slime can drop a [Slime Staff](https://terraria.gamepedia.com/Slime_Staff) (25% chance)
+* [Mothron](https://terraria.gamepedia.com/Mothron) can drop [Butterfly Dust](https://terraria.gamepedia.com/Butterfly_Dust) (10% chance) (Plantera kill not required)
 </details>
 
-## Wet debuff
+### Wet debuff
 <details>
 
 Elasidel changes the role of the [Wet](https://terraria.gamepedia.com/Wet) debuff so that it's no longer merely cosmetic. 
@@ -44,7 +33,7 @@ The Wet debuff has the following effects:
 * Activates [Jellyfish Necklace](https://terraria.gamepedia.com/Jellyfish_Necklace)
 </details>
 
-## Sold Items
+### Sold Items
 <details>
 
 These are additional ways of purchasing vanilla items, and can be disabled in the mod config.
@@ -65,28 +54,4 @@ These are additional ways of purchasing vanilla items, and can be disabled in th
 | ![](https://gamepedia.cursecdn.com/terraria_gamepedia/c/c3/Flurry_Boots.png?version=7eab9ec73bf4a4a1e9f4ca8019a6f622) | **[Flurry Boots](https://terraria.gamepedia.com/Flurry_Boots)** | Sold by [Merchant](https://terraria.gamepedia.com/Merchant) in [Snow biome](https://terraria.gamepedia.com/Snow_biome) for 5 ![Gold Coins](https://i.imgur.com/rIMFSGV.png) |
 | ![](https://gamepedia.cursecdn.com/terraria_gamepedia/8/87/Sky_Mill.png?version=19df46b4c6729f7e47c60519857b78a5) | **[Sky Mill](https://terraria.gamepedia.com/Sky_Mill)** | Sold by [Goblin Tinkerer](https://terraria.gamepedia.com/Goblin_Tinkerer) when in [Space](https://terraria.gamepedia.com/Space) for 10 ![Gold Coins](https://i.imgur.com/rIMFSGV.png) |
 | ![](https://gamepedia.cursecdn.com/terraria_gamepedia/5/58/Pharaoh%27s_Mask.png?version=ce9ded64dc5e0d1a0263acaad980ee12) ![](https://gamepedia.cursecdn.com/terraria_gamepedia/e/eb/Pharaoh%27s_Robe.png?version=daa1b8f2a55aabf17bca21b8f5328f5b) | **[Pharaoh's Set](https://terraria.gamepedia.com/Pharaoh%27s_set)** | Sold by [Clothier](https://terraria.gamepedia.com/Clothier) in [Desert](https://terraria.gamepedia.com/Desert) for 5 ![Gold Coins](https://i.imgur.com/rIMFSGV.png) apiece |
-</details>
-
-## NPC Quotes
-<details>
-
-| NPC | Quote | Condition |
-| --- | ----- | --------- |
-| **Tavernkeep** | That shiny thing there would be great goblin bait, and I mean both kinds of goblin. | The player is carrying Electrum or an Electrum Payload |
-| **Pirate** | That's a fine bit o' booty! Be it for sale? | The player is carrying Electrum or an Electrum Payload |
-| **Skeleton Merchant** | My joints are aching. Either this sack's getting heavy, or somebody's plotting something... | The player is carrying Cadmium or a Cadmium Payload |
-| **Party Girl** | Is it just me, or did it get kinda chilly in here? | The player is carrying Cold-Wrought Iron or a Cold-Wrought Payload |
-| **Cyborg** | CRITICAL ERROR: 0100100001100101011011000111000000100000011011010110010100100001 | The player is carrying Infrared Radiation or an Infrared Payload |
-| **Mechanic** | Weird, something's setting off the Geiger counter. | The player is carrying Enriched Uranium or a Uranium Payload |
-| **Witch Doctor** | *Your* commodities are volatile as well, I see. | The player is carrying Hydrochloric Acid or a Hydrochloric Payload |
-| **Wizard** | Oh, hello, \<name of another NPC same gender as the player\>. My spells don't seem to be working properly. Do you happen to know anything about that? | The player is carrying Himalayan Salt or a Himalayan Payload |
-</details>
-
-## ![]() Miscellaneous Changes
-<details>
-
-* While a [thunderstorm](https://terraria.gamepedia.com/Thunderstorm) is active, there is a 1/10 (10%) chance every second that a random tile within 60 tiles of a random player will be struck by lightning. The lightning strike deals 120 damage in a column, 200 tiles tall and 10 tiles wide. The damage increases to 240 in hardmode.
-* [King Slime](https://terraria.gamepedia.com/King_Slime) spawns a [Pinky](https://terraria.gamepedia.com/Pinky) on death, and also a [Rainbow Slime](https://terraria.gamepedia.com/Rainbow_Slime) if defeated in the [Hallow](https://terraria.gamepedia.com/The_Hallow)
-* King Slime can drop a [Slime Staff](https://terraria.gamepedia.com/Slime_Staff) (25% chance)
-* [Mothron](https://terraria.gamepedia.com/Mothron) can drop [Butterfly Dust](https://terraria.gamepedia.com/Butterfly_Dust) (10% chance) (Plantera kill not required)
 </details>
