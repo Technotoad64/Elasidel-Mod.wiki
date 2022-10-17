@@ -40,7 +40,8 @@ A crafting material is an item used to make one or more other items. Only items 
 
 | Image | Name | Obtaining |
 | :---: | :--: | --------- |
-| ![](https://terraria.wiki.gg/images/2/25/Fertilizer.png) | **[Fertilizer](https://terraria.wiki.gg/wiki/Fertilizer)** | 5 from <br> • 1 Potash <br> • 1 [Poo](https://terraria.wiki.gg/wiki/Poo) <br> at a placed bottle |
+| ![](https://terraria.wiki.gg/images/a/a7/Coal.png) | **[Coal](https://terraria.wiki.gg/wiki/Coal)** | 1 of any wood at a Furnace |
+| ![](https://terraria.wiki.gg/images/4/44/Ash_Block.png) | **[Ash Block](https://terraria.wiki.gg/wiki/Ash_Block)** | 1 Coal at a Furnace |
 | ![](https://terraria.wiki.gg/images/f/f3/Explosive_Powder.png) | **[Explosive Powder](https://terraria.wiki.gg/wiki/Explosive_Powder)** | 3 from <br> • 1 Coal <br> • 1 Brimstone <br> • 1 [Poo](https://terraria.wiki.gg/wiki/Poo) <br> at a placed bottle |
 | ![](https://static.wikia.nocookie.net/thoriummod_gamepedia_en/images/0/0a/Smooth_Coal.png) | **[Smooth Coal](https://thoriummod.fandom.com/wiki/Smooth_Coal)** | 1 [Coal](https://terraria.fandom.com/wiki/Coal) at a [Work Bench](https://terraria.fandom.com/wiki/Work_Benches) |
 | ![](https://static.wikia.nocookie.net/terraria_gamepedia/images/a/a7/Coal.png) | **[Coal](https://terraria.fandom.com/wiki/Coal)** | 1 [Smooth Coal](https://thoriummod.fandom.com/wiki/Smooth_Coal) at a [Work Bench](https://terraria.fandom.com/wiki/Work_Benches) |
