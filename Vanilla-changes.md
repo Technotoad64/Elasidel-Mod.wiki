@@ -1,7 +1,7 @@
 This is a list of changes the Elasidel mod makes to vanilla content.
 
 * All [bats](https://terraria.wiki.gg/wiki/Bats) drop 1-3 [Poo](https://terraria.wiki.gg/wiki/Poo)
-* Right-clicking with a shortsword throws it like a knife at triple damage.
+* Right-clicking with a shortsword throws it like a knife.
 * [King Slime](https://terraria.gamepedia.com/King_Slime) spawns a [Pinky](https://terraria.gamepedia.com/Pinky) on death, and also a [Rainbow Slime](https://terraria.gamepedia.com/Rainbow_Slime) if defeated in the [Hallow](https://terraria.gamepedia.com/The_Hallow)
 * King Slime can drop a [Slime Staff](https://terraria.gamepedia.com/Slime_Staff) (25% chance)
 * [Mothron](https://terraria.gamepedia.com/Mothron) can drop [Butterfly Dust](https://terraria.gamepedia.com/Butterfly_Dust) (10% chance) (Plantera kill not required)
