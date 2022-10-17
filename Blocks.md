@@ -64,7 +64,6 @@ All Gemspark Blocks are made with 20 [Glass](https://terraria.gamepedia.com/Glas
 
 | Dropped | Placed | Name | Obtaining | Other |
 | :-----: | :----: | :--: | --------- | ----- |
-| ![](https://i.imgur.com/9Nkq5sd.png) | [![](https://i.imgur.com/yji9E2U.png)](https://i.imgur.com/Fcdbvst.png) | **Tallow** | 1 of any critter <br> at a Furnace | • Obeys gravity <br> ![](https://i.imgur.com/sGywgyX.png) <br> • Slippery <br> • Material |
-| ![](https://i.imgur.com/o5wCamM.png) | [![](https://i.imgur.com/Fd8I7BM.png)](https://i.imgur.com/yxeqPat.png) | **Potash** | 1 Coal at a water source | • Obeys gravity <br> ![](https://i.imgur.com/QOIs0Oh.png) <br> • Material <br> • *"For plants or lye"* |
-| ![](https://i.imgur.com/HYn8JWy.png) | [![](https://i.imgur.com/A8JnRKG.png)](https://i.imgur.com/f9Zcpit.png) | **Tar** | 1 Coal at a furnace | • Obeys gravity <br> ![](https://i.imgur.com/tI31hKm.png) <br> • Material <br> • Sticky like honey block <br> Converts to Asphalt after 30 seconds
+| ![](https://i.imgur.com/hONisPm.png) | [![](https://i.imgur.com/yji9E2U.png)](https://i.imgur.com/Fcdbvst.png) | **Tallow** | 1 of any critter <br> at a Furnace | • Obeys gravity <br> ![](https://i.imgur.com/sGywgyX.png) <br> • Slippery <br> • Material |
+| ![](https://i.imgur.com/MQlZ84M.png) | [![](https://i.imgur.com/A8JnRKG.png)](https://i.imgur.com/f9Zcpit.png) | **Tar** | 1 Coal at a furnace | • Obeys gravity <br> ![](https://i.imgur.com/tI31hKm.png) <br> • Material <br> • Sticky like honey block <br> Converts to Asphalt after 30 seconds
 </details>
