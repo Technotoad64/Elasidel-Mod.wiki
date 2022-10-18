@@ -36,7 +36,7 @@ The following is a list of Terraria's [music tracks](https://terraria.gamepedia.
 | Alternate Underground | 120 | [Underground](https://terraria.gamepedia.com/Underground), [Caverns](https://terraria.gamepedia.com/Cavern) |
 | Underground Ice | 125 | [Underground Snow](https://terraria.gamepedia.com/Underground_Snow) |
 | Frost Moon | 125 | [Frost Moon](https://terraria.gamepedia.com/Frost_Moon) |
-| Underground Hallow | 125 | [Underground Hallow](https://terraria.gamepedia.com/Underground_Hallow)|
+| Underground Hallow | 127 | [Underground Hallow](https://terraria.gamepedia.com/Underground_Hallow)|
 | The Hallow | 130 | [Hallow](https://terraria.gamepedia.com/The_Hallow) |
 | Pirate Invasion | 130 | [Pirate Invasion](https://terraria.gamepedia.com/Pirate_Invasion) |
 | Lunar Boss | 135 | [Lunar Events](https://terraria.gamepedia.com/Lunar_Events) |
