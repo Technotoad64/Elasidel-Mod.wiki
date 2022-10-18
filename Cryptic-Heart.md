@@ -52,7 +52,7 @@ The following is a list of Terraria's [music tracks](https://terraria.gamepedia.
 | Desert | 150 | [Desert](https://terraria.gamepedia.com/Desert) |
 | Rain | 150 | [Forest](https://terraria.gamepedia.com/Forest), [Rain](https://terraria.gamepedia.com/Rain) |
 | Golem | 150 | [Golem](https://terraria.gamepedia.com/Golem), [Lunatic Cultist](https://terraria.gamepedia.com/Lunatic_Cultist) |
-| Boss 2 | 150 | [Wall of Flesh](https://terraria.gamepedia.com/Wall_of_Flesh), [The Twins](https://terraria.gamepedia.com/The_Twins) |
+| Boss 2 | 152 | [Wall of Flesh](https://terraria.gamepedia.com/Wall_of_Flesh), [The Twins](https://terraria.gamepedia.com/The_Twins) |
 </details>
 
 #### [Thorium](https://thoriummod.gamepedia.com)
