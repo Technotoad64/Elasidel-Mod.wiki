@@ -3,7 +3,7 @@ The Cryptic Heart is an accessory that removes auto-reuse, sets all weapons' bas
 
 | Image  | Worn | Name | Effect | Obtaining | Notes |
 | :----: | :--: | :--: | ------ | --------- | ----- |
-| ![]() | ![]() | **Heart of the Crypt** | Weapons buffed per bosses beaten, but must follow music's rhythm | Crafted from  a [Life Crystal](https://terraria.gamepedia.com/Life_Crystal) at an [Altar](https://terraria.gamepedia.com/Altar) | See above |
+| ![]() | ![]() | **Cryptic Heart** | Weapons buffed per bosses beaten, but must follow music's rhythm | Crafted from  a [Life Crystal](https://terraria.gamepedia.com/Life_Crystal) at an [Altar](https://terraria.gamepedia.com/Altar) | See above |
 
 The following is a list of Terraria's [music tracks](https://terraria.gamepedia.com/Music) and their beats per minute.
 
