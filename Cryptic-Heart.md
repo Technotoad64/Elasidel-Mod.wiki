@@ -1,9 +1,9 @@
-The Cryptic Heart is an accessory that removes auto-reuse, sets all weapons' base damage to an amount dependent on boss progression, sets all weapons' use time to 10, and reduces all damage by 99%, but increases all damage by 100% if the player clicks and the time since their most recent previous click is within 25% of (1/60x) seconds, where x is the beats-per-minute of the music track currently playing. Both left and right click count as a "click", whether they make anything happen or not.
+The Cryptic Heart is an accessory that reduces all damage dealt by 99% but increases all damage dealt by 110% if the player clicks and the time since their most recent previous click is within 25% of (1/60x) seconds, where x is the beats-per-minute of the music track currently playing. Both left and right click count as a "click", whether they make anything happen or not.
 
 
 | Image  | Worn | Name | Effect | Obtaining |
 | :----: | :--: | :--: | ------ | --------- |
-| ![]() | ![]() | **Cryptic Heart** | Weapons buffed per bosses beaten, but must follow music's rhythm | Crafted from  a [Life Crystal](https://terraria.gamepedia.com/Life_Crystal) at an [Altar](https://terraria.gamepedia.com/Altar) |
+| ![]() | ![]() | **Cryptic Heart** | 10% increased damage, but must follow music's tempo | Crafted from  a [Life Crystal](https://terraria.gamepedia.com/Life_Crystal) at an [Altar](https://terraria.gamepedia.com/Altar) |
 
 The following is a list of Terraria's [music tracks](https://terraria.gamepedia.com/Music) and their beats per minute.
 
@@ -87,12 +87,20 @@ The following is a list of Terraria's [music tracks](https://terraria.gamepedia.
 #### [Spirit](http://spiritmod.gamepedia.com)
 <details>
 
-| [Music Box](http://spiritmod.gamepedia.com) | Track | Beats per minute | Plays: |
-| :-----------------------------------------: | ----: | :--------------: | :----- |
-| ![]() | Nighttime Groove | 95 | [Mystic Moon](https://spiritmod.gamepedia.com/Mystic_Moon)
+| [Music](https://spiritmod.fandom.com/wiki/Music) | Track | Beats per minute | Plays: |
+| :----------------------------------------------: | ----: | :--------------: | :----- |
+| ![]() | Above Islands | 95 | [Asteroids](https://spiritmod.fandom.com/wiki/Asteroid_Field)
+| ![]() | Aurora Borealis | 110 | [Aurora Borealis](https://spiritmod.fandom.com/wiki/Ambient_Events#Aurora_Borealis)
+| ![]() | Algae Bloom | 95 | [Algae Bloom](https://spiritmod.fandom.com/wiki/Ambient_Events#Algae_Bloom)
+| ![]() | Calm Night | 95 | [Calm Night](https://spiritmod.fandom.com/wiki/Ambient_Events#Calm_Night)
 | ![]() | Fiery Care | 130 | [Infernon](https://spiritmod.gamepedia.com/Infernon)
+| ![]() | Briar Night | 110 | [Briar](https://spiritmod.gamepedia.com/Briar) (night)
 | ![]() | Floral Fiends | 110 | [Briar](https://spiritmod.gamepedia.com/Briar) (day)
+| ![]() | Crawling Complications | 110 | [Scarabeus](https://spiritmod.gamepedia.com/Scarabeus)
+| ![]() | Drowning Tides | 110 | [The Tide](https://spiritmod.gamepedia.com/The_Tide)
+| ![]() | Dusking | 110 | [Dusking](https://spiritmod.gamepedia.com/Dusking)
 | ![]() | Enervating Atmosphere | 120 | [Spirit](https://spiritmod.gamepedia.com/Spirit_Biome)
+| ![]() | Nighttime Groove | 95 | [Mystic Moon](https://spiritmod.gamepedia.com/Mystic_Moon)
 | ![]() | Fearful Atmosphere | 120 | [Underground Spirit](https://spiritmod.fandom.com/wiki/Spirit_Underground) (first layer)
 | ![]() | Ghastly Atmosphere | 120 | [Underground Spirit](https://spiritmod.fandom.com/wiki/Spirit_Underground) (second layer)
 | ![]() | Hellish Atmosphere | 120 | [Underground Spirit](https://spiritmod.fandom.com/wiki/Spirit_Underground) (third layer)
