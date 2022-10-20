@@ -1,4 +1,4 @@
-The Cryptic Heart is an accessory that reduces all damage dealt by 99% but increases all damage dealt by 110% if the player clicks and the time since their most recent previous click is within 25% of (1/60x) seconds, where x is the beats-per-minute of the music track currently playing. Both left and right click count as a "click", whether they make anything happen or not.
+The Cryptic Heart is an accessory that reduces all damage dealt by 99% but increases all damage dealt by 120% if the player clicks and the time since their most recent previous click is within 25% of (1/60x) seconds, where x is the beats-per-minute of the music track currently playing. Both left and right click count as a "click", whether they make anything happen or not. The Cryptic Heart works best with weapons that have a use time of Slow or Average (25-35) but can also be used by holding left-click with autofire and tapping right-click to keep the rhythm going.
 
 
 | Image  | Worn | Name | Effect | Obtaining |
