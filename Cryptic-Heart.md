@@ -1,9 +1,9 @@
 The Cryptic Heart is an accessory that removes auto-reuse, sets all weapons' base damage to an amount dependent on boss progression, sets all weapons' use time to 10, and reduces all damage by 99%, but increases all damage by 100% if the player clicks and the time since their most recent previous click is within 25% of (1/60x) seconds, where x is the beats-per-minute of the music track currently playing. Both left and right click count as a "click", whether they make anything happen or not.
 
 
-| Image  | Worn | Name | Effect | Obtaining | Notes |
-| :----: | :--: | :--: | ------ | --------- | ----- |
-| ![]() | ![]() | **Cryptic Heart** | Weapons buffed per bosses beaten, but must follow music's rhythm | Crafted from  a [Life Crystal](https://terraria.gamepedia.com/Life_Crystal) at an [Altar](https://terraria.gamepedia.com/Altar) | See above |
+| Image  | Worn | Name | Effect | Obtaining |
+| :----: | :--: | :--: | ------ | --------- |
+| ![]() | ![]() | **Cryptic Heart** | Weapons buffed per bosses beaten, but must follow music's rhythm | Crafted from  a [Life Crystal](https://terraria.gamepedia.com/Life_Crystal) at an [Altar](https://terraria.gamepedia.com/Altar) |
 
 The following is a list of Terraria's [music tracks](https://terraria.gamepedia.com/Music) and their beats per minute.
 
