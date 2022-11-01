@@ -11,7 +11,7 @@ During the event, all types of moss and gem tree give off dim light. Although th
 | :-----: | :---: | :--: | ----- |
 | ![](https://i.imgur.com/OrOSA9w.png) | [![](https://i.imgur.com/isI0ZbT.png)](https://i.imgur.com/2cQzstb.png) | **Brimstone** | Lowest 1/8 of Caverns, near Underworld |
 | ![](https://i.imgur.com/enZUwGk.png) | ![](https://i.imgur.com/wXCtnrA.png) | **Limestone** | Underground Desert and outer edge of world, under oceans 
-| ![]() | [![]()]() | **Salt** | Underground Desert and outer edge of world, under oceans |
+| ![](https://i.imgur.com/J7w5GkW.png) | [![](https://i.imgur.com/dYviJTv.png)](https://i.imgur.com/3hzwRxg.png) | **Salt** | Underground Desert and outer edge of world, under oceans |
 </details>
 
 ### Gemstones
