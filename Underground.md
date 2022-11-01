@@ -7,12 +7,11 @@ During the event, all types of moss and gem tree give off dim light. Although th
 ### Ores
 <details>
 
-| Dropped | Placed| Name | Notes |
+| Dropped | Placed| Name | Where |
 | :-----: | :---: | :--: | ----- |
-| ![](https://i.imgur.com/JS1kWfY.png) | ![](https://i.imgur.com/6WP3uuV.png) | **Brimstone**
-| ![](https://i.imgur.com/enZUwGk.png) | ![](https://i.imgur.com/wXCtnrA.png) | **Limestone**
-| ![](https://i.imgur.com/Lg1rS0I.png) | ![](https://i.imgur.com/TaCpO4c.png) | **Halite**
-| ![](https://i.imgur.com/1QjzocS.png) | ![](https://i.imgur.com/9ETgo3R.png) | **Sylvite**
+| ![](https://i.imgur.com/OrOSA9w.png) | [![](https://i.imgur.com/isI0ZbT.png)](https://i.imgur.com/2cQzstb.png) | **Brimstone** | Lowest 1/8 of Caverns, near Underworld |
+| ![](https://i.imgur.com/enZUwGk.png) | ![](https://i.imgur.com/wXCtnrA.png) | **Limestone** | Underground Desert and outer edge of world, under oceans 
+| ![]() | [![]()]() | **Salt** | Underground Desert and outer edge of world, under oceans |
 </details>
 
 ### Gemstones
