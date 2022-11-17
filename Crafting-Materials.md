@@ -7,11 +7,11 @@ A crafting material is an item used to make one or more other items. Only items 
 
 | Image  | Name | Obtaining | Used to Craft | Other |
 | :----: | :--: | --------- | :-----------: | :---: |
-| ![]() | **Bleach** | from 1 Bottled Water, 1 Brimstone, 1 Niter, and 1 Salt *or* Ammonia at a bottle |
-| ![]() | **Rochelle Salt** | 3 from 1 Alcohol, 1 Limestone, 1 Coal, and 1 Salt at a bottle |
+| ![]() | **Bleach** | • 1 Bottled Water <br> • 1 Brimstone <br> • 1 Niter <br> • 1 Salt *or* Ammonia <br> at a bottle |
+| ![]() | **Rochelle Salt** | 3 from <br> • 1 Alcohol <br> • 1 Limestone <br> • 1 Coal <br> • 1 Salt <br> at a bottle |
 | ![]() | **Alcohol** | 1 from 1 of anything that grants Tipsy, at a placed bottle |
-| ![]() | **Niter** | From [Poo](https://terraria.wiki.gg/wiki/Poo) in an [Extractinator](https://terraria.wiki.gg/wiki/Extractinator) (33% chance of 1) <br> Dropped by all bats (50% chance of 1) <br> Mined underground | 
-| ![]() | **Ammonia** | From Poo in an Extractinator (33% chance of 1) <br> Dropped by all bats <br> Mined underground | 
+| ![]() | **Niter** | From [Poo](https://terraria.wiki.gg/wiki/Poo) in an [Extractinator](https://terraria.wiki.gg/wiki/Extractinator) (33% chance of 1) | 
+| ![]() | **Ammonia** | From Poo in an Extractinator (33% chance of 1) | 
 | ![](https://i.imgur.com/BiDca9M.png) | **Crawler Fang** | Dropped by [Blood Crawlers](https://terraria.gamepedia.com/Blood_Crawler) | • [Bloody Arrow](https://github.com/Technotoad64/Elasidel-Mod/wiki/Ranger-Class#ammo) <br> • [Thorns Potion](https://terraria.gamepedia.com/Thorns_Potion) |  |
 | ![Taupewood](https://i.imgur.com/UhiN443.png) | **Taupewood** | Dropped by [Withertrees](https://github.com/Technotoad64/Elasidel-Mod/wiki/Border-Biomes#terrain-2) | • [Taupewood Sword](https://github.com/Technotoad64/Elasidel-Mod/wiki/Warrior-Class) <br> • [Taupewood Bow](https://github.com/Technotoad64/Elasidel-Mod/wiki/Ranger-Class) <br> • [Taupewood Pencil](https://github.com/Technotoad64/Elasidel-Mod/wiki/Artist-Class) <br> • [Taupewood Armor](https://github.com/Technotoad64/Elasidel-Mod/wiki/Multi-Class) | Can be placed
 | ![Carnalwood](https://i.imgur.com/ewDt9mP.png) | **Carnalwood** | Dropped by [Carnaltrees](https://github.com/Technotoad64/Elasidel-Mod/wiki/Border-Biomes#terrain-3) | • [Carnalwood Sword](https://github.com/Technotoad64/Elasidel-Mod/wiki/Warrior-Class) <br> • [Carnalwood Bow](https://github.com/Technotoad64/Elasidel-Mod/wiki/Ranger-Class) <br> • [Carnalwood Pencil](https://github.com/Technotoad64/Elasidel-Mod/wiki/Artist-Class) <br> • [Carnalwood Armor](https://github.com/Technotoad64/Elasidel-Mod/wiki/Multi-Class) | Can be placed |
